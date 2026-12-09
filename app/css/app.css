@@ -88,14 +88,24 @@ html, body {
   overscroll-behavior-y: none;   /* no pull-to-refresh mid-swipe */
 }
 
+/* Belt-and-braces against a stray wide element dragging the fixed tab bar
+   off-screen. On Android, Chrome widens the layout viewport to fit anything
+   wider than the screen; position:fixed then anchors the tab bar to that
+   bigger box, so it slides half off the bottom and the page wobbles sideways.
+
+   It has to be on BOTH elements. Set on body alone, the value is handed up to
+   the viewport and body itself goes back to `visible` — so a wide child still
+   widened the page, which is exactly what the kana chart did. With html set,
+   the viewport takes html's value and body keeps its own, and body then clips
+   its children for real.
+
+   It MUST be `clip`, not `hidden`: a non-visible value on one axis forces the
+   other from `visible` to `auto`, which turned html and body into nested
+   scroll containers and killed touch scrolling. `clip` leaves overflow-y alone
+   and creates no scroll container, so position:sticky keeps working. */
+html { overflow-x: clip; }
 body {
   min-height: 100dvh;
-  /* Belt-and-braces against a stray wide element dragging the fixed tab bar
-     off-screen. It MUST be `clip`, not `hidden`: per spec a non-visible value
-     on one axis forces the other from `visible` to `auto`, which turned both
-     html and body into nested scroll containers and killed touch scrolling on
-     phones. `clip` leaves overflow-y alone. Browsers without `clip` support
-     simply ignore this — the real fixes are the minmax(0,1fr) grid tracks. */
   overflow-x: clip;
   padding-left: var(--safe-l);
   padding-right: var(--safe-r);
@@ -387,8 +397,13 @@ rt {
 
 /* ---------- kana grid ---------- */
 .kana-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+/* width:100% is load-bearing. Without a definite width, an EMPTY cell (the
+   gaps in the や, わ and ん rows) sized itself from aspect-ratio against the
+   row height instead of the track, came out 90px wide in a 61px column, and
+   pushed the page wider than the phone — which on Android lets the page slide
+   sideways and drops the tab bar below the bottom of the screen. */
 .kana-cell {
-  aspect-ratio: 1; min-width: 0; display: grid; place-content: center; gap: 1px;
+  width: 100%; aspect-ratio: 1; min-width: 0; display: grid; place-content: center; gap: 1px;
   background: var(--card); border: 1px solid var(--line); border-radius: 12px;
 }
 .kana-cell:active { background: var(--card-hi); }
@@ -512,12 +527,67 @@ rt {
 /* ---------- drill mode bar ---------- */
 .modebar { overflow-x: auto; scrollbar-width: none; }
 .modebar::-webkit-scrollbar { display: none; }
+/* All five modes fit a 360px phone. A 66px minimum each did not, so "Listen"
+   sat half off the edge of a strip with no visible scrollbar — most people
+   never found out it was there. Below ~340px it still scrolls. */
 .modebar a {
-  flex: 1 0 auto; min-width: 66px; min-height: 38px;
+  flex: 1 1 auto; min-width: 0; min-height: 38px; padding: 0 8px;
   display: grid; place-items: center; border-radius: 9px;
   font-size: 13.5px; font-weight: 620; color: var(--text-dim); white-space: nowrap;
 }
 .modebar a[aria-pressed="true"] { background: var(--card-hi); color: var(--text); }
+
+/* ---------- quiz game (kana, kanji, words) ---------- */
+.qz-head {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  margin-top: 12px; font-size: 13px; color: var(--text-dim);
+}
+.qz-score { display: flex; align-items: baseline; gap: 10px; min-width: 0; }
+.qz-score b { color: var(--text); font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.qz-strikes { display: inline-flex; gap: 6px; flex: none; }
+.qz-strike {
+  width: 28px; height: 28px; border-radius: 9px; display: grid; place-items: center;
+  font-weight: 800; font-size: 14px; line-height: 1;
+  background: var(--card-hi); color: var(--text-faint); border: 1px solid var(--line);
+}
+.qz-strike.on { background: var(--accent); color: #fff; border-color: transparent; }
+/* The card shakes on a miss. Its stage clips sideways overflow, because a
+   transform that pokes past the screen edge widens the page on Android and
+   drags the tab bar out of view — the very bug the kana chart had. */
+.qz-stage { overflow: clip; margin: 10px -10px 0; padding: 0 10px; }
+.qz-card { min-height: 30dvh; }
+.qz-glyph { font-family: var(--jp); font-size: clamp(64px, 22vw, 96px); line-height: 1.1; font-weight: 500; }
+.qz-prompt { font-size: 13px; color: var(--text-faint); }
+.qz-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+.qz-options.qz-one-col { grid-template-columns: minmax(0, 1fr); }
+.qz-opt { min-height: 62px; font-size: 18px; padding: 6px 10px; white-space: normal; line-height: 1.25; }
+.qz-opt.jp { font-size: 26px; }
+.qz-options[aria-disabled="true"] .qz-opt { pointer-events: none; }
+.qz-right { border-color: var(--green) !important; background: color-mix(in srgb, var(--green) 24%, var(--card-hi)); animation: qz-pop .35s ease; }
+.qz-wrong { border-color: var(--accent) !important; background: color-mix(in srgb, var(--accent) 30%, var(--card-hi)); animation: qz-wrong .5s ease; }
+.qz-answer { border-color: var(--green) !important; background: color-mix(in srgb, var(--green) 20%, var(--card-hi)); animation: qz-pulse .7s ease 2; }
+.qz-shake { animation: qz-shake .5s cubic-bezier(.36, .07, .19, .97); border-color: var(--accent); }
+.qz-pop { animation: qz-pop .45s ease; }
+.qz-reveal { margin-top: 6px; font-size: 15px; color: var(--text-dim); }
+.qz-reveal b { color: var(--green); font-size: 19px; }
+.qz-tapon { margin-top: 10px; text-align: center; font-size: 12px; color: var(--text-faint); }
+.qz-over { text-align: center; padding: 22px 16px; }
+.qz-over-n { font-size: 54px; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.qz-new { color: var(--amber); font-weight: 800; letter-spacing: .04em; }
+.qz-missed { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 12px; }
+.qz-missed .btn { min-height: 44px; padding: 0 12px; }
+@keyframes qz-shake {
+  10%, 90% { transform: translateX(-2px); }
+  20%, 80% { transform: translateX(4px); }
+  30%, 50%, 70% { transform: translateX(-7px); }
+  40%, 60% { transform: translateX(7px); }
+}
+@keyframes qz-wrong { 0% { transform: scale(1); } 30% { transform: scale(.95); } 100% { transform: scale(1); } }
+@keyframes qz-pop { 0% { transform: scale(1); } 40% { transform: scale(1.12); } 100% { transform: scale(1); } }
+@keyframes qz-pulse { 0%, 100% { box-shadow: 0 0 0 0 transparent; } 50% { box-shadow: 0 0 0 4px color-mix(in srgb, var(--green) 35%, transparent); } }
+@media (prefers-reduced-motion: reduce) {
+  .qz-shake, .qz-pop, .qz-right, .qz-wrong, .qz-answer { animation: none; }
+}
 
 /* ---------- match drill ---------- */
 .match-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
@@ -586,23 +656,43 @@ rt {
 }
 
 /* ---------- register / dialect marks ---------- */
-/* A small raised marker on a word that is casual or dialect, so a learner can
-   see at a glance which forms they should not use at work. */
-.reg {
-  display: inline-block; vertical-align: super;
-  margin-left: 1px; padding: 0 3px;
-  font-family: var(--ui); font-size: 9px; font-weight: 700; line-height: 1.5;
-  border-radius: 4px; color: #fff;
+/* A casual or dialect form is drawn in its register's colour — Kansai in
+   amber — so a learner sees at a glance what not to say at work. The word
+   itself carries the colour: a badge after every せや was more to read past
+   than the word it marked. Light-theme shades are darker to stay readable. */
+:root {
+  --reg-casual: #9aa6ff; --reg-kansai: #f5b544; --reg-north: #5cc8ff;
+  --reg-south: #3ecf8e; --reg-west: #ff8a5c;
 }
-.reg-casual { background: var(--indigo); }
-.reg-kansai { background: var(--amber); color: #2a1f00; }
-.reg-tohoku, .reg-hokkaido { background: var(--blue); color: #04202e; }
-.reg-hakata, .reg-okinawa { background: var(--green); color: #04261a; }
-.reg-nagoya, .reg-hiroshima { background: var(--n2); color: #2b1000; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --reg-casual: #4f46e5; --reg-kansai: #b45309; --reg-north: #0369a1;
+    --reg-south: #047857; --reg-west: #c2410c;
+  }
+}
+:root[data-theme="light"] {
+  --reg-casual: #4f46e5; --reg-kansai: #b45309; --reg-north: #0369a1;
+  --reg-south: #047857; --reg-west: #c2410c;
+}
+.reg-casual, [data-reg="casual"] { --reg: var(--reg-casual); }
+.reg-kansai, [data-reg="kansai"] { --reg: var(--reg-kansai); }
+.reg-tohoku, .reg-hokkaido, [data-reg="tohoku"], [data-reg="hokkaido"] { --reg: var(--reg-north); }
+.reg-hakata, .reg-okinawa, [data-reg="hakata"], [data-reg="okinawa"] { --reg: var(--reg-south); }
+.reg-nagoya, .reg-hiroshima, [data-reg="nagoya"], [data-reg="hiroshima"] { --reg: var(--reg-west); }
 
-.wchip[data-reg] { border-bottom-style: dashed; }
-.reg-card { border-left: 3px solid var(--indigo); }
-.reg-card.reg-kansai { border-left-color: var(--amber); }
-.reg-card.reg-tohoku, .reg-card.reg-hokkaido { border-left-color: var(--blue); }
-.reg-card.reg-hakata, .reg-card.reg-okinawa { border-left-color: var(--green); }
-.reg-card.reg-nagoya, .reg-card.reg-hiroshima { border-left-color: var(--n2); }
+/* The legend dot, for Settings, the word sheet and the marked-forms list. */
+.reg {
+  display: inline-block; flex: none; width: .7em; height: .7em; border-radius: 50%;
+  background: var(--reg, var(--indigo)); vertical-align: .05em;
+}
+
+/* In running text: the word in colour, with a dotted underline of the same,
+   overriding the known/new underline — a dialect form is not a study item. */
+.wchip[data-reg] {
+  color: var(--reg);
+  border-bottom: 2px dotted color-mix(in srgb, var(--reg) 70%, transparent);
+}
+.wchip[data-reg] rt { color: color-mix(in srgb, var(--reg) 75%, var(--text-dim)); }
+.reg-name { color: var(--reg); }
+
+.reg-card { border-left: 3px solid var(--reg, var(--indigo)); }

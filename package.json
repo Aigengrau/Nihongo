@@ -8,11 +8,14 @@
     "start": "node serve.mjs",
     "serve": "node serve.mjs",
     "build": "node build/build-data.mjs",
+    "build:tracks": "node build/build-tracks.mjs",
     "build:icons": "node build/make-icons.mjs",
     "fetch": "node build/fetch-sources.mjs",
     "bake:videos": "node build/bake-videos.mjs",
-    "test": "node build/test/srs.mjs && node build/test/deinflect.mjs && node build/test/tok.mjs && node build/test/grammar.mjs && node build/test/notify.mjs",
+    "test": "node build/test/srs.mjs && node build/test/deinflect.mjs && node build/test/tok.mjs && node build/test/grammar.mjs && node build/test/notify.mjs && node build/test/register.mjs && node push/test/webpush.test.mjs && node push/test/inbox.test.mjs",
     "test:e2e": "node build/test/run.mjs",
-    "test:offline": "node build/test/offline.mjs"
+    "test:offline": "node build/test/offline.mjs",
+    "relay:dev": "cd push && npx wrangler@4 dev",
+    "relay:deploy": "cd push && npx wrangler@4 deploy"
   }
 }

@@ -151,9 +151,10 @@ export function tappable(text, { tokens = null, knownMap = null, furigana = fals
         inner = ruby(furiganaSegs(t.s, t.entry.kana[0]), t.s);
       }
     }
+    // A marked form is drawn in its register's colour — no badge after it.
     const mark = register.markOf(t.s, t.base);
     return `<button class="wchip" data-w="${esc(t.base || t.s)}" data-s="${esc(t.s)}" data-known="${state}"${
-      mark ? ` data-reg="${mark.tag}"` : ''}>${inner}${mark ? register.badge(mark.tag) : ''}</button>`;
+      mark ? ` data-reg="${mark.tag}" title="${esc(register.LABELS[mark.tag]?.name || mark.tag)}"` : ''}>${inner}</button>`;
   };
 
   // Japanese must not start a line with 。、」 and friends. Each token is its own
@@ -203,13 +204,23 @@ export function closeSheet() {
   sheetOnClose = null;
 }
 
+/**
+ * Open the bottom sheet with fresh content. The body element is replaced, not
+ * refilled: callers attach click handlers to what this returns, and on a
+ * reused element every opening stacked one more — after five kanji, one tap
+ * on a word opened five sheets. A slow caller still holding the old element
+ * now writes into a detached node instead of over the sheet opened after it.
+ */
 export function openSheet(html, onClose) {
   const s = sheetEl();
-  document.getElementById('sheetBody').innerHTML = html;
+  const old = document.getElementById('sheetBody');
+  const body = old.cloneNode(false);
+  body.innerHTML = html;
+  old.replaceWith(body);
   s.hidden = false;
   document.body.style.overflow = 'hidden';
   sheetOnClose = onClose;
-  return document.getElementById('sheetBody');
+  return body;
 }
 
 document.addEventListener('click', (e) => {
@@ -291,7 +302,7 @@ export async function openWordSheet(surface, base = null) {
 
     ${mark ? `<div class="card reg-card reg-${mark.tag}" style="margin-top:8px">
       <div class="row" style="gap:8px">${register.badge(mark.tag)}
-        <b>${esc(register.LABELS[mark.tag]?.name || mark.tag)}</b></div>
+        <b class="reg-name">${esc(register.LABELS[mark.tag]?.name || mark.tag)}</b></div>
       <p class="small muted" style="margin-top:6px">${esc(register.LABELS[mark.tag]?.hint || '')}</p>
       ${mark.en ? `<p class="small" style="margin-top:4px">${esc(mark.en)}</p>` : ''}
       ${mark.note ? `<p class="small" style="margin-top:6px;color:var(--indigo)">${esc(mark.note)}</p>` : ''}

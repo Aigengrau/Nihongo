@@ -6,6 +6,8 @@ import { review as schedule, preview, RATING, STATE, newCard } from '../srs.js';
 import { session, bumpToday, touchStreak, enrollLevel, enrollKanji, remainingNew, inventory, today as todayCounts } from '../progress.js';
 import { swipeable, swipeHint } from '../swipe.js';
 import { openGrammarSheet } from './grammar.js';
+import * as dict from '../dict.js';
+import { kanjiByChar, openKanjiSheet, readingsHTML, prettyReading, sayable, meaning as kanjiMeaning } from '../kanji.js';
 
 const GRADES = [
   { g: RATING.AGAIN, label: 'Again' },
@@ -96,7 +98,7 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
     if (!w) { i++; return draw(); }
     const ex = isKanji ? null : w.x?.[0];
     const kanjiWords = isKanji ? (w.v || []).map((id) => vocabById.get(id)).filter(Boolean).slice(0, 4) : [];
-    const sayText = isKanji ? (kanjiWords[0]?.r || (w.kun || [])[0] || (w.on || [])[0] || w.c).replace(/[-.]/g, '') : (w.r || w.w);
+    const sayText = isKanji ? sayable(w, kanjiWords) : (w.r || w.w);
 
     view.innerHTML = `
       <div class="review-top">
@@ -107,12 +109,7 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
         ${isKanji ? `
           <div class="jp-lg" lang="ja" style="font-size:78px;line-height:1.1">${esc(w.c)}</div>
           <div style="font-size:18px;font-weight:600;margin-top:12px">${esc((w.m || []).slice(0, 3).join(', '))}</div>
-          <div class="card" style="margin-top:14px;text-align:left">
-            <div class="spread" style="padding:4px 0"><span class="small muted">On'yomi</span>
-              <span class="jp-sm" lang="ja">${esc((w.on || []).join('、') || '—')}</span></div>
-            <div class="spread" style="padding:4px 0;border-top:1px solid var(--line)"><span class="small muted">Kun'yomi</span>
-              <span class="jp-sm" lang="ja">${esc((w.kun || []).join('、') || '—')}</span></div>
-          </div>
+          <div class="card" style="margin-top:14px;text-align:left">${readingsHTML(w)}</div>
           <div style="margin-top:10px">
             <span class="lv-chip lv-${w.lv}">${w.lv}</span>
             ${w.s ? `<span class="pos-tag">${w.s} strokes</span>` : ''}
@@ -161,7 +158,7 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
     `;
 
     view.querySelector('#say')?.addEventListener('click', () => speak(sayText));
-    view.querySelector('#detail').addEventListener('click', () => openWordSheet(isKanji ? (kanjiWords[0]?.w || w.c) : w.w));
+    view.querySelector('#detail').addEventListener('click', () => (isKanji ? openKanjiSheet(w) : openWordSheet(w.w)));
 
     const advance = async (rating) => {
       const { card: next, log } = schedule(card, rating);
@@ -218,10 +215,13 @@ export async function review({ params, view, setChrome, go, signal }) {
     return;
   }
 
-  const { byId } = await data.allVocab();
-  const savedRows = new Map((await store.all('saved')).map((s) => [s.key, s]));
-  const furiSetting = await store.setting('furigana', 'auto');
-  const grammarByGid = await loadGrammar(queue);
+  const [byId, kanjiMap, savedRows, furiSetting, grammarByGid] = await Promise.all([
+    vocabFor(queue),
+    kanjiByChar(queue.filter((c) => c.kanji).map((c) => c.lv)),
+    store.all('saved').then((rows) => new Map(rows.map((s) => [s.key, s]))),
+    store.setting('furigana', 'auto'),
+    loadGrammar(queue),
+  ]);
 
   let i = 0, shown = false, right = 0;
   const graded = [];   // the rating each card was given, so going back can undo it
@@ -253,21 +253,39 @@ export async function review({ params, view, setChrome, go, signal }) {
     const card = queue[i];
     const w = card.vocabId != null ? byId.get(card.vocabId) : null;
     const g = card.gid ? grammarByGid.get(card.gid) : null;
+    const k = card.kanji ? kanjiMap.get(card.kanji) || null : null;
     const savedRow = savedRows.get(card.word);
 
     const front = w ? w.w : (card.word || '?');
     const reading = w?.r || card.reading || savedRow?.reading || '';
-    const meaning = w ? w.m.slice(0, 3).join(', ') : (savedRow?.meaning || '');
+    const meaning = w ? w.m.slice(0, 3).join(', ')
+      : (savedRow?.meaning || card.meaning || glossOf(card.word));
     const segs = w?.f;
     const showFuri = furiSetting === 'always';
     const ex = g ? (g.x || [])[0] : w?.x?.[0];
     const iv = preview(card);
     const lv = w?.lv || card.lv;
-    const say = g ? (ex?.[0] || '') : reading;
+    const kWords = k ? (k.v || []).map((id) => byId.get(id)).filter(Boolean).slice(0, 2) : [];
+    const say = g ? (ex?.[0] || '') : card.kanji ? sayable(k || { c: card.kanji }, kWords) : reading;
+
+    // A kanji is a character, not a word: its meaning, its two kinds of
+    // reading, and the words it lives in. This face used to fall through to
+    // the word layout, which found no word and showed the character with its
+    // readings run together and no English at all.
+    const kanjiFace = () => `
+        <div class="qz-glyph" lang="ja">${esc(card.kanji)}</div>
+        ${shown ? `
+          <div style="font-size:19px;font-weight:650">${esc(k ? kanjiMeaning(k) : meaning) || '—'}</div>
+          ${k ? `<div class="card" style="text-align:left;padding:6px 12px">${readingsHTML(k)}</div>`
+            : reading ? `<div class="jp-sm muted" lang="ja">${esc(reading.split('・').map(prettyReading).join('・'))}</div>` : ''}
+          ${kWords.length ? `<div style="text-align:left">${kWords.map((v) => `<div class="spread" style="padding:3px 0">
+            <span class="jp-sm" lang="ja">${v.f ? ruby(v.f, v.w) : esc(v.w)}</span>
+            <span class="small muted">${esc((v.m || [])[0] || '')}</span></div>`).join('')}</div>` : ''}
+        ` : `<div class="small faint">what does it mean?</div>`}`;
 
     // A grammar point is a pattern, not a word: it gets its own face, because
     // 46px of "V plain / i-adj / na-adj な / noun の + とき(に)" fits nothing.
-    const faceHTML = g || card.gid ? `
+    const faceHTML = card.kanji ? kanjiFace() : g || card.gid ? `
         <div class="jp-md" lang="ja" style="font-weight:650">${esc(g?.pattern || card.pattern || front)}</div>
         ${shown ? `
           <div style="font-size:17px;font-weight:650">${esc(g?.meaning || card.meaning || '')}</div>
@@ -315,7 +333,9 @@ export async function review({ params, view, setChrome, go, signal }) {
     view.querySelector('#face').addEventListener('click', () => {
       if (!shown) return reveal();
       if (g) openGrammarSheet(g);
+      else if (k) openKanjiSheet(k);
       else if (w) openWordSheet(w.w);
+      else if (card.word) openWordSheet(card.word);
     });
 
     const grade = async (rating) => {
@@ -371,6 +391,39 @@ export async function review({ params, view, setChrome, go, signal }) {
   };
 
   draw();
+}
+
+/**
+ * The word lists a queue needs, by id. Only the levels in the queue: loading
+ * all five meant parsing ~4 MB of JSON before the first card of every review.
+ * A card with a word but no level (some old saved cards) falls back to all.
+ */
+async function vocabFor(queue) {
+  const levels = new Set();
+  let unknown = false;
+  for (const c of queue) {
+    if (c.vocabId == null && !c.kanji) continue;
+    if (c.lv && /^N[1-5]$/.test(c.lv)) levels.add(c.lv);
+    else if (c.vocabId != null) unknown = true;
+  }
+  if (unknown) {
+    // Offline with a level not downloaded, this rejects; carry on with the
+    // levels that are here rather than fail the whole review.
+    try { return (await data.allVocab()).byId; } catch { /* fall through */ }
+    for (const lv of data.LEVELS) levels.add(lv);
+  }
+  const byId = new Map();
+  for (const list of await Promise.all([...levels].map((lv) => data.vocab(lv).catch(() => [])))) {
+    for (const w of list) byId.set(w.id, w);
+  }
+  return byId;
+}
+
+/** A first gloss from the dictionary, for a card that never stored its meaning. */
+function glossOf(word) {
+  if (!word || !dict.isLoaded()) return '';
+  const e = dict.explain(word)?.entries?.[0];
+  return e?.senses?.[0]?.gloss || '';
 }
 
 /** The grammar points behind any grammar cards in this queue. */

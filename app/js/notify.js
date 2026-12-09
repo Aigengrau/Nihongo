@@ -11,17 +11,23 @@
 // that tried would be a second copy of half this app, drifting out of step
 // with the first. By the time a row reaches the queue it is only text.
 //
-// What the browser will actually do, which Settings says plainly rather than
-// promising more:
-//   installed on Android / desktop Chromium → real background delivery
-//   everywhere else, iOS included           → delivered while the app is
-//                                             running or recently backgrounded
+// What actually wakes the phone at the right minute:
+//   with the push relay (js/relay.js)  → a push at each reminder's minute, app
+//                                        closed or not, Android and iOS alike
+//   without it                         → the browser's own wake-ups, which
+//                                        Chrome rations to about two a day at
+//                                        times of its choosing, plus page
+//                                        timers while the app is in memory
+// The second was all there was, and it is why reminders "only showed when I
+// opened the app": nothing woke the phone at 08:00, so the 08:00 word sat in
+// the queue until the next launch. Settings says which one is running.
 //
 // Nothing here ever shows a notification to someone who is looking at the app.
 
 import * as store from './store.js';
 import * as data from './data.js';
 import { dayKey } from './progress.js';
+import * as relay from './relay.js';
 
 const PREFIX = 'notif:';
 const STAMP = 'notifBaked';
@@ -101,12 +107,13 @@ async function isOn() {
  * Which delivery the browser is actually offering. Settings prints this rather
  * than claiming reminders work everywhere, because on iOS they do not, and
  * finding that out by missing a week of them is worse than being told.
- * @returns {Promise<'unsupported'|'no-worker'|'foreground'|'background'>}
+ * @returns {Promise<'unsupported'|'no-worker'|'push'|'foreground'|'background'>}
  */
 export async function deliveryMode() {
   if (!supported()) return 'unsupported';
   const reg = await registration();
   if (!reg) return 'no-worker';
+  if (await relay.live()) return 'push';
   if (!('periodicSync' in reg)) return 'foreground';
   try {
     const st = await navigator.permissions.query({ name: 'periodic-background-sync' });
@@ -344,6 +351,50 @@ async function studiedToday() {
   return ((row.reviews || 0) + (row.new || 0) + (row.newKanji || 0) + (row.newGrammar || 0)) > 0;
 }
 
+/** Today as [midnight, next midnight) in local time. */
+function todayRange(now = Date.now()) {
+  const from = new Date(now);
+  from.setHours(0, 0, 0, 0);
+  const to = new Date(from);
+  to.setDate(to.getDate() + 1);
+  return { from: from.getTime(), to: to.getTime() };
+}
+
+/**
+ * Give the relay the reminders still to come. Cheap to call: the relay is
+ * only contacted when the schedule changed or the last hand-over is old.
+ * One hand-over at a time; a forced one asked for meanwhile runs right after,
+ * so a settings change made mid-sync is not lost.
+ */
+let syncing = null;
+let syncAgain = false;
+function syncRelay({ force = false } = {}) {
+  if (!relay.configured()) return Promise.resolve(false);
+  if (syncing) {
+    if (force) syncAgain = true;
+    return syncing;
+  }
+  syncing = (async () => {
+    try {
+      const now = Date.now();
+      const rows = (await queueRows()).filter((r) => !r.shown && r.at > now).sort((a, b) => a.at - b.at);
+      const studied = (await studiedToday()) ? todayRange(now) : null;
+      return await relay.sync(rows, { studied, force });
+    } finally {
+      syncing = null;
+      if (syncAgain) { syncAgain = false; syncRelay({ force: true }).catch(() => {}); }
+    }
+  })();
+  return syncing;
+}
+
+/** Tell the relay once a day that today's study is done. */
+async function reportStudied() {
+  if (!relay.configured() || !(await studiedToday())) return;
+  const { from, to } = todayRange();
+  await relay.studied(dayKey(), from, to);
+}
+
 /** The soonest notification still to come, for the Settings screen. */
 export async function nextUp({ now = Date.now() } = {}) {
   const rows = (await queueRows())
@@ -423,6 +474,9 @@ async function arm({ now = Date.now() } = {}) {
   timers.forEach(clearTimeout);
   timers = [];
   if (!(await isOn())) return 0;
+  // With the relay delivering, a page timer would be a second copy of the
+  // same reminder a minute apart. One deliverer.
+  if (await relay.live(now)) return 0;
   const soon = (await queueRows())
     .filter((r) => !r.shown && r.at > now && r.at < now + ARM_WINDOW)
     .sort((a, b) => a.at - b.at)
@@ -458,13 +512,19 @@ export async function refresh({ force = false, now = Date.now() } = {}) {
     return;
   }
   const here = document.visibilityState === 'visible';
+  const pushed = await relay.live(now);
   await sweep({ now, consume: here });
-  if (!here) await catchUp({ now });
+  if (!here && !pushed) await catchUp({ now });
   const [stamp, level] = await Promise.all([
     store.get('progress', STAMP),
     store.setting('level', 'N5'),
   ]);
-  if (force || stamp?.day !== dayKey(now) || stamp?.level !== level) await rebuild({ now });
+  const rebuilt = force || stamp?.day !== dayKey(now) || stamp?.level !== level;
+  if (rebuilt) await rebuild({ now });
+  // Not awaited: on one bar of signal the hand-over can take a while, and the
+  // page's own timers must not wait for it. A failure only means the page
+  // keeps delivering by itself until the next try.
+  if (relay.configured()) syncRelay({ force: rebuilt && force }).catch(() => false);
   await arm({ now });
 }
 
@@ -485,6 +545,11 @@ export async function enable() {
   }
   await wakeups();
   await setSettings({ enabled: true });
+  attach();
+  // Settings reports how reminders will arrive as soon as this returns, so
+  // let the first hand-over to the relay (bounded by its timeout) finish.
+  await (syncing || Promise.resolve()).catch(() => {});
+  reportStudied().catch(() => {});
   return 'granted';
 }
 
@@ -493,7 +558,19 @@ export async function disable() {
   const reg = await registration();
   try { await reg?.periodicSync?.unregister(SYNC_TAG); } catch { /* nothing registered */ }
   try { (await reg?.getNotifications?.())?.forEach((n) => n.close()); } catch { /* none open */ }
+  // Off means off: the relay would otherwise go on sending the fortnight it holds.
+  await relay.forget().catch(() => {});
 }
+
+/** For Settings: is the relay set up, and is it holding this phone's reminders? */
+export async function relayStatus() {
+  if (!relay.configured()) return { configured: false };
+  const s = await relay.state();
+  return { configured: true, supported: relay.supported(), live: await relay.live(), ...s };
+}
+
+/** Settings' "try again" when the relay could not be reached. */
+export const retryRelay = () => syncRelay({ force: true });
 
 /** Show one right now, so Settings can prove to the learner that it works. */
 export async function test(kind = 'word') {
@@ -516,10 +593,32 @@ export async function start() {
   }
   await wakeups();
   await refresh();
+  reportStudied().catch(() => {});
+  attach();
+}
 
+let attached = false;
+/**
+ * The listeners that keep reminders current. Attached once, from start() or
+ * from enable() — when reminders were off at launch, start() returned early,
+ * so switching them on in Settings used to leave none of this running until
+ * the app was next opened.
+ */
+function attach() {
+  if (attached) return;
+  attached = true;
   // Going away is when the page timers start to matter; coming back is when
   // the day may have turned over underneath them.
-  document.addEventListener('visibilitychange', () => { refresh().catch(() => {}); });
+  document.addEventListener('visibilitychange', () => {
+    refresh().catch(() => {});
+    if (document.visibilityState === 'hidden') reportStudied().catch(() => {});
+  });
+  // The first study of the day is when the evening nudge stops being needed.
+  let studiedTimer = null;
+  window.addEventListener('nihongo:studied', () => {
+    clearTimeout(studiedTimer);
+    studiedTimer = setTimeout(() => { reportStudied().catch(() => {}); }, 1500);
+  });
   // Timers only reach a few hours ahead, so an app left open all day would
   // otherwise go quiet after the last one it armed at breakfast.
   setInterval(() => { refresh().catch(() => {}); }, 3600e3);

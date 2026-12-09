@@ -52,13 +52,18 @@ for (const ch of [...(answer || '')]) {
   await page.waitForTimeout(120);
 }
 console.log('built:', built);
+// What is on screen while building must be the kana tapped. It used to be
+// the tiles' positions — "031" for かさ — which nobody could read.
+const shown = (await page.locator('#built').innerText()).trim();
+console.log('shown while building:', shown);
+const shownOk = !!built && shown === built;
 await page.click('#check');
 await page.waitForTimeout(900);
 const result = (await page.locator('#view').innerText()).replace(/\s+/g, ' ').slice(0, 90);
 console.log('result:', result);
 await page.screenshot({ path: 'build/test/shots/produce.png' });
 
-const ok = tiles > 0 && result.includes('Correct') && errs.length === 0;
+const ok = tiles > 0 && shownOk && result.includes('Correct') && errs.length === 0;
 console.log(`\nerrors: ${errs.length ? errs.join(' | ') : 'none'}`);
 console.log(`=== production practice ${ok ? 'PASS' : 'FAIL'} ===`);
 await browser.close();

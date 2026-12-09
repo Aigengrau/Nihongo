@@ -62,6 +62,8 @@ await page.addInitScript(() => {
     };
     return reg;
   };
+  // about:blank (where the test sends the app to "close" it) has no worker API.
+  if (!navigator.serviceWorker) return;
   const orig = navigator.serviceWorker.getRegistration.bind(navigator.serviceWorker);
   navigator.serviceWorker.getRegistration = (...a) => orig(...a).then(grab);
 });
@@ -194,37 +196,52 @@ check('a grammar reminder opens that point',
   !(await page.locator('#view').innerText()).includes('Not found'));
 
 // ---------------------------------------------------------------- the worker
-// The half that runs with the app closed. Driven here by the message the page
-// can send it, which is the same function a periodic sync calls.
+// The half that runs with the app closed — the same function a periodic or
+// one-off background sync calls.
 await page.goto(`${BASE}/#/today`, { waitUntil: 'load' });
 await page.waitForTimeout(1800);
 
-const fromWorker = await page.evaluate(async () => {
+/** Make the soonest queued reminder due now; returns its key. */
+const makeOneDue = () => page.evaluate(async () => {
   const store = await import('/js/store.js');
   const notify = await import('/js/notify.js');
   await notify.rebuild();
   const reg = await navigator.serviceWorker.ready;
   for (const n of await reg.getNotifications()) n.close();
-
   const target = (await store.all('progress'))
     .filter((r) => r.key.startsWith('notif:') && !r.shown)
     .sort((a, b) => a.at - b.at)[0];
-  if (!target) return { error: 'nothing queued' };
+  if (!target) return null;
   await store.put('progress', { ...target, at: Date.now() - 1000 });
-  reg.active.postMessage({ type: 'RUN_REMINDERS' });
-
-  for (let i = 0; i < 80; i++) {
-    const live = await reg.getNotifications();
-    if (live.length) {
-      return {
-        got: live.map((n) => ({ title: n.title, body: n.body, url: n.data?.url, tag: n.tag })),
-        consumed: !!(await store.get('progress', target.key))?.shown,
-      };
-    }
-    await new Promise((r) => setTimeout(r, 100));
-  }
-  return { got: [], consumed: !!(await store.get('progress', target.key))?.shown };
+  return target.key;
 });
+const sw = ctx.serviceWorkers()[0] || await ctx.waitForEvent('serviceworker');
+const shownByWorker = () => sw.evaluate(() => self.registration.getNotifications()
+  .then((l) => l.map((n) => ({ title: n.title, body: n.body, url: n.data?.url, tag: n.tag }))));
+const consumed = (key) => page.evaluate(async (k) => !!(await (await import('/js/store.js')).get('progress', k))?.shown, key);
+
+// With the app on screen, the worker says nothing. Opening the app used to be
+// the very moment the morning's reminders popped up: opening it fires a
+// catch-up sync, and the worker showed everything that had come due.
+const seenKey = await makeOneDue();
+await sw.evaluate(() => runReminders());
+await page.waitForTimeout(400);
+check('with the app open, the worker shows nothing', seenKey && (await shownByWorker()).length === 0,
+  JSON.stringify(await shownByWorker()));
+check('…and consumes the reminder silently', await consumed(seenKey));
+
+// With the app closed, it shows the reminder itself.
+const dueKey = await makeOneDue();
+await page.goto('about:blank');
+await sw.evaluate(() => runReminders());
+let got = [];
+for (let i = 0; i < 80 && !got.length; i++) {
+  got = await shownByWorker();
+  if (!got.length) await new Promise((r) => setTimeout(r, 100));
+}
+await page.goto(`${BASE}/#/today`, { waitUntil: 'load' });
+await page.waitForTimeout(1200);
+const fromWorker = { got, consumed: await consumed(dueKey) };
 
 check('the worker shows a due reminder on its own', fromWorker.got?.length === 1, JSON.stringify(fromWorker));
 check('what the worker shows is complete',

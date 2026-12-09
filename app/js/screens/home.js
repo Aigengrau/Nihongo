@@ -3,7 +3,7 @@ import * as data from '../data.js';
 import * as store from '../store.js';
 import { esc, ruby, toast } from '../ui.js';
 import { inventory, today as todayCounts, streak, newAllowance, remainingNew, enrollLevel, enrollKanji, stage, STAGES } from '../progress.js';
-import { eligible as prodEligible } from './produce.js';
+import { readyCount } from './produce.js';
 
 const CHEV = `<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
@@ -43,10 +43,11 @@ export async function today({ view, setChrome }) {
     </a>`,
   });
 
-  const [inv, counts, st, lstats, prod, remWords, remKanji, remGrammar] = await Promise.all([
-    inventory(), todayCounts(), streak(), data.levelStats(), prodEligible().catch(() => []),
+  const [inv, counts, st, lstats, remWords, remKanji, remGrammar] = await Promise.all([
+    inventory(), todayCounts(), streak(), data.levelStats(),
     remainingNew('vocab'), remainingNew('kanji'), remainingNew('grammar'),
   ]);
+  const prodReady = readyCount(inv.cards);
   const base = await store.setting('newPerDay', 10);
   const allowance = newAllowance(inv.due, base);
   const level = (await store.setting('level', 'N5'));
@@ -117,10 +118,10 @@ export async function today({ view, setChrome }) {
             <span class="tile-sub">Japanese audio, big JP + EN subtitles, tap any word</span></span>
           <span class="tile-end">${CHEV}</span></a>
 
-        ${prod.length ? `<a class="tile" href="#/produce">
+        ${prodReady ? `<a class="tile" href="#/produce">
           <span class="tile-ico">話</span>
           <span class="tile-main"><span class="tile-title">Say it yourself</span>
-            <span class="tile-sub">${prod.length} words you know well enough to produce, not just recognise</span></span>
+            <span class="tile-sub">${prodReady} words you know well enough to produce, not just recognise</span></span>
           <span class="tile-end">${CHEV}</span></a>` : ''}
       </div>
     `}

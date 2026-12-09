@@ -2,9 +2,11 @@
 // Grammar has its own screen — it is taught, not just listed (screens/grammar.js).
 import * as data from '../data.js';
 import * as store from '../store.js';
-import { esc, ruby, buzz, speak, openWordSheet, openSheet } from '../ui.js';
+import { esc, ruby, buzz, speak, openWordSheet } from '../ui.js';
 import { stage } from '../progress.js';
 import { runDrill, modeBar } from './drill.js';
+import * as quiz from '../quizgame.js';
+import { openKanjiSheet } from '../kanji.js';
 
 // ---------------------------------------------------------------- words
 export async function words({ params, view, setChrome, signal }) {
@@ -66,15 +68,17 @@ export async function kanjiList({ params, query, view, setChrome, signal }) {
   const lv = params[0];
   const mode = params[1] || 'list';
   setChrome({ title: `${lv} kanji`, back: true });
-  const [list, vocabList] = await Promise.all([data.kanji(lv), data.vocab(lv)]);
-  const byId = new Map(vocabList.map((w) => [w.id, w]));
+  const list = await data.kanji(lv);
 
   if (mode !== 'list') {
     return runDrill({ mode, kind: 'kanji', items: list, view, signal, lv, base: `/kanji/${lv}` });
   }
 
+  const top = await quiz.best(`kanji:${lv}`);
   view.innerHTML = `
     ${modeBar('list', `/kanji/${lv}`)}
+    <a class="btn btn-primary btn-block" href="#/kanji/${lv}/quiz" style="margin-top:10px">
+      Quiz me on ${lv} kanji${top ? `<span style="opacity:.85;font-weight:600"> · best ${top}</span>` : ''}</a>
     <p class="small faint" style="margin:12px 2px">${list.length} characters, most common first.</p>
     <div class="kana-grid" style="grid-template-columns:repeat(4,minmax(0,1fr))">
       ${list.map((k) => `<button class="kana-cell" data-c="${esc(k.c)}">
@@ -87,41 +91,8 @@ export async function kanjiList({ params, query, view, setChrome, signal }) {
     const cell = e.target.closest('[data-c]');
     if (!cell) return;
     const k = list.find((x) => x.c === cell.dataset.c);
-    if (!k) return;
-    const examples = (k.v || []).map((id) => byId.get(id)).filter(Boolean).slice(0, 8);
-    openSheet(`
-      <div class="center">
-        <div class="jp-lg" lang="ja" style="font-size:72px">${esc(k.c)}</div>
-        <div class="muted">${esc(k.m.join(', '))}</div>
-      </div>
-      <div class="row" style="justify-content:center;gap:8px;margin:12px 0">
-        <span class="lv-chip lv-${k.lv}">${k.lv}</span>
-        ${k.s ? `<span class="pos-tag">${k.s} strokes</span>` : ''}
-        ${k.g ? `<span class="pos-tag">grade ${k.g}</span>` : ''}
-        ${k.fq ? `<span class="pos-tag">#${k.fq}</span>` : ''}
-      </div>
-      <div class="card">
-        <div class="spread" style="padding:5px 0"><span class="small muted">On'yomi</span>
-          <span class="jp-sm" lang="ja">${esc(k.on.join('、') || '—')}</span></div>
-        <div class="spread" style="padding:5px 0;border-top:1px solid var(--line)"><span class="small muted">Kun'yomi</span>
-          <span class="jp-sm" lang="ja">${esc(k.kun.join('、') || '—')}</span></div>
-      </div>
-      ${k.comp?.length ? `<h3 class="section-title">Built from</h3>
-        <div class="row" style="flex-wrap:wrap;gap:6px">
-          ${k.comp.map((c) => `<span class="pos-tag" lang="ja" style="font-size:14px">${esc(c.r)}${c.m ? ` <span class="faint">${esc(c.m)}</span>` : ''}</span>`).join('')}
-        </div>` : ''}
-      ${examples.length ? `<h3 class="section-title">Words using it</h3>
-        <div class="list">
-          ${examples.map((w) => `<button class="wrow" data-word="${esc(w.w)}">
-            <span class="wrow-main"><span class="wrow-jp" lang="ja">${w.f ? ruby(w.f, w.w) : esc(w.w)}</span>
-            <span class="wrow-en">${esc(w.m.slice(0, 2).join(', '))}</span></span></button>`).join('')}
-        </div>` : ''}
-      <button class="btn btn-block btn-ghost" style="margin-top:14px" data-close>Close</button>
-    `).addEventListener('click', (ev) => {
-      const w = ev.target.closest('[data-word]');
-      if (w) openWordSheet(w.dataset.word);
-    });
-  });
+    if (k) openKanjiSheet(k);
+  }, { signal });
 
   // ?k= opens one character's card straight away — where a "kanji of the day"
   // notification lands. Clicking the cell reuses the handler above rather than
@@ -134,19 +105,35 @@ export async function kanjiList({ params, query, view, setChrome, signal }) {
 }
 
 // ---------------------------------------------------------------- kana
+const KANA_SETS = {
+  base: { label: 'Basic 46', kinds: ['base'] },
+  dakuten: { label: '+ が ぱ', kinds: ['base', 'dakuten'] },
+  all: { label: 'All 104', kinds: ['base', 'dakuten', 'yoon'] },
+};
+const SCRIPT_NAME = { hira: 'Hiragana', kata: 'Katakana' };
+const kanaQuizId = (script, set) => `kana:${script}:${set}`;
+
 export async function kana({ view, setChrome, signal }) {
   setChrome({ title: 'Kana', back: true });
   const k = await data.kana();
   const progress = (await store.get('progress', 'kana')) || { key: 'kana', known: [] };
   const known = new Set(progress.known);
   let script = await store.setting('kanaScript', 'hira');
+  let set = await store.setting('kanaQuizSet', 'base');
+  if (!KANA_SETS[set]) set = 'base';
 
-  const render = () => {
+  const render = async () => {
+    const top = await quiz.best(kanaQuizId(script, set));
+    if (signal?.aborted) return;
+    // The quiz is the main thing to do here, so it sits at the top rather
+    // than under a hundred-odd cells of chart.
     view.innerHTML = `
       <div class="seg" role="group" aria-label="Script">
         <button data-s="hira" aria-pressed="${script === 'hira'}">ひらがな</button>
         <button data-s="kata" aria-pressed="${script === 'kata'}">カタカナ</button>
       </div>
+      <a class="btn btn-primary btn-block" id="quiz" href="#/kana/quiz" style="margin-top:10px">
+        Quiz me${top ? `<span style="opacity:.85;font-weight:600"> · best ${top}</span>` : ''}</a>
       <p class="small faint" style="margin:12px 2px">
         ${known.size} of ${k.flat.length} learned. Tap a character to hear it and mark it known.
       </p>
@@ -158,14 +145,13 @@ export async function kana({ view, setChrome, signal }) {
                  <span class="k" lang="ja">${esc(script === 'hira' ? c.hira : c.kata)}</span>
                  <span class="r">${esc(c.romaji)}</span>
                </button>`
-            : `<span class="kana-cell empty"></span>`).join('')}
+            : `<span class="kana-cell empty" aria-hidden="true"></span>`).join('')}
         </div>`).join('')}
       </div>
-      <button class="btn btn-primary btn-block" id="quiz" style="margin-top:14px">Quiz me</button>
     `;
     view.querySelectorAll('[data-s]').forEach((b) => b.addEventListener('click', async () => {
       script = b.dataset.s; await store.setSetting('kanaScript', script); render();
-    }));
+    }, { signal }));
     view.querySelector('#kanaRows')?.addEventListener('click', async (e) => {
       const cell = e.target.closest('[data-id]');
       if (!cell) return;
@@ -174,60 +160,184 @@ export async function kana({ view, setChrome, signal }) {
       if (known.has(c.id)) known.delete(c.id); else known.add(c.id);
       cell.dataset.known = known.has(c.id) ? 1 : 0;
       await store.put('progress', { key: 'kana', known: [...known] });
-    });
-    view.querySelector('#quiz').addEventListener('click', () => kanaQuiz(k, script, signal), { signal });
+    }, { signal });
   };
-  render();
+  await render();
 }
 
-async function kanaQuiz(k, script, signal) {
-  const pool = k.flat.filter((c) => c.kind === 'base');
-  let score = 0, n = 0;
-  // The quiz used to write nothing, so "learned" only ever reflected what the
-  // user had tapped on the chart by hand. Two correct answers in a row marks a
-  // character known; a wrong answer takes the mark back off.
+/**
+ * Kana quiz: read the character, pick the sound — and now and then the other
+ * way round. Three strikes and the run is over; the best run per script and
+ * set is kept in progress.
+ */
+export async function kanaQuiz({ view, setChrome, signal }) {
+  setChrome({ title: 'Kana quiz', back: true });
+  const k = await data.kana();
+  let script = await store.setting('kanaScript', 'hira');
+  let set = await store.setting('kanaQuizSet', 'base');
+  if (!KANA_SETS[set]) set = 'base';
+
+  // Two correct in a row marks a character known on the chart; a miss takes
+  // the mark back off, so "learned" reflects the quiz and not only taps.
   const prog = (await store.get('progress', 'kana')) || { key: 'kana', known: [] };
   const known = new Set(prog.known);
   const streaks = new Map();
-  const persist = () => store.put('progress', { key: 'kana', known: [...known] });
+  const persist = () => store.put('progress', { key: 'kana', known: [...known] }).catch(() => {});
+
+  const glyph = (c) => (script === 'hira' ? c.hira : c.kata);
+  let pool, picker, score, strikes, asked, missed, top, timer, over;
+  // The "tap anywhere to continue" listener lives on the screen's root, which
+  // outlasts each question, so it gets its own switch: left armed, it would
+  // fire on the next question's answer and skip a question.
+  let cont = null;
+  const disarm = () => { clearTimeout(timer); cont?.abort(); cont = null; };
+
+  const start = async () => {
+    pool = k.flat.filter((c) => KANA_SETS[set].kinds.includes(c.kind));
+    picker = new quiz.Picker(pool, (c) => c.id);
+    score = 0; strikes = 0; asked = 0; missed = []; over = false;
+    top = await quiz.best(kanaQuizId(script, set));
+    if (!signal?.aborted) ask();
+  };
+
+  // ぢ and じ are both "ji", づ and ず both "zu": never offer two buttons that
+  // read the same, and never ask "which one is ji" when two answers are right.
+  const sameSound = (c) => pool.filter((x) => x.romaji === c.romaji).length > 1;
+
   const ask = () => {
-    if (signal?.aborted) return;
-    const c = pool[Math.floor(Math.random() * pool.length)];
-    const wrong = (script === 'hira' ? c.confuseH : c.confuseK)
-      .map((ch) => k.flat.find((x) => (script === 'hira' ? x.hira : x.kata) === ch))
-      .filter(Boolean);
-    while (wrong.length < 3) {
-      const r = pool[Math.floor(Math.random() * pool.length)];
-      if (r.id !== c.id && !wrong.includes(r)) wrong.push(r);
+    if (signal?.aborted || over) return;
+    disarm();
+    const c = picker.next();
+    const reverse = asked >= 3 && !sameSound(c) && Math.random() < 0.3;
+    const look = (script === 'hira' ? c.confuseH : c.confuseK)
+      .map((ch) => pool.find((x) => glyph(x) === ch)).filter(Boolean);
+    const label = (o) => (reverse ? glyph(o) : o.romaji);
+    const opts = [c];
+    for (const o of [...quiz.shuffle(look), ...quiz.shuffle(pool)]) {
+      if (opts.length >= 4) break;
+      if (opts.includes(o) || opts.some((x) => label(x) === label(o))) continue;
+      opts.push(o);
     }
-    const opts = [c, ...wrong.slice(0, 3)].sort(() => 0.5 - Math.random());
-    const body = openSheet(`
-      <p class="small faint center">${n} asked · ${score} right · ${known.size}/${k.flat.length} learned</p>
-      <div class="center" style="padding:20px 0">
-        <span class="jp-lg" lang="ja" style="font-size:84px">${esc(script === 'hira' ? c.hira : c.kata)}</span>
+    const shown = quiz.shuffle(opts);
+
+    view.innerHTML = `
+      <div class="seg" role="group" aria-label="Script">
+        <button data-s="hira" aria-pressed="${script === 'hira'}">ひらがな</button>
+        <button data-s="kata" aria-pressed="${script === 'kata'}">カタカナ</button>
       </div>
-      <div class="kana-grid" style="grid-template-columns:repeat(2,1fr)" id="opts">
-        ${opts.map((o) => `<button class="btn" data-r="${esc(o.romaji)}" style="min-height:56px">${esc(o.romaji)}</button>`).join('')}
+      <div class="seg" role="group" aria-label="Which kana" style="margin-top:6px">
+        ${Object.entries(KANA_SETS).map(([id, s]) => `<button data-set="${id}" aria-pressed="${id === set}">${esc(s.label)}</button>`).join('')}
       </div>
-      <button class="btn btn-block btn-ghost" style="margin-top:12px" data-close>Stop</button>
-    `);
-    body.querySelector('#opts').addEventListener('click', (e) => {
-      const b = e.target.closest('[data-r]');
-      if (!b) return;
-      n++;
-      const ok = b.dataset.r === c.romaji;
-      if (ok) score++;
+      <div class="qz-head">
+        <span class="qz-score"><span>score <b>${score}</b></span><span>best ${Math.max(top, score)}</span></span>
+        ${quiz.strikesHTML(strikes)}
+      </div>
+      <div class="qz-stage">
+        <div class="review-card qz-card" id="card">
+          <div class="qz-prompt">${reverse ? 'Which one is this sound?' : 'How do you read this?'}</div>
+          ${reverse
+            ? `<div class="qz-glyph" style="font-family:var(--ui)">${esc(c.romaji)}</div>`
+            : `<div class="qz-glyph" lang="ja">${esc(glyph(c))}</div>`}
+          <div class="qz-reveal" id="reveal" hidden></div>
+        </div>
+      </div>
+      <div class="qz-options" id="opts">
+        ${shown.map((o) => `<button class="btn qz-opt ${reverse ? 'jp' : ''}" ${reverse ? 'lang="ja"' : ''}
+          data-id="${o.id}">${esc(label(o))}</button>`).join('')}
+      </div>
+      <p class="small faint center" style="margin-top:12px">${known.size} of ${k.flat.length} marked learned on the chart</p>`;
+
+    bindSettings();
+    const opts$ = view.querySelector('#opts');
+    opts$.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-id]');
+      if (!b || opts$.getAttribute('aria-disabled') === 'true') return;
+      opts$.setAttribute('aria-disabled', 'true');
+      asked++;
+      const ok = +b.dataset.id === c.id;
+      picker.result(c, ok);
       const run = ok ? (streaks.get(c.id) || 0) + 1 : 0;
       streaks.set(c.id, run);
       if (ok && run >= 2) known.add(c.id); else if (!ok) known.delete(c.id);
       persist();
-      b.style.borderColor = ok ? 'var(--green)' : 'var(--accent)';
-      buzz(ok ? 8 : 20);
-      speak(script === 'hira' ? c.hira : c.kata);
-      setTimeout(() => { if (!signal?.aborted) ask(); }, 420);
-    }, { once: true, signal });
+      speak(glyph(c));
+
+      if (ok) {
+        score++;
+        quiz.rightFx(b);
+        const s = view.querySelector('.qz-score b');
+        if (s) s.textContent = String(score);
+        timer = setTimeout(ask, 520);
+        return;
+      }
+      strikes++;
+      if (!missed.includes(c)) missed.push(c);
+      const answerBtn = opts$.querySelector(`[data-id="${c.id}"]`);
+      quiz.wrongFx({ card: view.querySelector('#card'), picked: b, answer: answerBtn, strikes: view.querySelector('.qz-strikes') });
+      const reveal = view.querySelector('#reveal');
+      reveal.hidden = false;
+      reveal.innerHTML = `<span lang="ja"><b>${esc(glyph(c))}</b></span> is <b>${esc(c.romaji)}</b>`;
+      if (strikes >= quiz.STRIKES) { timer = setTimeout(gameOver, 1300); return; }
+      // A pause long enough to take the right answer in — tap to skip it.
+      view.insertAdjacentHTML('beforeend', '<p class="qz-tapon">tap anywhere to continue</p>');
+      timer = setTimeout(ask, 1900);
+      const mine = new AbortController();
+      cont = mine;
+      // Armed a beat late, so the tap that was the wrong answer is not also
+      // taken as "continue".
+      setTimeout(() => {
+        if (!mine.signal.aborted && !signal?.aborted) view.addEventListener('click', ask, { once: true, signal: mine.signal });
+      }, 250);
+    }, { signal });
   };
-  ask();
+
+  const gameOver = async () => {
+    if (signal?.aborted) return;
+    over = true;
+    disarm();
+    quiz.gameOverFx();
+    const label = `${SCRIPT_NAME[script]} · ${KANA_SETS[set].label}`;
+    const r = await quiz.recordRun(kanaQuizId(script, set), label, { score, asked });
+    if (signal?.aborted) return;
+    view.innerHTML = `
+      <div class="qz-head" style="justify-content:center">${quiz.strikesHTML(quiz.STRIKES)}</div>
+      <div class="card qz-over" style="margin-top:12px">
+        <div class="small faint">Three strikes — game over</div>
+        <div class="qz-over-n" style="margin-top:10px">${score}</div>
+        <div class="small muted">${r.isNew ? '<span class="qz-new">NEW BEST</span>' : `best ${r.best}`} · ${esc(label)}</div>
+        ${missed.length ? `<div class="small faint" style="margin-top:16px">Missed — tap to hear</div>
+          <div class="qz-missed">${missed.map((c) => `<button class="btn" data-say="${esc(glyph(c))}">
+            <span lang="ja" style="font-size:20px">${esc(glyph(c))}</span>&nbsp;${esc(c.romaji)}</button>`).join('')}</div>` : ''}
+      </div>
+      <button class="btn btn-primary btn-block" id="again" style="margin-top:12px">Play again</button>
+      <a class="btn btn-block btn-ghost" href="#/kana" style="margin-top:8px">Back to the chart</a>`;
+    view.querySelector('#again').addEventListener('click', start, { signal });
+    view.querySelector('.qz-missed')?.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-say]');
+      if (b) speak(b.dataset.say);
+    }, { signal });
+  };
+
+  // Changing script or set starts a fresh run: a best on 46 is not a best on 104.
+  const bindSettings = () => {
+    view.querySelectorAll('[data-s]').forEach((b) => b.addEventListener('click', async (e) => {
+      e.stopPropagation();
+      if (b.dataset.s === script) return;
+      script = b.dataset.s;
+      await store.setSetting('kanaScript', script);
+      start();
+    }, { signal }));
+    view.querySelectorAll('[data-set]').forEach((b) => b.addEventListener('click', async (e) => {
+      e.stopPropagation();
+      if (b.dataset.set === set) return;
+      set = b.dataset.set;
+      await store.setSetting('kanaQuizSet', set);
+      start();
+    }, { signal }));
+  };
+
+  signal?.addEventListener('abort', disarm);
+  await start();
 }
 
 // ---------------------------------------------------------------- conjugation drill

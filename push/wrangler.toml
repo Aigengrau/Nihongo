@@ -1,0 +1,28 @@
+# Nihongo push relay — see src/index.js for what it does and why it exists.
+#
+#   npx wrangler login                                  # once
+#   npx wrangler secret put VAPID_PRIVATE_JWK < key.txt # once; the JSON from .vapid-private.json → privateJwk
+#   npx wrangler deploy
+#
+# Runs on the Workers Free plan: one SQLite-backed Durable Object per phone,
+# woken by its own alarm, so no cron and no polling.
+name = "nihongo-push"
+main = "src/index.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+[vars]
+# Where the app is served from. Only these origins may write a schedule.
+ALLOWED_ORIGINS = "https://aigengrau.github.io"
+VAPID_SUBJECT = "https://aigengrau.github.io/Nihongo/"
+# The public half of the VAPID key pair. The app carries the same value in
+# app/js/push-config.js; the private half is the VAPID_PRIVATE_JWK secret.
+VAPID_PUBLIC_KEY = "BHxJRKrM5ECwb_x3Jjr-U_w8Wx1gtyaMM9Bdrxb_5nvvzeWEyNuezbkdAdO9VQL2aP8PkXicvb7X4gn0fNv9gPQ"
+
+[[durable_objects.bindings]]
+name = "INBOX"
+class_name = "Inbox"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Inbox"]

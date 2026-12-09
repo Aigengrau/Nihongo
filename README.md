@@ -81,15 +81,17 @@ Open the `https://….trycloudflare.com` URL it prints, on your phone.
 | **Listen** | Japanese audio with big Japanese + English subtitles, at every level. Tap any word and it pauses while you read. Works offline. |
 | **Watch** | 131 verified YouTube videos with big Japanese + English subtitles below the player. Tap any word. (Subtitle tracks need one build step — see below.) |
 | **Conjugation drill** | 1,848 verbs and adjectives, drilled only in forms you have reached at your level. |
-| **Five ways through a list** | Both the word list and the kanji list have a mode bar: **List**, **Flashcards** (shuffled, tap to flip), **Quiz** (four-choice, both directions, offers to add what you missed to your real deck), **Match** (pair five at a time), **Listen** (hear it, pick it). None of these touch your review schedule. |
+| **Five ways through a list** | Both the word list and the kanji list have a mode bar: **List**, **Flashcards** (shuffled, tap to flip), **Quiz** (four-choice, both directions, three strikes and you are out — see below), **Match** (pair five at a time), **Listen** (hear it, pick it). None of these touch your review schedule. |
+| **Quizzes you can lose** | Kana, kanji and words all play by the same rules: nothing comes up twice in a row, a miss comes back a few questions later rather than straight away, a wrong answer buzzes, shakes and shows you the answer before moving on, and three strikes ends the run. Your best run per quiz is kept and shown on Stats. Missed words and kanji can be sent to your real reviews in one tap. |
 | **Say it yourself** | Production practice — English in, Japanese out, built from kana tiles. Unlocks per word once you can reliably recognise it. |
 | **Reminders** | A nudge when the day's target is still waiting, plus a word, a kanji, a grammar point or a real phrase delivered through the day. Six kinds, each with its own time and its own switch, on the days you choose. |
 
 **Before N5** — hiragana and katakana, 104 characters with a quiz that knows
-which pairs learners actually confuse (ね/れ/わ, シ/ツ, ソ/ン).
+which pairs learners actually confuse (ね/れ/わ, シ/ツ, ソ/ン): the basic 46, or
+with が/ぱ, or all 104, sometimes asking the other way round (which one is *ne*?).
 
-**Beyond the JLPT** — six tracks for the things an exam does not test, 53
-modules and 603 items, each written and then independently checked by a second
+**Beyond the JLPT** — six tracks for the things an exam does not test, 55
+modules and 680 items, each written and then independently checked by a second
 pass:
 
 | | |
@@ -97,7 +99,7 @@ pass:
 | 旅 **Travel** | From N5 — the one track usable on day one. Weighted toward what staff *say to you*, because that is the half that actually goes wrong. |
 | 話 **Real casual Japanese** | Plain form and when switching down is welcome rather than presumptuous, contractions, sentence-final particles, 相槌, LINE Japanese. |
 | 音 **Sounds and counting** | Onomatopoeia (擬音語・擬態語) and counters, including the readings that change irregularly — 一本 いっぽん, 三本 さんぼん, 六本 ろっぽん laid out in a row. |
-| 方 **Dialects** | Mostly 関西弁 — の systematic differences and the words with no standard equivalent — then a tour of 東北, 博多, 名古屋, 広島, 沖縄. |
+| 方 **Dialects** | Mostly 関西弁 — the systematic differences, then Osaka's everyday words (ほんま, めっちゃ, なんぼ, ほかす, マクド, 豚まん, めばちこ…) and the sentences Osaka families actually say at home — then a tour of 東北, 博多, 名古屋, 広島, 沖縄. |
 | 仕 **Business** | Keigo as a transformation drill, email as block assembly, phone, meetings, 報連相, and 社内 vs 社外. |
 | 学 **Academic** | Seminar register, である体 vs ですます体, academic connectives, hedging, presenting research. |
 
@@ -105,11 +107,14 @@ Every comparison table (keigo, Kansai, counters, register) doubles as a
 multiple-choice drill generated from the table itself.
 
 **Casual and dialect marking** — forms that are casual (食べてる, わかんない) or
-dialect (せや, ばり速か, めんそーれ) carry a small badge wherever they appear, so you
-can see at a glance what not to say to a client. Tap one for the explanation and
-a link to the module it comes from. 84 forms across casual plus seven regions;
-choose which to mark in Settings, or browse them all under Settings → *See every
-marked form*.
+dialect (せや, ばり速か, めんそーれ) are drawn in their register's colour wherever
+they appear — Kansai in amber — so you can see at a glance what not to say to a
+client. Tap one for the explanation and a link to the module it comes from. 118
+forms across casual plus seven regions; choose which to mark in Settings, or
+browse them all under Settings → *See every marked form*. Forms that are also
+ordinary standard Japanese (や the particle, ええ "yes", 取る) are never marked,
+and the dialect words are taught to the tap-a-word dictionary, so めっちゃ is one
+tappable word rather than three fragments.
 
 **Everywhere** — tap any Japanese word, anywhere in the app, and a sheet tells
 you what it means, what its dictionary form is, *how it was conjugated to get
@@ -164,32 +169,40 @@ time, its own switch and a shared choice of weekdays:
 *Stay quiet once I have studied* silences the daily nudge for the rest of a day
 you have already done, and the streak rescue always obeys it.
 
-There is no server behind this app, so there is nothing to push from: every
-notification is scheduled and delivered by the phone itself. The page bakes a
-fortnight of **fully written** notifications — title, body, and the link to tap
-— into IndexedDB, and whoever wakes up first delivers them: the service worker
-on a periodic background sync, or the page's own timers while the app is still
-in memory. That split is the design. A worker cannot load the dictionary or
-pick a word, and one that tried would be a second copy of half the app, drifting
-out of step with the first; by the time a row reaches the queue it is only text.
+The page bakes a fortnight of **fully written** notifications — title, body,
+and the link to tap — into IndexedDB. A service worker cannot load the
+dictionary or pick a word, and one that tried would be a second copy of half
+the app, drifting out of step with the first; by the time a row reaches the
+queue it is only text.
 
-What that gets you depends on what the browser is willing to do, and Settings
-says which one you have rather than promising more:
+**What wakes the phone at the right minute.** A web app cannot set an alarm.
+Left to itself, Chrome wakes an installed app's worker when *it* chooses —
+about twice a day, at times of its own — so a reminder set for 08:00 used to
+appear only when the app was next opened. The fix is a small **push relay**
+(`push/`, a Cloudflare Worker on the free plan): the phone hands it the
+fortnight of reminders along with a push subscription, one Durable Object per
+phone sets an alarm for the next one, and at its minute the relay encrypts that
+reminder for that phone alone (RFC 8291) and sends it through the phone's own
+push service. The relay never sees anything else, and a reminder marked "only
+if I have not studied" is dropped as soon as the phone reports a study session.
 
 | | |
 |---|---|
-| Installed, Android or desktop Chromium | Delivered in the background, with the app closed. |
-| Everything else, iOS included | Delivered while the app is open or recently backgrounded. iOS only runs a web app it is already running. |
+| With the relay (any browser with Web Push, iOS 16.4+ from the Home Screen) | On time, with the app closed. |
+| Without it | The browser's own wake-ups plus the page's timers: delivered while the app is open or recently backgrounded. |
 
-Nothing ever pops up at someone who is looking at the app, nothing fires twice
-however many wake-ups follow, and a phone that spent the day in a bag gets the
-most recent couple of reminders rather than the whole backlog. A word of the day
-walks the level list with a stride coprime to its length, so a year of them is
-a year of different words rather than a dice roll that offers 水 three times in
-a week.
+Settings says which one is running, and offers *Try again* if the relay cannot
+be reached. Nothing ever pops up at someone who is looking at the app (that
+includes the moment of opening it), nothing fires twice, and a phone that spent
+the day in a bag gets the most recent couple of reminders rather than the whole
+backlog. A word of the day walks the level list with a stride coprime to its
+length, so a year of them is a year of different words rather than a dice roll
+that offers 水 three times in a week.
 
-Nothing about what you study leaves the phone: there is no subscription, no push
-endpoint and no server to send one to.
+What leaves the phone: the push subscription and the reminder texts with their
+times, to the relay, and nothing else about what you study. Turning reminders
+off tells the relay to forget the phone. Deploying it is two commands — see
+`push/README.md`.
 
 ---
 
@@ -228,6 +241,8 @@ if you lose the phone without a backup, the words are gone.
 ## Rebuilding the data
 
 Only needed if you want fresher upstream data. `app/data/` is already built.
+After editing a track in `build/content/tracks/`, `npm run build:tracks`
+rebuilds just the tracks and the register index, with no download.
 
 ```bash
 npm run fetch     # download the source corpora into build/cache/  (~150 MB)
@@ -306,12 +321,20 @@ app/                 the app — this is the whole deployable
     grammar.js       grammar syllabus + question generation (no DOM)
     swipe.js         the one swipe gesture, used by every card screen
     notify.js        reminder scheduling and the word/kanji of the day
+    relay.js         the phone's side of the push relay
+    push-config.js   where the relay lives, and its public key
+    quizgame.js      the three-strike quiz shared by kana, kanji and words
+    kanji.js         one kanji, shown the same way everywhere
     screens/         one module per screen
   data/              generated — do not edit by hand
-  sw.js              service worker (offline)
+  sw.js              service worker (offline, reminders, push)
+push/                the push relay — a Cloudflare Worker, deployed separately
+  src/index.js       one Durable Object per phone, woken by its own alarm
+  src/webpush.js     Web Push: VAPID (RFC 8292) + aes128gcm (RFC 8291), WebCrypto only
 build/               build-time only, never shipped
   fetch-sources.mjs  download upstream corpora
   build-data.mjs     corpora → app/data
+  build-tracks.mjs   just the authored tracks and the register index
   bake-videos.mjs    YouTube captions → app/data/videos
   lib/               shared build helpers
   test/              SRS tests and a Playwright pass over every screen
@@ -321,9 +344,12 @@ serve.mjs            zero-dependency local server
 ## Tests
 
 ```bash
-npm test            # scheduler, deinflection (24 cases + 10 keigo), tokenizer, grammar syllabus, reminder schedule
+npm test            # scheduler, deinflection, tokenizer, grammar syllabus, reminder schedule,
+                    # dialect marking on real text, Web Push crypto vs RFC 8291, the relay's per-phone logic
 npm run test:e2e    # every screen in a headless phone browser
-node build/test/layout.mjs        # no horizontal overflow at 360px and 320px
+node build/test/layout.mjs        # no screen wider than the phone, at 412/360/320px, before and after a swipe
+node build/test/quiz.mjs          # kana/kanji quiz: no repeats, strikes, best runs; kanji in review; dialect colour
+node build/test/push-e2e.mjs      # reminders through the relay and a real push service (needs Microsoft Edge)
 node build/test/blockers.mjs      # save->review, backup restore, offline video fallback
 node build/test/offline.mjs       # install, go offline, still works
 node build/test/offline-level.mjs # per-level download then offline

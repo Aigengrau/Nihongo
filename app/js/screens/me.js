@@ -5,6 +5,7 @@ import { esc, ruby, toast, openWordSheet, canSpeak, speak, SPEECH_RATES, getSpee
 import * as register from '../register.js';
 import { inventory, streak, history, stage, STAGES, today as todayCounts } from '../progress.js';
 import { humanInterval, STATE } from '../srs.js';
+import { allRuns } from '../quizgame.js';
 
 // ---------------------------------------------------------------- saved
 export async function saved({ view, setChrome, signal }) {
@@ -101,7 +102,9 @@ export async function stats({ view, setChrome }) {
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 8a4 4 0 100 8 4 4 0 000-8zm8.9 4a7 7 0 00-.1-1l2-1.6-2-3.4-2.4 1a7 7 0 00-1.7-1l-.4-2.5h-4l-.4 2.6a7 7 0 00-1.7 1l-2.4-1-2 3.4L7.2 11a7 7 0 000 2l-2 1.6 2 3.4 2.4-1a7 7 0 001.7 1l.4 2.5h4l.4-2.6a7 7 0 001.7-1l2.4 1 2-3.4-2-1.6c0-.3.1-.6.1-1z"/></svg></a>`,
   });
 
-  const [inv, st, hist, counts] = await Promise.all([inventory(), streak(), history(), todayCounts()]);
+  const [inv, st, hist, counts, runs] = await Promise.all([
+    inventory(), streak(), history(), todayCounts(), allRuns().catch(() => []),
+  ]);
   const byStage = Object.fromEntries(STAGES.map((s) => [s, 0]));
   for (const c of inv.cards) byStage[stage(c)]++;
 
@@ -157,6 +160,19 @@ export async function stats({ view, setChrome }) {
       <div class="stat"><div class="stat-n">${counts.reviews}</div><div class="stat-l">reviews</div></div>
       <div class="stat"><div class="stat-n">${counts.new}</div><div class="stat-l">new words</div></div>
     </div>
+
+    <h2 class="section-title">Quiz best runs</h2>
+    ${runs.length ? `<div class="card">
+      ${runs.map((r, n) => `<div class="spread" style="padding:7px 0;${n ? 'border-top:1px solid var(--line)' : ''}">
+        <span style="min-width:0"><span style="display:block">${esc(r.label || r.key.slice(5))}</span>
+          <span class="small faint">${r.games} game${r.games === 1 ? '' : 's'} · last ${r.last ?? 0}${r.asked ? ` · ${Math.round(((r.right || 0) / r.asked) * 100)}% right` : ''}</span></span>
+        <span class="stat-n" style="font-size:22px">${r.best}</span>
+      </div>`).join('')}
+      <p class="small faint" style="margin-top:8px">Three strikes and a run is over. The number is your longest run.</p>
+    </div>`
+    : `<div class="card"><p class="small muted">No quizzes yet. The kana chart and every level's kanji
+      list have a <b>Quiz me</b> at the top, and every word list a <b>Quiz</b> tab — three strikes and
+      you are out, and your best run shows up here.</p></div>`}
   `;
 }
 
@@ -306,11 +322,14 @@ export async function settings({ view, setChrome }) {
     const s = await notify.getSettings();
     const live = s.enabled && perm === 'granted';
 
+    const rs = await notify.relayStatus?.().catch(() => null) ?? null;
     if (!live) {
       box.innerHTML = `<div class="card">
         <p class="small muted">A nudge when your reviews are due, plus a word, a kanji, a grammar
-        point or a real phrase through the day. Every one of them is scheduled by this phone —
-        nothing about what you study is sent anywhere.</p>
+        point or a real phrase through the day. Every one of them is written by this phone${rs?.configured
+          ? ` — to arrive on time with the app closed, the reminder texts and their times go to
+             Nihongo's own small push relay. Nothing else about what you study leaves the phone.`
+          : ' — nothing about what you study is sent anywhere.'}</p>
         ${perm === 'denied'
           ? `<p class="small" style="margin-top:10px"><b>Notifications are blocked for this site.</b>
              Allow them in your browser or phone settings, then come back here.</p>`
@@ -413,8 +432,11 @@ export async function settings({ view, setChrome }) {
   async function paintNextUp() {
     const p = view.querySelector('#notifyNext');
     if (!p) return;
-    const [next, mode] = await Promise.all([notify.nextUp(), notify.deliveryMode()]);
+    const [next, mode, rs] = await Promise.all([
+      notify.nextUp(), notify.deliveryMode(), notify.relayStatus?.().catch(() => null) ?? null,
+    ]);
     const how = {
+      push: 'These arrive on time, even with Nihongo closed — the relay sends each one at its minute.',
       background: 'These arrive in the background, even with Nihongo closed.',
       foreground: isIOS()
         ? 'iOS only runs a web app it is already running, so these arrive while Nihongo is open or freshly backgrounded. Adding it to your Home Screen and opening it daily keeps that window as wide as iOS allows.'
@@ -422,9 +444,20 @@ export async function settings({ view, setChrome }) {
       'no-worker': 'Reload the app once so it can register its worker, then these will start arriving.',
       unsupported: '',
     }[mode] || '';
+    // The relay is set up but could not be reached: say so, and offer to try
+    // again, rather than let "on time" quietly become "when you open the app".
+    const relayDown = rs?.configured && mode !== 'push' && rs.supported !== false;
     p.innerHTML = `${next
       ? `Next up: <b lang="ja">${esc(next.title)}</b> — ${esc(new Date(next.at).toLocaleString([], { weekday: 'short', hour: '2-digit', minute: '2-digit' }))}.`
-      : 'Nothing is scheduled — switch at least one on.'}<br>${esc(how)}`;
+      : 'Nothing is scheduled — switch at least one on.'}<br>${esc(how)}${relayDown
+      ? `<br><b>The reminder relay could not be reached${rs.error ? ` (${esc(rs.error)})` : ''}.</b>
+         <button class="btn btn-sm" id="relayRetry" style="margin-top:6px">Try again</button>` : ''}`;
+    p.querySelector('#relayRetry')?.addEventListener('click', async (e) => {
+      e.currentTarget.disabled = true;
+      const ok = await notify.retryRelay().catch(() => false);
+      toast(ok ? 'Connected — reminders will arrive on time' : 'Still could not reach it', 3000);
+      await paintNextUp();
+    });
   }
 
   view.querySelector('#install')?.addEventListener('click', async () => {
@@ -494,7 +527,7 @@ export async function settings({ view, setChrome }) {
 }
 
 // ---------------------------------------------------------------- marked forms
-export async function marked({ view, setChrome }) {
+export async function marked({ view, setChrome, signal }) {
   setChrome({ title: 'Casual & dialect', back: true });
   await register.ready();
   const on = await register.enabledTags();
@@ -508,9 +541,9 @@ export async function marked({ view, setChrome }) {
     ${Object.entries(groups).map(([tag, list]) => `
       <h2 class="section-title">${register.badge(tag)} ${esc(register.LABELS[tag]?.name || tag)} · ${list.length}</h2>
       <div class="list">
-        ${list.map((r) => `<button class="wrow" data-w="${esc(r.form)}">
+        ${list.map((r) => `<button class="wrow reg-${tag}" data-w="${esc(r.form)}">
           <span class="wrow-main">
-            <span class="wrow-jp" lang="ja">${esc(r.form)}</span>
+            <span class="wrow-jp reg-name" lang="ja">${esc(r.form)}</span>
             <span class="wrow-en">${esc(r.en || '')}</span>
           </span>
           ${canSpeak() ? '<span class="tile-end small">🔊</span>' : ''}
@@ -522,7 +555,7 @@ export async function marked({ view, setChrome }) {
     if (!b) return;
     speak(b.dataset.w);
     openWordSheet(b.dataset.w);
-  });
+  }, { signal });
 }
 
 // ---------------------------------------------------------------- credits

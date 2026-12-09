@@ -9,6 +9,8 @@ import * as store from '../store.js';
 import { esc, ruby, toast, buzz, speak, canSpeak, openWordSheet, cycleSpeechRate, rateLabel } from '../ui.js';
 import { newCard } from '../srs.js';
 import { swipeable, swipeHint } from '../swipe.js';
+import { Picker, STRIKES, strikesHTML, rightFx, wrongFx, gameOverFx, best, recordRun } from '../quizgame.js';
+import { openKanjiSheet, onyomi, kunyomi, sayable, meaning as kanjiMeaning } from '../kanji.js';
 
 export const MODES = [
   { id: 'list', label: 'List' },
@@ -28,9 +30,9 @@ function asCard(x, kind) {
       key: `kanji:${x.c}`,
       front: x.c,
       frontRuby: null,
-      reading: [...(x.on || []), ...(x.kun || [])].slice(0, 4).join('・'),
-      speak: (x.kun?.[0] || x.on?.[0] || x.c).replace(/[-.]/g, ''),
-      meaning: (x.m || []).slice(0, 3).join(', '),
+      reading: [...onyomi(x, 2), ...kunyomi(x, 2)].join('・'),
+      speak: sayable(x),
+      meaning: kanjiMeaning(x),
       sub: `${x.s ? `${x.s} strokes` : ''}`,
       raw: x,
     };
@@ -59,36 +61,13 @@ export const modeBar = (mode, base) => `
 export function runDrill({ mode, kind, items, view, signal, lv, base }) {
   const cards = items.map((x) => asCard(x, kind));
   const bar = modeBar(mode, base);
-  const openDetail = (c) => (kind === 'kanji' ? showKanji(c) : openWordSheet(c.front));
+  const openDetail = (c) => (kind === 'kanji' ? openKanjiSheet(c.raw) : openWordSheet(c.front));
 
   if (mode === 'cards') return flashcards({ bar, cards, view, signal, openDetail, kind, lv });
   if (mode === 'quiz') return quiz({ bar, cards, view, signal, openDetail, kind, lv });
   if (mode === 'match') return match({ bar, cards, view, signal, kind });
   if (mode === 'listen') return listenDrill({ bar, cards, view, signal, openDetail, kind });
   return null;   // 'list' is rendered by the caller
-}
-
-function showKanji(c) {
-  const k = c.raw;
-  openWordSheetLike(`
-    <div class="center">
-      <div class="jp-lg" lang="ja" style="font-size:72px">${esc(k.c)}</div>
-      <div class="muted">${esc((k.m || []).join(', '))}</div>
-    </div>
-    <div class="card" style="margin-top:12px">
-      <div class="spread" style="padding:5px 0"><span class="small muted">On'yomi</span>
-        <span class="jp-sm" lang="ja">${esc((k.on || []).join('、') || '—')}</span></div>
-      <div class="spread" style="padding:5px 0;border-top:1px solid var(--line)"><span class="small muted">Kun'yomi</span>
-        <span class="jp-sm" lang="ja">${esc((k.kun || []).join('、') || '—')}</span></div>
-    </div>
-    <button class="btn btn-block btn-ghost" style="margin-top:14px" data-close>Close</button>`);
-}
-// tiny local wrapper so drill.js does not need to import openSheet directly
-function openWordSheetLike(html) {
-  const s = document.getElementById('sheet');
-  document.getElementById('sheetBody').innerHTML = html;
-  s.hidden = false;
-  document.body.style.overflow = 'hidden';
 }
 
 // ---------------------------------------------------------------- flashcards
@@ -146,60 +125,146 @@ function flashcards({ bar, cards, view, signal, openDetail, kind, lv }) {
 }
 
 // ---------------------------------------------------------------- quiz
+/**
+ * Four choices, both directions, three strikes — the same game as the kana
+ * quiz. Nothing comes back twice in a row, a miss returns a few questions
+ * later, and the best run per level is kept in progress.
+ */
 function quiz({ bar, cards, view, signal, openDetail, kind, lv }) {
-  let asked = 0, right = 0, streak = 0, best = 0;
-  const missed = [];
+  const usable = cards.filter((c) => c.front && c.meaning);
+  if (usable.length < 4) { view.innerHTML = `${bar}<div class="empty"><p>Not enough items to quiz.</p></div>`; return; }
+  const noun = kind === 'kanji' ? 'kanji' : 'words';
+  const id = `${noun}:${lv}`;
+  const label = `${lv} ${noun}`;
+  let picker, score, strikes, asked, missed, top, timer, over, cont;
+  const disarm = () => { clearTimeout(timer); cont?.abort(); cont = null; };
+
+  const start = async () => {
+    picker = new Picker(usable, (c) => c.key);
+    score = 0; strikes = 0; asked = 0; missed = []; over = false;
+    top = await best(id);
+    if (!signal?.aborted) ask();
+  };
+
+  /** Three wrong answers that cannot be confused with the right one by their label. */
+  const distractors = (c, toJa) => {
+    let pool = usable.filter((x) => x !== c);
+    // "Which kanji means X?" is only a test of reading the glyph if the wrong
+    // ones look about as busy as the right one.
+    if (kind === 'kanji' && toJa && c.raw.s) {
+      const near = pool.filter((x) => Math.abs((x.raw.s || 0) - c.raw.s) <= 2);
+      if (near.length >= 8) pool = near;
+    }
+    const text = (x) => (toJa ? x.front : x.meaning);
+    const out = [];
+    for (const o of shuffle(pool)) {
+      if (out.length >= 3) break;
+      if (text(o) === text(c) || out.some((y) => text(y) === text(o))) continue;
+      out.push(o);
+    }
+    return out;
+  };
 
   const ask = () => {
-    if (signal?.aborted) return;
-    const c = cards[Math.floor(Math.random() * cards.length)];
-    // Alternate direction so it drills recognition AND recall.
+    if (signal?.aborted || over) return;
+    disarm();
+    const c = picker.next();
+    // Mostly recognition, sometimes recall.
     const toJa = Math.random() < 0.4;
-    const others = sample(cards, 3, c);
-    if (others.length < 3) { view.innerHTML = `${bar}<div class="empty"><p>Not enough items to quiz.</p></div>`; return; }
-    const opts = shuffle([c, ...others]);
+    const opts = shuffle([c, ...distractors(c, toJa)]);
 
     view.innerHTML = `${bar}
-      <div class="review-top" style="margin-top:12px">
-        <span>${right}/${asked}</span>
-        <span class="bar" style="flex:1"><i style="width:${asked ? (right / asked) * 100 : 0}%"></i></span>
-        <span>streak ${streak}${best > streak ? ` · best ${best}` : ''}</span>
+      <div class="qz-head">
+        <span class="qz-score"><span>score <b>${score}</b></span><span>best ${Math.max(top, score)}</span></span>
+        ${strikesHTML(strikes)}
       </div>
-      <div class="review-card" style="margin-top:10px">
-        <div class="small faint">${toJa ? 'Which one means this?' : (kind === 'kanji' ? 'What does this kanji mean?' : 'What does this mean?')}</div>
-        ${toJa
-          ? `<div style="font-size:21px;font-weight:650">${esc(c.meaning)}</div>`
-          : `<div class="jp-lg" lang="ja">${esc(c.front)}</div>`}
+      <div class="qz-stage">
+        <div class="review-card qz-card" id="card">
+          <div class="qz-prompt">${toJa ? 'Which one means this?' : (kind === 'kanji' ? 'What does this kanji mean?' : 'What does this mean?')}</div>
+          ${toJa
+            ? `<div style="font-size:21px;font-weight:650">${esc(c.meaning)}</div>`
+            : `<div class="${kind === 'kanji' ? 'qz-glyph' : 'jp-lg'}" lang="ja">${esc(c.front)}</div>`}
+          <div class="qz-reveal" id="reveal" hidden></div>
+        </div>
       </div>
-      <div class="stack" style="margin-top:12px" id="opts">
-        ${opts.map((o) => `<button class="btn btn-block ${toJa ? 'jp-sm' : ''}" ${toJa ? 'lang="ja"' : ''}
-          data-k="${esc(o.key)}" style="min-height:54px">${toJa ? esc(o.front) : esc(o.meaning)}</button>`).join('')}
-      </div>
-      ${missed.length ? `<button class="btn btn-block btn-ghost" style="margin-top:12px" id="addMissed">
-        Add the ${missed.length} I got wrong to my reviews</button>` : ''}`;
+      <div class="qz-options ${toJa ? '' : 'qz-one-col'}" id="opts">
+        ${opts.map((o) => `<button class="btn qz-opt ${toJa ? 'jp' : ''}" ${toJa ? 'lang="ja"' : ''}
+          data-k="${esc(o.key)}">${toJa ? esc(o.front) : esc(o.meaning)}</button>`).join('')}
+      </div>`;
 
-    view.querySelector('#opts').addEventListener('click', (e) => {
+    const opts$ = view.querySelector('#opts');
+    opts$.addEventListener('click', (e) => {
       const b = e.target.closest('[data-k]');
-      if (!b) return;
+      if (!b || opts$.getAttribute('aria-disabled') === 'true') return;
+      opts$.setAttribute('aria-disabled', 'true');
       asked++;
       const ok = b.dataset.k === c.key;
-      if (ok) { right++; streak++; best = Math.max(best, streak); }
-      else { streak = 0; if (!missed.some((m) => m.key === c.key)) missed.push(c); }
-      b.style.borderColor = ok ? 'var(--green)' : 'var(--accent)';
-      if (!ok) view.querySelector(`[data-k="${CSS.escape(c.key)}"]`).style.borderColor = 'var(--green)';
-      buzz(ok ? 8 : 20);
+      picker.result(c, ok);
       if (c.speak) speak(c.speak);
-      setTimeout(() => { if (!signal?.aborted) ask(); }, ok ? 550 : 1500);
-    }, { once: true, signal });
-
-    view.querySelector('#addMissed')?.addEventListener('click', async () => {
-      const n = await addToDeck(missed, kind, lv);
-      toast(n ? `${n} added to your reviews` : 'Already in your reviews');
-      missed.length = 0;
-      ask();
+      if (ok) {
+        score++;
+        rightFx(b);
+        const s = view.querySelector('.qz-score b');
+        if (s) s.textContent = String(score);
+        timer = setTimeout(ask, 600);
+        return;
+      }
+      strikes++;
+      if (!missed.includes(c)) missed.push(c);
+      wrongFx({
+        card: view.querySelector('#card'), picked: b,
+        answer: opts$.querySelector(`[data-k="${CSS.escape(c.key)}"]`),
+        strikes: view.querySelector('.qz-strikes'),
+      });
+      const reveal = view.querySelector('#reveal');
+      reveal.hidden = false;
+      reveal.innerHTML = `<b lang="ja">${esc(c.front)}</b>${c.reading && c.reading !== c.front ? ` <span lang="ja">${esc(c.reading)}</span>` : ''} — ${esc(c.meaning)}`;
+      if (strikes >= STRIKES) { timer = setTimeout(gameOver, 1500); return; }
+      view.insertAdjacentHTML('beforeend', '<p class="qz-tapon">tap anywhere to continue</p>');
+      timer = setTimeout(ask, 2300);
+      const mine = new AbortController();
+      cont = mine;
+      setTimeout(() => {
+        if (!mine.signal.aborted && !signal?.aborted) view.addEventListener('click', ask, { once: true, signal: mine.signal });
+      }, 250);
     }, { signal });
   };
-  ask();
+
+  const gameOver = async () => {
+    if (signal?.aborted) return;
+    over = true;
+    disarm();
+    gameOverFx();
+    const r = await recordRun(id, label, { score, asked });
+    if (signal?.aborted) return;
+    view.innerHTML = `${bar}
+      <div class="qz-head" style="justify-content:center">${strikesHTML(STRIKES)}</div>
+      <div class="card qz-over" style="margin-top:12px">
+        <div class="small faint">Three strikes — game over</div>
+        <div class="qz-over-n" style="margin-top:10px">${score}</div>
+        <div class="small muted">${r.isNew ? '<span class="qz-new">NEW BEST</span>' : `best ${r.best}`} · ${esc(label)}</div>
+        ${missed.length ? `<div class="small faint" style="margin-top:16px">Missed — tap for details</div>
+          <div class="qz-missed">${missed.map((c) => `<button class="btn" data-k="${esc(c.key)}">
+            <span lang="ja">${esc(c.front)}</span>&nbsp;<span class="small muted">${esc(c.meaning.split(',')[0])}</span></button>`).join('')}</div>` : ''}
+      </div>
+      ${missed.length ? `<button class="btn btn-block" id="addMissed" style="margin-top:12px">
+        Add the ${missed.length} I missed to my reviews</button>` : ''}
+      <button class="btn btn-primary btn-block" id="again" style="margin-top:8px">Play again</button>`;
+    view.querySelector('#again').addEventListener('click', start, { signal });
+    view.querySelector('.qz-missed')?.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-k]');
+      const c = b && missed.find((m) => m.key === b.dataset.k);
+      if (c) openDetail(c);
+    }, { signal });
+    view.querySelector('#addMissed')?.addEventListener('click', async (e) => {
+      e.currentTarget.disabled = true;
+      const n = await addToDeck(missed, kind, lv);
+      toast(n ? `${n} added to your reviews` : 'Already in your reviews');
+    }, { signal });
+  };
+
+  signal?.addEventListener('abort', disarm);
+  start();
 }
 
 // ---------------------------------------------------------------- match
@@ -319,7 +384,9 @@ async function addToDeck(list, kind, lv) {
     const key = kind === 'kanji' ? `kanji:${c.raw.c}:rec` : `vocab:${c.raw.id}:rec`;
     if (existing.has(key)) continue;
     add.push(kind === 'kanji'
-      ? newCard(key, `kanji:${lv}`, { word: c.raw.c, reading: c.reading, kanji: c.raw.c, lv, ord: -Date.now() })
+      ? newCard(key, `kanji:${lv}`, {
+        word: c.raw.c, reading: c.reading, meaning: c.meaning, kanji: c.raw.c, kanjiId: c.raw.id, lv, ord: -Date.now(),
+      })
       : newCard(key, `level:${lv}`, { word: c.raw.w, reading: c.raw.r, vocabId: c.raw.id, lv, ord: -Date.now() }));
   }
   if (add.length) await store.putMany('cards', add);

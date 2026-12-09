@@ -2,7 +2,7 @@
 import * as store from './store.js';
 import * as dict from './dict.js';
 import { toast, closeSheet } from './ui.js';
-import { inventory } from './progress.js';
+import { inventory, forgetInventory } from './progress.js';
 import { start, checkForUpdate, appVersion } from './update.js';
 
 // Re-exported so anything already importing these from main.js keeps working.
@@ -27,6 +27,7 @@ const routes = [
   [/^\/grammar\/(N[1-5])\/(\d+)$/, () => import('./screens/grammar.js').then((m) => m.point)],
   [/^\/learn\/(N[1-5])\/grammar$/, () => import('./screens/grammar.js').then((m) => m.learn)],
   [/^\/kana$/, () => import('./screens/browse.js').then((m) => m.kana)],
+  [/^\/kana\/quiz$/, () => import('./screens/browse.js').then((m) => m.kanaQuiz)],
   [/^\/conjugate\/(N[1-5])$/, () => import('./screens/browse.js').then((m) => m.conjugate)],
   [/^\/review(?:\/(.+))?$/, () => import('./screens/review.js').then((m) => m.review)],
   [/^\/learn\/(N[1-5])(?:\/(kanji))?$/, () => import('./screens/review.js').then((m) => m.learn)],
@@ -82,6 +83,8 @@ async function render() {
   currentAbort?.abort();
   const ac = new AbortController();
   currentAbort = ac;
+  // Each screen starts from what is really in the deck now.
+  forgetInventory();
 
   for (const [re, load] of routes) {
     const m = re.exec(path);
@@ -167,7 +170,7 @@ tabbar.addEventListener('click', (e) => {
 // Coming back from the background is the other moment counts go stale: a new
 // day may have started, or reviews may now be due.
 document.addEventListener('visibilitychange', () => {
-  if (document.visibilityState === 'visible') refreshBadge();
+  if (document.visibilityState === 'visible') { forgetInventory(); refreshBadge(); }
 });
 
 // ---------- due badge ----------

@@ -43,21 +43,55 @@ const size = await page.evaluate(() => parseFloat(getComputedStyle(document.getE
 check('subtitle is big', size >= 26, `${size}px`);
 check('every word tappable', (await page.locator('#ja .wchip').count()) > 0, `${await page.locator('#ja .wchip').count()} chips`);
 
-// play advances through lines
+// play reads ONE line and then waits — it used to run straight on through
+// every line, which outpaced anyone still reading the one before
+const posText = () => page.locator('#pos').innerText();
 await page.click('#play');
 await page.waitForTimeout(1400);
-const spoken = await page.evaluate(() => window.__spoken.length);
-const pos = await page.locator('.small.faint').first().innerText();
-check('play speaks and advances', spoken >= 2, `${spoken} lines spoken, now at "${pos.split('·')[0].trim()}"`);
+let spoken = await page.evaluate(() => window.__spoken.length);
+check('play reads exactly one line', spoken === 1, `${spoken} spoken`);
+check('and then stays on it', (await posText()).startsWith('1 of'), await posText());
+check('the play button is back to play', (await page.locator('#play').getAttribute('aria-label')).startsWith('Play'));
+check('it says how to go on', /next arrow/i.test(await page.locator('#hint').innerText()), await page.locator('#hint').innerText());
+
+// the next arrow moves on AND reads the new line
+await page.click('#next');
+await page.waitForTimeout(800);
+spoken = await page.evaluate(() => window.__spoken);
+check('next arrow reads the next line', spoken.length === 2 && spoken[1] !== spoken[0], `${spoken.length} spoken`);
+check('next arrow moved to line 2', (await posText()).startsWith('2 of'), await posText());
+await page.click('#prev');
+await page.waitForTimeout(800);
+check('prev arrow goes back and reads it', (await posText()).startsWith('1 of')
+  && (await page.evaluate(() => window.__spoken.length)) === 3);
+
+// the page itself must not move while lines change
+const y0 = await page.evaluate(() => window.scrollY);
+await page.click('#next');
+await page.waitForTimeout(500);
+check('changing line does not scroll the page', (await page.evaluate(() => window.scrollY)) === y0);
+
+// continuous mode is still there for whoever wants it
+await page.click('#auto');
+await page.waitForTimeout(200);
+const before = await page.evaluate(() => window.__spoken.length);
+await page.click('#play');
+await page.waitForTimeout(2600);
+const ran = (await page.evaluate(() => window.__spoken.length)) - before;
+check('auto-next reads on by itself', ran >= 2, `${ran} lines`);
+await page.click('#auto');   // back off, and it is remembered
+await page.waitForTimeout(300);
+check('auto-next is remembered as off', (await page.locator('#auto').getAttribute('aria-pressed')) === 'false');
 
 // tapping a word pauses
+await page.click('#repeat');
 await page.locator('#ja .wchip').first().click();
 await page.waitForTimeout(700);
 check('word tap opens the sheet', await page.locator('#sheet').isVisible());
 await page.keyboard.press('Escape');
 await page.waitForTimeout(400);
 const paused = await page.locator('#play').getAttribute('aria-label');
-check('word tap paused playback', paused === 'Play', `button says "${paused}"`);
+check('word tap paused playback', paused.startsWith('Play'), `button says "${paused}"`);
 
 // speed control
 await page.click('#rate');

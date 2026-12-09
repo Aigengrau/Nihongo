@@ -13,6 +13,12 @@ let db = null;
 let memoryFallback = false;
 const mem = new Map();
 
+// A counter per store, bumped on every write, so a reader can keep an answer
+// for as long as nothing has changed underneath it (see progress.inventory).
+const versions = new Map();
+const bump = (store) => versions.set(store, (versions.get(store) || 0) + 1);
+export const version = (store) => versions.get(store) || 0;
+
 export async function open() {
   if (db) return db;
   if (memoryFallback) return null;
@@ -88,10 +94,13 @@ export async function get(store, key) {
 }
 
 export async function put(store, value) {
+  bump(store);
   await open();
   if (!db) { mem.set(memKey(store, value.key), value); return value; }
   try {
     await wrap(tx(store, 'readwrite').put(value));
+    // Again on completion: a read that raced this write must not be kept.
+    bump(store);
     return value;
   } catch (e) {
     // A swallowed write means the user believes their progress is saved when it
@@ -104,9 +113,11 @@ export async function put(store, value) {
 }
 
 export async function del(store, key) {
+  bump(store);
   await open();
   if (!db) { mem.delete(memKey(store, key)); return; }
   try { await wrap(tx(store, 'readwrite').delete(key)); } catch (e) { console.warn('delete failed', e); }
+  bump(store);
 }
 
 /**
@@ -117,6 +128,7 @@ export async function del(store, key) {
  * that the learner took back, and a future scheduler retune would learn from it.
  */
 export async function delLastReview(cardKey) {
+  bump('reviews');
   await open();
   if (!db) { mem.delete(memKey('reviews', cardKey)); return; }
   try {
@@ -168,6 +180,7 @@ export async function due(when = Date.now(), limit = 500) {
 }
 
 export async function putMany(store, values) {
+  bump(store);
   await open();
   if (!db) { values.forEach((v) => mem.set(memKey(store, v.key), v)); return; }
   try {
@@ -176,6 +189,7 @@ export async function putMany(store, values) {
     values.forEach((v) => s.put(v));
     await new Promise((res, rej) => { t.oncomplete = res; t.onerror = () => rej(t.error); });
   } catch (e) { console.warn('putMany failed', e); }
+  bump(store);
 }
 
 // --- settings ------------------------------------------------------------
@@ -231,6 +245,7 @@ export async function exportAll() {
  */
 export async function importAll(data, mode = 'merge') {
   if (!data || data.app !== 'nihongo') throw new Error('Not a nihongo backup file');
+  ['cards', 'saved', 'progress', 'settings', 'reviews'].forEach(bump);
   const stores = ['cards', 'saved', 'progress', 'settings'];
   if (mode === 'replace') {
     await open();

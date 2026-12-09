@@ -21,6 +21,11 @@ export async function bumpToday(patch) {
   const t = await today();
   for (const [k, v] of Object.entries(patch)) t[k] = (t[k] || 0) + v;
   await store.put('progress', t);
+  // Reminders listen for this: once today has any study in it, the evening
+  // nudge has nothing left to say.
+  if (['reviews', 'new', 'newKanji', 'newGrammar'].some((k) => patch[k] > 0)) {
+    try { window.dispatchEvent(new CustomEvent('nihongo:studied')); } catch { /* not in a page */ }
+  }
   return t;
 }
 
@@ -89,7 +94,7 @@ export async function remainingNew(kind = 'vocab') {
   return { left, cap, base: kindBase, doneToday, due: inv.due, reason };
 }
 
-export async function inventory() {
+async function readInventory() {
   const cards = await store.all('cards');
   const now = Date.now();
   const live = cards.filter((c) => !c.suspended);
@@ -101,6 +106,30 @@ export async function inventory() {
     review: live.filter((c) => c.state === STATE.REVIEW).length,
     cards: live,
   };
+}
+
+/**
+ * Every card, with the counts Today needs. Shared within one screen's render:
+ * a Today paint used to read the whole deck out of IndexedDB five times over,
+ * and the tab badge then read it once more. The router forgets it on every
+ * navigation and when the app comes back to the foreground — another tab may
+ * have written cards that this one never saw — and any write through the
+ * store forgets it too. Callers must treat the cards as read-only.
+ */
+let invCache = null;
+export const forgetInventory = () => { invCache = null; };
+export function inventory() {
+  const v = store.version('cards');
+  const now = Date.now();
+  if (invCache && invCache.v === v && now - invCache.at < 60e3) return invCache.p;
+  const entry = { v, at: now, p: readInventory() };
+  invCache = entry;
+  entry.p.then(
+    // A write that overlapped the read may or may not be in it; do not keep it.
+    () => { if (store.version('cards') !== v && invCache === entry) invCache = null; },
+    () => { if (invCache === entry) invCache = null; },
+  );
+  return entry.p;
 }
 
 /** WaniKani-style human labels on top of FSRS stability, so progress is visible. */
@@ -158,9 +187,12 @@ export async function enrollKanji(level, kanjiList, limit = Infinity) {
   for (const k of kanjiList.slice(0, limit)) {
     const key = `kanji:${k.c}:rec`;
     if (existing.has(key)) continue;
+    // The meaning rides on the card, so a kanji card can always say what it
+    // means even when its level's data is not on the phone.
     add.push(newCard(key, `kanji:${level}`, {
       word: k.c, kanji: k.c, kanjiId: k.id, lv: level, ord: k.id,
       reading: [...(k.on || []), ...(k.kun || [])].slice(0, 3).join('・'),
+      meaning: (k.m || []).slice(0, 3).join(', '),
     }));
   }
   if (add.length) await store.putMany('cards', add);

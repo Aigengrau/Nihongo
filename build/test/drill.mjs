@@ -43,9 +43,9 @@ for (const kind of ['words', 'kanji']) {
   const opts = await page.locator('#opts [data-k]').count();
   check(`${kind}: quiz offers 4 options`, opts === 4, `${opts}`);
   await page.locator('#opts [data-k]').first().click();
-  await page.waitForTimeout(1800);
-  check(`${kind}: quiz scores and continues`, /\d+\/\d+/.test(await page.locator('.review-top').innerText()),
-    (await page.locator('.review-top').innerText()).split('\n')[0]);
+  await page.waitForTimeout(2800);
+  const head = (await page.locator('.qz-head').innerText().catch(() => '')).replace(/\s+/g, ' ');
+  check(`${kind}: quiz keeps score and three strikes`, /score \d+/.test(head) && (await page.locator('.qz-strike').count()) === 3, head);
 
   // match
   await page.goto(`${BASE}/#/${kind}/N5/match`, { waitUntil: 'load' });

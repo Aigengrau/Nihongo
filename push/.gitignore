@@ -1,0 +1,5 @@
+# Secrets: the VAPID private key lives only here and in the Worker's secrets.
+.dev.vars
+.vapid-private.json
+node_modules/
+.wrangler/

@@ -14,7 +14,7 @@
  *  - Range requests are answered with a real 206, or Safari's <audio> silently
  *    refuses to play.
  */
-const BUILD = 'v1.3.0';
+const BUILD = 'v1.4.0';
 const SHELL = `shell-${BUILD}`;
 // Versioned with the build: a fixed name meant shipped data corrections
 // could never reach anyone who had already installed.
@@ -52,6 +52,10 @@ const SHELL_FILES = [
   './js/swipe.js',
   './js/update.js',
   './js/notify.js',
+  './js/relay.js',
+  './js/push-config.js',
+  './js/quizgame.js',
+  './js/kanji.js',
   './icons/icon.svg',
   './icons/icon-192.png',
   './icons/icon-512.png',
@@ -322,6 +326,122 @@ const NOTIF_TAG = 'nihongo-notify';
 const NOTIF_PREFIX = 'notif:';
 const NOTIF_GRACE = 2 * 60 * 60 * 1000;
 const NOTIF_DB = 'nihongo';
+const RELAY_LIVE_FOR = 10 * 86400e3;
+const ICON = './icons/icon-192.png';
+
+/**
+ * Is anyone looking at the app right now? Then nothing needs a notification:
+ * a reminder to study, shown to someone who is studying, is just noise — and
+ * on opening the app it was worse, because the open itself triggered a
+ * catch-up sync that put the morning's reminders on screen at that moment.
+ */
+async function someoneIsLooking() {
+  try {
+    const wins = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    return wins.some((c) => c.visibilityState === 'visible');
+  } catch { return false; }
+}
+
+/** The relay is delivering (see js/relay.js); the worker's own sweep stands down. */
+async function relayLive(db) {
+  const st = await idbGet(db, 'progress', 'relay');
+  return !!(st?.ok && st.endpoint && st.url && Date.now() - (st.synced || 0) < RELAY_LIVE_FOR);
+}
+
+async function markShown(db, key) {
+  if (!db || !key) return;
+  const row = await idbGet(db, 'progress', key);
+  if (row && !row.shown) await idbPutAll(db, 'progress', [{ ...row, shown: true }]);
+}
+
+async function studiedOn(db, at) {
+  const day = await idbGet(db, 'progress', `day:${notifDayKey(at)}`);
+  return !!day && ((day.reviews || 0) + (day.new || 0) + (day.newKanji || 0) + (day.newGrammar || 0)) > 0;
+}
+
+/* ---------------------------------------------------------------- push
+ * A push from the relay carries the notification itself — written by the
+ * page, encrypted for this phone — so there is nothing to look up first and
+ * nothing that can go missing between the relay and the lock screen.
+ */
+self.addEventListener('push', (e) => { e.waitUntil(onPush(e)); });
+
+async function onPush(e) {
+  let m = null;
+  try { m = e.data ? e.data.json() : null; } catch { m = null; }
+  const db = await notifDB();
+  try {
+    if (await someoneIsLooking()) { await markShown(db, m?.k); return; }
+    if (!m?.t) {
+      // Never sent by the relay, but a push must show something.
+      await self.registration.showNotification('今 Time for today’s Japanese', {
+        body: 'Your reviews are waiting.', tag: 'nihongo-reminder', icon: ICON, badge: ICON,
+        data: { url: '#/today', kind: 'reminder' },
+      });
+      return;
+    }
+    if (m.s && db && await studiedOn(db, m.at || Date.now())) {
+      // Already studied, and the relay had not heard yet (it is told as soon
+      // as the phone is online). A push must still show something, so make it
+      // a quiet well-done rather than the nag — and rather than leave the
+      // browser to show its own "updated in the background" note.
+      await self.registration.showNotification('✓ Today’s Japanese is done', {
+        body: 'Nice work. See you tomorrow.', tag: 'nihongo-done', silent: true,
+        icon: ICON, badge: ICON, data: { url: '#/today', kind: 'done' },
+      });
+      await markShown(db, m.k);
+      return;
+    }
+    await self.registration.showNotification(m.t, {
+      body: m.b || '',
+      tag: m.g || `nihongo-${m.kind || 'reminder'}`,
+      renotify: true,
+      icon: ICON,
+      badge: ICON,
+      lang: 'ja',
+      data: { url: m.u || '#/today', kind: m.kind },
+    });
+    await markShown(db, m.k);
+  } finally {
+    db?.close();
+  }
+}
+
+/**
+ * The browser may replace a push subscription at any time (it expired, keys
+ * rotated). The relay only knows the old address, so hand it the new one with
+ * the same queue — otherwise reminders would quietly stop until the app was
+ * next opened.
+ */
+self.addEventListener('pushsubscriptionchange', (e) => {
+  e.waitUntil((async () => {
+    const db = await notifDB();
+    if (!db) return;
+    try {
+      const st = await idbGet(db, 'progress', 'relay');
+      if (!st?.url) return;
+      let sub = e.newSubscription || null;
+      const key = e.oldSubscription?.options?.applicationServerKey;
+      if (!sub && key) sub = await self.registration.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: key });
+      if (!sub) return;
+      const json = sub.toJSON();
+      const now = Date.now();
+      const rows = (await idbAll(db, 'progress'))
+        .filter((r) => typeof r?.key === 'string' && r.key.startsWith(NOTIF_PREFIX) && !r.shown && r.at > now)
+        .map((r) => ({ k: r.key, at: r.at, kind: r.kind, t: r.title, b: r.body, u: r.url, g: r.tag, s: !!r.skipIfStudied }));
+      const post = (path, body) => fetch(`${st.url}${path}`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
+      });
+      const r = await post('/v1/schedule', { sub: json, rows });
+      if (st.endpoint && st.endpoint !== json.endpoint) await post('/v1/forget', { endpoint: st.endpoint }).catch(() => {});
+      await idbPutAll(db, 'progress', [{ ...st, endpoint: json.endpoint, ok: r.ok, synced: r.ok ? now : st.synced, hash: null }]);
+    } catch (err) {
+      console.warn('[sw] could not move the push subscription', err);
+    } finally {
+      db.close();
+    }
+  })());
+});
 
 self.addEventListener('periodicsync', (e) => {
   if (e.tag === NOTIF_TAG) e.waitUntil(runReminders());
@@ -428,14 +548,14 @@ async function runReminders() {
       .sort((a, b) => a.at - b.at);
     if (!due.length) return;
 
-    const day = await idbGet(db, 'progress', `day:${notifDayKey(now)}`);
-    const studied = !!day &&
-      ((day.reviews || 0) + (day.new || 0) + (day.newKanji || 0) + (day.newGrammar || 0)) > 0;
+    const studied = await studiedOn(db, now);
 
     // Everything that has passed is consumed, shown or not. A phone that spent
     // the week in a drawer must not empty five days of reminders onto the lock
-    // screen the moment it comes back.
-    const fresh = due.filter((r) => r.at > now - NOTIF_GRACE && !(r.skipIfStudied && studied));
+    // screen the moment it comes back. Nor is anything shown while the app is
+    // on screen, or while the relay is the one delivering on time.
+    const quiet = (await someoneIsLooking()) || (await relayLive(db));
+    const fresh = quiet ? [] : due.filter((r) => r.at > now - NOTIF_GRACE && !(r.skipIfStudied && studied));
     for (const r of fresh.slice(-2)) {
       try {
         await self.registration.showNotification(r.title, {

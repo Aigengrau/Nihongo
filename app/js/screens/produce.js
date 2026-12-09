@@ -16,6 +16,20 @@ import { bumpToday, touchStreak } from '../progress.js';
 const PROD_UNLOCK_STABILITY = 21;   // days
 const isKana = (s) => /^[぀-ゟ゠-ヿー]+$/.test(s);
 
+/**
+ * How many words are ready to produce, from the cards alone. The Today screen
+ * only needs the count, and getting it through eligible() meant loading every
+ * level's word list — about 4 MB of JSON — before Today could paint.
+ */
+export function readyCount(cards) {
+  let n = 0;
+  for (const c of cards) {
+    if (!c.key.endsWith(':rec') || c.vocabId == null || !c.reading) continue;
+    if (c.state === STATE.REVIEW && c.S >= PROD_UNLOCK_STABILITY) n++;
+  }
+  return n;
+}
+
 /** Words whose recognition card is solid enough to start producing. */
 export async function eligible() {
   const [{ byId }, cards] = await Promise.all([data.allVocab(), store.all('cards')]);
@@ -117,7 +131,11 @@ export async function produce({ view, setChrome, signal }) {
         </div>
 
         <div class="card" style="margin-top:10px;min-height:66px;display:grid;place-items:center">
-          <div class="jp-lg" lang="ja" id="built">${built.length ? esc(built.join('')) : '<span class="faint" style="font-size:16px">tap the kana in order</span>'}</div>
+          <div class="jp-lg" lang="ja" id="built">${built.length
+            // `built` holds tile positions (two tiles can carry the same kana);
+            // what goes on screen is the kana on them, not the positions.
+            ? esc(built.map((n) => tiles[n]).join(''))
+            : '<span class="faint" style="font-size:16px">tap the kana in order</span>'}</div>
         </div>
 
         <div class="kana-grid" id="tiles" style="grid-template-columns:repeat(6,minmax(0,1fr));margin-top:10px">

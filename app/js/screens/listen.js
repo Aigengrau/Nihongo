@@ -82,13 +82,21 @@ export async function player({ params, view, setChrome, signal }) {
   }
 
   let idx = 0;
-  let playing = false;
-  // Shares the app-wide speed, so changing it here changes it everywhere.
+  // `speaking` is true only while a line is actually being read out.
+  let speaking = false;
+  // Off by default: one line, then stop, and the next arrow plays the next
+  // one. Running straight on through every line, each repaint jumping the
+  // page, left learners hearing line 4 while still reading line 2.
+  let auto = !!(await store.setting('listenAuto', false));
   let showEn = true;
   let wakeLock = null;
+  let gapTimer = null;
+  let utter = 0;   // which utterance is current, so a stale onend is ignored
 
   const stop = () => {
-    playing = false;
+    speaking = false;
+    clearTimeout(gapTimer);
+    utter++;
     try { speechSynthesis.cancel(); } catch { /* unsupported */ }
   };
   // Leaving the screen must silence it — speech survives navigation otherwise.
@@ -101,101 +109,164 @@ export async function player({ params, view, setChrome, signal }) {
     try { wakeLock = wakeLock || await navigator.wakeLock?.request('screen'); } catch { /* unsupported */ }
   };
 
-  /** Speak one line, then advance. Chained from a user gesture so iOS allows it. */
+  /** Read one line out. Called from a tap, so iOS allows it. */
   const say = (n) => {
     if (signal?.aborted || !canSpeak()) return;
     const line = doc.lines[n];
-    if (!line) { playing = false; paint(); return; }
+    if (!line) return;
+    stop();
+    const mine = utter;
     try {
-      speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(line.ja);
       u.lang = 'ja-JP';
       const v = speechSynthesis.getVoices().find((x) => x.lang?.toLowerCase().startsWith('ja'));
       if (v) u.voice = v;
       u.rate = getSpeechRate();
       u.onend = () => {
-        if (!playing || signal?.aborted) return;
-        if (n + 1 < doc.lines.length) { idx = n + 1; paint(); say(idx); }
-        else { playing = false; paint(); }
+        if (mine !== utter || signal?.aborted) return;
+        speaking = false;
+        // Continuous mode keeps going after a breath; otherwise this is where
+        // it waits for the learner.
+        if (auto && n + 1 < doc.lines.length) {
+          update();
+          gapTimer = setTimeout(() => { if (mine === utter && auto) go(n + 1); }, 900);
+        } else update();
       };
-      u.onerror = () => { playing = false; paint(); };
+      u.onerror = () => { if (mine === utter) { speaking = false; update(); } };
       speechSynthesis.speak(u);
-    } catch { playing = false; }
+      speaking = true;
+    } catch { speaking = false; }
+    update();
   };
 
-  const play = () => { playing = true; keepAwake(); paint(); say(idx); };
-  const pause = () => { stop(); paint(); };
+  /** Move to a line and read it. */
+  const go = (n) => {
+    idx = Math.max(0, Math.min(doc.lines.length - 1, n));
+    if (auto) keepAwake();
+    say(idx);
+    // say() repaints; with no voice it does not, so make sure the line moves.
+    if (!canSpeak()) update();
+  };
 
-  const paint = () => {
+  const PLAY = '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>';
+  const PAUSE = '<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>';
+
+  // The layout is built once; moving between lines only changes the parts
+  // that show the line. Rebuilding everything each line was what made the
+  // page jump about under the learner's thumb.
+  view.innerHTML = `
+    <div class="spread">
+      <div style="min-width:0">
+        <h2 style="font-size:16px">${esc(doc.title)}</h2>
+        <p class="small faint" id="pos"></p>
+      </div>
+      <button class="btn btn-sm" id="toggleEn"></button>
+    </div>
+
+    <div class="bar" style="margin-top:10px"><i id="progress" style="width:0%"></i></div>
+
+    <div class="card listen-stage" id="stage"></div>
+
+    <div class="listen-bar">
+      <button class="vbar-btn" id="prev" aria-label="Previous line">
+        <svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg></button>
+      <button class="vbar-btn" id="repeat" aria-label="Say this line again">
+        <svg viewBox="0 0 24 24"><path d="M7 7h10v3l4-4-4-4v3H5v6h2zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2z"/></svg></button>
+      <button class="vbar-btn listen-play" id="play" aria-label="Play"></button>
+      <button class="vbar-btn" id="next" aria-label="Next line">
+        <svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg></button>
+      <button class="btn btn-sm" id="rate" aria-label="Speaking speed"></button>
+    </div>
+    <div class="spread" style="margin-top:8px">
+      <p class="small faint" id="hint" style="min-width:0"></p>
+      <button class="btn btn-sm" id="auto" aria-pressed="${auto}" style="flex:none"></button>
+    </div>
+
+    ${canSpeak() ? '' : `<p class="small faint center" style="margin-top:10px">
+      No Japanese voice available — use the arrows to step through and tap words to read.</p>`}
+
+    <h3 class="section-title">Whole text</h3>
+    <div class="stack" id="all">
+      ${doc.lines.map((l, n) => `<button class="subline" data-n="${n}" data-active="${n === 0}">
+        <span class="ja" lang="ja">${esc(l.ja)}</span>
+        ${l.en ? `<span class="en">${esc(l.en)}</span>` : ''}
+      </button>`).join('')}
+    </div>`;
+
+  const $ = (s) => view.querySelector(s);
+  let shownLine = -1;
+  let shownEn = null;
+
+  const update = () => {
     if (signal?.aborted) return;
     const line = doc.lines[idx];
-    view.innerHTML = `
-      <div class="spread">
-        <div style="min-width:0">
-          <h2 style="font-size:16px">${esc(doc.title)}</h2>
-          <p class="small faint">${idx + 1} of ${doc.lines.length}${doc.subtitle ? ` · ${esc(doc.subtitle)}` : ''}</p>
-        </div>
-        <button class="btn btn-sm" id="toggleEn" aria-pressed="${showEn}">${showEn ? 'EN on' : 'EN off'}</button>
-      </div>
-
-      <div class="bar" style="margin-top:10px"><i style="width:${((idx + 1) / doc.lines.length) * 100}%"></i></div>
-
-      <div class="card listen-stage" id="stage">
+    // The tappable line is only rebuilt when it changes, so tapping a word
+    // while it is being read does not have the chip swapped out from under it.
+    if (shownLine !== idx || shownEn !== showEn) {
+      $('#stage').innerHTML = `
         <div class="listen-ja" lang="ja" id="ja">${tappable(line.ja, { knownMap: known, furigana: true })}</div>
-        ${showEn && line.en ? `<div class="listen-en">${esc(line.en)}</div>` : ''}
-      </div>
-
-      <div class="listen-bar">
-        <button class="vbar-btn" id="prev" aria-label="Previous line" ${idx === 0 ? 'disabled' : ''}>
-          <svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg></button>
-        <button class="vbar-btn" id="repeat" aria-label="Say this line again">
-          <svg viewBox="0 0 24 24"><path d="M7 7h10v3l4-4-4-4v3H5v6h2zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2z"/></svg></button>
-        <button class="vbar-btn listen-play" id="play" aria-label="${playing ? 'Pause' : 'Play'}">
-          ${playing ? '<svg viewBox="0 0 24 24"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>'
-                    : '<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>'}</button>
-        <button class="vbar-btn" id="next" aria-label="Next line" ${idx >= doc.lines.length - 1 ? 'disabled' : ''}>
-          <svg viewBox="0 0 24 24"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg></button>
-        <button class="btn btn-sm" id="rate" aria-label="Speaking speed">${rateLabel()}</button>
-      </div>
-
-      ${canSpeak() ? '' : `<p class="small faint center" style="margin-top:10px">
-        No Japanese voice available — use the arrows to step through and tap words to read.</p>`}
-
-      <h3 class="section-title">Whole text</h3>
-      <div class="stack" id="all">
-        ${doc.lines.map((l, n) => `<button class="subline" data-n="${n}" data-active="${n === idx}">
-          <span class="ja" lang="ja">${esc(l.ja)}</span>
-          ${l.en ? `<span class="en">${esc(l.en)}</span>` : ''}
-        </button>`).join('')}
-      </div>`;
-
-    // Tapping a word pauses so the learner can read without the audio running on.
-    const stage = view.querySelector('#stage');
-    bindWordTaps(stage, () => { if (playing) pause(); });
-
-    view.querySelector('#play').addEventListener('click', () => (playing ? pause() : play()), { signal });
-    view.querySelector('#prev').addEventListener('click', () => { idx = Math.max(0, idx - 1); paint(); if (playing) say(idx); }, { signal });
-    view.querySelector('#next').addEventListener('click', () => { idx = Math.min(doc.lines.length - 1, idx + 1); paint(); if (playing) say(idx); }, { signal });
-    view.querySelector('#repeat').addEventListener('click', () => { playing = true; paint(); say(idx); }, { signal });
-    view.querySelector('#toggleEn').addEventListener('click', () => { showEn = !showEn; paint(); }, { signal });
-    view.querySelector('#rate').addEventListener('click', async () => {
-      const i = SPEECH_RATES.indexOf(getSpeechRate());
-      await setSpeechRate(SPEECH_RATES[(i + 1) % SPEECH_RATES.length]);
-      paint();
-      if (playing) say(idx);
-    }, { signal });
-    view.querySelector('#all').addEventListener('click', (e) => {
-      const b = e.target.closest('[data-n]');
-      if (!b) return;
-      idx = +b.dataset.n;
-      paint();
-      if (playing) say(idx);
-    }, { signal });
-
-    view.querySelector(`#all [data-n="${idx}"]`)?.scrollIntoView({ block: 'nearest' });
+        ${showEn && line.en ? `<div class="listen-en">${esc(line.en)}</div>` : ''}`;
+      const prevActive = view.querySelector('#all [data-active="true"]');
+      if (prevActive) prevActive.dataset.active = 'false';
+      const active = view.querySelector(`#all [data-n="${idx}"]`);
+      if (active) {
+        active.dataset.active = 'true';
+        // Follow along in the transcript only when the learner is looking at
+        // it; dragging the whole page down to it was the jumping.
+        const r = active.getBoundingClientRect();
+        const list = $('#all').getBoundingClientRect();
+        if (list.top < innerHeight && list.bottom > 0 && (r.top < 0 || r.bottom > innerHeight)) {
+          active.scrollIntoView({ block: 'nearest' });
+        }
+      }
+      shownLine = idx;
+      shownEn = showEn;
+    }
+    $('#pos').textContent = `${idx + 1} of ${doc.lines.length}${doc.subtitle ? ` · ${doc.subtitle}` : ''}`;
+    $('#progress').style.width = `${((idx + 1) / doc.lines.length) * 100}%`;
+    $('#prev').disabled = idx === 0;
+    $('#next').disabled = idx >= doc.lines.length - 1;
+    $('#play').innerHTML = speaking ? PAUSE : PLAY;
+    $('#play').setAttribute('aria-label', speaking ? 'Pause' : 'Play this line');
+    $('#rate').textContent = rateLabel();
+    $('#toggleEn').textContent = showEn ? 'EN on' : 'EN off';
+    $('#toggleEn').setAttribute('aria-pressed', String(showEn));
+    $('#auto').textContent = auto ? 'Auto-next on' : 'Auto-next off';
+    $('#auto').setAttribute('aria-pressed', String(auto));
+    $('#hint').textContent = speaking ? ''
+      : idx >= doc.lines.length - 1 ? 'Last line.'
+      : auto ? '' : 'Paused. The next arrow plays the next line.';
   };
 
-  paint();
+  // Tapping a word stops the voice so the learner can read in peace.
+  bindWordTaps($('#stage'), () => { if (speaking || gapTimer) { stop(); update(); } });
+
+  $('#play').addEventListener('click', () => {
+    if (speaking) { stop(); update(); return; }
+    if (auto) keepAwake();
+    say(idx);
+  }, { signal });
+  $('#prev').addEventListener('click', () => go(idx - 1), { signal });
+  $('#next').addEventListener('click', () => go(idx + 1), { signal });
+  $('#repeat').addEventListener('click', () => say(idx), { signal });
+  $('#toggleEn').addEventListener('click', () => { showEn = !showEn; update(); }, { signal });
+  $('#auto').addEventListener('click', async () => {
+    auto = !auto;
+    await store.setSetting('listenAuto', auto);
+    if (!auto) clearTimeout(gapTimer);
+    update();
+  }, { signal });
+  $('#rate').addEventListener('click', async () => {
+    const i = SPEECH_RATES.indexOf(getSpeechRate());
+    await setSpeechRate(SPEECH_RATES[(i + 1) % SPEECH_RATES.length]);
+    if (speaking) say(idx); else update();
+  }, { signal });
+  $('#all').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-n]');
+    if (b) go(+b.dataset.n);
+  }, { signal });
+
+  update();
 }
 
 /** Short real sentences for the level, reused from the reading index. */

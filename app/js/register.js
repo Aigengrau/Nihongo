@@ -3,22 +3,25 @@
 // Some forms are not wrong, just marked: 食べてる is casual, せや is Kansai. A
 // learner reading real Japanese needs to know which is which, because using a
 // dialect form in a job interview or a casual contraction with a client lands
-// badly. This badges those forms wherever they appear.
+// badly. Marked forms are drawn in their register's colour wherever they
+// appear — Kansai in amber — with no badge to read around.
 //
-// The index is built from the Beyond-JLPT track content (build/build-data.mjs)
+// The index is built from the Beyond-JLPT track content (build/lib/tracks.mjs)
 // so it never drifts from what the app teaches.
 
 import * as store from './store.js';
+import * as dict from './dict.js';
+import { resetTokenizerCache } from './tokenize.js';
 
 export const LABELS = {
-  casual: { short: '話', name: 'Casual', hint: 'Plain / spoken form — friends, not clients.' },
-  kansai: { short: '関', name: 'Kansai', hint: 'Kansai dialect 関西弁.' },
-  tohoku: { short: '東', name: 'Tohoku', hint: 'Tohoku dialect 東北弁.' },
-  hokkaido: { short: '北', name: 'Hokkaido', hint: 'Hokkaido dialect.' },
-  hakata: { short: '博', name: 'Hakata', hint: 'Hakata / Kyushu dialect 博多弁.' },
-  nagoya: { short: '名', name: 'Nagoya', hint: 'Nagoya dialect 名古屋弁.' },
-  hiroshima: { short: '広', name: 'Hiroshima', hint: 'Hiroshima dialect 広島弁.' },
-  okinawa: { short: '沖', name: 'Okinawa', hint: 'Okinawan / うちなーぐち.' },
+  casual: { name: 'Casual', hint: 'Plain / spoken form — friends, not clients.', misc: 'col' },
+  kansai: { name: 'Kansai', hint: 'Kansai dialect 関西弁 — Osaka, Kyoto, Kobe.', misc: 'ksb' },
+  tohoku: { name: 'Tohoku', hint: 'Tohoku dialect 東北弁.', misc: 'thb' },
+  hokkaido: { name: 'Hokkaido', hint: 'Hokkaido dialect.', misc: 'hob' },
+  hakata: { name: 'Hakata', hint: 'Hakata / Kyushu dialect 博多弁.', misc: 'kyu' },
+  nagoya: { name: 'Nagoya', hint: 'Nagoya dialect 名古屋弁.', misc: 'dialect' },
+  hiroshima: { name: 'Hiroshima', hint: 'Hiroshima dialect 広島弁.', misc: 'dialect' },
+  okinawa: { name: 'Okinawa', hint: 'Okinawan / うちなーぐち.', misc: 'rkb' },
 };
 
 export const DIALECTS = ['kansai', 'tohoku', 'hokkaido', 'hakata', 'nagoya', 'hiroshima', 'okinawa'];
@@ -31,7 +34,34 @@ async function loadIndex() {
   try {
     index = await fetch('./data/register.json').then((r) => r.json());
   } catch { index = {}; }
+  teachDictionary(index);
   return index;
+}
+
+const GODAN = { う: 'v5u', く: 'v5k', ぐ: 'v5g', す: 'v5s', つ: 'v5t', ぬ: 'v5n', ぶ: 'v5b', む: 'v5m', る: 'v5r' };
+
+/**
+ * Most dialect words are not in the everyday dictionary the app carries —
+ * JMdict's "common" set has no めっちゃ, no ほんま — so Kansai text broke into
+ * one-kana fragments: め・っ・ちゃ, nothing to tap, nothing to colour. Every
+ * marked form becomes a dictionary word of its own, glossed from the track it
+ * came from, and the tokenizer is told to forget what it had already decided.
+ */
+function teachDictionary(idx) {
+  const extra = [];
+  for (const [form, row] of Object.entries(idx || {})) {
+    if (!row?.en) continue;
+    const verb = /^to /.test(row.en) && GODAN[form.slice(-1)];
+    const adj = !verb && /い$/.test(form) && !/^to /.test(row.en);
+    extra.push({
+      form,
+      gloss: row.en,
+      pos: [verb || (adj ? 'adj-i' : 'exp')],
+      misc: [...new Set(row.t.map((t) => LABELS[t]?.misc).filter(Boolean))],
+    });
+  }
+  dict.extend(extra);
+  resetTokenizerCache();
 }
 
 /** Which tags the learner has asked to see. Defaults to casual + Kansai. */
@@ -77,8 +107,14 @@ export function all() {
     .sort((a, b) => a.t[0].localeCompare(b.t[0]) || a.form.localeCompare(b.form, 'ja'));
 }
 
+/**
+ * A small dot in the register's colour, for legends — Settings, the word
+ * sheet, the list of marked forms. Running text never gets one: there the word
+ * itself is coloured, because a badge after every せや was more to read past
+ * than the word it was marking.
+ */
 export const badge = (tag) => {
   const l = LABELS[tag];
   if (!l) return '';
-  return `<span class="reg reg-${tag}" title="${l.name}">${l.short}</span>`;
+  return `<span class="reg reg-${tag}" title="${l.name}" aria-hidden="true"></span>`;
 };

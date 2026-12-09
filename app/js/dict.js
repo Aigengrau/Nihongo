@@ -28,14 +28,49 @@ const MISC_LABEL = {
   'arch': 'archaic', 'obs': 'obsolete', 'rare': 'rare', 'derog': 'derogatory',
   'on-mim': 'onomatopoeia', 'yoji': 'four-character idiom', 'id': 'idiom',
   'vulg': 'vulgar', 'fam': 'familiar', 'abbr': 'abbreviation',
+  'ksb': 'Kansai dialect', 'osb': 'Osaka dialect', 'kyb': 'Kyoto dialect', 'thb': 'Tohoku dialect',
+  'hob': 'Hokkaido dialect', 'kyu': 'Kyushu dialect', 'rkb': 'Ryukyuan', 'dialect': 'dialect',
 };
+
+// Words the app teaches that the dictionary does not carry — dialect forms,
+// mostly. Added after the JMdict entries for a surface, so a word JMdict does
+// know keeps its own definition first.
+let extras = [];
+let extended = null;
+
+/** Add words to the dictionary, now or as soon as it has loaded. */
+export function extend(list) {
+  extras = Array.isArray(list) ? list : [];
+  applyExtras();
+}
+
+function applyExtras() {
+  if (!data || extended === extras || !extras.length) return;
+  extended = extras;
+  const codeOf = new Map(data.pos.map((p, i) => [p, i]));
+  const code = (p) => {
+    if (!codeOf.has(p)) { codeOf.set(p, data.pos.length); data.pos.push(p); }
+    return codeOf.get(p);
+  };
+  for (const x of extras) {
+    if (!x?.form || !x.gloss) continue;
+    const known = data.i[x.form];
+    // Already there, under exactly this gloss: a rebuild of the same list.
+    if (known?.some((i) => data.e[i]?.[2]?.[0]?.[1] === x.gloss)) continue;
+    const hasKanji = /[一-鿿㐀-䶿々]/.test(x.form);
+    const idx = data.e.length;
+    data.e.push([hasKanji ? x.form : '', hasKanji ? '' : x.form,
+      [[(x.pos || ['exp']).map(code), x.gloss, (x.misc || []).map(code)]], 1]);
+    (data.i[x.form] ||= []).push(idx);
+  }
+}
 
 export async function load(url = './data/dict/common.json') {
   if (data) return data;
   if (loading) return loading;
   loading = fetch(url)
     .then((r) => { if (!r.ok) throw new Error(`dictionary ${r.status}`); return r.json(); })
-    .then((j) => { data = j; loading = null; return j; })
+    .then((j) => { data = j; loading = null; applyExtras(); return j; })
     // Clear the latch on failure, or every later ready() re-awaits the same
     // dead promise and tap-a-word stays off for the whole session.
     .catch((e) => { loading = null; throw e; });

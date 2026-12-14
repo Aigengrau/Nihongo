@@ -1,7 +1,8 @@
 // Saved words, stats, settings, credits.
 import * as data from '../data.js';
 import * as store from '../store.js';
-import { esc, ruby, toast, openWordSheet, canSpeak, speak, SPEECH_RATES, getSpeechRate, setSpeechRate, rateLabel } from '../ui.js';
+import { esc, ruby, toast, openWordSheet, canSpeak, speak, SPEECH_RATES, getSpeechRate, setSpeechRate, rateLabel,
+  jaVoices, getVoicePref, setVoicePref } from '../ui.js';
 import * as register from '../register.js';
 import { inventory, streak, history, stage, STAGES, today as todayCounts } from '../progress.js';
 import { humanInterval, STATE } from '../srs.js';
@@ -177,7 +178,7 @@ export async function stats({ view, setChrome }) {
 }
 
 // ---------------------------------------------------------------- settings
-export async function settings({ view, setChrome }) {
+export async function settings({ view, setChrome, signal }) {
   setChrome({ title: 'Settings', back: true });
   const [furi, newPerDay, theme, reviewCap] = await Promise.all([
     store.setting('furigana', 'auto'), store.setting('newPerDay', 10),
@@ -242,7 +243,12 @@ export async function settings({ view, setChrome }) {
           ${SPEECH_RATES.map((r) => `<option value="${r}" ${r === getSpeechRate() ? 'selected' : ''}>${rateLabel(r)}</option>`).join('')}
         </select>
       </div>
-      ${canSpeak() ? `<button class="btn btn-block btn-ghost" id="tryRate" style="margin-top:8px" lang="ja">Try it — 日本語を勉強しています</button>` : ''}
+      ${canSpeak() ? `<div class="switch" style="margin-top:10px">
+        <div><div>Voice</div>
+          <div class="small faint">For sentences. Words play a native speaker's recording when you are online.</div></div>
+        <select id="voice" class="btn btn-sm" style="max-width:48%"></select>
+      </div>
+      <button class="btn btn-block btn-ghost" id="tryRate" style="margin-top:8px" lang="ja">Try it — 日本語を勉強しています</button>` : ''}
     </div>
 
     <h2 class="section-title">Casual and dialect</h2>
@@ -469,6 +475,23 @@ export async function settings({ view, setChrome }) {
     speak('日本語を勉強しています');
   });
   view.querySelector('#tryRate')?.addEventListener('click', () => speak('日本語を勉強しています'));
+  // Voices arrive asynchronously on Android, so fill the list now and again
+  // when the browser announces them.
+  const voiceSel = view.querySelector('#voice');
+  const fillVoices = () => {
+    if (!voiceSel) return;
+    const list = jaVoices();
+    const pref = getVoicePref();
+    voiceSel.innerHTML = `<option value="">Automatic</option>${list.map((v) =>
+      `<option value="${esc(v.voiceURI)}" ${v.voiceURI === pref ? 'selected' : ''}>${esc(v.name)}</option>`).join('')}`;
+    if (!list.length) voiceSel.innerHTML = '<option value="">No Japanese voice found</option>';
+  };
+  fillVoices();
+  try { speechSynthesis.addEventListener('voiceschanged', fillVoices, { signal }); } catch { /* unsupported */ }
+  voiceSel?.addEventListener('change', async (e) => {
+    await setVoicePref(e.target.value);
+    speak('日本語を勉強しています');
+  });
   view.querySelectorAll('[data-reg]').forEach((cb) => cb.addEventListener('change', async () => {
     const tags = [...view.querySelectorAll('[data-reg]')].filter((x) => x.checked).map((x) => x.dataset.reg);
     await register.setEnabledTags(tags);

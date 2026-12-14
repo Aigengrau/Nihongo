@@ -1,0 +1,40 @@
+# id: Mc33qpjNnRU
+# lv: N4
+# title: Japanese Costco
+# topic: shopping
+
+{1:皆さん}、{2:今}{3:日本のコストコ}{4:に}{5:います}。
+{1:Everyone}, {2:right now} {5:I'm} {4:at} {3:a Costco in Japan}.
+
+{1:コストコ}は{2:日本語}で{1:コストコ}、{1:コストコ}です。
+{1:Costco} is "{1:Kosutoko}" {2:in Japanese}. "{1:Kosutoko}".
+
+いや、{1:めっちゃ}{2:大きい}ですね。
+Wow, it's {1:super} {2:big}.
+
+はい。{1:ここ}では、あの、{2:普通の}{3:日本のスーパー}{4:で}{5:買うことができない}{6:もの}を{7:買うことができます}。
+{1:Here} {7:you can buy} {6:things} {5:you can't buy} {4:at} {2:a regular} {3:Japanese supermarket}.
+
+{1:すごい}、ほら{2:見て}。{3:これ}{4:バーベキューのセット}。
+{1:Wow}, {2:look}! {3:This} is {4:a barbecue set}.
+
+なんかすごい、あの、{1:アメリカ}で、{1:アメリカ}に{2:よくある}けど、{3:日本}には{4:あまりありません}よね。
+It's, like, {2:common} {1:in America}, but {3:Japan} {4:doesn't really have them}.
+
+そうそうそう。
+Yeah, yeah, yeah.
+
+[あと]、なんか、あの、{1:たくさん}、{2:ここで}{3:物}を{4:買うことができる}から{5:いい}ですよね。
+And {4:you can buy} {1:lots of} {3:stuff} {2:here}, which is {5:nice}.
+
+[あと]、コス、{1:コストコ}の{2:もの}は、あの、{3:他の場所}{4:より}{5:安い}んですよ。
+Also, {1:Costco}'s {2:stuff} is {5:cheaper} {4:than} {3:other places}.
+
+そう、{1:だから}{2:ここで}{3:たくさん}{4:買い物をしたい}と{5:思います}。
+{1:So} {5:I think} {4:I'll shop} {3:a lot} {2:here}.
+
+{1:皆さんの国}{2:に}{3:コストコ}が{4:あります}|か。
+{4:Is there} {3:a Costco} {2:in} {1:your country}?
+
+{1:どう}ですか。{2:コストコ}{3:好き}ですか。
+{1:How} about it? {3:Do you like} {2:Costco}?

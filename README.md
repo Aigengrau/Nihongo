@@ -80,6 +80,7 @@ Open the `https://….trycloudflare.com` URL it prints, on your phone.
 | **Reading** | 15 original graded short stories (3 per level, 418 sentences) written to each level's exact kanji and grammar list and independently checked, plus i+1 sentence practice from Tatoeba and a paste-anything reader. |
 | **Listen** | Japanese audio with big Japanese + English subtitles, at every level. Tap any word and it pauses while you read. Works offline. |
 | **Watch** | 131 verified YouTube videos with big Japanese + English subtitles below the player. Tap any word. (Subtitle tracks need one build step — see below.) |
+| **Shorts** | A swipe-up feed of 32 Japanese YouTube Shorts, N5 to N2, for comprehensible input in small doses. Every line has hand-checked Japanese and English subtitles below the video, colour-matched so each English word shares a colour with the Japanese it translates. Tap a Japanese word and the video pauses on its meaning; tap an English word to see where it came from. |
 | **Conjugation drill** | 1,848 verbs and adjectives, drilled only in forms you have reached at your level. |
 | **Five ways through a list** | Both the word list and the kanji list have a mode bar: **List**, **Flashcards** (shuffled, tap to flip), **Quiz** (four-choice, both directions, three strikes and you are out — see below), **Match** (pair five at a time), **Listen** (hear it, pick it). None of these touch your review schedule. |
 | **Quizzes you can lose** | Kana, kanji and words all play by the same rules: nothing comes up twice in a row, a miss comes back a few questions later rather than straight away, a wrong answer buzzes, shakes and shows you the answer before moving on, and three strikes ends the run. Your best run per quiz is kept and shown on Stats. Missed words and kanji can be sent to your real reviews in one tap. |
@@ -136,6 +137,21 @@ no 17 MB morphological analyser:
 
 It handles keigo correctly, including the honorific prefixes (`お忙しい`,
 `ご確認`) that trip up the standard IPADIC tokenisers.
+
+### Hearing a word
+
+The speaker button on a word plays a native speaker's recording — JapanesePod101's
+dictionary audio — for 99% of the vocabulary (7,807 of 7,858 word/reading pairs).
+`app/data/audio.json` maps each word and reading to a recording id, so homophones
+get their own audio (橋 and 箸 are different files). The recordings stream from
+their CDN, which sends no CORS headers, so they cannot be cached: offline, or for
+the 1% without a recording, the device's text-to-speech voice reads the word
+instead. Sentences always use text-to-speech; Settings → Speech → Voice picks
+which of the phone's Japanese voices that is.
+
+```bash
+npm run bake:audio   # re-resolve the recordings after the word lists change (resumable)
+```
 
 ---
 
@@ -296,6 +312,10 @@ Re-run the command occasionally; the moment it succeeds, run `npm run build`
 and the Watch screen switches from YouTube's own captions to the big tappable
 version with no other changes.
 
+(On 2026-12-14 `yt-dlp` could download auto-generated `ja-orig` caption tracks
+again — that is what the Shorts below are built from. The Watch bake has not been
+re-run since.)
+
 Until then the Watch screen still lists all 131 videos, plays them with
 YouTube's own captions turned on, and points at **Read → Paste Japanese text**,
 which gives the identical tap-any-word experience on any text you paste in.
@@ -303,6 +323,36 @@ which gives the identical tap-any-word experience on any text you paste in.
 The catalogue in `build/research/videos-verified.json` lists 131 videos that
 were each confirmed to have a human-written Japanese caption track, 63 of them
 with English as well.
+
+### Shorts subtitles
+
+No Japanese Short has a human-written caption track, and auto-captions are too
+rough to learn from. So each Short has a script in `build/shorts/scripts/`,
+written by correcting the speech-recognition track against context and against
+the captions burned into the video itself, then translated with colour groups:
+
+```
+{1:今日}は{2:曇り}ですから、{3:暑くない}ですね。
+{1:Today} it's {2:cloudy}, so {3:it's not hot}.
+```
+
+`{n:…}` links a Japanese span to its English, `|` forces a word break and
+`[…]` keeps a name or colloquial word in one piece. The build lines every
+character up with the speech track's word timings, so each line and each word
+lights up when it is said.
+
+```bash
+npm run fetch:shorts               # speech tracks + a rough draft per Short (build/cache/)
+npm run build:shorts               # scripts → app/data/shorts.json
+node build/build-shorts.mjs --tokens  # also print how the app splits every line
+```
+
+The build warns when a colour group appears on only one side, when one word
+spans two groups, and when less than 75% of a script matches the speech — which
+means the script and the video have drifted apart. Shorts come from *Japanese
+with Shun* (N5–N4, all in Japanese) and *YUYUの日本語Podcast* (N3–N2); channels
+whose Shorts are mostly English were left out. The catalogue is
+`build/shorts/catalog.json`.
 
 ---
 
@@ -336,6 +386,9 @@ build/               build-time only, never shipped
   build-data.mjs     corpora → app/data
   build-tracks.mjs   just the authored tracks and the register index
   bake-videos.mjs    YouTube captions → app/data/videos
+  bake-word-audio.mjs  word → native recording id → app/data/audio.json
+  build-shorts.mjs   Shorts scripts → app/data/shorts.json
+  shorts/            Shorts catalogue, hand-written scripts, caption fetcher
   lib/               shared build helpers
   test/              SRS tests and a Playwright pass over every screen
 serve.mjs            zero-dependency local server
@@ -375,4 +428,6 @@ under **CC BY-SA 4.0**, as those licences require. Full attribution is in the
 app under Settings → Credits.
 
 Videos are embedded from YouTube and belong to their creators; subtitles come
-from each video's own caption track.
+from each video's own caption track, and the Shorts subtitles are hand-corrected
+transcripts of what is said in each one. Word recordings are streamed from
+JapanesePod101's dictionary audio; only their ids are stored here.

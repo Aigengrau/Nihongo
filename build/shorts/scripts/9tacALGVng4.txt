@@ -1,0 +1,56 @@
+# id: 9tacALGVng4
+# lv: N5
+# title: Hungover on the phone
+# topic: casual talk
+# cut: 71
+
+あ、{1:昨日}{2:大丈夫だった}?
+Hey, {2:were you OK} {1:last night}?
+
+うん。いや、{1:めっちゃ}{2:飲んでた}よね。
+Yeah. Man, you {2:were drinking} {1:a ton}.
+
+{1:[二日酔い]}。{2:やばい}ね。
+{1:Hungover}? {2:That's rough}.
+
+{1:俺}{2:も}ね、{3:ちょっと}{4:[二日酔い]}{5:だから}、
+{1:I}'m {3:a bit} {4:hungover} {2:too}, {5:so}
+
+{1:今}、{2:ちょっと}{3:コーヒー}{4:飲みに来た}。
+{1:right now} {4:I came out for} {2:a little} {3:coffee}.
+
+うん。え、{1:大丈夫だった}?{2:昨日}、{3:帰れた}?
+Yeah. Wait, {1:were you OK}? {3:Did you get home} {2:last night}?
+
+え、{1:帰れなかった}?{2:やばい}ね。
+What, {1:you couldn't get home}? {2:That's bad}.
+
+え、{1:それで}?うん。
+So {1:then what}? Uh-huh.
+
+{1:駅}{2:で}{3:寝た}?[うわ]。
+You {3:slept} {2:at} {1:the station}? Whoa.
+
+じゃあ{1:朝}、{1:朝}{2:駅で起きて}、
+So {1:in the morning} {2:you woke up at the station}
+
+{1:始発}{2:で}{3:家に帰った}の?
+and {3:went home} {2:on} {1:the first train}?
+
+[うわあ]、{1:やばい}ね。{2:もう}{3:大学生}{4:みたい}だね。
+Wow, {1:that's crazy}. {4:You're like} {3:a college student} {2:all over again}.
+
+{1:すごい}な。{2:元気}だね。
+{1:Impressive}. {2:You've got energy}.
+
+ま、{1:俺}は{2:昨日}{3:終電}{4:で}{5:帰った}からさ。
+Well, {1:I} {5:went home} {4:on} {3:the last train} {2:last night}.
+
+うん。{1:終電}で{2:帰った}から{3:大丈夫だった}けど。
+Yeah, {2:I took} {1:the last train} home, so {3:I was fine}.
+
+いや、でも{1:まだ}{2:ちょっと}{3:頭痛い}よ。
+But {3:my head} {1:still} {3:hurts} {2:a bit}.
+
+うん。いや、{1:気をつけた方がいい}よ。
+Yeah. Seriously, {1:you should be careful}.

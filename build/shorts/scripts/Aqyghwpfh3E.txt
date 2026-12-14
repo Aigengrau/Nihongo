@@ -1,0 +1,49 @@
+# id: Aqyghwpfh3E
+# lv: N3
+# title: What is work, really?
+# topic: work
+
+{1:そもそも}、{2:仕事}って{3:何}なのかって、
+{1:In the first place}, {3:what} is {2:work}?
+
+{1:働いている}{2:人}{3:みんな}に{4:聞きたい}。
+I {4:want to ask} {3:every} {2:person} who {1:works}.
+
+{1:仕事}って{2:何ですか}っていうね。
+"{2:What is} {1:work}?"
+
+これは、{1:相手}の{2:できないこと}、
+It's taking {2:things} {1:the other person} {2:can't do},
+
+{1:できる}けど{2:面倒なこと}を、
+or {2:hassles} they {1:could do},
+
+{1:代わりに}{2:やって}、{3:お金}を{4:もらう}ということなんですね。
+{2:doing} them {1:in their place}, and {4:getting} {3:money} for it.
+
+だよね。で、{1:レストラン}の{2:人}だったら、{3:料理}を{4:作る}。
+Right? So {2:people} at {1:a restaurant} {4:make} {3:food}.
+
+ね、{1:[お客さん]}が{2:美味しい}{3:料理}を{4:食べたい}。
+{1:Customers} {4:want to eat} {2:delicious} {3:food}.
+
+{6:美味しい}{1:料理}{2:作れない}から、{3:レストラン}に{4:来る}、{5:食べる}、みたいなね。
+They {2:can't make} {6:delicious} {1:food}, so they {4:come} to {3:a restaurant} and {5:eat}.
+
+うん。{1:僕}の{2:仕事}だったら、
+With {1:my} {2:job},
+
+{1:日本語}の{2:勉強}を{3:したい}けども、
+someone {3:wants to} {2:study} {1:Japanese}, but
+
+{1:[1人]}で{2:やる}のは{3:ちょっと}{4:[億劫]}だと、{5:めんどくさい}と。うん。
+{2:doing it} {1:alone} is {3:a bit} {4:of a drag}, {5:a hassle}.
+
+{1:頑張れない}から、{2:[YUYU]さん}に{3:頼んで}、{4:プライベートレッスン}を{5:やってもらう}とか。
+They {1:can't keep it up}, so they {3:ask} {2:YuYu} to {5:give them} {4:private lessons}.
+
+まあ、{1:そういうの}が{2:お仕事}だと{3:思う}んですよ。
+{3:I think} {1:that kind of thing} is {2:work}.
+
+で、この{1:お仕事}は、{2:[2つ]}に…
+And this {1:work}... {2:into two}...

@@ -1,0 +1,28 @@
+# id: 82SygMAwiIc
+# lv: N4
+# title: Is Nagoya boring?
+# topic: cities
+
+{1:皆さん}、{2:今}{3:私}は{4:名古屋}{5:に}{6:います}。
+{1:Everyone}, {2:right now} {3:I}'{6:m} {5:in} {4:Nagoya}.
+
+{1:皆さん}、{2:名古屋}は{3:日本}{4:で}{5:一番}{6:つまらない}{7:町}だと{8:思います}か?
+{1:Everyone}, {8:do you think} {2:Nagoya} is {5:the most} {6:boring} {7:city} {4:in} {3:Japan}?
+
+なんか{1:インターネット}で、{2:名古屋}は{3:一番}{4:つまらない町}だと{5:みんな}{6:言っています}。
+{1:Online}, {5:everyone} {6:says} {2:Nagoya} is {3:the most} {4:boring city}.
+
+{1:どう}{2:思います}か?
+{1:What} {2:do you think}?
+
+でも{1:名古屋}{2:には}、ね、{3:ジブリパーク}とか、{4:レゴランド}、{5:名古屋城}が{6:あります}よ。
+But {2:in} {1:Nagoya} {6:there's} {3:Ghibli Park}, {4:Legoland}, {5:Nagoya Castle}...
+
+{1:名古屋}は{2:住みやすい}と{3:思います}。{4:楽しい}と{3:思います}。
+{3:I think} {1:Nagoya} is {2:easy to live in}. {3:I think} it's {4:fun}.
+
+{1:皆さん}、{2:名古屋}は{3:つまらない}と{4:思います}か?{5:どう}ですか?
+{1:Everyone}, {4:do you think} {2:Nagoya} is {3:boring}? {5:What} about you?
+
+{1:行ってみたい}ですか?
+{1:Would you like to visit}?

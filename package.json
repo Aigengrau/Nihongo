@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Offline Japanese learning PWA \u2014 JLPT N5 to business keigo.",
+  "description": "Offline Japanese learning PWA — JLPT N5 to business keigo.",
   "scripts": {
     "start": "node serve.mjs",
     "serve": "node serve.mjs",
@@ -16,6 +16,9 @@
     "test:e2e": "node build/test/run.mjs",
     "test:offline": "node build/test/offline.mjs",
     "relay:dev": "cd push && npx wrangler@4 dev",
-    "relay:deploy": "cd push && npx wrangler@4 deploy"
+    "relay:deploy": "cd push && npx wrangler@4 deploy",
+    "build:shorts": "node build/build-shorts.mjs",
+    "fetch:shorts": "node build/shorts/fetch.mjs",
+    "bake:audio": "node build/bake-word-audio.mjs"
   }
 }

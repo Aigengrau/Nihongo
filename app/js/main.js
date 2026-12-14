@@ -32,6 +32,7 @@ const routes = [
   [/^\/review(?:\/(.+))?$/, () => import('./screens/review.js').then((m) => m.review)],
   [/^\/learn\/(N[1-5])(?:\/(kanji))?$/, () => import('./screens/review.js').then((m) => m.learn)],
   [/^\/produce$/, () => import('./screens/produce.js').then((m) => m.produce)],
+  [/^\/shorts$/, () => import('./screens/shorts.js').then((m) => m.feed)],
   [/^\/watch(?:\/(N[1-5]))?$/, () => import('./screens/watch.js').then((m) => m.list)],
   [/^\/watch\/v\/([\w-]+)$/, () => import('./screens/watch.js').then((m) => m.player)],
   [/^\/read(?:\/(N[1-5]))?$/, () => import('./screens/read.js').then((m) => m.list)],
@@ -51,7 +52,7 @@ const routes = [
   [/^\/business\/([\w-]+)$/, () => import('./screens/tracks.js').then((m) => (a) => m.module({ ...a, params: ['business', a.params[0]] }))],
 ];
 
-const TABS = { today: /^\/today/, levels: /^\/(levels|level|words|kanji|grammar|kana|watch|read|learn|conjugate|business|tracks|track|produce|listen)/, saved: /^\/saved/, stats: /^\/(stats|settings|credits|marked)/ };
+const TABS = { today: /^\/today/, levels: /^\/(levels|level|words|kanji|grammar|kana|watch|shorts|read|learn|conjugate|business|tracks|track|produce|listen)/, saved: /^\/saved/, stats: /^\/(stats|settings|credits|marked)/ };
 
 export const go = (path, replace = false) => {
   if (replace) location.replace(`#${path}`);

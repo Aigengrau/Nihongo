@@ -1,0 +1,35 @@
+# id: H8LqyBO70Hw
+# lv: N5
+# title: Back home from Osaka
+# topic: travel
+# cut: 39.5
+
+はい、{1:皆さん}、{2:昨日}{3:大阪}{4:から}{5:名古屋}{6:に}{7:帰りました}。
+OK {1:everyone}, {2:yesterday} I {7:went back} {4:from} {3:Osaka} {6:to} {5:Nagoya}.
+
+いや、{1:今回}は{2:長い間}{3:大阪に}{4:いました}ね。
+Man, {1:this time} I {4:was} {3:in Osaka} {2:for a long time}.
+
+いや、でも{1:大阪}{2:本当に}{3:楽しかった}ですね。
+But {1:Osaka} was {2:really} {3:fun}.
+
+{1:たくさん}{2:美味しい}{3:もの}を{4:食べた}し、
+I {4:ate} {1:lots of} {2:delicious} {3:food},
+
+{1:友達}{2:と}{3:遊ぶ}{4:ことができた}し、{5:最高}でした。
+I {4:got to} {3:hang out} {2:with} {1:friends}... it was {5:the best}.
+
+はい。ま、{1:名古屋}{2:も}{3:いい}ですよ。
+Well, {1:Nagoya}'s {3:nice} {2:too}.
+
+{1:今}{2:私の}{3:アパート}{4:に}{5:います}。
+{1:Right now} {5:I'm} {4:at} {2:my} {3:apartment}.
+
+{1:自分の}{2:アパート}は{3:いい}ですよね。
+{1:Your own} {2:place} is {3:nice}, isn't it?
+
+うん、{1:快適}です。
+Yeah, it's {1:comfy}.
+
+はい。いや、でも{1:大阪}が{2:少し}{3:恋しい}ですね。
+But I {3:miss} {1:Osaka} {2:a little}.

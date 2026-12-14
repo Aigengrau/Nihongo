@@ -42,7 +42,7 @@ function asCard(x, kind) {
     front: x.w,
     frontRuby: x.f,
     reading: x.r,
-    speak: x.r || x.w,
+    speak: { w: x.w, r: x.r || x.w },
     meaning: (x.m || []).slice(0, 3).join(', '),
     sub: x.cls || '',
     raw: x,

@@ -1,0 +1,35 @@
+# id: X7fW0QTFgbg
+# lv: N5
+# title: Souvenirs at KALDI
+# topic: shopping
+# cut: 35
+
+{1:皆さん}、{2:今}、{3:友達}{4:の}ちょっと{5:お土産}を{6:買いに来た}んですけど、
+{1:Everyone}, {2:right now} I've {6:come to buy} {5:a souvenir} {4:for} {3:a friend}...
+
+{1:見て}。{2:カルディ}。
+{1:Look}! {2:KALDI}.
+
+{1:カルディ}は{2:ここ}、{2:ここ}に{3:ある}{4:お店}なんですけど、
+{1:KALDI} is {4:a shop} {3:that's} {2:here}, {2:right here}.
+
+そう、{1:ここ}には、あのう、{2:外国}の、え、{3:食べ物}とか{4:お菓子}とかが
+Yeah, {1:here} there's {3:food} and {4:snacks} {2:from abroad},
+
+{1:たくさん}{2:買える}んですよ。
+you {2:can buy} {1:loads of} it.
+
+そう。で、{1:コーヒー}{2:も}{3:色々な}{4:国}の{1:コーヒー}が{5:売っています}。
+Yes. And they {5:sell} {1:coffee} {2:too}, {1:coffee} from {3:all sorts of} {4:countries}.
+
+だから{1:大好き}ですね。
+So I {1:love} it.
+
+{1:よく}、そう、あのう、{2:お土産}とか|に{3:買います}。
+I {1:often} {3:buy} things here {2:as souvenirs}.
+
+{1:オッケー}、{2:カルディ}。{3:美味しそう}|だね。
+{1:OK}, {2:KALDI}. {3:Looks delicious}, huh.
+
+{1:私}{2:も}{3:今度}{4:自分}の|に{5:買いたい}と{6:思います}。
+{6:I think} {1:I}'d {5:like to buy} some {4:for myself} {3:next time} {2:too}.

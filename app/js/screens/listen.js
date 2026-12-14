@@ -12,7 +12,7 @@ import * as data from '../data.js';
 import * as store from '../store.js';
 import * as dict from '../dict.js';
 import { esc, tappable, bindWordTaps, toast, speak, canSpeak, loadFurigana, knownWords,
-  SPEECH_RATES, getSpeechRate, setSpeechRate, rateLabel } from '../ui.js';
+  SPEECH_RATES, getSpeechRate, setSpeechRate, rateLabel, jaVoice } from '../ui.js';
 
 const CHEV = `<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
@@ -119,7 +119,7 @@ export async function player({ params, view, setChrome, signal }) {
     try {
       const u = new SpeechSynthesisUtterance(line.ja);
       u.lang = 'ja-JP';
-      const v = speechSynthesis.getVoices().find((x) => x.lang?.toLowerCase().startsWith('ja'));
+      const v = jaVoice();
       if (v) u.voice = v;
       u.rate = getSpeechRate();
       u.onend = () => {

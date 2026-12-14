@@ -1,0 +1,52 @@
+# id: SqONtYw-9eY
+# lv: N3
+# title: What the kanji for "busy" says
+# topic: kanji
+
+{1:忙しい}っていう{2:漢字}はですね、
+The {2:kanji} for {1:"busy"}...
+
+{1:漢字}で{2:書く}と、{3:[りっしんべん]}、
+{2:written} {1:in kanji}, it's {3:the heart radical},
+
+{1:心}の{2:[偏]}に、{3:亡くなる}。
+— the {1:heart} {2:radical} — plus {3:"to die"}.
+
+これ、{1:死んでしまう}っていうのを{2:書いて}、
+You {2:write} {1:"to die"} here,
+
+{1:忙しい}っていう{2:風}に{3:書く}わけですよね。
+and {2:that's how} you {3:write} {1:"busy"}.
+
+{1:漢字}っていうものは、{2:うまく}{3:できてる}[もん]でね。
+{1:Kanji} {3:are made} {2:so cleverly}.
+
+{1:忙しい}っていうのは、
+{1:"Busy"}...
+
+何か{1:もの}が{2:いっぱいある}とか、{3:ではない}んですよ。
+{3:isn't} about {2:having lots of} {1:things}.
+
+{1:心}が{2:なくなって}しまうと、
+When your {1:heart} {2:goes missing},
+
+{1:心}が{2:死んでしまう}{3:時}に、
+{3:when} your {1:heart} {2:dies},
+
+{1:人}は{2:忙しさ}を{3:感じる}んだ、
+{3:that's when} {1:people} {3:feel} {2:busy}.
+
+っていう{1:風}にね、{2:漢字様}が{3:言っている}わけですよ。
+{1:That's what} {2:Mr. Kanji} {3:is saying}.
+
+{1:頭の中}に{2:仕事}が{3:いっぱい}で、
+Your {1:head} is {3:full of} {2:work},
+
+なんか{1:心}が{2:空っぽ}に{3:なってしまう}ような、
+and your {1:heart} {3:goes} {2:empty} —
+
+{1:こういう}{2:感覚}をね、
+{1:this kind of} {2:feeling}...
+
+{1:多分}{2:忙しい}って{3:言う}んだな|って{4:思います}けども。
+{4:I think} that's {1:probably} what we {3:call} {2:"busy"}.

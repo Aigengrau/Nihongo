@@ -100,6 +100,12 @@ export async function today({ view, setChrome }) {
         ${learnTile('文', 'grammar points', `#/learn/${esc(level)}/grammar`, remGrammar,
           `${esc(level)} · explained, then practised in real sentences`)}
 
+        <a class="tile tile-shorts" href="#/shorts">
+          <span class="tile-ico">縦</span>
+          <span class="tile-main"><span class="tile-title">Shorts</span>
+            <span class="tile-sub">Swipe short Japanese videos · colour-matched JP + EN subtitles</span></span>
+          <span class="tile-end">${CHEV}</span></a>
+
         <a class="tile" href="#/watch/${esc(level)}">
           <span class="tile-ico">見</span>
           <span class="tile-main"><span class="tile-title">Watch with subtitles</span>
@@ -269,6 +275,7 @@ export async function level({ params, view, setChrome }) {
       ${tile('#/produce', '話', 'Say it yourself', 'English in, Japanese out — unlocks as you master words')}
       ${tile(`#/read/${lv}`, '読', 'Short stories', 'Reading with tap-to-look-up')}
       ${tile(`#/listen/${lv}`, '聴', 'Listen', 'Japanese audio with big JP + EN subtitles')}
+      ${tile('#/shorts', '縦', 'Shorts', 'Swipe short videos with colour-matched subtitles')}
       ${tile(`#/watch/${lv}`, '見', 'Watch video', 'Big Japanese + English subtitles')}
     </div>
 

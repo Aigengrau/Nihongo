@@ -1,0 +1,58 @@
+# id: -NqPJHVkyv8
+# lv: N4
+# title: The new sofa
+# topic: home
+
+{1:皆さん}、{2:新しい}{3:ソファー}が{4:届きました}。
+{1:Everyone}, {2:my new} {3:sofa} {4:has arrived}.
+
+{1:見て}。{2:めっちゃ}{3:白くて}{4:綺麗な}{5:ソファー}ですね。
+{1:Look}! It's {2:a really} {3:white}, {4:pretty} {5:sofa}.
+
+[いやあ]。ああ、{1:いい}ね。{2:気持ちがいい}ですね。
+Ahh. {1:Nice}. {2:It feels good}.
+
+そう、{1:この}{2:ソファー}は{3:IKEA}{4:で}{5:買いました}。
+Yeah, {5:I bought} {1:this} {2:sofa} {4:at} {3:IKEA}.
+
+はい。ま、{1:IKEA}は{2:いい}ですよね。
+{1:IKEA}'s {2:great}, isn't it?
+
+そう。あの、{1:これ}は{2:妻}が{3:ずっと}{4:買いたかった}{5:ソファー}です。
+{1:This} is {5:the sofa} {2:my wife} {3:has always} {4:wanted to buy}.
+
+そう。いや、{1:だから}{2:今}{3:妻}は{4:とても}{5:嬉しそう}ですよ。
+{1:So} {2:right now} {3:my wife} {5:looks} {4:really} {5:happy}.
+
+はい。[はあ]、{1:いい}ですね。
+Ahh, {1:this is nice}.
+
+{1:いいソファー}が{2:ある}と、{1:ソファー}で{3:のんびりしたくなります}よね。
+When {2:you have} {1:a good sofa}, {3:you just want to lounge} {1:on it}, right?
+
+{1:前のソファー}は{2:今}{3:私のオフィス}{4:に}{5:あります}。
+{1:The old sofa} {5:is} {4:in} {3:my office} {2:now}.
+
+うん。{1:だから}{2:オフィス}{3:で}{4:ちょっと}{5:疲れた時}とか、
+{1:So} {5:when I'm} {4:a bit} {5:tired} {3:at} {2:the office},
+
+[あと]{1:友達}が{2:家に遊びに来て}、あの、{3:夜}{4:一緒に}、あの、{5:ゲームをする時}とか、
+or {5:when} {1:friends} {2:come over} and {5:we play games} {4:together} {3:at night},
+
+そう…に{1:使います}。
+that's {1:when I use it}.
+
+そう、でも{1:本当に}{2:いい}ね。
+But it's {1:really} {2:nice}.
+
+[いやあ]、{1:いいソファー}が{2:ある}と{3:いい}ね。{4:のんびりできます}ね。
+{2:Having} {1:a good sofa} is {3:great}. {4:You can really relax}.
+
+{1:皆さん}、{2:どんな}{3:ソファー}が{4:あります}か?
+{1:Everyone}, {2:what kind of} {3:sofa} {4:do you have}?
+
+うん、{1:大きいソファー}が{2:あります}か?{3:小さいソファー}が{2:あります}か?
+{2:Do you have} {1:a big sofa}? {3:A small one}?
+
+{1:どう}ですか?
+{1:How} about you?

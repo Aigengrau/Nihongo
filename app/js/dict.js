@@ -121,6 +121,8 @@ export function lookup(surface) {
   const l = lookupExact(surface);
   return l.length ? l[0] : null;
 }
+// Deinflection asks for every homograph when the best one cannot conjugate.
+lookup.all = lookupExact;
 
 /**
  * Full explanation for a tapped word: the dictionary form we reached, how it was

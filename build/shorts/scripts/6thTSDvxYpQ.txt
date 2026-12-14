@@ -1,0 +1,58 @@
+# id: 6thTSDvxYpQ
+# lv: N3
+# title: Why we compare our language level
+# topic: learning
+
+{1:自分}の{2:[母語]}、
+{1:Your own} {2:mother tongue}:
+
+{1:例えば}、{2:アメリカ}に{3:住んでいる}{4:人}だったら{5:英語}、
+{1:for example}, {5:English} for {4:people} {3:living} in {2:America},
+
+{1:中国}に{2:住んでいる}{3:人}だったら{4:中国語}。
+{4:Chinese} for {3:people} {2:living} in {1:China}.
+
+{1:友達}と、その{2:言語}の{3:レベル}って{4:比べた}ことある?
+Have you ever {4:compared} your {3:level} in that {2:language} with {1:friends}?
+
+{1:僕}{2:ない}。{2:ない}と{3:思う}んだよな。
+{1:I} {2:haven't}. {3:I bet} you {2:haven't} either.
+
+{1:僕}、{2:日本人}の{3:友達}と、こう{4:話してて}、
+{1:I}'m {4:talking} with a {2:Japanese} {3:friend}:
+
+「{1:[うわあ]}、{2:[山田君]}、{3:俺}よりも{4:日本語}{5:上手}だな、{6:悔しい}」
+"{1:Whoa}, {2:Yamada}, you're {5:better} at {4:Japanese} than {3:me}. {6:So annoying}."
+
+「あ、{1:[田中君]}、{2:俺}よりも{3:日本語}{4:下手}だな、{5:勝った}…」
+"Oh, {1:Tanaka}, you're {4:worse} at {3:Japanese} than {2:me}. {5:I win}..."
+
+みたいに{1:思わない}よな。{1:思わない}けど、{2:みんな}{3:どう}?
+Nobody {1:thinks} like that, right? We {1:don't}, but {3:how about} {2:you all}?
+
+でもなんか、{1:外国語}に{2:なる}とね、{3:比べちゃう}と。
+But {2:when it comes to} {1:foreign languages}, we {3:end up comparing}.
+
+{1:これ}{2:何かって言う}とね、{3:自信}が{4:欲しい}んですよね。
+{2:Why} {1:is that}? We {4:want} {3:confidence}.
+
+{2:[やっぱ]}、{1:勉強している}ものだからさ、
+It's something {1:we're studying}, {2:after all},
+
+その、{1:自分}が{2:できる}か{3:できない}かっていうのを、
+so whether {1:we} {2:can} or {3:can't} do it,
+
+{1:なかなか}{2:決められない}から、
+we {1:can't easily} {2:decide}.
+
+{1:他の人}と、こう、{2:ミス}っていう{3:簡単な}{4:形}で{5:比べて}、
+So we {5:compare} with {1:others} in a {3:simple} {4:way} — {2:mistakes} —
+
+{1:自分の方}が{2:うまい}と、
+and if {1:we}'re {2:better},
+
+「{1:ああ}、{2:良かった}」みたいな風に、{3:自信}が{4:湧く}とね。
+{3:confidence} {4:wells up}: "{1:Phew}, {2:good}."
+
+{1:[こないだ]}、{2:ポッドキャスト}で{3:録りました}。
+{3:I recorded} this on {2:the podcast} {1:the other day}.

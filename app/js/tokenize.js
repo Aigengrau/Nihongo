@@ -48,6 +48,8 @@ const hasKanjiForm = (e) => !!e && Array.isArray(e.kanji) && e.kanji.length > 0;
  * build/test/tok.mjs; they only ever compete against each other.
  */
 const ALL_KATA = /^[゠-ヿー]+$/;
+const DEMONSTRATIVE_TTE = /^[こそあど]れって$/;
+const KANA_VERB_FORMS = new Set(['te-form', 'polite']);
 
 function cost(surface, cand) {
   if (!cand) {
@@ -85,6 +87,13 @@ function cost(surface, cand) {
 
   // A lone kana that is not a particle is nearly always a fragment.
   if (surface.length === 1 && kanaSurface && !PARTICLES.has(surface)) c += 1.6;
+  // A kana て-form or ます-form of a real verb (やって, なって, します) otherwise
+  // loses to two cheap particles — や + って, な + って, し + ます — which is
+  // never what was said.
+  if (kanaSurface && chain?.length === 1 && KANA_VERB_FORMS.has(chain[0])) c -= 0.45;
+  // …but これって / それって / あれって / どれって are "this/that + って", not
+  // te-forms of これる or それる (逸れる, "to stray").
+  if (DEMONSTRATIVE_TTE.test(surface)) c += 3;
 
   return c;
 }
@@ -103,7 +112,13 @@ const MEMO_MAX = 20000;
 function analyse(sub, lookup) {
   const hit = memo.get(sub);
   if (hit !== undefined) return hit;
-  const r = deinflect(sub, lookup)[0] || null;
+  // Deinflection ranks by chain length, but the plainest reading is not always
+  // the plausible one: 頑張って is listed as a kana-usually expression, which
+  // the cost model rightly distrusts in kanji, while 頑張る + て is exactly what
+  // was written. Score the first few analyses and keep the cheapest.
+  const all = deinflect(sub, lookup);
+  let r = all[0] || null;
+  for (let k = 1; k < Math.min(all.length, 4); k++) if (cost(sub, all[k]) < cost(sub, r)) r = all[k];
   if (memo.size >= MEMO_MAX) memo.clear();
   memo.set(sub, r);
   return r;
@@ -183,4 +198,31 @@ export function tokenize(text, lookup, maxLen = 12) {
     i = j;
   }
   return out.reverse();
+}
+
+/**
+ * Tokenize with hand-made corrections, for subtitles written by a person:
+ * `breaks` are offsets where a word must end (とか|に, not と + かに "crab"),
+ * and `whole` are [start, end) ranges that are one word however the scorer
+ * would split them (あと, not あ + と; 淡路島, not 淡 + 路 + 島).
+ */
+export function splitAt(text, breaks, lookup, whole = null) {
+  if (!breaks?.length && !whole?.length) return tokenize(text, lookup);
+  const cuts = new Set([...(breaks || []), ...(whole || []).flat(), text.length]);
+  const out = [];
+  let prev = 0;
+  for (const b of [...cuts].sort((x, y) => x - y)) {
+    if (b <= prev) continue;
+    const s = text.slice(prev, b);
+    if (whole?.some(([ws, we]) => ws === prev && we === b)) {
+      const d = deinflect(s, lookup)[0];
+      out.push(d
+        ? { s, i: prev, kind: 'word', base: d.form, chain: d.chain, entry: d.entry }
+        : { s, i: prev, kind: 'word', base: s });
+    } else {
+      for (const t of tokenize(s, lookup)) out.push({ ...t, i: t.i + prev });
+    }
+    prev = b;
+  }
+  return out;
 }

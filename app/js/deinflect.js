@@ -115,6 +115,15 @@ const RAW = [
   { f: 'んで', t: 'む', label: 'te-form' }, { f: 'んだ', t: 'む', label: 'past' },
   { f: '行って', t: '行く', label: 'te-form' }, { f: '行った', t: '行く', label: 'past' },
   { f: 'いって', t: 'いく', label: 'te-form' }, { f: 'いった', t: 'いく', label: 'past' },
+  // たら / たり on the same stems. Without these only ichidan verbs had them:
+  // 食べたら worked, but 行ったら, あったら and なったら looked up nothing.
+  ...[['いた', 'く'], ['いだ', 'ぐ'], ['した', 'す'], ['った', 'う'], ['った', 'つ'], ['った', 'る'],
+    ['んだ', 'ぬ'], ['んだ', 'ぶ'], ['んだ', 'む'], ['行った', '行く'], ['いった', 'いく'],
+    ['かった', 'い'], ['した', 'する'], ['きた', 'くる'], ['来た', '来る']]
+    .flatMap(([f, t]) => [
+      { f: `${f}ら`, t, label: 'conditional (tara)' },
+      { f: `${f}り`, t, label: 'listing' },
+    ]),
 
   // --- irregular keigo verbs ---
   // These are 五段 with an irregular い-stem: おっしゃる → おっしゃいます, not
@@ -241,7 +250,9 @@ const applicable = (s) => BY_LAST.get(s.slice(-1)) || [];
 // Sentence-final particles carry no inflection. Strip at most ONE, and never
 // so much that nothing meaningful is left - a greedy class match would eat
 // 難しくてなかなか down to 難しく.
-const FINAL_PARTICLES = ['でしょうか', 'ですか', 'ますか', 'かな', 'よね', 'か', 'ね', 'よ', 'ぞ', 'ぜ', 'わ'];
+// Not ますか: stripping it whole left the bare stem, and ありますか became あり,
+// "ant". Stripping only か lets the ます rule reach ある.
+const FINAL_PARTICLES = ['でしょうか', 'ですか', 'かな', 'よね', 'か', 'ね', 'よ', 'ぞ', 'ぜ', 'わ'];
 
 // The 連用形 (masu-stem) appears bare before に行く, ながら, compound verbs:
 // 見に行く, 遊びに行く. Recover the dictionary form from the stem.
@@ -260,6 +271,36 @@ const HONORIFIC = /^[おごオゴ御]/;
 // (見せてもらえますか -> 見せて + もらえます -> 見せる).
 const TE_AUX = ['いる', 'ある', 'おく', 'いく', 'くる', 'しまう', 'みる',
                 'あげる', 'くれる', 'もらう', 'ほしい', 'ください', 'いい', 'よい'];
+
+// Only verbs, い-adjectives, auxiliaries, the copula and する-nouns conjugate.
+// Without this check a rule could land on any word that happened to exist:
+// なって "te-form" of なう (a な-adjective, internet slang for "now") beat
+// なる "to become", and every 〜なって / 〜なった in a subtitle looked up a joke.
+const CONJUGATES = /^(v(?!ulg)|adj-i|adj-ix|adj-ku|aux|cop)/;
+// Steps that leave the word as it was, so they need no conjugating entry.
+const NEUTRAL = new Set(['sentence particle', 'honorific prefix']);
+const canConjugate = (e) => {
+  const senses = e?.senses;
+  if (!Array.isArray(senses) || !senses.some((s) => Array.isArray(s.pos))) return true;  // no POS data: trust it
+  return senses.some((s) => (s.pos || []).some((p) => CONJUGATES.test(p)));
+};
+const ICHIDAN = /^(v1|vk|vz)/;
+function isIchidan(form, lookup) {
+  const all = lookup.all?.(form) || [lookup(form)].filter(Boolean);
+  if (!all.length) return true;   // nothing to check against: push() decides
+  return all.some((e) => {
+    const senses = e?.senses;
+    if (!Array.isArray(senses) || !senses.some((x) => Array.isArray(x.pos))) return true;
+    return senses.some((x) => (x.pos || []).some((p) => ICHIDAN.test(p)));
+  });
+}
+function entryFor(s, chain, lookup) {
+  const e = lookup(s);
+  if (!e || chain.every((c) => NEUTRAL.has(c)) || canConjugate(e)) return e;
+  // The best entry for this spelling does not conjugate; a homograph might
+  // (はる: 春 "spring" vs 張る "to stretch").
+  return lookup.all?.(s)?.find(canConjugate) || null;
+}
 
 /**
  * Deinflect a surface form into candidate dictionary forms.
@@ -294,7 +335,7 @@ export function deinflect(word, lookup, maxDepth = 6) {
     if (!s || seen.has(s)) continue;
     seen.add(s);
 
-    const entry = lookup(s);
+    const entry = entryFor(s, chain, lookup);
     if (entry) out.push({ form: s, chain, entry });
     if (chain.length >= maxDepth) continue;
 
@@ -312,6 +353,9 @@ export function deinflect(word, lookup, maxDepth = 6) {
         if (r.f && !s.endsWith(r.f)) continue;
         const stem = s.slice(0, s.length - r.f.length);
         if (!stem) continue;
+        // The bare stem only belongs to ichidan verbs (and 来る): 偏 is not
+        // the stem of godan 偏る (that is 偏り), it is the noun "radical".
+        if (!r.f && !isIchidan(stem + r.t, lookup)) continue;
         push(stem + r.t, [r.label]);
       }
     }

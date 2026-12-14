@@ -1,0 +1,34 @@
+# id: bYBavpmnWoM
+# lv: N5
+# title: How did the JLPT go?
+# topic: exams
+
+{1:皆さん}、{2:JLPTの試験}が{3:終わりました}ね。
+{1:Everyone}, {2:the JLPT exam} {3:is over}, huh.
+
+{1:どう}でしたか。{2:緊張をしました}か。
+{1:How} did it go? Did you {2:get nervous}?
+
+はい、{1:できました}か。{2:できませんでした}か。
+Did you {1:do well}? Or {2:not so well}?
+
+まあ、{1:もう}{2:終わりました}{3:から}、{4:今}は{5:心配しなくてもいい}ですよね。
+Well, it's {1:already} {2:over}, {3:so} {4:now} {5:you don't need to worry}, right?
+
+そう、でも{1:皆さん}が{2:頑張って頑張って}{3:勉強をした}ことは{4:なくなりません}から。
+But {2:all the hard work} {1:you} {3:put into studying} {4:won't go away}.
+
+そう、ま、{1:だから}{2:JLPT}は{3:いい}と{4:思います}。
+{1:That's why} {4:I think} {2:the JLPT} is {3:good}.
+
+{1:その}{2:目標}{3:に向かって}{4:勉強することができます}よね。
+{4:You can study} {3:toward} {1:that} {2:goal}, right?
+
+うん、{1:目標}が{2:ある}のは{3:大切}だと{4:思います}。
+Yeah, {4:I think} {2:having} {1:a goal} is {3:important}.
+
+はい、でも{1:皆さん}{2:終わりました}から、まあ、{3:少し}{4:休んで}、
+But it's {2:over} now, {1:everyone}, so {4:rest} {3:a little},
+
+{1:また}{2:楽しく}{3:日本語の勉強}{4:頑張りましょう}ね。
+and {1:once again}, {4:let's work hard} {3:at Japanese} — {2:and enjoy it}.

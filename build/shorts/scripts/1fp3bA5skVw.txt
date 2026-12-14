@@ -1,0 +1,29 @@
+# id: 1fp3bA5skVw
+# lv: N5
+# title: Do you need a car?
+# topic: daily life
+# cut: 46
+
+{1:皆さんの街}{2:で}{3:車}が{4:必要}ですか?
+{4:Do you need} {3:a car} {2:in} {1:your town}?
+
+{1:私の街}{2:で}{3:車}が{4:必要じゃない}です。
+{2:In} {1:my town} {3:a car} {4:isn't necessary}.
+
+{1:必要じゃない}けど、{2:車がある}と{3:もっと}{4:便利}です。
+{1:It's not necessary}, but {2:having a car} is {3:more} {4:convenient}.
+
+{1:私}は{2:名古屋}{3:に}{4:住んでいます}。
+{1:I} {4:live} {3:in} {2:Nagoya}.
+
+{1:名古屋}{2:に}{3:たくさん}{4:バス}や{5:電車}や{6:地下鉄}が{7:あります}。
+{2:In} {1:Nagoya} {7:there are} {3:lots of} {4:buses}, {5:trains} and {6:subways}.
+
+{1:よく}{2:地下鉄}に{3:乗ります}。
+I {1:often} {3:take} {2:the subway}.
+
+でも{1:よく}{2:車で}{3:山}{4:に}{5:行きます}から、{6:車}が{7:便利}です。
+But I {1:often} {5:go} {4:to} {3:the mountains} {2:by car}, so {6:a car} is {7:handy}.
+
+{1:皆さんの街}では{2:どう}ですか?
+{2:How} about {1:your town}?

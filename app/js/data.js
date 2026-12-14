@@ -48,6 +48,7 @@ export const kanji = (lv) => json(`levels/${lc(lv)}/kanji.json`);
 export const grammar = (lv) => json(`levels/${lc(lv)}/grammar.json`);
 
 export const videoIndex = () => json('videos/index.json').catch(() => []);
+export const shorts = () => json('shorts.json');
 export const video = (id) => json(`videos/${id}.json`);
 export const storyIndex = () => json('stories/index.json').catch(() => []);
 export const story = (id) => json(`stories/${id}.json`);

@@ -1,0 +1,25 @@
+# id: ebbDxcZWeDM
+# lv: N5
+# title: Morning in Tennoji
+# topic: cities
+
+{1:皆さん}、{2:おはようございます}。
+{2:Good morning}, {1:everyone}.
+
+{1:今もまだ}{2:大阪}{3:に}{4:います}。
+{4:I'm} {1:still} {3:in} {2:Osaka}.
+
+{1:見て}。{2:[天王寺]}の{3:[通天閣]}。
+{1:Look}! {3:Tsutenkaku Tower}, in {2:Tennoji}.
+
+はい。{1:綺麗}ですね。
+It's {1:lovely}.
+
+{1:ここ}には{2:[アベノハルカス]}が{3:あります}。
+{1:Here} {3:there's} {2:Abeno Harukas}.
+
+{1:今日}は{2:曇り}ですから、{3:暑くない}ですね。
+{1:Today} it's {2:cloudy}, so {3:it's not hot}.
+
+{1:今日}{2:も}{3:一日}、{4:行きましょう}。
+Let's {4:go for it} {1:today} {2:too} — {3:all day}.

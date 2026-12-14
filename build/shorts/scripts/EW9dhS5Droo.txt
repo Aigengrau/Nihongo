@@ -1,0 +1,50 @@
+# id: EW9dhS5Droo
+# lv: N5
+# title: A weirdly warm winter
+# topic: weather
+# cut: 52.5
+
+{1:皆さん}、{2:今日}の{3:天気}は{4:どう}ですか?
+{1:Everyone}, {4:how}'s {3:the weather} {2:today}?
+
+{1:暑い}ですか? {2:寒い}ですか?
+Is it {1:hot}? Is it {2:cold}?
+
+いやあ。{1:今}{2:冬}です。
+Well, {1:right now} it's {2:winter}.
+
+でも{1:最近}{2:ちょっと}{3:暖かい}ですね。
+But {1:lately} it's been {2:a bit} {3:warm}.
+
+はい。{1:びっくりしました}。
+Yeah. {1:It surprised me}.
+
+{1:今日}は{2:本当に}{3:暖かい}です。
+{1:Today} is {2:really} {3:warm}.
+
+{1:春}{2:みたい}ですね。
+It's {2:like} {1:spring}.
+
+うん。なんか{1:変}ですね。
+Hmm. It's kind of {1:strange}.
+
+そう、でも{1:私}は{2:スキー}、{2:スキー}に{3:行きたい}です。
+But {1:I} {3:want to go} {2:skiing}.
+
+だから{1:もっと}{1:もっと}{2:寒くなって}|{3:ほしい}ですね。
+So {3:I want} it {2:to get} {1:much} {2:colder}.
+
+はい。{1:雪が降って}|{2:ほしい}です。
+Yeah. {2:I want} {1:it to snow}.
+
+{1:どう}ですか? {2:皆さんの}{3:国}の{4:天気}は{1:どう}ですか?
+{1:How} about you? {1:What}'s {4:the weather} like in {2:your} {3:country}?
+
+{1:寒い}ですか? {2:暑い}ですか?
+Is it {1:cold}? Is it {2:hot}?
+
+{1:雪が降っています}か?
+Is it {1:snowing}?
+
+{1:コメント}で{2:教えてください}。
+{2:Tell me} {1:in the comments}.

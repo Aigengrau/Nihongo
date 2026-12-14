@@ -1,0 +1,31 @@
+# id: EthNSJT1dwk
+# lv: N4
+# title: Coffee and cake in Namba
+# topic: daily life
+
+{1:皆さん}、{2:今}{3:私}は{4:大阪の難波}に{5:います}。
+{1:Everyone}, {2:right now} {3:I}'{5:m} in {4:Namba, Osaka}.
+
+{1:今}は{2:カフェ}{3:で}{4:友達}{5:と}{6:リラックスしています}。
+{1:Right now} {6:I'm relaxing} {3:at} {2:a café} {5:with} {4:a friend}.
+
+{1:私}は{2:友達}{3:と}{4:話しながら}{5:コーヒー}を{6:飲む}のが{7:好き}です。
+{1:I} {7:love} {6:drinking} {5:coffee} {4:while chatting} {3:with} {2:friends}.
+
+はい。{1:今}{2:デザート}{3:も}{4:食べています}ね。
+And {1:now} {4:I'm having} {2:dessert} {3:too}.
+
+はい。{1:今日}は{2:今から}、ううん、{3:多分}{4:買い物をし|たり}|します。
+{1:Today}, {2:after this}, um, I'll {3:probably} {4:do some shopping and stuff}.
+
+{1:ちょっと}{2:寒い}んですよ。
+It's {1:a bit} {2:cold}, you know.
+
+そう。{1:だから}、なんか{2:冬の服}を{3:買いに行きたい}ですね。
+{1:So} {3:I want to go buy} some {2:winter clothes}.
+
+はい。{1:皆さん}は{2:今週末}{3:何}を{4:します}か。
+{1:Everyone}, {3:what} {4:are you doing} {2:this weekend}?
+
+{1:コメント}で{2:教えてください}。
+{2:Tell me} {1:in the comments}.

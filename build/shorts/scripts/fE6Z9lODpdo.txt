@@ -1,0 +1,43 @@
+# id: fE6Z9lODpdo
+# lv: N4
+# title: A coworking space in Umeda
+# topic: work
+
+え、{1:今日}は{2:コワーキングスペース}{3:で}{4:仕事をします}。
+{1:Today} {4:I'm working} {3:at} {2:a coworking space}.
+
+{1:今日}は{2:大阪の[梅田]}{3:にある}{4:[Futrworks]}{5:という}{6:コワーキングスペース}{7:で}{8:仕事をします}。
+{1:Today} {8:I'm working} {7:at} {6:a coworking space} {5:called} {4:Futrworks}, {3:in} {2:Umeda, Osaka}.
+
+{1:すごく}{2:綺麗}ですよ。
+It's {1:really} {2:nice}.
+
+{1:ここからの景色}{2:も}{3:最高}です。
+{1:The view from here} is {3:amazing} {2:too}.
+
+{1:本当に}{2:綺麗}で、え、{3:シャワー}{4:も}{5:ある}し、
+It's {1:really} {2:clean}, {5:there's} {3:a shower} {4:too},
+
+{1:ジム}{2:も}{3:ありました}。
+{3:There was} {2:also} {1:a gym}.
+
+{1:すごい}ですよね。{2:見てください}。{3:この景色}。
+{1:Amazing}, right? {2:Look}. {3:This view}.
+
+{1:大阪駅からの景色}が{2:すごい}ですね。
+{1:The view over Osaka Station} is {2:incredible}.
+
+はい、{1:私}{2:も}{3:本当に}{4:大きかった}ので、ね。
+Yes, {1:I} {2:too} {4:was} {3:really} {4:big}, so...
+
+{1:すごかった}ですよ。
+{1:It was amazing}.
+
+{1:今}{2:ここ}で{3:私の友達}と{4:一緒に}{5:仕事をしています}。
+{1:Right now} {5:I'm working} {2:here} {4:together} with {3:my friend}.
+
+はい。{1:私}{2:も}{3:昼ご飯}を{4:買って}、{5:今から}{6:仕事}を{7:頑張ります}。
+{1:I} {4:bought} {3:lunch} {2:too}, and {5:now} {7:I'll get stuck into} {6:work}.
+
+では{1:皆さん}、{2:乾杯}。
+Well, {1:everyone}, {2:cheers}!

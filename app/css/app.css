@@ -395,6 +395,73 @@ rt {
 .vbar-btn { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--card-hi); }
 .vbar-btn svg { width: 22px; height: 22px; fill: currentColor; }
 
+/* ---------- shorts feed ---------- */
+/* The feed owns the screen below the app bar: no tab bar, no page padding,
+   one Short per screen, snapping. */
+.feed-mode .tabbar { display: none; }
+.feed-mode .view { padding: 0; max-width: none; }
+.feed {
+  height: calc(100dvh - var(--bar-h) - var(--safe-t));
+  overflow-y: auto; overscroll-behavior: contain;
+  scroll-snap-type: y mandatory; scrollbar-width: none;
+}
+.feed::-webkit-scrollbar { display: none; }
+.fslide {
+  height: 100%; scroll-snap-align: start; scroll-snap-stop: always;
+  display: flex; flex-direction: column; max-width: 720px; margin: 0 auto;
+}
+.fend { display: grid; place-content: center; }
+/* Black bands either side of the 9:16 video are where a thumb swipes. */
+.fvid { flex: none; height: 55%; background: #000; display: flex; justify-content: center; }
+.fbox { position: relative; height: 100%; aspect-ratio: 9 / 16; max-width: 100%; background: #000; }
+.fbox iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.fthumb { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .8; }
+.foffline { position: absolute; left: 0; right: 0; bottom: 0; padding: 10px; color: #fff;
+  font-size: 13px; text-align: center; background: #000b; }
+.fpanel { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 6px;
+  padding: 10px var(--pad) calc(10px + var(--safe-b)); }
+.fmeta { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--text-faint); min-width: 0; }
+.fmeta-t { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fja { font-family: var(--jp); font-size: clamp(22px, 6.6vw, 34px); line-height: 1.55; font-weight: 600;
+  min-height: 0; overflow-y: auto; line-break: strict; }
+.fen { font-size: clamp(15px, 4.3vw, 20px); line-height: 1.4; color: var(--text-dim); overflow-y: auto; min-height: 0; }
+.fctl { margin-top: auto; display: flex; align-items: center; justify-content: center; gap: 10px; padding-top: 4px; }
+.fplay { background: var(--accent); color: #fff; }
+.fspeed { min-width: 46px; height: 46px; padding: 0 10px; border-radius: 23px; background: var(--card-hi);
+  font-weight: 700; font-size: 14px; }
+
+/* Colour pairs: a Japanese word and the English it became share a colour.
+   Words with no partner (particles, filler) stay neutral. */
+.g1 { --gc: #ff7b7b; } .g2 { --gc: #5cb8ff; } .g3 { --gc: #5fd47a; } .g4 { --gc: #ffcc3d; }
+.g5 { --gc: #d48cff; } .g6 { --gc: #ff9d4d; } .g7 { --gc: #3fd6e0; } .g8 { --gc: #ff7fb5; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) :is(.g1) { --gc: #d63333; } :root:not([data-theme="dark"]) :is(.g2) { --gc: #1a6fc2; }
+  :root:not([data-theme="dark"]) :is(.g3) { --gc: #23893f; } :root:not([data-theme="dark"]) :is(.g4) { --gc: #b07800; }
+  :root:not([data-theme="dark"]) :is(.g5) { --gc: #8a3cc2; } :root:not([data-theme="dark"]) :is(.g6) { --gc: #cf5a0a; }
+  :root:not([data-theme="dark"]) :is(.g7) { --gc: #0a8691; } :root:not([data-theme="dark"]) :is(.g8) { --gc: #c22a6e; }
+}
+:root[data-theme="light"] .g1 { --gc: #d63333; } :root[data-theme="light"] .g2 { --gc: #1a6fc2; }
+:root[data-theme="light"] .g3 { --gc: #23893f; } :root[data-theme="light"] .g4 { --gc: #b07800; }
+:root[data-theme="light"] .g5 { --gc: #8a3cc2; } :root[data-theme="light"] .g6 { --gc: #cf5a0a; }
+:root[data-theme="light"] .g7 { --gc: #0a8691; } :root[data-theme="light"] .g8 { --gc: #c22a6e; }
+/* Colour carries the meaning here, so the known/new underline steps aside. */
+.fja .wchip { color: var(--text-dim); transition: opacity .15s; border-bottom-color: transparent !important; }
+.fja .wchip[data-g] { color: var(--gc); }
+.eg { color: var(--gc); font-weight: 650; border-radius: 4px; cursor: pointer; }
+/* The word being said now; words not reached yet are dimmer. */
+.fja .wchip[data-said="false"] { opacity: .5; }
+.fja .wchip.now { background: color-mix(in srgb, var(--gc, var(--text)) 18%, transparent); }
+.fja .wchip.picked { outline: 2px solid var(--gc, var(--accent)); outline-offset: 1px; }
+.pulse { animation: gpulse 1.1s ease; }
+@keyframes gpulse {
+  0%, 100% { background: transparent; }
+  25%, 60% { background: color-mix(in srgb, var(--gc, var(--accent)) 38%, transparent); }
+}
+@media (prefers-reduced-motion: reduce) { .pulse { animation: none; outline: 2px solid var(--gc, var(--accent)); } }
+.sheet-here { margin-top: 8px; font-size: 15.5px; }
+.sheet-here-k { display: inline-block; margin-right: 6px; font-size: 11px; font-weight: 700;
+  letter-spacing: .06em; text-transform: uppercase; color: var(--text-faint); }
+
 /* ---------- kana grid ---------- */
 .kana-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
 /* width:100% is load-bearing. Without a definite width, an EMPTY cell (the

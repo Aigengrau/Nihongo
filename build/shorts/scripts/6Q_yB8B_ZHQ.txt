@@ -1,0 +1,16 @@
+# id: 6Q_yB8B_ZHQ
+# lv: N5
+# title: Build a sentence
+# topic: grammar
+
+{1:彼}は{2:川}の{3:前に}{4:います}。
+{1:He} {4:is} {3:in front of} {2:the river}.
+
+{1:彼}は{2:電話をしています}。
+{1:He}'s {2:on the phone}.
+
+{1:彼}は{2:怒っています}。
+{1:He}'s {2:angry}.
+
+{1:川の前にいる}{2:彼}は{3:電話をして}{4:怒っています}。
+{2:The man} {1:in front of the river} {4:is angry} {3:on the phone}.

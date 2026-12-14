@@ -14,7 +14,7 @@
  *  - Range requests are answered with a real 206, or Safari's <audio> silently
  *    refuses to play.
  */
-const BUILD = 'v1.4.0';
+const BUILD = 'v1.5.0';
 const SHELL = `shell-${BUILD}`;
 // Versioned with the build: a fixed name meant shipped data corrections
 // could never reach anyone who had already installed.
@@ -40,6 +40,7 @@ const SHELL_FILES = [
   './js/screens/browse.js',
   './js/screens/review.js',
   './js/screens/watch.js',
+  './js/screens/shorts.js',
   './js/screens/read.js',
   './js/screens/me.js',
   './js/screens/tracks.js',
@@ -73,6 +74,7 @@ const CORE_DATA = [
   './data/sentence-words.json',
   './data/stories/index.json',
   './data/videos/index.json',
+  './data/audio.json',
   './data/levels/n5/vocab.json',
   './data/levels/n5/kanji.json',
   './data/levels/n5/grammar.json',

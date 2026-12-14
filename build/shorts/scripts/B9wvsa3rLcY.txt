@@ -1,0 +1,16 @@
+# id: B9wvsa3rLcY
+# lv: N5
+# title: What's in your bag?
+# topic: things
+
+{1:あなた}の{2:鞄の中}{3:に}{4:何}が{5:あります}か?
+{4:What} {5:is} {3:in} {1:your} {2:bag}?
+
+{1:私の鞄の中}に{2:パソコン}や{3:スマホ}や{4:財布}や{5:カメラ}や{6:マイク}が{7:あります}。
+{1:In my bag} {7:there's} {2:a laptop}, {3:a phone}, {4:a wallet}, {5:a camera} and {6:a mic}.
+
+{1:皆さん}は{2:出かける時}{3:何}を{4:持っていきます}か?
+{1:Everyone}, {3:what} {4:do you take} {2:when you go out}?
+
+{1:コメント}で{2:皆さんの鞄の中のもの}を{3:シェアしてください}。
+{3:Share} {2:what's in your bag} {1:in the comments}.

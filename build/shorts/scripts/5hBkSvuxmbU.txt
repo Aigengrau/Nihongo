@@ -1,0 +1,49 @@
+# id: 5hBkSvuxmbU
+# lv: N4
+# title: Autumn leaves in Sakai
+# topic: seasons
+
+{1:今}、{2:大阪}の{3:[堺市]}{4:に}{5:います}。
+{1:Right now} {5:I'm} {4:in} {3:Sakai City}, {2:Osaka}.
+
+{1:公園}{2:に}{3:います}。
+{3:I'm} {2:at} {1:the park}.
+
+{1:すごく}{2:風が強い}です。
+{2:The wind is} {1:really} {2:strong}.
+
+うん。{1:風が強くて}{2:今日}は{3:寒い}ですね。
+Yeah. {1:With this wind}, it's {3:cold} {2:today}.
+
+ああ。でも{1:すごく}{2:綺麗}です。
+But it's {1:really} {2:beautiful}.
+
+{1:本当に}{2:紅葉}{3:も}{4:綺麗}ですよ。
+{2:The autumn leaves} are {1:really} {4:pretty} {3:too}.
+
+はい。{1:[堺市]}は{2:大阪}{3:の}{4:南}{5:に}{6:あります}。
+{1:Sakai} {6:is} {5:in} {4:the south} {3:of} {2:Osaka}.
+
+{1:大阪の南}。
+{1:South of Osaka}.
+
+まあ、{1:大阪}{2:から}{3:車で}{4:30分くらい}ですね。
+It's {4:about 30 minutes} {3:by car} {2:from} {1:Osaka}.
+
+{1:30分くらい}{2:かかります}。
+{2:It takes} {1:about 30 minutes}.
+
+{1:大阪の空港}の{2:近く}です。
+It's {2:near} {1:Osaka's airport}.
+
+そう。でも{1:大きい}{2:町}ですよ。
+But it's {1:a big} {2:city}.
+
+はい。{1:今}{2:公園}{3:に}{4:います}。
+{1:Right now} {4:I'm} {3:in} {2:the park}.
+
+でも{1:今から}、ええ、{2:町の中}に{3:行きたい}と{4:思います}。
+But {1:now} {4:I think} {3:I'll head} {2:into town}.
+
+{1:大阪の[堺市]}{2:も}、{3:皆さん}、{4:時間が[あったら]}{5:来てみてください}。
+{3:Everyone}, {4:if you have time}, {5:come and visit} {1:Sakai in Osaka} {2:too}.

@@ -1,0 +1,31 @@
+# id: 5L1k6OxAP2g
+# lv: N5
+# title: Old streets of Kanazawa
+# topic: travel
+
+{1:今}{2:私}は{3:[金沢]}{4:に}{5:います}。
+{1:Right now} {2:I}'{5:m} {4:in} {3:Kanazawa}.
+
+はい。{1:[金沢]の古い町}を{2:歩いています}。
+{2:I'm walking} around {1:Kanazawa's old town}.
+
+{1:見てください}。{2:日本の古い家}が{3:たくさん}{4:あります}。
+{1:Look}. {4:There are} {3:lots of} {2:old Japanese houses}.
+
+{1:[金沢]}に{2:来たことがあります}か?
+{2:Have you ever been} to {1:Kanazawa}?
+
+{1:[金沢]}は{2:東京}{3:から}{4:新幹線で}{5:来ることができます}。
+{5:You can get} to {1:Kanazawa} {4:by bullet train} {3:from} {2:Tokyo}.
+
+{1:私}は{2:今日}{3:車で}{4:[金沢]}{5:に}{6:来ました}。
+{2:Today} {1:I} {6:came} {5:to} {4:Kanazawa} {3:by car}.
+
+{1:車で}{2:名古屋}{3:から}{4:2時間半}、{5:3時間ぐらい}{6:かかりました}ね。
+{1:By car} {3:from} {2:Nagoya} {6:it took} {4:two and a half}, {5:maybe three hours}.
+
+{1:少し}{2:遠かった}です。{3:運転}が{4:疲れました}。
+It was {1:a bit} {2:far}. {3:The drive} {4:wore me out}.
+
+でも{1:本当に}{2:綺麗な}{3:街}です。
+But it's {1:a really} {2:beautiful} {3:city}.

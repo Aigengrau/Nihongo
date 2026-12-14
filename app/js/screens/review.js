@@ -98,7 +98,9 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
     if (!w) { i++; return draw(); }
     const ex = isKanji ? null : w.x?.[0];
     const kanjiWords = isKanji ? (w.v || []).map((id) => vocabById.get(id)).filter(Boolean).slice(0, 4) : [];
-    const sayText = isKanji ? sayable(w, kanjiWords) : (w.r || w.w);
+    // A word goes by written form AND reading, so it gets its own recording
+    // rather than a homophone's (橋 and 箸 are both はし, said differently).
+    const sayText = isKanji ? sayable(w, kanjiWords) : { w: w.w, r: w.r || w.w };
 
     view.innerHTML = `
       <div class="review-top">
@@ -266,7 +268,7 @@ export async function review({ params, view, setChrome, go, signal }) {
     const iv = preview(card);
     const lv = w?.lv || card.lv;
     const kWords = k ? (k.v || []).map((id) => byId.get(id)).filter(Boolean).slice(0, 2) : [];
-    const say = g ? (ex?.[0] || '') : card.kanji ? sayable(k || { c: card.kanji }, kWords) : reading;
+    const say = g ? (ex?.[0] || '') : card.kanji ? sayable(k || { c: card.kanji }, kWords) : reading ? { w: front, r: reading } : '';
 
     // A kanji is a character, not a word: its meaning, its two kinds of
     // reading, and the words it lives in. This face used to fall through to

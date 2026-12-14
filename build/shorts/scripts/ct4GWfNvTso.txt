@@ -1,0 +1,29 @@
+# id: ct4GWfNvTso
+# lv: N5
+# title: Kibune, in the hills of Kyoto
+# topic: travel
+# note: the speech track spells the place 木船; it is 貴船 (Kibune)
+
+{1:皆さん}、{2:京都}{3:で}{4:どのエリア}が{5:一番好き}ですか?
+{1:Everyone}, {4:which area} {3:of} {2:Kyoto} {5:do you like best}?
+
+{1:今}{2:私}は{3:京都}{4:に}{5:います}。
+{1:Right now} {2:I}'{5:m} {4:in} {3:Kyoto}.
+
+{1:京都}の{2:[貴船]}{3:という}{4:エリア}{5:に}{6:います}。
+{6:I'm} {5:in} {4:an area} {3:called} {2:Kibune}, in {1:Kyoto}.
+
+{1:ここ}は{2:京都}{3:の}{4:北}{5:に}{6:あります}。
+{1:It} {6:is} {5:in} {4:the north} {3:of} {2:Kyoto}.
+
+はい。{1:山の中}です。
+Yep. It's {1:in the mountains}.
+
+{1:ここ}に{2:たくさん}{3:神社}、{4:[お寺]}、え、{5:レストラン}、ま、{6:綺麗なカフェ}が{2:たくさん}{7:あります}。
+{1:Here} {7:there are} {2:lots of} {3:shrines}, {4:temples}, {5:restaurants} and {6:pretty cafés}.
+
+はい。{1:皆さん}は{2:京都}{3:の}{4:どこ}が{5:一番好き}ですか?
+{1:Everyone}, {4:where} {3:in} {2:Kyoto} {5:do you like best}?
+
+{1:コメント}で{2:教えてください}。
+{2:Tell me} {1:in the comments}.

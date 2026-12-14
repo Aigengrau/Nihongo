@@ -1,0 +1,31 @@
+# id: QcwfgbhA2GU
+# lv: N5
+# title: Tea, a Switch and a phone
+# topic: things
+
+{1:これ}は{2:お茶}です。
+{1:This} is {2:tea}.
+
+{1:私}は{2:お茶}を{3:飲みます}。
+{1:I} {3:drink} {2:tea}.
+
+{1:美味しい}です。
+It's {1:delicious}.
+
+あ、{1:これ}、{1:これ}は{2:ニンテンドースイッチ}です。
+Oh, {1:this}... {1:this} is {2:a Nintendo Switch}.
+
+{1:私}は{2:ニンテンドースイッチ}が{3:大好き}です。
+{1:I} {3:love} {2:the Nintendo Switch}.
+
+{1:ポケモン}を{2:よく}{3:します}。
+I {2:often} {3:play} {1:Pokémon}.
+
+{1:これ}は{2:私の}{3:スマホ}です。
+{1:This} is {2:my} {3:phone}.
+
+{1:ちょっと}{2:高い}です。
+It's {1:a little} {2:pricey}.
+
+でも{1:とても}{2:便利}です。
+But it's {1:very} {2:handy}.

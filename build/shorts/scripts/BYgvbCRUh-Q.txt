@@ -1,0 +1,31 @@
+# id: BYgvbCRUh-Q
+# lv: N5
+# title: A break on the drive home
+# topic: family
+
+{1:皆さん}、{2:今}{3:私}は{4:車の中}に{5:います}。
+{1:Everyone}, {2:right now} {3:I}'{5:m} {4:in the car}.
+
+え、{1:運転をしていました}。{2:今}{3:休憩しています}。
+{1:I've been driving}. {2:Now} {3:I'm taking a break}.
+
+{1:今日}は{2:私の実家}{3:に}{4:行きます}。
+{1:Today} {4:I'm going} {3:to} {2:my parents' house}.
+
+はい、{1:もうすぐ}で{2:実家}{3:に}{4:着きます}ね。
+Yep, {4:I'll get} {3:to} {2:my parents' place} {1:soon}.
+
+{1:久しぶりに}{2:実家}に{3:帰ります}。
+{3:I'm going back} {2:home} {1:for the first time in a while}.
+
+{1:私の弟}{2:と}、え、{3:甥}{2:と}{4:弟の奥さん}{5:も}{6:来ます}。
+{1:My little brother}, {3:my nephew} {2:and} {4:my brother's wife} {6:are coming} {5:too}.
+
+はい、{1:今日}は{2:一緒に}{3:晩ご飯}を{4:食べる}{5:つもり}です。
+{1:Today} {5:we're going to} {4:have} {3:dinner} {2:together}.
+
+いや、{1:楽しみ}ですね。
+I'm {1:looking forward to it}.
+
+{1:皆さん}、{2:週末}{3:何}を{4:します}か。
+{1:Everyone}, {3:what} {4:are you doing} this {2:weekend}?

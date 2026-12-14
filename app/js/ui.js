@@ -38,15 +38,78 @@ export function toast(msg, ms = 2000) {
 export const buzz = (ms = 8) => { try { navigator.vibrate?.(ms); } catch { /* ignore */ } };
 
 // ---------- audio ----------
+// Words are spoken by a real Japanese speaker wherever a recording exists
+// (data/audio.json, baked by build/bake-word-audio.mjs from JapanesePod101's
+// dictionary audio). Text-to-speech is the fallback: sentences, words with no
+// recording, and anything while offline — the recordings stream from their CDN
+// and are not cached (cross-origin audio would cost ~7MB of quota a file).
 let voices = null;
-function jaVoice() {
+let voicePref = '';   // voiceURI the learner picked in Settings; '' = automatic
+store.setting('voiceURI', '').then((v) => { voicePref = v || ''; });
+
+/** Every Japanese voice this device offers, best first. */
+export function jaVoices() {
   if (voices === null) voices = speechSynthesis?.getVoices?.() || [];
-  return voices.find((v) => v.lang?.toLowerCase().startsWith('ja')) || null;
+  const ja = voices.filter((v) => v.lang?.toLowerCase().replace('_', '-').startsWith('ja'));
+  // Network and "enhanced"/"premium" voices are the natural-sounding ones;
+  // the compact offline voices are what made words sound synthetic.
+  const score = (v) => (/natural|neural|premium|enhanced|online|wavenet/i.test(v.name) ? 4 : 0)
+    + (/google/i.test(v.name) ? 2 : 0) + (v.localService === false ? 1 : 0) - (/compact/i.test(v.name) ? 3 : 0);
+  return ja.sort((a, b) => score(b) - score(a));
+}
+export function jaVoice() {
+  const list = jaVoices();
+  return (voicePref && list.find((v) => v.voiceURI === voicePref)) || list[0] || null;
+}
+export const getVoicePref = () => voicePref;
+export async function setVoicePref(uri) {
+  voicePref = uri || '';
+  await store.setSetting('voiceURI', voicePref);
 }
 if (typeof speechSynthesis !== 'undefined') {
   speechSynthesis.addEventListener?.('voiceschanged', () => { voices = speechSynthesis.getVoices(); });
   voices = speechSynthesis.getVoices();
   if (!voices.length) voices = null;
+}
+
+export const AUDIO_CDN = 'https://cdn.innovativelanguage.com/japanesepod101/learningcenter/audio/assets/';
+let rec = null;   // { pair: Map('word|reading' -> id), surface: Map, reading: Map }
+const recP = fetch('./data/audio.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((obj) => {
+  const pair = new Map(Object.entries(obj));
+  const surface = new Map();
+  const reading = new Map();
+  const count = (m, k, id) => m.set(k, m.has(k) && m.get(k) !== id ? 0 : id);  // 0 = ambiguous
+  for (const [key, id] of pair) {
+    const [w, r] = key.split('|');
+    count(surface, w, id);
+    count(reading, r, id);
+  }
+  rec = { pair, surface, reading };
+  return rec;
+});
+export const wordAudioReady = () => recP;
+
+/**
+ * The recording for a word, or 0. A bare string is matched as a written form,
+ * then as a reading — but only when exactly one word owns it, because はし
+ * alone could be 橋 or 箸, and they are said differently.
+ */
+export function recordingId(word, reading) {
+  if (!rec) return 0;
+  if (word && reading) {
+    const id = rec.pair.get(`${word}|${reading}`);
+    if (id) return id;
+  }
+  const s = String(word || reading || '').trim();
+  return rec.surface.get(s) || (reading ? 0 : rec.reading.get(s)) || 0;
+}
+
+let player = null;
+let playToken = 0;
+function stopAll() {
+  playToken++;
+  try { player?.pause(); } catch { /* ignore */ }
+  try { speechSynthesis?.cancel(); } catch { /* ignore */ }
 }
 
 // One speech rate for the whole app, so changing it in Settings or on the
@@ -71,14 +134,10 @@ export function cycleSpeechRate(dir = 1) {
 }
 export const rateLabel = (r = speechRate) => `${String(r).replace(/\.0$/, '')}×`;
 
-/**
- * Speak Japanese. Must be called inside the tap handler or iOS ignores it.
- * @param {string} text
- * @param {number} [rate] override the global rate for this utterance
- */
-export function speak(text, rate) {
+/** Text-to-speech only. */
+function tts(text, rate) {
   try {
-    if (!window.speechSynthesis) return false;
+    if (!window.speechSynthesis || !text) return false;
     const v = jaVoice();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'ja-JP';
@@ -88,6 +147,45 @@ export function speak(text, rate) {
     speechSynthesis.speak(u);
     return true;
   } catch { return false; }
+}
+
+/**
+ * Speak Japanese. Must be called inside the tap handler or iOS ignores it.
+ * A word with a native recording plays the recording; anything else is read
+ * by the device's Japanese voice.
+ * @param {string|{w:string,r:string}} what  text, or a word with its reading
+ * @param {number} [rate] override the global rate for this utterance
+ */
+export function speak(what, rate) {
+  const word = typeof what === 'object' && what ? what.w : what;
+  const reading = typeof what === 'object' && what ? what.r : '';
+  const fallback = reading || word;
+  const id = navigator.onLine === false ? 0 : recordingId(word, reading);
+  stopAll();
+  if (!id) return tts(fallback, rate);
+
+  const mine = playToken;
+  try {
+    player = player || new Audio();
+    player.src = `${AUDIO_CDN}${id}.mp3`;
+    // Recordings are natural speed; only the slow settings slow them down.
+    const r = rate ?? speechRate;
+    player.playbackRate = r < 0.8 ? r : 1;
+    player.preservesPitch = true;
+    // A stalled or failed stream falls back to the voice, never to silence.
+    let started = false;
+    const fail = () => {
+      if (started || mine !== playToken) return;
+      started = true;
+      try { player.pause(); } catch { /* ignore */ }
+      tts(fallback, rate);
+    };
+    player.onplaying = () => { started = true; };
+    player.onerror = fail;
+    setTimeout(fail, 2500);
+    player.play().catch(fail);
+    return true;
+  } catch { return tts(fallback, rate); }
 }
 export const canSpeak = () => typeof speechSynthesis !== 'undefined';
 
@@ -179,15 +277,15 @@ const HAS_KANJI = /[一-鿿㐀-䶿]/;
 const NO_LINE_START = /^[。、，．,.！？!?」』）)\]｝}・…ー〜:;]+$/;
 
 /** Delegate taps on .wchip inside a container to the word sheet. */
-export function bindWordTaps(container, onOpen) {
+export function bindWordTaps(container, onOpen, sheetOpts) {
   container.addEventListener('click', (e) => {
     const chip = e.target.closest('.wchip');
     if (!chip || !container.contains(chip)) return;
     e.preventDefault();
     e.stopPropagation();
-    onOpen?.();
+    onOpen?.(chip);
     buzz();
-    openWordSheet(chip.dataset.s, chip.dataset.w);
+    openWordSheet(chip.dataset.s, chip.dataset.w, typeof sheetOpts === 'function' ? sheetOpts(chip) : sheetOpts);
   });
 }
 
@@ -233,9 +331,12 @@ const KEIGO = { hon: 'honorific 尊敬語', hum: 'humble 謙譲語', pol: 'polit
 /**
  * The word detail sheet. Reachable from everywhere — subtitles, stories,
  * word lists, review — and never navigates, so reading position is kept.
+ * `here` is what the word means in the line it was tapped in (the Shorts
+ * subtitles know this exactly); `onClose` runs when the sheet is dismissed.
  */
-export async function openWordSheet(surface, base = null) {
-  const body = openSheet(`<div class="center muted" style="padding:32px">…</div>`);
+export async function openWordSheet(surface, base = null, { here = '', onClose = null } = {}) {
+  const body = openSheet(`<div class="center muted" style="padding:32px">…</div>`, onClose);
+  const hereRow = here ? `<p class="sheet-here"><span class="sheet-here-k">In this line</span> ${esc(here)}</p>` : '';
 
   const info = dict.explain(base || surface) || dict.explain(surface);
   const { byWord } = await data.allVocab().catch(() => ({ byWord: new Map() }));
@@ -244,7 +345,8 @@ export async function openWordSheet(surface, base = null) {
   if (!info && !known) {
     body.innerHTML = `
       <h2 class="jp-lg" lang="ja">${esc(surface)}</h2>
-      <p class="muted" style="margin-top:12px">No dictionary entry found for this.</p>
+      ${hereRow}
+      <p class="muted" style="margin-top:12px">${here ? 'Not in the dictionary as a single word.' : 'No dictionary entry found for this.'}</p>
       <button class="btn btn-block" style="margin-top:16px" data-close>Close</button>`;
     return;
   }
@@ -292,6 +394,7 @@ export async function openWordSheet(surface, base = null) {
         <h2 class="jp-lg" lang="ja">${segs ? ruby(segs, headword) : esc(headword)}</h2>
         ${reading && !segs ? `<p class="muted jp-sm" lang="ja">${esc(reading)}</p>` : ''}
         ${inflected}
+        ${hereRow}
       </div>
       ${canSpeak() ? `<button class="appbar-icon" id="sheetSpeak" aria-label="Pronounce">
         <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 00-2.5-4v8a4.5 4.5 0 002.5-4z"/></svg>
@@ -338,7 +441,7 @@ export async function openWordSheet(surface, base = null) {
     <button class="btn btn-block btn-ghost" style="margin-top:8px" data-close>Close</button>
   `;
 
-  body.querySelector('#sheetSpeak')?.addEventListener('click', () => speak(reading || headword));
+  body.querySelector('#sheetSpeak')?.addEventListener('click', () => speak({ w: headword, r: reading }));
 
   body.querySelector('#sheetSave')?.addEventListener('click', async (ev) => {
     const btn = ev.currentTarget;

@@ -1,0 +1,25 @@
+# id: 9_p0m8zQmws
+# lv: N5
+# title: Christmas lights at Namba
+# topic: seasons
+
+{1:皆さん}、{2:今}{3:難波駅}{4:に}{5:います}。
+{1:Everyone}, {2:right now} {5:I'm} {4:at} {3:Namba Station}.
+
+{1:見て}。{2:イルミネーション}が{3:すごく}{4:綺麗}ですよね。
+{1:Look}! {2:The illuminations} are {3:so} {4:pretty}, right?
+
+はい。{1:今}{2:冬}です。{3:寒い}です。
+Yep. {1:Right now} it's {2:winter}. It's {3:cold}.
+
+でも{1:もうすぐ}{2:クリスマス}ですよね。
+But {2:Christmas} is {1:almost here}, right?
+
+{1:今}は{2:クリスマスの季節}です。
+{1:Now} it's {2:the Christmas season}.
+
+{1:皆さん}、{2:クリスマス}{3:に}{4:何}を{5:します}か。
+{1:Everyone}, {4:what} {5:do you do} {3:at} {2:Christmas}?
+
+{1:コメント}で{2:教えてください}。
+{2:Tell me} {1:in the comments}.

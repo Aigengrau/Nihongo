@@ -1,0 +1,70 @@
+# id: OoOfME3x2V8
+# lv: N4
+# title: Breakfast from the konbini
+# topic: interview
+
+{1:パン}{2:食べます}。ああ。
+I {2:eat} {1:bread}. Ah.
+
+{1:土曜日}とか{2:休み}は、もう{3:寝てる}んで、
+On {1:Saturdays} and {2:days off} I'm {3:asleep}, so
+
+{1:気づいたら}{2:昼過ぎ}なんですけど。
+{1:before I know it} it's {2:past noon}.
+
+あ、じゃあ{1:朝}{2:食べない}?
+Oh, so you {2:don't eat} {1:in the morning}?
+
+あ、{1:朝}{2:食べない}ですね。
+No, I {2:don't eat} {1:in the morning}.
+
+でも{1:学校の日}は、あの、{2:コンビニ}{3:で}{4:買ってから}{5:学校}{6:で}{7:食べてます}。
+But {1:on school days} I {4:buy something} {3:at} {2:the konbini} and {7:eat it} {6:at} {5:school}.
+
+[へえ]、{1:コンビニ}で{2:買って}{3:食べる}。{4:パン}とかを。
+Huh, you {2:buy} it {1:at the konbini} and {3:eat it}. Like {4:bread}.
+
+え、{1:家}で{2:作らない}?
+You {2:don't make} it {1:at home}?
+
+あ、{1:作らない}です。{2:自炊できない}です。
+No, {1:I don't}. {2:I can't cook}.
+
+なるほど。{1:今}{2:一人暮らし}ですか。
+I see. {2:Do you live alone} {1:now}?
+
+{1:自分だけ}{2:一人暮らし}です。
+{1:Just me} — {2:I live on my own}.
+
+ああ。{1:大変}ですよね、{2:朝}。
+Ah. {2:Mornings} are {1:tough}, right?
+
+{1:マジ}{2:やばい}ですもん。
+{1:Seriously} {2:brutal}.
+
+ね、{1:料理}とかね。ああ、{2:[確かに]}。{3:できない}。
+Right, {1:cooking} and all. Yeah, {2:true}. {3:Can't do it}.
+
+ああ。{1:コンビニ}{2:で}{3:朝ご飯}{4:買う}んですね。
+So you {4:buy} {3:breakfast} {2:at} {1:the konbini}.
+
+はい。なんか{1:前の日}に、なんか{2:夜中に}{3:コンビニ行こう}みたいになることがあって、
+Yeah. Sometimes {1:the day before}, {2:late at night}, I'm like, "{3:let's go to the konbini}",
+
+それで{1:明日のパン}{2:買っとこう}みたいな。
+and then it's, "{2:I'll grab} {1:bread for tomorrow}."
+
+[へえ]。え、{1:お母さん}とか、じゃあ{2:家族の人}は{3:どんな}{4:朝ご飯}{5:食べます}か。
+Huh. So what about {1:your mom} — {3:what kind of} {4:breakfast} {5:does} {2:your family} {5:eat}?
+
+{1:同じ}{2:感じ}です。
+{1:Same} {2:kind of thing}.
+
+あ、え、{1:毎回}{2:コンビニの朝ご飯}?{3:コンビニのパン}?
+Wait, {2:konbini breakfast} {1:every time}? {3:Konbini bread}?
+
+でも{1:多い}{2:かもしれない}です。
+It's {2:probably} {1:most of the time}.
+
+あ、{1:そうなんだ}。
+Oh, {1:I see}.

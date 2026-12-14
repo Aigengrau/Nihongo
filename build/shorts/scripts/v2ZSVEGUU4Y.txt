@@ -1,0 +1,31 @@
+# id: v2ZSVEGUU4Y
+# lv: N5
+# title: Ha Long Bay by ferry
+# topic: travel
+
+{1:今}{2:私}は{3:ベトナムの[ハロン湾]}{4:に}{5:います}。
+{1:Right now} {2:I}'{5:m} {4:in} {3:Ha Long Bay, Vietnam}.
+
+{1:[ハロン]}は{2:世界遺産}です。
+{1:Ha Long} is {2:a World Heritage Site}.
+
+{1:すっごい}{2:綺麗}ですよね。
+It's {1:super} {2:beautiful}, right?
+
+{1:崖}が{2:たくさん}{3:あります}。
+{3:There are} {2:lots of} {1:cliffs}.
+
+うん。{1:ここ}は{2:崖}に{3:囲まれている}んですよ。
+{1:This place} {3:is surrounded by} {2:cliffs}.
+
+はい。なんか、あの、{1:観光客のフェリー}{2:も}{3:たくさん}{4:あります}ね。
+{4:There are} {3:lots of} {1:tourist ferries} {2:too}.
+
+{1:すごく}{2:綺麗}で、{3:いい経験}を{4:することができました}。
+It was {1:really} {2:beautiful} — {4:I got to have} {3:a great experience}.
+
+{1:今}{2:私}は{3:この}{4:プールがある}、えー、{5:フェリー}の{6:上に}{7:います}。
+{1:Right now} {2:I}'{7:m} {6:on} {3:this} {5:ferry} — {4:it has a pool}.
+
+はい。{1:綺麗}ですよ、{2:皆さん}。
+It's {1:beautiful}, {2:everyone}.

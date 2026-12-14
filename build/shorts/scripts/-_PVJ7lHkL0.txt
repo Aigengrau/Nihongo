@@ -1,0 +1,43 @@
+# id: -_PVJ7lHkL0
+# lv: N5
+# title: Beer from Egypt
+# topic: family
+
+{1:皆さん}、{2:今}{3:こちら}、あ、ちょ、
+{1:Everyone}, {2:right now}, {3:this}... uh, hang on,
+
+{1:私の両親}が{2:エジプト}で{3:買った}{4:ビール}を{5:飲みたい}と{6:思います}。
+{6:I think I'll} {5:drink} {4:a beer} {1:my parents} {3:bought} {2:in Egypt}.
+
+そう、{1:最近}ね、{2:私の両親}は{3:エジプト}{4:に}{5:行きました}。
+Yeah, {1:recently} {2:my parents} {5:went} {4:to} {3:Egypt}.
+
+で、{1:これ}{2:お土産}。{3:エジプトのビール}ね。
+And {1:this} is {2:a souvenir}. {3:Egyptian beer}.
+
+{1:エジプトのビール}。{2:いただきます}。
+{1:Egyptian beer}. {2:Let's have it}.
+
+ああ。あ、{1:美味しい}わ。{2:飲みやすい}。
+Ahh. Oh, {1:it's good}. {2:Easy to drink}.
+
+{1:飲みやすい}、{1:飲みやすい}。あ、{1:飲みやすい}ね。
+{1:So easy to drink}. Yeah, {1:really smooth}.
+
+{1:お母さん}。うん。{2:初めて}{3:飲みました}。
+{1:Mom}? Yeah. {2:My first time} {3:having it}.
+
+{1:[バレちゃん]}は{2:飲んで}。
+{1:Barre-chan}, {2:drink up}.
+
+うん。{1:飲みやすい}よね。うん、{1:飲みやすい}、{1:飲みやすい}。
+Mm. {1:Easy to drink}, right? Yeah, {1:so smooth}.
+
+{1:いい}。うん。{2:美味しい}よね。{3:めっちゃ}{1:いい}。
+{1:Nice}. Yeah. {2:It's good}, right? {3:Really} {1:nice}.
+
+{1:初めて}{2:エジプトのビール}{3:飲みました}。
+{1:My first time} {3:having} {2:Egyptian beer}.
+
+うん、{1:美味しい}。{1:美味しい}ね。
+Mm, {1:delicious}. {1:So good}.

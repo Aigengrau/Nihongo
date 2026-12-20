@@ -1,0 +1,943 @@
+暴露 | to expose; to reveal | v
+不宜 | not suitable; inadvisable | adv
+处罚 | to punish; penalty | v
+代价 | price; cost (of doing something) | n
+对立 | to be opposed; opposition | v
+蹲 | to squat | v
+干脆 | simply; just; straightforward | adv
+干燥 | dry; arid | adj
+古迹 | historic site | n
+胡子 | beard; moustache | n
+激情 | passion; enthusiasm | n
+金额 | amount of money | n
+考验 | to test; trial | v
+喷 | to spray; to gush | v
+潜力 | potential | n
+区分 | to distinguish | v
+戏曲 | traditional Chinese opera | n
+细菌 | bacteria; germ | n
+园林 | (landscaped) garden | n
+脂肪 | fat (in the body, in food) | n
+助理 | assistant | n
+财物 | belongings; property | n
+畅销 | to sell well; best-selling | v
+跟随 | to follow | v
+古典 | classical | adj
+古人 | the ancients | n
+流入 | to flow into | v
+免疫 | immune; immunity | v
+佩服 | to admire | v
+切实 | practical; in earnest | adj
+收藏 | to collect; to bookmark | v
+损伤 | to harm; injury | v
+歪 | crooked; tilted | adj
+血管 | blood vessel | n
+严厉 | stern; severe | adj
+博览会 | expo; fair | n
+踩 | to step on | v
+超越 | to surpass; to go beyond | v
+当场 | on the spot | adv
+符号 | symbol; mark | n
+干旱 | drought; dry | adj
+高层 | high-rise; high-level | adj
+跟踪 | to follow; to track | v
+汇 | to gather; to remit | v
+纪律 | discipline | n
+坚定 | firm; steadfast | adj
+鉴定 | to appraise; to identify | v
+精心 | careful; painstaking | adj
+景象 | scene; sight | n
+恐惧 | fear; to be afraid | adj
+牢 | firm; fast; prison | adj
+面粉 | flour | n
+燃料 | fuel | n
+热点 | hot spot; hot topic | n
+天然气 | natural gas | n
+弯曲 | curved; winding; to bend | adj
+限度 | limit | n
+向往 | to long for; to yearn for | v
+新兴 | newly risen; emerging | adj
+移民 | to emigrate; immigrant | v
+遗传 | to inherit; heredity | v
+常规 | routine; conventional | n
+股市 | stock market | n
+后代 | descendants; later generations | n
+激发 | to arouse; to stimulate | v
+肩膀 | shoulder | n
+惊讶 | surprised; amazed | adj
+竞赛 | contest; competition | n
+纠纷 | dispute | n
+举动 | movement; act | n
+均匀 | even; well spread | adj
+考古 | archaeology | n
+赖 | to rely on; to blame; to refuse to admit | v
+理念 | idea; philosophy | n
+例外 | exception | n
+密集 | dense; concentrated | adj
+难免 | hard to avoid; bound to happen | adj
+起点 | starting point | n
+狮子 | lion | n
+水库 | reservoir | n
+型号 | model; type | n
+仰 | to look up; to face upwards | v
+以免 | in order to avoid; lest | conj
+隐藏 | to hide; to conceal | v
+优先 | to have priority; first | v
+征求 | to ask for (opinions) | v
+住宅 | residence; housing | n
+不成 | won’t do; to fail to | adj
+厂商 | manufacturer | n
+崇拜 | to worship; to adore | v
+愁 | to worry; worried | v
+窗口 | window; counter | n
+打仗 | to fight a war | v
+档案 | files; archives | n
+分工 | to divide up the work; division of labour | v
+供给 | to supply; supply | v
+棍 | stick; rod | n
+机遇 | opportunity | n
+加重 | to make heavier; to get worse | v
+节奏 | rhythm; pace | n
+拦 | to block; to stop | v
+描绘 | to depict; to describe | v
+培育 | to cultivate; to nurture | v
+染 | to dye; to catch (a disease) | v
+山坡 | hillside | n
+竖 | vertical; to set upright | adj
+徒弟 | apprentice; pupil | n
+指责 | to criticise; to blame | v
+专利 | patent | n
+自杀 | to commit suicide; suicide | v
+总算 | at long last; finally | adv
+成效 | effect; result | n
+惩罚 | to punish; punishment | v
+出名 | famous; to become famous | adj
+船只 | ships; vessels | n
+国旗 | national flag | n
+回报 | to repay; return | v
+间接 | indirect | adj
+建筑物 | building; structure | n
+警告 | to warn; warning | v
+亏损 | to make a loss; loss | v
+乐器 | musical instrument | n
+粒 | (measure word for grains, pills) | m
+漫长 | very long; endless | adj
+疲劳 | tired; fatigue | adj
+寿命 | lifespan | n
+算了 | forget it; let it be | v
+习俗 | custom; tradition | n
+一再 | again and again | adv
+源于 | to originate from | v
+策划 | to plan; to plot | v
+弹性 | elasticity; flexible | n
+福利 | welfare; benefits | n
+金钱 | money | n
+渴望 | to long for | v
+配备 | to equip; to provide with | v
+识别 | to distinguish; to identify | v
+水稻 | rice (the plant) | n
+吞 | to swallow | v
+娃娃 | baby; doll | n
+演奏 | to play (an instrument) in public | v
+引入 | to bring in; to introduce | v
+约束 | to restrain; to bind | v
+粥 | rice porridge; congee | n
+保健 | health care | n
+称呼 | to call; form of address | v
+除非 | unless; only if | conj
+对应 | corresponding; to correspond | v
+服 | clothes; to take (medicine); to be convinced | v
+欢乐 | joyful; merry | adj
+活力 | energy; vitality | n
+接连 | one after another; in a row | adv
+剧烈 | violent; severe | adj
+内涵 | connotation; inner qualities | n
+青春 | youth | n
+清洁 | clean; to clean | adj
+容量 | capacity | n
+图像 | image; picture | n
+预定 | to fix in advance; scheduled | v
+原先 | originally; former | n
+争议 | dispute; controversy | n
+转动 | to turn; to rotate | v
+白领 | white-collar worker | n
+不曾 | never (before) | adv
+不已 | endlessly; without stopping | v
+激励 | to encourage; to inspire | v
+家属 | family members | n
+赔偿 | to compensate; compensation | v
+强迫 | to force; to compel | v
+山顶 | top of a mountain | n
+影子 | shadow; reflection | n
+招收 | to recruit; to take in | v
+悲剧 | tragedy | n
+大吃一惊 | to be greatly surprised | idiom
+大伙儿 | everybody (spoken) | pron
+国情 | the state of a country | n
+后人 | later generations | n
+幻想 | illusion; to fantasise | v
+进化 | evolution; to evolve | v
+绿化 | to plant trees; to make green | v
+清理 | to clear up; to sort out | v
+伤亡 | casualties; injuries and deaths | n
+时尚 | fashion; fashionable | n
+书籍 | books | n
+淘汰 | to eliminate; to phase out | v
+哇 | wow! | int
+相差 | to differ | v
+运营 | to operate; to run (a service) | v
+灾 | disaster | n
+肿 | swollen; to swell | v
+诸多 | a good many (written) | adj
+主流 | mainstream | n
+专科 | junior college; specialised subject | n
+伴随 | to accompany; to go along with | v
+恶劣 | vile; very bad | adj
+假设 | to suppose; hypothesis | v
+康复 | to recover (one’s health) | v
+类别 | category; class | n
+频道 | channel (on TV) | n
+气味 | smell; odour | n
+恰恰 | exactly; just | adv
+烫 | very hot; to burn; to iron | adj
+温柔 | gentle and soft; tender | adj
+一贯 | consistent; all along | adj
+一同 | together | adv
+灾难 | disaster; catastrophe | n
+专用 | for a special purpose | v
+暴力 | violence | n
+不时 | from time to time | adv
+肠 | intestines | n
+潮流 | trend; tide | n
+抵达 | to arrive; to reach | v
+改编 | to adapt (a book for a film) | v
+鼓舞 | to inspire; inspiring | v
+管道 | pipe; pipeline | n
+监测 | to monitor | v
+破产 | to go bankrupt | v
+清晨 | early morning | n
+缺陷 | defect; flaw | n
+提示 | to hint; hint, prompt | v
+心目 | mind; mental view | n
+学问 | learning; knowledge | n
+学员 | trainee; student (on a course) | n
+远程 | long-distance; remote | adj
+不止 | more than; without stopping | v
+产地 | place of origin | n
+串 | string; bunch; skewer | m
+村庄 | village | n
+动机 | motive | n
+公认 | generally acknowledged | v
+借助 | with the help of | v
+模仿 | to imitate | v
+墙壁 | wall | n
+示范 | to demonstrate; to set an example | v
+天文 | astronomy | n
+真相 | the truth; the real facts | n
+主办 | to host; to sponsor | v
+背心 | vest; waistcoat | n
+本土 | native land; local | n
+编写 | to compile; to write | v
+层面 | level; aspect | n
+冲动 | impulse; impulsive | adj
+储存 | to store | v
+发病 | to fall ill (an illness breaks out) | v
+发光 | to shine; to give off light | v
+服用 | to take (medicine) | v
+高尚 | noble; lofty | adj
+工夫 | time (free); effort | n
+海面 | surface of the sea | n
+花生 | peanut | n
+焦点 | focus; focal point | n
+金牌 | gold medal | n
+来往 | to come and go; to have contact | v
+率先 | to take the lead; to be the first to | adv
+落地 | to land; to fall to the ground | v
+梅花 | plum blossom | n
+倾听 | to listen attentively | v
+首要 | of first importance | adj
+委屈 | to feel wronged; grievance | adj
+为期 | to last (for a period) | v
+优化 | to optimise | v
+原材料 | raw materials | n
+走廊 | corridor | n
+被动 | passive | adj
+查询 | to look up; to inquire about | v
+场景 | scene; setting | n
+对称 | symmetrical; symmetry | adj
+吉祥 | lucky; auspicious | adj
+开设 | to open (a shop); to offer (a course) | v
+科目 | subject (in school) | n
+老实 | honest; well-behaved | adj
+迈 | to take a step; to stride | v
+泼 | to splash; to spill | v
+巧妙 | ingenious; clever | adj
+收取 | to collect; to charge | v
+岁月 | years; time | n
+逃跑 | to run away; to flee | v
+外来 | from outside; foreign | adj
+要么 | either … or … | conj
+智力 | intelligence | n
+中旬 | middle ten days of a month | n
+扮演 | to play the part of | v
+尺寸 | size; measurement | n
+痕迹 | mark; trace | n
+衡量 | to weigh; to measure; to judge | v
+忽略 | to overlook; to neglect | v
+交谈 | to talk with each other | v
+认可 | to approve; approval | v
+舌头 | tongue | n
+使劲 | to put in all one’s strength | v
+欲望 | desire; wish | n
+中断 | to break off; to interrupt | v
+追究 | to look into; to find out (who is to blame) | v
+灯笼 | lantern | n
+关联 | to be connected; link | v
+剧本 | script; play | n
+绝望 | to despair; hopeless | adj
+名胜 | famous place; scenic spot | n
+求助 | to ask for help | v
+散文 | prose; essay | n
+审美 | taste; appreciation of beauty | n
+塑造 | to shape; to portray | v
+谈论 | to talk about | v
+突发 | sudden; to break out | v
+外表 | outward appearance | n
+限于 | to be limited to | v
+尺 | chi (a third of a metre); ruler | m
+传授 | to pass on (knowledge) | v
+寸 | cun (about 3.3 cm); inch | m
+点燃 | to light; to kindle | v
+简化 | to simplify | v
+夸 | to praise; to exaggerate | v
+历经 | to go through; to experience | v
+日夜 | day and night | adv
+信念 | faith; conviction | n
+疑惑 | to feel puzzled; doubt | v
+珍珠 | pearl | n
+薄弱 | weak; frail | adj
+步骤 | step; procedure | n
+猜测 | to guess; conjecture | v
+传输 | to transmit; transmission | v
+发电 | to generate electricity | v
+骨头 | bone | n
+加剧 | to aggravate; to intensify | v
+看待 | to look upon; to regard | v
+冒险 | to take a risk; adventure | v
+弥补 | to make up for; to remedy | v
+明亮 | bright | adj
+评选 | to choose by vote; to judge | v
+忍受 | to bear; to endure | v
+掏 | to take out (of a pocket); to dig | v
+偷偷 | secretly; on the sly | adv
+修订 | to revise (a book, a plan) | v
+遥远 | distant; remote | adj
+仓库 | warehouse | n
+筹备 | to prepare; to arrange | v
+出境 | to leave the country | v
+富裕 | prosperous; well-off | adj
+还原 | to restore to the original state | v
+起初 | at first; originally | n
+误解 | to misunderstand; misunderstanding | v
+相传 | according to legend | v
+圆满 | satisfactory; perfect | adj
+主演 | to star in; leading actor | v
+暗示 | to hint; hint | v
+称作 | to be called; to be known as | v
+典礼 | ceremony | n
+法官 | judge | n
+肥沃 | fertile | adj
+戒指 | ring (for a finger) | n
+借鉴 | to learn from; to draw on | v
+来临 | to arrive; to approach | v
+散发 | to give off; to hand out | v
+同行 | person in the same trade; colleague | n
+痛快 | to one’s heart’s content; straightforward | adj
+顽强 | tenacious; indomitable | adj
+用心 | attentive; intention | adj
+灾害 | disaster | n
+只顾 | to care only about | v
+抽象 | abstract; (slang) bizarre | adj
+怀孕 | to be pregnant | v
+解答 | to answer; to explain | v
+时光 | time; days | n
+套餐 | set meal; package (deal) | n
+特意 | specially; on purpose | adv
+株 | (measure word for plants) | m
+阻碍 | to hinder; obstacle | v
+报刊 | newspapers and magazines | n
+担忧 | to worry | v
+繁忙 | busy | adj
+跟前 | in front of; near | n
+国产 | made in China; home-made | adj
+角落 | corner; nook | n
+恰当 | proper; suitable | adj
+嗓子 | throat; voice | n
+山峰 | mountain peak | n
+闪电 | lightning | n
+透过 | through; to pass through | v
+验证 | to verify | v
+月球 | the Moon | n
+珠宝 | jewellery | n
+场地 | site; ground; space | n
+持久 | lasting; long-lasting | adj
+传达 | to pass on; to convey | v
+醋 | vinegar; (fig.) jealousy | n
+挫折 | setback | n
+寂寞 | lonely | adj
+迫切 | urgent; pressing | adj
+欺骗 | to deceive; to cheat | v
+上台 | to go up on stage; to come to power | v
+正规 | regular; standard | adj
+自愿 | voluntary; of one’s own will | v
+案例 | case; example | n
+变质 | to go off; to go bad | v
+朝代 | dynasty | n
+方位 | direction; position | n
+放大 | to enlarge; to magnify | v
+奉献 | to devote; dedication | v
+罐 | jar; tin; can | n
+局限 | to limit; limitation | v
+栏 | column; fence; railing | n
+老鼠 | mouse; rat | n
+默默 | silently | adv
+启发 | to inspire; inspiration | v
+十足 | full of; 100 per cent | adj
+手势 | gesture | n
+薪水 | salary | n
+百分点 | percentage point | m
+采集 | to gather; to collect | v
+亲属 | relatives | n
+入境 | to enter a country | v
+吸取 | to absorb; to draw (a lesson) | v
+线索 | clue; thread | n
+压缩 | to compress; to cut down | v
+赞同 | to approve of; to agree with | v
+播种 | to sow seeds | v
+充实 | full; rich; to enrich | adj
+当面 | face to face; to somebody’s face | adv
+躲避 | to hide from; to dodge | v
+负面 | negative | adj
+工地 | building site | n
+孤独 | lonely; solitary | adj
+救援 | to rescue; rescue | v
+夸张 | exaggerated; to exaggerate | adj
+凌晨 | before dawn; the small hours | n
+勤劳 | hard-working | adj
+认同 | to identify with; to approve of | v
+深夜 | late at night | n
+体操 | gymnastics | n
+野外 | open country; the wild | n
+诚信 | honesty; good faith | n
+耽误 | to delay; to hold up | v
+都市 | big city; metropolis | n
+恶心 | to feel sick; disgusting | adj
+氛围 | atmosphere | n
+关怀 | to show care for; concern | v
+后退 | to step back; to retreat | v
+酱 | sauce; paste | n
+可口 | tasty | adj
+口腔 | mouth; oral | n
+轮流 | to take turns | v
+盼望 | to look forward to; to long for | v
+柔软 | soft | adj
+神奇 | magical; miraculous | adj
+搜集 | to collect; to gather | v
+王子 | prince | n
+细致 | careful; meticulous | adj
+灾区 | disaster area | n
+主角 | leading role | n
+助手 | assistant; helper | n
+成交 | to close a deal | v
+出场 | to come on stage; to appear | v
+导师 | tutor; supervisor; mentor | n
+工序 | working procedure | n
+观赏 | to view and admire | v
+焦虑 | anxious; anxiety | adj
+困扰 | to trouble; to perplex | v
+轮船 | steamship; ship | n
+热门 | popular; in demand | adj
+视觉 | vision; sense of sight | n
+书面 | written; in writing | adj
+下旬 | last ten days of a month | n
+不耐烦 | impatient | adj
+残疾 | disability; disabled | n
+厂家 | factory; manufacturer | n
+脆 | crisp; brittle | adj
+打造 | to create; to build | v
+房价 | house prices; room rate | n
+访谈 | interview; to interview | v
+理财 | to manage money | v
+亲密 | close; intimate | adj
+同类 | of the same kind | n
+外科 | surgical department; surgery | n
+往后 | from now on; later on | n
+喜事 | happy event; wedding | n
+运送 | to transport; to carry | v
+不至于 | not go so far as to; unlikely to | v
+精通 | to have a thorough command of | v
+气质 | temperament; air; bearing | n
+弱点 | weak point | n
+养老 | to provide for the old; to live in retirement | v
+播 | to broadcast; to sow | v
+常年 | all year round; for years | adv
+成千上万 | thousands upon thousands | idiom
+妨碍 | to hinder; to get in the way of | v
+赶忙 | hurriedly; at once | adv
+精致 | exquisite; delicate | adj
+碰撞 | to collide; collision | v
+剩余 | remaining; surplus | v
+输送 | to carry; to convey | v
+往年 | (in) former years | n
+喜剧 | comedy | n
+许可 | to permit; permission | v
+痒 | itchy; to itch | adj
+再三 | again and again | adv
+再生 | to regenerate; recycled | v
+照明 | lighting; to light | n
+奔跑 | to run; to race | v
+潮湿 | damp; humid | adj
+过后 | afterwards; later | n
+坚固 | solid; sturdy | adj
+减弱 | to weaken; to die down | v
+镜头 | lens; shot (in a film) | n
+看好 | to have high hopes of | v
+可行 | feasible; workable | adj
+眉毛 | eyebrow | n
+身心 | body and mind | n
+修复 | to repair; to restore | v
+血压 | blood pressure | n
+职员 | office worker; staff member | n
+定价 | to fix a price; fixed price | v
+多余 | surplus; unnecessary | adj
+反思 | to reflect on; to rethink | v
+海内外 | at home and abroad | n
+解读 | to interpret; to decode | v
+推测 | to infer; to guess | v
+心疼 | to love dearly; to feel sorry (about) | v
+枕头 | pillow | n
+补贴 | subsidy; to subsidise | n
+瓷器 | porcelain; china | n
+电源 | power supply | n
+二氧化碳 | carbon dioxide | n
+风雨 | wind and rain; hardships | n
+概率 | probability | n
+功效 | effect; efficacy | n
+观光 | to go sightseeing; to tour | v
+归还 | to return; to give back | v
+宏大 | grand; great | adj
+饥饿 | hungry; hunger | adj
+坚硬 | hard; solid | adj
+兼职 | part-time job; to have a second job | n
+开头 | beginning; to begin | n
+客车 | passenger train; coach | n
+思念 | to miss; to long for | v
+损坏 | to damage | v
+鲜艳 | bright-coloured | adj
+心愿 | wish; heart’s desire | n
+研讨 | to study and discuss | v
+一模一样 | exactly the same | idiom
+赞赏 | to appreciate; to admire | v
+阻挡 | to stop; to block | v
+按摩 | massage; to massage | v
+本能 | instinct | n
+打架 | to fight; to come to blows | v
+看似 | to look as if; seemingly | v
+看重 | to value; to regard as important | v
+事后 | after the event; afterwards | n
+宴会 | banquet; dinner party | n
+预料 | to expect; to predict | v
+争吵 | to quarrel; quarrel | v
+庄稼 | crops | n
+搭配 | to match; combination | v
+大方 | generous; natural and poised | adj
+互助 | to help each other | v
+特地 | specially; for that very purpose | adv
+同伴 | companion | n
+质疑 | to question; to doubt | v
+采纳 | to accept; to adopt (advice) | v
+多媒体 | multimedia | n
+陪同 | to accompany | v
+消毒 | to disinfect; to sterilise | v
+严禁 | to strictly forbid | v
+拥挤 | crowded; to push | adj
+重心 | centre of gravity; focus | n
+昂贵 | expensive; costly | adj
+故障 | breakdown; fault | n
+结实 | strong; sturdy | adj
+舅舅 | uncle (mother’s brother) | n
+文科 | the arts; the humanities | n
+优异 | excellent; outstanding | adj
+余额 | balance (in an account) | n
+传染病 | infectious disease | n
+火灾 | fire (a disaster) | n
+酒精 | alcohol (the substance) | n
+救助 | to help (those in need) | v
+口头 | oral; verbal | adj
+流程 | process; workflow | n
+民俗 | folk custom | n
+天真 | innocent; naive | adj
+淹没 | to flood; to submerge | v
+有序 | orderly | adj
+崭新 | brand new | adj
+自豪 | proud (of) | adj
+白白 | in vain; for nothing | adv
+多元 | diverse; pluralistic | adj
+反馈 | feedback; to give feedback | v
+隔壁 | next door | n
+共计 | to total; in all | v
+片面 | one-sided | adj
+启示 | inspiration; lesson | n
+券 | ticket; voucher; coupon | n
+食欲 | appetite | n
+踏实 | steady; at ease | adj
+严寒 | bitter cold | adj
+氧气 | oxygen | n
+游人 | visitor; tourist | n
+终点 | end point; finish; terminus | n
+保管 | to take care of; to keep | v
+便捷 | quick and easy | adj
+不适 | unwell; discomfort | adj
+菊花 | chrysanthemum | n
+通话 | to talk on the phone | v
+炎热 | scorching hot | adj
+足以 | to be enough to | v
+间隔 | interval; gap | n
+捐款 | to donate money; donation | v
+漏洞 | loophole; hole | n
+路面 | road surface | n
+面部 | face | n
+融入 | to fit into; to blend into | v
+入选 | to be selected | v
+扫描 | to scan | v
+炎症 | inflammation | n
+艺人 | performer; artist | n
+噪声 | noise | n
+嘲笑 | to laugh at; to mock | v
+创意 | creative idea; creativity | n
+脆弱 | fragile; weak | adj
+嘿 | hey | int
+救命 | to save somebody’s life; help! | v
+热线 | hotline | n
+特长 | special skill; strong point | n
+长短 | length; right and wrong | n
+值班 | to be on duty | v
+至关重要 | of the utmost importance | idiom
+悲伤 | sad; sorrowful | adj
+遍地 | everywhere; all over the place | adv
+打交道 | to have dealings with | phr
+辅导 | to coach; tutoring | v
+淋 | to pour; to get drenched | v
+人行道 | pavement; sidewalk | n
+衰老 | to age; old and weak | adj
+太阳能 | solar energy | n
+天才 | genius; talent | n
+违规 | to break the rules | v
+传真 | fax | n
+经商 | to be in business | v
+排放 | to discharge; to emit | v
+实话 | truth; honest words | n
+听话 | obedient; to do as one is told | adj
+污水 | waste water; sewage | n
+招待 | to entertain (guests); to serve | v
+灰尘 | dust | n
+家园 | home; homeland | n
+奶粉 | milk powder | n
+朴素 | plain; simple | adj
+要点 | main point | n
+周到 | thoughtful; attentive | adj
+榜样 | example; model | n
+匆忙 | in a hurry; hasty | adj
+地道 | genuine; authentic; idiomatic | adj
+短缺 | shortage; to be short of | v
+怀念 | to cherish the memory of; to miss | v
+救灾 | to relieve a disaster area | v
+清洗 | to wash; to rinse | v
+认知 | cognition; understanding | n
+视力 | eyesight | n
+推销 | to promote; to sell | v
+为此 | for this reason; to this end | conj
+逗 | to tease; funny | v
+急切 | eager; impatient | adj
+迷人 | charming; enchanting | adj
+摩托车 | motorcycle | n
+漂 | to float; to drift | v
+伤员 | wounded person | n
+为难 | to feel awkward; to make things hard for | v
+储蓄 | to save (money); savings | v
+机动车 | motor vehicle | n
+就读 | to attend (a school) | v
+酷 | cool; cruel | adj
+辣椒 | chilli pepper | n
+民歌 | folk song | n
+适度 | moderate | adj
+田径 | track and field | n
+拖延 | to delay; to put off | v
+长辈 | elder; senior member of the family | n
+专注 | to focus; absorbed | adj
+北极 | the Arctic; the North Pole | n
+肥胖 | fat; obese | adj
+歌唱 | to sing | v
+公益 | public good; charity | n
+讲解 | to explain | v
+通风 | to air; ventilation | v
+招手 | to wave; to beckon | v
+自言自语 | to talk to oneself | idiom
+总计 | total; to add up to | v
+丰收 | good harvest | v
+开启 | to open; to start | v
+信赖 | to trust; to rely on | v
+拜访 | to pay a visit to | v
+进度 | rate of progress; schedule | n
+理科 | the sciences | n
+鲨鱼 | shark | n
+童话 | fairy tale | n
+音节 | syllable | n
+出游 | to go on a trip | v
+捐赠 | to donate; donation | v
+看中 | to take a fancy to; to settle on | v
+平凡 | ordinary; common | adj
+上当 | to be taken in; to be fooled | v
+远方 | distant place | n
+才华 | talent; literary or artistic gift | n
+偶像 | idol | n
+在意 | to care about; to mind | v
+开关 | switch | n
+空地 | open space; vacant land | n
+蜜蜂 | bee | n
+名气 | fame; reputation | n
+全程 | the whole journey; the full course | n
+商标 | trademark | n
+声调 | tone (in Chinese); intonation | n
+心爱 | beloved; treasured | adj
+延期 | to postpone; to extend | v
+隐私 | privacy; private matters | n
+勇于 | to be brave enough to | v
+稿子 | draft; manuscript | n
+国宝 | national treasure | n
+金子 | gold | n
+盲人 | blind person | n
+筛选 | to screen; to filter | v
+无所谓 | not to matter; not to care | v
+亚军 | runner-up; second place | n
+吵架 | to quarrel; to have a row | v
+单调 | monotonous; dull | adj
+贵重 | valuable; precious | adj
+好容易 | with great difficulty | adv
+艰辛 | hardship; arduous | adj
+时速 | speed per hour | n
+姨 | aunt (mother’s sister) | n
+百货 | general merchandise | n
+打动 | to move; to touch (the heart) | v
+过时 | out of date; old-fashioned | adj
+乐曲 | piece of music | n
+台风 | typhoon | n
+胃口 | appetite; liking | n
+众所周知 | as everyone knows | idiom
+棕色 | brown | n
+畅通 | unblocked; flowing freely | adj
+风力 | wind power; force of the wind | n
+火柴 | match (to light a fire) | n
+解说 | to explain; commentary | v
+棋子 | piece (in chess, in Go) | n
+融化 | to melt; to thaw | v
+跳水 | diving; to dive | v
+新颖 | new and original | adj
+祝福 | to bless; good wishes | v
+报社 | newspaper office | n
+骗子 | swindler; cheat | n
+品尝 | to taste; to sample | v
+湿度 | humidity | n
+贴近 | to press close to; to be close to | v
+粽子 | zongzi (sticky rice in leaves) | n
+钓鱼 | to fish | v
+高超 | superb; excellent | adj
+毫升 | millilitre | m
+录像 | to video; video recording | v
+漫画 | comic; cartoon; manga | n
+趣味 | interest; fun; taste | n
+入门 | to learn the basics; introduction | v
+铜牌 | bronze medal | n
+承办 | to undertake; to organise | v
+订单 | order (for goods) | n
+飞速 | at full speed | adv
+附件 | attachment; accessory | n
+美观 | nice to look at; attractive | adj
+难点 | difficult point | n
+定时 | at a fixed time; to set a timer | v
+栋 | (measure word for buildings) | m
+发愁 | to worry; to be anxious | v
+科普 | popular science | n
+快捷 | quick; fast | adj
+路程 | distance; journey | n
+实惠 | good value; real benefit | adj
+用功 | hard-working (at studies) | adj
+化妆 | to put on make-up | v
+急救 | first aid | v
+郊外 | outskirts; countryside near a city | n
+谦虚 | modest | adj
+求救 | to call for help | v
+悲观 | pessimistic | adj
+参展 | to take part in an exhibition | v
+传染 | to infect; to be contagious | v
+旅途 | journey; trip | n
+认错 | to admit a mistake | v
+上旬 | first ten days of a month | n
+长寿 | long life; long-lived | adj
+倒闭 | to go bankrupt; to close down | v
+节能 | to save energy; energy-saving | v
+结尾 | ending | n
+晾 | to hang out to dry; to air | v
+排练 | to rehearse; rehearsal | v
+糖果 | sweets; candy | n
+祝愿 | to wish; good wishes | v
+发票 | invoice; receipt | n
+滑雪 | to ski; skiing | v
+平方 | square (metre) | m
+淹 | to flood; to drown | v
+摆放 | to place; to lay out | v
+夸奖 | to praise | v
+强壮 | strong; sturdy | adj
+下功夫 | to put in time and effort | phr
+彩虹 | rainbow | n
+关爱 | to care for; loving care | v
+联网 | to connect to the network | v
+消防 | fire-fighting | n
+比方 | example; to draw an analogy | n
+彩票 | lottery ticket | n
+出示 | to show (a document) | v
+念书 | to read; to study | v
+拜年 | to pay a New Year visit | v
+好感 | good impression; liking | n
+多亏 | thanks to; luckily | v
+千家万户 | every family; innumerable households | idiom
+青春期 | puberty; adolescence | n
+传承 | to pass down; to carry on | v
+香水 | perfume | n
+自助 | self-service | v
+备用 | spare; backup | v
+轮子 | wheel | n
+话筒 | microphone; receiver | n
+酱油 | soy sauce | n
+交际 | social contact; to socialise | v
+内科 | internal medicine (department) | n
+少儿 | children | n
+图表 | chart; diagram | n
+钟头 | hour (spoken) | n
+货车 | lorry; truck; goods train | n
+银牌 | silver medal | n
+脚印 | footprint | n
+枯燥 | dry; dull | adj
+滑冰 | to skate; ice skating | v
+升学 | to go on to a higher school | v
+未成年人 | minor; person under age | n
+相声 | crosstalk (comic dialogue) | n
+由来 | origin; cause | n
+转交 | to pass on to; to hand over | v
+团圆 | to reunite (a family) | v
+项链 | necklace | n
+晴朗 | fine and sunny | adj
+象棋 | Chinese chess | n
+动听 | pleasant to listen to | adj
+家常 | everyday; home-style | adj
+款式 | style; design | n
+颈椎 | neck (vertebrae) | n
+受灾 | to be hit by a disaster | v
+稿件 | manuscript; article | n
+拐弯 | to turn a corner | v
+卡片 | card | n
+马虎 | careless | adj
+清淡 | light (food); weak; delicate | adj
+补课 | to make up a missed lesson | v
+用餐 | to have a meal (polite) | v
+中奖 | to win a prize (in a lottery) | v
+常温 | room temperature | n
+国歌 | national anthem | n
+录制 | to record (a programme) | v
+浏览器 | browser | n
+方方面面 | every aspect | n
+看不起 | to look down on | v
+岁数 | age | n
+浴室 | bathroom | n
+钢笔 | fountain pen | n
+人工智能 | artificial intelligence | n
+用处 | use; usefulness | n
+旱灾 | drought (a disaster) | n
+自来水 | tap water | n
+初等 | elementary; primary | adj
+感想 | impressions; thoughts | n
+奖牌 | medal | n
+内衣 | underwear | n
+家家户户 | every household | n
+减压 | to reduce pressure; to relieve stress | v
+年终 | end of the year | n
+订婚 | to get engaged | v
+淘气 | naughty | adj
+近视 | short-sighted | adj
+空闲 | free time; idle | n
+口感 | how it feels in the mouth; texture | n
+旅程 | journey; trip | n
+求婚 | to propose (marriage) | v
+成语 | set phrase; four-character idiom | n
+发炎 | to become inflamed | v
+暖气 | heating; radiator | n
+一帆风顺 | plain sailing; everything going well | idiom
+耳环 | earring | n
+灰心 | to lose heart; discouraged | v
+好客 | hospitable | adj
+儿科 | paediatrics | n
+选修 | to take as an optional course | v
+性价比 | value for money | n
+香肠 | sausage | n
+补习 | to take extra lessons | v
+场馆 | venue; sports hall | n
+饮用水 | drinking water | n
+摄像 | to film; to make a video | v
+益处 | benefit; good | n
+楼道 | passage; corridor (in a block of flats) | n
+汇款 | to remit money; remittance | v
+轮椅 | wheelchair | n
+母语 | mother tongue | n
+保暖 | to keep warm | v
+酒水 | drinks | n
+刹车 | to brake; brakes | v
+小气 | stingy; petty | adj
+新款 | new model; new style | n
+奖品 | prize | n
+启事 | notice; announcement (posted) | n
+科幻 | science fiction | n
+汤圆 | tangyuan (sweet rice balls) | n
+棒球 | baseball | n
+朗读 | to read aloud | v
+文具 | stationery | n
+路况 | road conditions; traffic | n
+必修 | compulsory (course) | adj
+热水器 | water heater | n
+衣食住行 | food, clothing, housing and transport | idiom
+胶带 | sticky tape | n
+托运 | to check in (luggage); to consign | v
+夏令营 | summer camp | n
+炒股 | to play the stock market | v
+台球 | billiards; pool | n
+账单 | bill | n
+粘贴 | to paste; to stick | v
+打雷 | to thunder | v
+模特儿 | model (person) | n
+抽奖 | prize draw; to draw lots for prizes | v
+麦克风 | microphone | n
+好学 | eager to learn | adj
+晕车 | to be carsick | v
+季军 | third place | n
+倒车 | to reverse (a car) | v
+胶水 | glue | n
+字幕 | subtitles | n
+羽绒服 | down jacket | n
+保修 | guarantee; to repair under warranty | v
+养老院 | old people’s home | n
+看得起 | to think highly of | v
+薯片 | crisps; potato chips | n
+电饭锅 | rice cooker | n
+小偷儿 | thief | n
+倒是 | on the contrary; actually; (softens a contrast) | adv
+得了 | that’s enough; it’s settled | v
+低碳 | low-carbon | adj

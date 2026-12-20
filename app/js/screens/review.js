@@ -1,7 +1,7 @@
 // The study loop: Learn (first exposure) and Review (SRS flashcards).
 import * as data from '../data.js';
 import * as store from '../store.js';
-import { esc, wordHTML, toast, buzz, speak, canSpeak, openWordSheet } from '../ui.js';
+import { esc, wordHTML, lineHTML, nameOf, toast, buzz, speak, canSpeak, openWordSheet } from '../ui.js';
 import { review as schedule, preview, RATING, STATE, newCard } from '../srs.js';
 import { session, bumpToday, touchStreak, enrollLevel, enrollKanji, remainingNew, inventory, today as todayCounts } from '../progress.js';
 import { swipeable, swipeHint } from '../swipe.js';
@@ -145,7 +145,7 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
 
       ${ex ? `<div class="card" style="margin-top:10px">
         <div class="small faint" style="margin-bottom:6px">In a sentence</div>
-        <div class="jp-md" ${L.attr}>${esc(ex[0])}</div>
+        <div class="jp-md" ${L.attr}>${lineHTML(ex[0])}</div>
         <div class="ex-en">${esc(ex[1])}</div>
       </div>` : ''}
       ${isKanji && kanjiWords.length ? `<div class="card" style="margin-top:10px">
@@ -159,7 +159,7 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
     `;
 
     view.querySelector('#say')?.addEventListener('click', () => speak(sayText));
-    view.querySelector('#detail').addEventListener('click', () => (isKanji ? openKanjiSheet(w) : openWordSheet(w.w)));
+    view.querySelector('#detail').addEventListener('click', () => (isKanji ? openKanjiSheet(w) : openWordSheet(nameOf(w))));
 
     const advance = async (rating) => {
       const { card: next, log } = schedule(card, rating);
@@ -255,7 +255,7 @@ export async function review({ params, view, setChrome, go, signal }) {
     const w = card.vocabId != null ? byId.get(card.vocabId) : null;
     const g = card.gid ? grammarByGid.get(card.gid) : null;
     const k = card.kanji ? kanjiMap.get(card.kanji) || null : null;
-    const savedRow = savedRows.get(card.word);
+    const savedRow = savedRows.get(card.name || card.word);
 
     const front = w ? w.w : (card.word || '?');
     const reading = w?.r || card.reading || savedRow?.reading || '';
@@ -291,18 +291,18 @@ export async function review({ params, view, setChrome, go, signal }) {
           <div style="font-size:17px;font-weight:650">${esc(g?.meaning || card.meaning || '')}</div>
           ${g?.formation ? `<div class="jp-sm" ${L.attr} style="color:var(--text-dim)">${esc(g.formation)}</div>` : ''}
           ${ex ? `<div style="margin-top:8px;border-top:1px solid var(--line);padding-top:10px">
-              <div class="jp-sm" ${L.attr}>${esc(ex[0])}</div>
+              <div class="jp-sm" ${L.attr}>${lineHTML(ex[0])}</div>
               <div class="ex-en">${esc(ex[1])}</div></div>` : ''}
         ` : `<div class="small faint">what does this pattern do?</div>`}`
       : `
-        <div class="${showFuri ? '' : 'no-furi'}" id="jp">
+        <div class="${showFuri || (L.marks.ruby && w?.amb) ? '' : 'no-furi'}" id="jp">
           <div class="jp-lg" ${L.attr}>${w ? wordHTML(w, shown || showFuri) : esc(shown || showFuri ? front : L.strip(front))}</div>
         </div>
         ${shown ? `
           <div class="jp-md muted" ${L.readingAttr}>${esc(reading)}</div>
           <div style="font-size:19px;font-weight:650">${esc(meaning)}</div>
           ${ex ? `<div style="margin-top:8px;border-top:1px solid var(--line);padding-top:10px">
-              <div class="jp-sm" ${L.attr}>${esc(ex[0])}</div>
+              <div class="jp-sm" ${L.attr}>${lineHTML(ex[0])}</div>
               <div class="ex-en">${esc(ex[1])}</div></div>` : ''}
         ` : `<div class="small faint">tap to reveal</div>`}`;
 
@@ -334,8 +334,8 @@ export async function review({ params, view, setChrome, go, signal }) {
       if (!shown) return reveal();
       if (g) openGrammarSheet(g);
       else if (k) openKanjiSheet(k);
-      else if (w) openWordSheet(w.w);
-      else if (card.word) openWordSheet(card.word);
+      else if (w) openWordSheet(nameOf(w));
+      else if (card.word) openWordSheet(card.name || card.word);
     });
 
     const grade = async (rating) => {

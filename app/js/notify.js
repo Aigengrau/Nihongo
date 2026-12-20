@@ -257,7 +257,7 @@ export function compose(kind, day, ctx) {
     return {
       title: `${mark} ${w.w}${reading}`,
       body: trim((w.m || []).slice(0, 3).join(', ') || 'Word of the day', 120),
-      url: `#/words/${level}?w=${encodeURIComponent(w.w)}`,
+      url: `#/words/${level}?w=${encodeURIComponent(w.b || w.w)}`,
     };
   }
 
@@ -292,7 +292,7 @@ export function compose(kind, day, ctx) {
     return {
       title: `${mark} ${trim(ex[0], 70)}`,
       body: trim(ex[1], 140),
-      url: `#/words/${level}?w=${encodeURIComponent(w.w)}`,
+      url: `#/words/${level}?w=${encodeURIComponent(w.b || w.w)}`,
     };
   }
 

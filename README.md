@@ -1,12 +1,13 @@
 # Nihongo
 
-An offline language-learning app for your phone, with three languages in it:
+An offline language-learning app for your phone, with four languages in it:
 
 - **Japanese** — kana → JLPT N5–N1 → business keigo
 - **Arabic** — the alphabet → A1–C1 Standard Arabic → the spoken dialects
 - **Spanish** — the sounds → A1–C1 → how Spain, Mexico, Colombia and Argentina differ
+- **Chinese** (Mandarin) — pinyin and tones → HSK 1–6 → from Beijing to Taipei
 
-All three use the same screens, the same scheduler and the same games. Switch under
+All four use the same screens, the same scheduler and the same games. Switch under
 Settings → Language, or with the button at the top of Today. Each language keeps
 its own words, reviews, streak, reminders and settings; switching loses nothing.
 
@@ -188,6 +189,37 @@ with the captions shown in the video. The recordings come from many volunteers,
 and for the two who recorded the most words the pages do not say which country they
 are from. Nobody who speaks Spanish natively has read it all through yet.
 
+### Chinese
+
+Mandarin, the same structure again, HSK 1 through 6:
+
+| | |
+|---|---|
+| **Pinyin and tones** | The four tones, every initial and final, the pairs that sound alike, the spelling rules and tones in twos. The tone quiz is asked by ear. |
+| **Words** | 5,208 words, each with its pinyin, meaning, measure word, traditional form and example sentences. 4,533 of them play a person's recording, as a word or syllable by syllable; the rest use the phone's Chinese voice. |
+| **Characters** | 1,928 of them: how each is said, what it is built from, and the words that use it. |
+| **Grammar** | 131 points, taught and practised the same way. |
+| **Reading and Listen** | 18 graded stories written for the app, plus sentence practice. |
+| **Watch** | 56 videos with a human-written Chinese caption track, 41 of them with English too. They play with YouTube's own captions. |
+| **Shorts** | 19 short videos, HSK 1 to 6, with colour-linked Chinese and English subtitles and pinyin: little stories, dialogues and one science clip. |
+| **Pattern drill** | Chinese words do not change, so this drills what is put around them: 了, 过, 在, 得, 不 and 没, measure words, words said twice. |
+| **Beyond the levels** | Six tracks: travel, what people really say, north, south, Taiwan and online, numbers and counting, work, and news and media. |
+
+Text is in simplified characters, with pinyin above them. Settings → Pinyin hides it
+again, for all words or only for the ones you know.
+
+**How far the Chinese was checked.** The word list, grammar, stories and tracks were
+written for this app and run through its own dictionary, which finds wrong characters
+and readings but is no native speaker. Most example sentences come from Tatoeba: those
+for HSK 1 to 3, about 2,240, were read through by eye and about 130 turned down; from
+HSK 4 up only samples were read, the rest filtered for common slips. The pinyin over
+running text is worked out on the phone, and a character with several readings can
+come out wrong. The Shorts' subtitles are the
+makers' own Chinese captions with a new translation; about 35 of their 304 lines, in the
+16 videos that show Chinese in the picture, were compared with it. Each line is timed by
+its maker, and the highlight moves through it at an even pace rather than word for word. Nobody who speaks Chinese natively has read it
+all through yet.
+
 ### In all of them
 
 **Everywhere** — tap any word, anywhere in the app, and a sheet tells
@@ -218,6 +250,13 @@ Spanish hides its words in endings: *dámelo* is *give + me + it*, and one verb 
 some sixty forms. Its lookup (`app/js/lang/es/dict.js`) works out the verb, the form
 and the pronouns stuck to the end, and uses the word before to tell *la salida* (the
 exit) from *ha salido* (has left). 28,671 entries, 0.7 MB gzipped.
+
+Chinese has neither spaces nor endings: the work is in where one word stops and the
+next begins, and in which of its readings a character has here (长 is *cháng*, long, or
+*zhǎng*, to grow). Its lookup (`app/js/lang/zh/tokenize.js`) weighs every way of cutting
+a sentence by how common the words are, puts numbers, doubled words and split words
+(见了面) together by rule, and then settles the readings from the words around.
+43,121 entries, 1.3 MB gzipped.
 
 About the Japanese side:
 
@@ -379,6 +418,16 @@ npm run build:shorts:es   # build/es/shorts/scripts/ → the Shorts feed
 npm run test:es           # is it whole?
 ```
 
+**Chinese.** Everything written by hand is in `build/zh/content/`.
+
+```bash
+npm run build:zh          # dictionary, then app/data/zh/  (needs build/cache/, see build/zh/STATUS.md)
+npm run build:videos:zh   # content/videos.txt → the Watch list
+npm run fetch:shorts:zh   # the makers' captions for build/zh/shorts/catalog.json
+npm run build:shorts:zh   # build/zh/shorts/scripts/ → the Shorts feed
+npm run test:zh           # is it whole?
+```
+
 **Japanese.**
 
 Only needed if you want fresher upstream data. `app/data/` is already built.
@@ -519,6 +568,7 @@ build/               build-time only, never shipped
   shorts/            Shorts catalogue, hand-written scripts, caption fetcher
   ar/                everything that builds app/data/ar (content/ is written by hand)
   es/                the same for app/data/es
+  zh/                the same for app/data/zh
   lib/               shared build helpers
   test/              SRS tests and a Playwright pass over every screen
 serve.mjs            zero-dependency local server
@@ -529,7 +579,7 @@ serve.mjs            zero-dependency local server
 ```bash
 npm test            # scheduler, deinflection, tokenizer, grammar syllabus, reminder schedule,
                     # dialect marking on real text, Web Push crypto vs RFC 8291, the relay's per-phone logic,
-                    # and the Arabic and Spanish data and word lookup
+                    # and the Arabic, Spanish and Chinese data and word lookup
 npm run test:e2e    # every screen in a headless phone browser
 node build/test/layout.mjs        # no screen wider than the phone, at 412/360/320px, before and after a swipe
 node build/test/quiz.mjs          # kana/kanji quiz: no repeats, strikes, best runs; kanji in review; dialect colour
@@ -544,6 +594,7 @@ node build/test/update.mjs        # install v1, deploy v2, update in place, keep
 node build/test/hurry.mjs         # tapping away before a screen has loaded never brings it back
 node build/test/arabic.mjs        # every Arabic screen, and that the languages never mix
 node build/test/spanish.mjs       # the same for Spanish
+node build/test/chinese.mjs       # and for Chinese
 node build/test/upgrade.mjs      # upgrade from the real previous commit, mixed-build safety
 node build/test/notify-ui.mjs     # reminders: settings, scheduling, delivery, the worker's own path
 ```

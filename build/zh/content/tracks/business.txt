@@ -1,0 +1,81 @@
+@@ business | At work | 商 | Titles, meetings, messages and dinners. Business Chinese is everyday Chinese with more respect and fewer direct answers.
+STAGE people | People | HSK3 | Titles, introductions, cards.
+STAGE desk | At the desk | HSK4 | Messages, calls, email.
+STAGE table | At the table | HSK5 | Meetings, prices, dinners.
+@ titles | people | transform | What to call people | Surname first, then the title; first names are for friends
+COLS plain:Who | ja:You say
+- 王先生 | 王总 | Mr Wang, the boss | 总 is short for 总经理. When unsure, aim high.
+- 李女士 | 李经理 | Ms Li, the manager
+- 张先生 | 张老师 | Mr Zhang, a teacher, or anyone respected for what they know
+- 刘先生 | 刘工 | Mr Liu, an engineer | Short for 工程师.
+- 同事，比你大 | 陈姐 / 陈哥 | an older colleague you get on with
+- 同事，比你小 | 小陈 | a younger colleague
+- 客户 | 您 | any client | 您 until they tell you otherwise.
+@ intro | people | phrases | Introductions | The first five minutes
+- 您好，我姓王，叫王丽。 | Hello, my surname is Wang, Wang Li.
+- 您贵姓？ | May I ask your name? | The polite way: “your honourable surname”. Answer: 免贵姓王, or just 我姓王.
+- 这是我的名片。 | Here is my card. | Give and take cards with both hands.
+- 我在市场部工作。 | I work in marketing.
+- 我负责海外业务。 | I’m in charge of overseas business.
+- 久仰大名。 | I’ve heard so much about you.
+- 很高兴认识您。 | Pleased to meet you.
+- 请多关照。 | I look forward to working with you.
+- 加个微信吧。 | Let’s connect on WeChat. | How contact details are exchanged today.
+@ upgrade | desk | transform | The polite version | The same message, better dressed
+COLS plain:Direct | ja:At work
+- 你是谁？ | 请问您是哪位？ | Who is calling, please?
+- 等一下。 | 请您稍等。 | One moment, please.
+- 我不知道。 | 我确认一下，再回复您。 | I’ll check and get back to you.
+- 不行。 | 这个恐怕有点儿困难。 | I’m afraid that would be difficult.
+- 快点儿发给我。 | 麻烦您尽快发给我。 | Could you send it to me as soon as possible?
+- 你说错了。 | 这里可能有点儿误会。 | There may be a misunderstanding here.
+- 我不同意。 | 我有一点儿不同的看法。 | I see it slightly differently.
+- 你什么时候有空？ | 您哪天方便？ | Which day would suit you?
+- 谢谢。 | 非常感谢您的支持。 | Thank you very much for your support.
+@ chat | desk | phrases | Work messages | Offices run on WeChat and DingTalk, not on email
+- 收到。 | Got it. | The reply to every instruction. Silence worries people.
+- 在吗？ | Are you there? | Common, and disliked: say what you want straight away.
+- 方便接电话吗？ | Is now a good time to call?
+- 麻烦看一下附件。 | Please have a look at the attachment.
+- 我马上处理。 | I’ll deal with it right away.
+- 今天之内发给您。 | I’ll send it to you today.
+- 有问题随时联系我。 | Contact me any time if there are questions.
+- 辛苦大家了！ | Thanks for your hard work, everyone!
+- 明天的会议改到下午三点。 | Tomorrow’s meeting has been moved to three in the afternoon.
+@ email | desk | template | An email | Choose a line for each part and you have a letter
+SLOT 称呼 | Greeting | 尊敬的 for clients and superiors || 尊敬的王经理： || 李女士，您好： || 各位同事，大家好：
+SLOT 开头 | Opening || 感谢您的来信。 || 很高兴与您合作。 || 现就下周的会议安排与您确认。
+SLOT 正文 | The point || 附件是您需要的报价单，请查收。 || 会议定于下周三上午十点，在三楼会议室举行。 || 由于天气原因，货物将推迟三天到达，给您带来不便，我们深表歉意。
+SLOT 请求 | What you need || 如有问题，请随时与我联系。 || 请您在周五之前回复。 || 期待您的回复。
+SLOT 结尾 | Close | 此致敬礼 is the classic formula || 祝工作顺利！ || 此致敬礼 || 顺祝商祺！
+CUSHION 不好意思打扰您 | Sorry to disturb you
+CUSHION 如果方便的话 | If it’s convenient
+CUSHION 麻烦您了 | Sorry for the trouble
+CUSHION 百忙之中 | In the middle of your busy schedule
+@ meeting | table | phrases | In a meeting | Open, steer, disagree, close
+- 人都到齐了，我们开始吧。 | Everyone’s here, so let’s begin.
+- 今天主要讨论两个问题。 | Today we mainly have two points to discuss.
+- 我先简单介绍一下情况。 | Let me briefly outline the situation first.
+- 请大家看第三页。 | Please look at page three.
+- 我补充一点。 | Let me add one point.
+- 我同意您的看法，不过…… | I agree with you, however …
+- 这个问题我们会后再谈。 | Let’s talk about that after the meeting.
+- 谁来负责这件事？ | Who will take care of this?
+- 今天就到这儿，谢谢大家。 | That’s all for today, thank you.
+@ price | table | phrases | Prices and contracts | Firm, and always leaving a door open
+- 这是我们的最低价。 | This is our lowest price.
+- 价格还可以商量。 | The price is negotiable.
+- 如果数量大，可以打折吗？ | Is there a discount for larger quantities?
+- 我们需要回去研究一下。 | We need to go back and look into it. | Often a “not yet”, sometimes a “no”.
+- 交货时间是什么时候？ | When is the delivery date?
+- 合同什么时候能签？ | When can we sign the contract?
+- 合作愉快！ | Here’s to working together! | Said while shaking hands on it.
+@ dinner | table | phrases | Business dinners | Half the negotiation happens here
+NOTE The host seats the guests, orders and pays. The seat facing the door is for the guest of honour. Touch glasses with yours a little lower than the other person’s.
+- 我敬您一杯。 | Let me drink to you.
+- 干杯！ | Cheers! | “Dry the glass”, and some mean it.
+- 我随意，您干杯。 | I’ll just sip; you drink up. | The polite way out is 我以茶代酒, “tea instead of wine”.
+- 为我们的合作干杯！ | To our partnership!
+- 您多吃点儿。 | Do have some more.
+- 今天我请客。 | Tonight is on me.
+- 招待不周，请多包涵。 | Please forgive the simple hospitality. | Said by every host, however grand the meal.

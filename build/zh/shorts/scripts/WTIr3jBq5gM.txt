@@ -1,0 +1,58 @@
+# id: WTIr3jBq5gM
+# lv: HSK4
+# title: It's not that bad
+# topic: small talk
+
+{1:我要}|{2:点}{3:奶茶}，{4:你}{5:要}{6:一起}吗？
+{1:I'm going to} {2:order} {3:milk tea}. {5:Do} {4:you} {5:want} {6:one too}?
+
+{1:我}{2:不喝}{3:奶茶}。
+{1:I} {2:don't drink} {3:milk tea}.
+
+{1:怎么啦}？{2:这么}{3:生气}。
+{1:What's wrong}? You're {2:so} {3:angry}.
+
+{1:昨天}{2:有个|人}{3:说}{4:我}{5:太胖了}。
+{1:Yesterday} {2:somebody} {3:said} {4:I'm} {5:too fat}.
+
+{1:哎}，{2:不至于}。你{3:管他}做{4:什么}？
+{1:Oh}, {2:it's not that bad}. {4:What} do you {3:care about him} for?
+
+{1:他}{2:还}{3:说}，{4:为了}{5:身体健康}，我{6:应该}{7:少吃}{8:蛋糕}，{9:少喝}{10:奶茶}。
+{1:He} {2:also} {3:said} that {4:for} my {5:health} I {6:should} {7:eat less} {8:cake} and {9:drink less} {10:milk tea}.
+
+{1:不至于}，{2:你自己}{3:开心}{4:最}{5:重要}。
+{1:It's not that bad}. That {2:you} are {3:happy} is {4:the most} {5:important}.
+
+{1:可是}，{2:如果}{3:他}是{4:对的}{5:呢}？
+{1:But} {5:what} {2:if} {3:he's} {4:right}?
+
+{1:不至于}。{2:要是}{3:真的}{4:有问题}，{5:你的}{6:医生}{7:会}{8:告诉}{9:你}的。
+{1:It's not that bad}. {2:If} there were {3:really} {4:a problem}, {5:your} {6:doctor} {7:would} {8:tell} {9:you}.
+
+{1:可是}，{2:他}{3:就}是{4:我的}{5:医生}。
+{1:But} {2:he} {3:is} {4:my} {5:doctor}.
+
+{1:啊}？{2:那}{3:我}{4:还是}{5:自己}{6:喝}{7:奶茶}吧。
+{1:Oh}. {2:Then} {3:I'd} {4:better} {6:drink} my {7:milk tea} {5:by myself}.
+
+{1:不至于}，{2:就是说}{3:没那么}{4:严重}，{5:别}{6:太}{7:认真}。
+{1:不至于} {2:means} it's {3:not that} {4:serious}, {5:don't} take it {6:too} {7:seriously}.
+
+{1:如果}{2:你}{3:想}{4:学习}{5:更多}{6:有意思的}{7:汉语}，就来 {8:GoEast} {9:官网}{10:看看}{11:我们的}{12:课程}吧。
+{1:If} {2:you} {3:want} to {4:learn} {5:more} {6:interesting} {7:Chinese}, come to the {8:GoEast} {9:website} and {10:have a look at} {11:our} {12:courses}.
+
+{1:好了}，{2:这}就是{3:我们}{4:今天}{5:学习的}{6:内容}。
+{1:Right}, {2:this} is {6:what} {3:we} {5:learned} {4:today}.
+
+{1:每个}{2:周三}，{3:我们}{4:一起}{5:学习}{6:课本上}|{7:学不到的}{8:知识}。
+{1:Every} {2:Wednesday} {3:we} {5:learn} {8:things} {4:together} that you {7:can't learn} {6:from a textbook}.
+
+{1:记得}{2:点赞}、{3:关注}{4:和}{5:留言}哦。
+{1:Remember} to {2:like}, {3:follow} {4:and} {5:leave a comment}.
+
+祝{2:大家}{3:新年快乐}。
+{3:Happy New Year}, {2:everyone}.
+
+{1:我们}{2:下周三}{3:见}。
+{1:We'll} {3:meet} {2:next Wednesday}.

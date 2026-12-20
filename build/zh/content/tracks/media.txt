@@ -1,0 +1,89 @@
+@@ media | News, notices and print | 报 | Written Chinese is shorter, older and more formal than speech. Learn to swap one for the other and newspapers open up.
+STAGE notice | Notices | HSK3 | Announcements, weather, labels.
+STAGE news | Headlines | HSK5 | The verbs and formulas of the news.
+STAGE written | Written style | HSK5 | Spoken words and their print twins.
+@ weather | notice | phrases | The weather forecast | Always in this order: sky, wind, temperature
+- 明天白天晴转多云。 | Tomorrow: sunny, turning cloudy.
+- 最高气温二十八度。 | Highest temperature 28 degrees.
+- 最低气温零下三度。 | Lowest temperature minus three.
+- 北风三到四级。 | North wind, force three to four.
+- 局部地区有雷阵雨。 | Thunderstorms in places.
+- 空气质量良好。 | Air quality: good.
+- 请注意防晒。 | Please protect yourself from the sun.
+- 受台风影响，部分航班取消。 | Some flights are cancelled because of the typhoon.
+@ announce | notice | phrases | Over the loudspeaker | Stations, trains, shops
+- 列车即将进站，请站在黄线以外。 | The train is approaching; please stand behind the yellow line.
+- 请先下后上。 | Please let passengers off first.
+- 下一站，人民广场。 | Next stop: People’s Square.
+- 请给需要帮助的乘客让个座。 | Please offer your seat to those who need it.
+- 女士们、先生们，我们的飞机就要起飞了。 | Ladies and gentlemen, our plane is about to take off.
+- 请系好安全带。 | Please fasten your seat belt.
+- 很抱歉地通知您，航班晚点了。 | We regret to inform you that the flight is delayed.
+- 本店今天营业到晚上十点。 | This shop is open until 10 p.m. today.
+@ headline | news | transform | Headline verbs | Two syllables, no 了
+COLS ja:In the news | plain:In conversation
+- 举行 | 开（会） | to hold (a meeting)
+- 发布 | 告诉大家 | to release, to publish
+- 宣布 | 说 | to announce
+- 表示 | 说 | to state
+- 指出 | 说 | to point out
+- 呼吁 | 请大家 | to call for
+- 增长 | 变多了 | to grow
+- 下降 | 变少了 | to fall
+- 突破 | 超过了 | to break through, to pass
+- 启动 | 开始 | to launch
+- 落实 | 真的去做 | to put into practice
+- 引发 | 让……发生 | to trigger
+- 赴 | 去 | to travel to
+- 抵达 | 到 | to arrive in
+@ frame | news | phrases | How a report is built | Formulas that open and close the news
+- 据报道，…… | It is reported that …
+- 据了解，…… | It is understood that …
+- 截至目前，…… | As of now, …
+- 有关部门表示，…… | The authorities say …
+- 专家认为，…… | Experts believe …
+- 与去年同期相比，…… | Compared with the same period last year, …
+- 值得注意的是，…… | It is worth noting that …
+- 事故原因正在调查中。 | The cause of the accident is under investigation.
+- 目前没有人员伤亡。 | There are no casualties at present.
+@ short | news | transform | Shortened names | The news takes one character from each word
+COLS ja:Short | plain:In full
+- 中美 | 中国和美国 | China and the United States
+- 高考 | 高等学校招生考试 | university entrance exam
+- 环保 | 环境保护 | environmental protection
+- 超市 | 超级市场 | supermarket
+- 地铁 | 地下铁路 | underground
+- 空调 | 空气调节器 | air conditioner
+- 外贸 | 对外贸易 | foreign trade
+- 公交 | 公共交通 | public transport
+- 央行 | 中央银行 | central bank
+- 春运 | 春节运输 | the Spring Festival travel rush
+@ written | written | transform | Speech and print | The same meaning in two registers
+COLS plain:You say | ja:You read
+- 和 | 与 / 及 | and
+- 但是 | 然而 | but, however
+- 因为 | 由于 | because of
+- 所以 | 因此 | therefore
+- 如果 | 若 | if
+- 现在 | 目前 | at present
+- 马上 | 立即 | immediately
+- 都 | 均 | all
+- 这个 | 该 | this, the said
+- 没有 | 无 | without, no
+- 要 | 需 | need to
+- 在 | 于 | in, at, on
+- 帮助 | 协助 | to assist
+- 买 | 购买 | to purchase
+- 用 | 使用 | to use
+- 很多 | 大量 | a great deal of
+@ essay | written | phrases | Building an argument | The joints of an essay
+- 首先，……其次，……最后，…… | First … second … finally …
+- 众所周知，…… | As everyone knows, …
+- 从某种意义上说，…… | In a sense, …
+- 换句话说，…… | In other words, …
+- 以……为例，…… | Take … as an example
+- 事实证明，…… | The facts show that …
+- 由此可见，…… | From this it can be seen that …
+- 综上所述，…… | To sum up, …
+- 有人认为……，也有人认为…… | Some believe …, while others …
+- 我个人认为，…… | Personally, I think …

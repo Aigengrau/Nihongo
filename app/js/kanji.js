@@ -8,7 +8,7 @@
 // a card came up as a bare character, then "ニチ・ジツ・ひ" and no English at
 // all. Everything kanji-shaped now goes through here.
 import * as data from './data.js';
-import { esc, wordHTML, openSheet, openWordSheet } from './ui.js';
+import { esc, wordHTML, nameOf, openSheet, openWordSheet } from './ui.js';
 import { L } from './lang/index.js';
 
 export const meaning = (k, n = 3) => (k?.m || []).slice(0, n).join(', ');
@@ -48,6 +48,7 @@ export const readingsHTML = (k) => L.char.rows(k).map(([label, text], n) => `
 export async function openChar(c) {
   const all = await kanjiByChar(data.LEVELS);
   if (all.has(c)) openKanjiSheet(all.get(c));
+  return all.has(c);
 }
 
 /** The full card for one character, as a bottom sheet. */
@@ -70,7 +71,7 @@ export async function openKanjiSheet(k) {
       </div>` : ''}
     ${examples.length ? `<h3 class="section-title">${esc(L.char.sheetWords)}</h3>
       <div class="list">
-        ${examples.map((w) => `<button class="wrow" data-word="${esc(w.w)}">
+        ${examples.map((w) => `<button class="wrow" data-word="${esc(nameOf(w))}">
           <span class="wrow-main"><span class="wrow-jp" ${L.attr}>${wordHTML(w)}</span>
           <span class="wrow-en">${esc((w.m || []).slice(0, 2).join(', '))}</span></span></button>`).join('')}
       </div>` : ''}

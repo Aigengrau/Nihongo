@@ -1,0 +1,73 @@
+# id: eK4WiZY1Tts
+# lv: HSK4
+# title: What does "eating melon" mean?
+# topic: slang
+
+{1:你}{2:干什么}呢？
+{2:What are} {1:you} {2:doing}?
+
+{1:我在}{2:吃瓜}呢。
+{1:I'm} {2:eating melon}.
+
+{2:吃}{1:什么}{3:瓜}呀？
+{1:What} {3:melon} are you {2:eating}?
+
+{1:你看}{2:楼下}{3:那}{4:两个人}。
+{1:Look at} {3:those} {4:two people} {2:downstairs}.
+
+{1:哎}，{2:他们两个}{3:旁边}{4:怎么}{5:这么多}{6:人}呢？
+{1:Hey}, {4:why} are there {5:so many} {6:people} {3:around} {2:the two of them}?
+
+{1:我觉得}{2:可能}{3:是在吵架}。
+{1:I think} {3:they're} {2:maybe} {3:having a row}.
+
+{1:不是吧}，{2:我觉得}{3:应该是}{4:工作上的}{5:问题}。
+{1:Surely not}. {2:I think} {3:it's probably} a {4:work} {5:problem}.
+
+{1:嗯}。
+{1:Mm}.
+
+{1:我觉得}{2:他们}{3:可能}{4:要}{5:分手}了。
+{1:I think} {2:they're} {3:maybe} {4:about to} {5:break up}.
+
+{1:哎}，{2:你快看}，{3:那个人}{4:跪下了}，{5:还}{6:拿出了}{7:一个东西}呢。
+{1:Hey}, {2:look, quick}! {3:That one} has {4:gone down on one knee}, {5:and} {6:taken out} {7:something}.
+
+{1:那是}{2:戒指}。
+{1:That's} a {2:ring}.
+
+{1:啊}，{2:原来}{3:他}{4:在求婚}呐。
+{1:Ah}, {2:so} {3:he's} {4:proposing}!
+
+{1:嘿嘿}，{2:我们}{3:可真是}{4:现场}{5:吃瓜}呀。
+{1:Hee hee}, {2:we're} {3:really} {5:eating melon} {4:live on the spot}.
+
+{1:嗯}。
+{1:Mm}.
+
+“{1:瓜}”{2:在口语里}{3:可以}{4:表示}{5:热点}{6:事件}。
+{2:In spoken Chinese} {1:melon} {3:can} {4:mean} a {5:hot} {6:story}.
+
+“{1:吃瓜}”{2:就是}{3:讨论}、{4:关注}{5:热点}{6:事件}。
+"{1:Eating melon}" {2:is} {3:talking about} and {4:following} a {5:hot} {6:story}.
+
+{1:今天}{2:你}{3:吃瓜}了{4:吗}？
+{4:Have} {2:you} {3:eaten melon} {1:today}?
+
+{1:欢迎}{2:分享}{3:给我们}。
+You're {1:welcome} to {2:share} it {3:with us}.
+
+{1:如果}{2:你}{3:想}{4:学习}{5:更多}{6:有意思的}{7:中文}，就来 {8:GoEast} {9:官网}{10:看看}{11:我们的}{12:课程}吧。
+{1:If} {2:you} {3:want} to {4:learn} {5:more} {6:interesting} {7:Chinese}, come to the {8:GoEast} {9:website} and {10:have a look at} {11:our} {12:courses}.
+
+{1:好了}，{2:这}就是{3:我们}{4:今天}{5:学习的}{6:内容}。
+{1:Right}, {2:this} is {6:what} {3:we} {5:learned} {4:today}.
+
+{1:每个}{2:周三}，{3:我们}{4:一起}{5:学习}{6:课本上}|{7:学不到的}{8:汉语}。
+{1:Every} {2:Wednesday} {3:we} {5:learn} {8:Chinese} {4:together} that you {7:can't learn} {6:from a textbook}.
+
+{1:记得}{2:点赞}、{3:关注}{4:和}{5:留言}哦。
+{1:Remember} to {2:like}, {3:follow} {4:and} {5:leave a comment}.
+
+{1:我们}{2:下周三}{3:见}。
+{1:We'll} {3:meet} {2:next Wednesday}.

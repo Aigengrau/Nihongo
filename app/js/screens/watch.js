@@ -213,7 +213,7 @@ export async function player({ params, view, setChrome }) {
         // Our own captions render below the player; when they are not baked
         // yet, fall back to YouTube's own so the screen is still useful.
         cc_load_policy: cues.length ? 0 : 1,
-        cc_lang_pref: L.id,
+        cc_lang_pref: doc.cc || L.id,   // which of a video's tracks: zh-Hans, not just zh
         rel: 0, modestbranding: 1, iv_load_policy: 3,
       },
       events: {

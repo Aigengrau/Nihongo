@@ -1,0 +1,49 @@
+# id: PPNb_gLukuI
+# lv: HSK3
+# title: My phone is in the taxi
+# topic: getting around
+
+{1:小李}{2:今天}{3:下班}{4:后}，
+{4:After} {1:Xiao Li} {3:finished work} {2:today},
+
+{1:去}{2:健身房}{3:锻炼}。
+he {1:went} to the {2:gym} to {3:work out}.
+
+他{1:运动完}{2:后}，{3:觉得}{4:很累}，
+{2:After} {1:exercising}, he {3:felt} {4:very tired},
+
+{1:就}{2:打了}{3:一辆}{4:出租车}{5:回家}。
+{1:so} he {2:took} {3:a} {4:taxi} {5:home}.
+
+{1:到家}{2:后}，他{3:躺}在{4:沙发}{5:上}，
+{2:After} {1:getting home}, he {3:lay} {5:on} the {4:sofa},
+
+{1:正}{2:想}{3:玩}{4:手机}，
+{1:just} {2:about} to {3:play with} his {4:phone},
+
+{1:却}{2:发现}{3:口袋}{4:是空的}。
+{1:but} {2:found} that his {3:pocket} {4:was empty}.
+
+“{1:我的}{2:手机}{3:呢}？”
+"{3:Where's} {1:my} {2:phone}?"
+
+{1:小李}{2:一下子}{3:紧张}{4:起来}，
+{1:Xiao Li} {2:all at once} {4:got} {3:nervous}
+
+{1:突然}{2:想起}：
+and {1:suddenly} {2:remembered}:
+
+{1:手机}{2:可能}{3:落在}{4:出租车上}了。
+he had {2:maybe} {3:left} the {1:phone} {4:in the taxi}.
+
+他{1:立刻}用{2:电脑}{3:登录}{4:自己的}{5:账号}，
+He {1:immediately} {3:logged in} to {4:his own} {5:account} on the {2:computer}
+
+{1:尝试}{2:定位}{3:手机}的{4:位置}，
+and {1:tried} to {2:locate} the {3:phone's} {4:position},
+
+{1:发现}{2:它}{3:还}{4:在路上}。
+{1:finding} that {2:it} was {3:still} {4:on the road}.
+
+{1:点击}{2:下方}{3:链接}{4:观看}{5:完整}{6:视频}。
+{1:Tap} the {3:link} {2:below} to {4:watch} the {5:full} {6:video}.

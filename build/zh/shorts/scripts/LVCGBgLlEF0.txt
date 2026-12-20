@@ -1,0 +1,52 @@
+# id: LVCGBgLlEF0
+# lv: HSK3
+# title: What shall we have tonight?
+# topic: food
+
+{1:老婆}，{2:今天}{3:晚上}{4:想}{5:吃}{6:什么}呢？
+{1:Darling}, {6:what} do you {4:feel like} {5:eating} {2:this} {3:evening}?
+
+{1:嗯}，{2:我}{3:今天}{4:有点}{5:想}{6:吃}{7:意大利面}。
+{1:Mm}, {2:I} {4:rather} {5:feel like} {6:eating} {7:pasta} {3:today}.
+
+{1:你}{2:觉得}{3:呢}？
+{3:What} do {1:you} {2:think}?
+
+{1:听起来}{2:不错}！
+{1:Sounds} {2:good}!
+
+{1:我们}{2:冰箱里}{3:有}{4:什么}{5:材料}呢？
+{4:What} {5:ingredients} do {1:we} {3:have} {2:in the fridge}?
+
+{1:让}{2:我}{3:看看}……
+{1:Let} {2:me} {3:look} …
+
+{1:我们}{2:有}{3:番茄酱}、{4:洋葱}、{5:培根}{6:和}{7:黄瓜}。
+{1:We} {2:have} {3:tomato sauce}, {4:onions}, {5:bacon} {6:and} {7:cucumber}.
+
+{1:好像}{2:没有}{3:意大利面}{4:了}。
+{1:It looks as if} there's {2:no} {3:pasta} {4:left}.
+
+{1:那}{2:我}{3:去}{4:超市}{5:买}{6:点}{7:意大利面}。
+{1:Then} {2:I'll} {3:go} to the {4:supermarket} and {5:buy} {6:some} {7:pasta}.
+
+{1:我们}{2:还}{3:需要}{4:别的}{5:材料}吗？
+Do {1:we} {3:need} any {4:other} {5:ingredients} {2:as well}?
+
+{1:我们}{2:需要}{3:些}{4:蘑菇}{5:和}{6:奶酪}。
+{1:We} {2:need} {3:some} {4:mushrooms} {5:and} {6:cheese}.
+
+{1:好的}，{2:一会儿}{3:回来}{4:做}{5:晚饭}。
+{1:OK}, I'll be {3:back} {2:in a little while} to {4:make} {5:dinner}.
+
+{1:你}{2:想}{3:吃}{4:哪种}{5:口味的}{6:意大利面}？
+{4:Which} {5:flavour} of {6:pasta} would {1:you} {2:like} to {3:eat}?
+
+{1:来个}{2:番茄}{3:培根}{4:口味}的吧，
+{1:Let's have} the {2:tomato} and {3:bacon} {4:one}.
+
+我{1:最}{2:喜欢}{3:这个}{4:口味}了！
+I {2:like} {3:this} {4:flavour} {1:best}!
+
+{1:好的}，{2:那}{3:我}{4:去}{5:买}{6:材料}啦。
+{1:OK}, {2:then} {3:I'm} {4:off} to {5:buy} the {6:ingredients}.

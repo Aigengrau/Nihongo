@@ -1,0 +1,43 @@
+# id: Cz99z7SdLZQ
+# lv: HSK3
+# title: Waking up without an alarm
+# topic: at home
+
+{1:琳琳}{2:这周}{3:工作}{4:很忙}，
+{1:Linlin} was {4:very busy} at {3:work} {2:this week}
+
+{1:非常}{2:累}。
+and {1:extremely} {2:tired}.
+
+{1:周六}她{2:休息}，
+{1:On Saturday} she was {2:off}
+
+{1:睡到了}{2:自然醒}。
+and {1:slept until} she {2:woke by herself}.
+
+{1:起床}{2:后}，她{3:倒了}{4:一杯}{5:咖啡}，
+{2:After} {1:getting up}, she {3:poured} {4:a cup of} {5:coffee}
+
+{1:吃了}{2:两个}{3:可颂面包}。
+and {1:ate} {2:two} {3:croissants}.
+
+{1:早饭}{2:后}，她{3:准备}{4:收拾}{5:房间}。
+{2:After} {1:breakfast}, she {3:got ready} to {4:tidy} her {5:room}.
+
+{1:首先}，她{2:换下了}{3:床单}{4:和}{5:被套}，
+{1:First} she {2:took off} the {3:sheets} {4:and} the {5:duvet cover}
+
+把{1:它们}{2:和}{3:几件}{4:衣服}
+and {1:those}, {2:with} {3:a few} {4:clothes},
+
+{1:一起}{2:放进}{3:洗衣机}。
+she {2:put} {1:together} {2:into} the {3:washing machine}.
+
+{1:然后}，她{2:整理了}{3:书桌}，
+{1:Then} she {2:cleared up} her {3:desk}
+
+{1:拖了}{2:地板}。
+and {1:mopped} the {2:floor}.
+
+{1:点击}{2:下方}{3:链接}{4:观看}{5:完整}{6:视频}。
+{1:Tap} the {3:link} {2:below} to {4:watch} the {5:full} {6:video}.

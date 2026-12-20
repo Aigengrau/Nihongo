@@ -1,0 +1,49 @@
+# id: stHkBcggccc
+# lv: HSK3
+# title: I hate Mondays
+# topic: at home
+
+{1:周末}{2:过得}{3:好快}，
+The {1:weekend} {2:went by} {3:so fast}.
+
+{1:又}{2:到}{3:星期一}了。
+{2:It's} {3:Monday} {1:again}.
+
+{1:早上}，{2:闹钟}{3:响了}。
+{1:In the morning} the {2:alarm} {3:rang}.
+
+我{1:困得}{2:眼睛}{3:都}{4:睁不开}。
+I was {1:so sleepy} that I {4:couldn't} {3:even} {4:open} my {2:eyes}.
+
+{1:关掉}{2:闹钟}，
+I {1:turned off} the {2:alarm},
+
+我{1:伸了个懒腰}，
+{1:had a good stretch}
+
+{1:慢慢}{2:坐起来}。
+and {1:slowly} {2:sat up}.
+
+我{1:放了}{2:喜欢的}{3:音乐}，
+I {1:put on} some {3:music} {2:I like}
+
+去{1:洗脸}、{2:刷牙}。
+and went to {1:wash my face} and {2:brush my teeth}.
+
+{1:然后}，{2:喝了}{3:一杯}{4:咖啡}，
+{1:Then} I {2:drank} {3:a cup of} {4:coffee}
+
+{1:吃了}{2:一个}{3:巧克力}{4:面包}。
+and {1:ate} {2:a} {3:chocolate} {4:bun}.
+
+我{1:简单地}{2:化了}个{2:妆}，
+I {2:put on} a bit of {2:make-up}, {1:nothing much},
+
+{1:换好}{2:衣服}，
+{1:changed} my {2:clothes}
+
+{1:出门}去{2:坐}{3:公交车}。
+and {1:went out} to {2:catch} the {3:bus}.
+
+{1:点击}{2:下方}{3:链接}{4:观看}{5:完整}{6:视频}。
+{1:Tap} the {3:link} {2:below} to {4:watch} the {5:full} {6:video}.

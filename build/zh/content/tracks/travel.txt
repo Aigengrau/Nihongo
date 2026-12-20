@@ -1,0 +1,95 @@
+@@ travel | Travel | 游 | Getting through China on your own feet: the station, the hotel, the menu, the phone that pays for everything. Learn these as whole sentences and swap the noun.
+STAGE first | First day | HSK1 | Sentences you need in the first hours.
+STAGE around | Getting around | HSK2 | Trains, tickets and directions.
+STAGE trouble | When things go wrong | HSK3 | Lost things, illness, complaints.
+@ arrive | first | phrases | Off the plane | Passport desk, SIM card, the way into town
+- 我是来旅游的。 | I’m here as a tourist.
+- 我来出差。 | I’m here on business.
+- 我打算待两个星期。 | I plan to stay for two weeks.
+- 请问，在哪儿可以买电话卡？ | Excuse me, where can I buy a SIM card?
+- 这儿有无线网吗？ | Is there Wi-Fi here? | People also just say 有 Wi-Fi 吗？
+- 密码是多少？ | What’s the password?
+- 去市中心怎么走最方便？ | What’s the easiest way into the centre?
+- 我不会说很多汉语，请慢一点儿。 | I don’t speak much Chinese; slowly, please.
+- 你能写下来吗？ | Could you write it down?
+@ pay | first | phrases | Paying | Nearly everything is paid by phone; cash is legal and sometimes a surprise
+NOTE Shops show a code (二维码) and you scan it, or they scan yours. Set up Alipay (支付宝) or WeChat (微信) with a foreign card before you travel.
+- 多少钱？ | How much is it?
+- 可以用现金吗？ | Can I pay cash?
+- 可以刷卡吗？ | Can I pay by card?
+- 我扫你还是你扫我？ | Do I scan you, or do you scan me?
+- 我扫码付款。 | I’ll pay by scanning the code.
+- 付好了。 | Paid.
+- 能便宜一点儿吗？ | Can you make it a little cheaper? | Fine at markets and small stalls, not in shops with price tags.
+- 我再看看。 | I’ll keep looking. | The polite way to leave without buying.
+- 可以开发票吗？ | Could I have an official receipt?
+@ eat | first | phrases | Eating out | From the door to the bill
+- 几位？ | How many of you? | The first thing you will hear.
+- 两位。 | Two.
+- 服务员，点菜！ | Waiter, we’d like to order! | Calling across the room is normal, not rude.
+- 有英文菜单吗？ | Do you have an English menu?
+- 这个是什么？ | What is this?
+- 来一份这个。 | One of these, please. | 来 is how you order: “bring”.
+- 不要辣。 | Not spicy, please.
+- 少放点儿盐。 | Go easy on the salt.
+- 我不吃肉。 | I don’t eat meat.
+- 我对花生过敏。 | I’m allergic to peanuts.
+- 我吃饱了。 | I’m full.
+- 买单！ | The bill, please!
+- 可以打包吗？ | Can I take the rest with me?
+@ hotel | first | phrases | At the hotel | Check in, ask, check out
+- 我订了一个房间。 | I’ve booked a room.
+- 这是我的护照。 | Here is my passport.
+- 早餐几点开始？ | What time does breakfast start?
+- 房间里太热了，空调坏了。 | It’s too hot in the room; the air conditioning is broken.
+- 能换一个房间吗？ | Could I change rooms?
+- 我想多住一晚。 | I’d like to stay one more night.
+- 几点退房？ | What time is check-out?
+- 行李可以放在这儿吗？ | Can I leave my luggage here?
+@ way | around | phrases | Asking the way | Short questions, and the answers you will get
+- 请问，地铁站在哪儿？ | Excuse me, where’s the underground station?
+- 离这儿远吗？ | Is it far from here?
+- 走路要多长时间？ | How long does it take on foot?
+- 一直往前走。 | Go straight ahead.
+- 到路口往右拐。 | Turn right at the junction.
+- 过马路就到了。 | Cross the street and you’re there.
+- 在银行旁边。 | It’s next to the bank.
+- 你走错了。 | You’re going the wrong way.
+- 我迷路了。 | I’m lost.
+@ train | around | phrases | Trains and taxis | High-speed rail, the underground, the app
+NOTE Train tickets are tied to your passport: you show it instead of a ticket. Stations are the size of airports, so come an hour early.
+- 我要一张去上海的高铁票。 | One high-speed ticket to Shanghai, please.
+- 明天上午的还有吗？ | Is there anything left for tomorrow morning?
+- 要二等座。 | Second class.
+- 在哪个检票口？ | Which gate is it?
+- 这是我的座位。 | This is my seat.
+- 下一站是哪儿？ | What’s the next stop?
+- 在哪儿换车？ | Where do I change?
+- 师傅，去机场。 | To the airport, please. | 师傅 is how you address a driver.
+- 请打表。 | Please use the meter.
+- 在这儿停就行。 | You can stop here.
+@ help | trouble | phrases | Help | The sentences you hope not to need
+- 帮帮我！ | Help me!
+- 请帮我叫救护车。 | Please call me an ambulance. | The number is 120.
+- 请报警！ | Please call the police! | The number is 110.
+- 我的钱包丢了。 | I’ve lost my wallet.
+- 我的手机被偷了。 | My phone has been stolen.
+- 我不舒服，想看医生。 | I don’t feel well; I’d like to see a doctor.
+- 我头疼，还发烧。 | I have a headache and a fever.
+- 附近有药店吗？ | Is there a chemist’s nearby?
+- 这个药一天吃几次？ | How many times a day do I take this?
+- 我要给大使馆打电话。 | I need to phone my embassy.
+@ signs | around | transform | Signs you will see | The words on doors, platforms and walls
+COLS ja:Sign | plain:In plain words
+- 入口 | 从这儿进去 | entrance
+- 出口 | 从这儿出去 | exit
+- 推 | 往前推 | push
+- 拉 | 往后拉 | pull
+- 男 / 女 | 男的 / 女的 | gents / ladies
+- 禁止吸烟 | 不可以抽烟 | no smoking
+- 禁止拍照 | 不可以照相 | no photographs
+- 小心地滑 | 地上很滑，小心 | careful, slippery floor
+- 请勿触摸 | 别用手摸 | please do not touch
+- 暂停服务 | 现在不能用 | out of service
+- 售票处 | 买票的地方 | ticket office
+- 免费 | 不要钱 | free of charge

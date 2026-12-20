@@ -1,0 +1,72 @@
+# word | pinyin | part | meaning | how common (Zipf, 3 = once in a million words) — what CC-CEDICT lacks or says badly
+不了 | bu liǎo | u | can’t … (after a verb: 去不了, can’t go) | 4.2
+T恤 | T xù | n | T-shirt | 4
+卡拉OK | kǎ lā O K | n | karaoke | 3.6
+汤姆 | Tāng mǔ | N | Tom | 4.6
+玛丽 | Mǎ lì | N | Mary | 4.4
+约翰 | Yuē hàn | N | John | 4.2
+小明 | Xiǎo míng | N | Xiao Ming (the name every textbook uses) | 3.9
+小红 | Xiǎo hóng | N | Xiao Hong (a woman’s name) | 3.4
+小李 | Xiǎo Lǐ | N | Li (friendly, to somebody younger) | 3.4
+小雨 | xiǎo yǔ | n | light rain (Xiǎo Yǔ is also a girl’s name) | 3.4
+大雨 | dà yǔ | n | heavy rain | 3.9
+雨天 | yǔ tiān | n | rainy day | 3.3
+几点 | jǐ diǎn | r | what time | 4.2
+多大 | duō dà | r | how old; how big | 4.4
+多长 | duō cháng | r | how long | 3.9
+多高 | duō gāo | r | how tall; how high | 3.6
+多远 | duō yuǎn | r | how far | 3.8
+多久 | duō jiǔ | r | how long (time) | 4.3
+什么时候 | shén me shí hou | r | when | 4.6
+好了 | hǎo le | l | all right; done; that’s enough | 4.6
+行了 | xíng le | l | OK; that’s enough | 4
+对了 | duì le | l | that’s right; by the way | 4.3
+这时候 | zhè shí hou | n | at this moment; then | 4.2
+那时候 | nà shí hou | n | at that time; then | 4.2
+有时候 | yǒu shí hou | d | sometimes | 4.4
+微信 | Wēi xìn | N | WeChat | 4.6
+支付宝 | Zhī fù bǎo | N | Alipay | 4
+外卖员 | wài mài yuán | n | food delivery rider | 3.3
+共享单车 | gòng xiǎng dān chē | n | shared bike | 3.4
+朋友圈 | péng you quān | n | WeChat Moments; circle of friends | 4
+网红 | wǎng hóng | n | Internet celebrity | 3.9
+点赞 | diǎn zàn | v | to like (a post) | 3.9
+加微信 | jiā Wēi xìn | v | to add on WeChat | 3.2
+扫码 | sǎo mǎ | v | to scan a QR code | 3.6
+一点 | yī diǎn | m | a bit; a little; one o’clock | 5.6
+一会 | yī huì | m | a while; a moment | 4.4
+没什么 | méi shén me | l | it’s nothing; never mind | 4.4
+很多 | hěn duō | m | many; a lot of | 5.8
+小张 | Xiǎo Zhāng | N | Zhang (friendly, to somebody younger) | 3.4
+小王 | Xiǎo Wáng | N | Wang (friendly, to somebody younger) | 3.4
+小白 | Xiǎo bái | N | Xiaobai, “Little White” (a name for a pet); a complete beginner | 3.2
+大黄 | Dà huáng | N | Dahuang, “Big Yellow” (a name for a dog) | 2.9
+花花 | Huā hua | N | Huahua, “Flower” (a name for a pet) | 2.9
+琳琳 | Lín lin | N | Linlin (a woman’s name) | 2.8
+楚楚 | Chǔ chu | N | Chuchu (a woman’s name) | 2.8
+冬冬 | Dōng dong | N | Dongdong (a boy’s name) | 2.8
+桐桐 | Tóng tong | N | Tongtong (a child’s name) | 2.6
+睿睿 | Ruì rui | N | Ruirui (a child’s name) | 2.6
+晓梅 | Xiǎo méi | N | Xiaomei (a woman’s name) | 2.8
+止泻药 | zhǐ xiè yào | n | medicine for diarrhoea | 2.6
+自然醒 | zì rán xǐng | v | to wake up by oneself, without an alarm | 3
+环球影城 | Huán qiú Yǐng chéng | N | Universal Studios | 3
+大阪城 | Dà bǎn chéng | N | Osaka Castle | 2.8
+洗衣液 | xǐ yī yè | n | liquid detergent | 2.8
+家门口 | jiā mén kǒu | n | one’s front door; on one’s doorstep | 3.6
+下一站 | xià yí zhàn | n | the next stop | 3.3
+馅料 | xiàn liào | n | filling (of a dumpling, a bun) | 2.8
+可颂 | kě sòng | n | croissant | 2.6
+完整版 | wán zhěng bǎn | n | the full version | 3.3
+懒腰 | lǎn yāo | n | a stretch (伸懒腰, to stretch) | 3
+大怨种 | dà yuàn zhǒng | n | mug; person who always ends up paying (slang) | 2.6
+哦 | o | u | (at the end of a sentence: friendly, a small reminder) | 4
+哦 | ò | l | oh; I see | 5
+艾菲尔铁塔 | Ài fēi ěr Tiě tǎ | N | the Eiffel Tower (also 埃菲尔铁塔) | 2.8
+蒙田大道 | Méng tián Dà dào | N | Avenue Montaigne (in Paris) | 2.2
+代表性 | dài biǎo xìng | n | being typical (有代表性, typical; representative) | 3.4
+法式 | fǎ shì | a | French-style | 3.2
+热点 | rè diǎn | n | hot topic; hot spot | 4
+吃瓜 | chī guā | v | to follow the gossip as a spectator (slang: “to eat melon”) | 3.2
+意大利面 | Yì dà lì miàn | n | pasta; spaghetti | 3.4
+呐 | na | u | (at the end of a sentence: 呢 + 啊, emphatic) | 3.6

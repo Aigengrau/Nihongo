@@ -1,0 +1,58 @@
+# id: 7bnnoC0meJs
+# lv: HSK4
+# title: A "gift" from Xiaobai
+# topic: animals
+
+{1:有}{2:一个}{3:护士}{4:姐姐}，
+{1:There was} {2:a} {4:young} {3:nurse}
+
+她在{1:动物医院}{2:上班}。
+who {2:worked} at an {1:animal hospital}.
+
+{1:一天}{2:早上}，
+{1:One} {2:morning},
+
+她在{1:上班的}{2:路上}
+{2:on her way} {1:to work},
+
+{1:遇到了}{2:一只}{3:受伤的}{4:流浪}{5:猫}。
+she {1:came across} {2:an} {3:injured} {4:stray} {5:cat}.
+
+她{1:决定}把{2:它}{3:带到}{4:动物医院}。
+She {1:decided} to {3:take} {2:it} to the {4:animal hospital}.
+
+{1:医生}和{2:护士}{3:立刻}{4:给小猫}{5:检查}，
+The {1:doctor} and the {2:nurse} {3:at once} {5:examined} {4:the kitten}
+
+{1:并且}{2:治疗}。
+{1:and} {2:treated} it.
+
+{1:因为}{2:它}是{3:白色的}，
+{1:Because} {2:it} was {3:white},
+
+{1:大家}就{2:叫}{3:它}“{4:小白}”。
+{1:everyone} {2:called} {3:it} {4:Xiaobai}, Little White.
+
+{1:几天}{2:后}，
+{1:A few days} {2:later}
+
+{1:小白}{2:很快}就{3:好了}。
+{1:Xiaobai} was {2:soon} {3:well again}.
+
+{1:所以}{2:大家}{3:决定}{4:给}{5:小白}{6:自由}，
+{1:So} {2:they} {3:decided} to {4:give} {5:Xiaobai} its {6:freedom}
+
+把{1:它}{2:放回}{3:街上}。
+and {2:let} {1:it} {2:go} {3:on the street} again.
+
+{1:没想到的是}，
+{1:What nobody expected}:
+
+{1:第二天}，
+{1:the next day}
+
+{1:小白}{2:竟然}{3:自己}{4:跑回来了}。
+{1:Xiaobai} {2:actually} {4:came running back} {3:by itself}.
+
+{1:点击}{2:下方}{3:链接}{4:观看}{5:完整}{6:视频}。
+{1:Tap} the {3:link} {2:below} to {4:watch} the {5:full} {6:video}.

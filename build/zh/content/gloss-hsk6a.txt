@@ -1,0 +1,745 @@
+于 | in; at; to; from (written) | prep
+看 kān | to look after; to watch over | v
+成 | to become; to succeed; OK | v
+则 | then; (written: on the other hand) | conj
+因 | because of; cause | conj
+属 | to belong to; to be born in the year of (an animal) | v
+编辑 | to edit; editor | v
+皇帝 | emperor | n
+革命 | revolution | n
+群众 | the masses; the people | n
+杀 | to kill | v
+清 | clear; the Qing dynasty | adj
+未 | not yet; not (written) | adv
+兵 | soldier; troops | n
+除 | except; besides; to divide | prep
+中央 | centre; central (government) | n
+州 | state; prefecture | n
+战争 | war | n
+政策 | policy | n
+资本 | capital (money) | n
+权力 | power; authority | n
+虽 | although (written) | conj
+投资 | to invest; investment | v
+公民 | citizen | n
+剑 | sword | n
+神 | god; spirit; magical | n
+部队 | troops; army unit | n
+官 | government official | n
+集团 | group (of companies) | n
+望 | to gaze; to hope | v
+制 | to make; system | v
+基地 | base | n
+军队 | army | n
+黄 | yellow | adj
+镇 | town | n
+尽 | to use up; to the utmost | v
+啦 | (了 and 啊 in one) | pt
+斗争 | struggle; to fight | n
+法规 | laws and regulations | n
+瞧 | to look at; to see (spoken) | v
+足 | foot; enough | adj
+众人 | everybody; the crowd | n
+武器 | weapon | n
+官员 | official | n
+率 | rate | suf
+民主 | democracy; democratic | n
+师父 | master (who teaches a craft) | n
+立 | to stand; to set up | v
+人家 | other people; they; I (playfully) | pron
+货币 | currency; money | n
+总理 | prime minister; premier | n
+和平 | peace; peaceful | n
+监督 | to supervise; supervision | v
+命令 | order; to order | v
+特 | special; very (spoken) | adv
+体系 | system | n
+顶 | top; (measure word for hats); to carry on the head | n
+线 | line; thread | n
+一阵 | a burst; a short spell | num
+指挥 | to command; to conduct | v
+装备 | equipment; to equip | n
+财产 | property | n
+刺 | thorn; to stab; to prick | v
+归 | to return; to belong to | v
+皮 | skin; leather; naughty | n
+网 | net; the web | n
+机械 | machinery; mechanical | n
+科 | branch of study; hospital department | n
+理 | reason; to pay attention to; to tidy | v
+岛 | island | n
+公元 | AD; CE | n
+铺 | to spread; to pave | v
+夫人 | Mrs; madam; wife (polite) | n
+毫米 | millimetre | m
+文明 | civilisation; civilised | n
+金融 | finance; banking | n
+求 | to beg; to ask for; to seek | v
+保障 | to guarantee; safeguard | v
+宫 | palace | n
+贸易 | trade | n
+天下 | the world; all under heaven | n
+主张 | to advocate; view | v
+大臣 | minister (of a monarch) | n
+章 | chapter; seal | n
+航空 | aviation | n
+田 | field; farmland | n
+银 | silver | n
+战斗 | to fight; battle | n
+将军 | general (in the army) | n
+解 | to untie; to solve; to explain | v
+遗址 | ruins; historic site | n
+暖 | warm | adj
+人士 | person; public figure | n
+铜 | copper; bronze | n
+端 | to carry (level, with both hands); end | v
+公 | public; male (of animals) | adj
+散 | to break up; to scatter | v
+引 | to lead; to draw; to quote | v
+本身 | itself; in itself | pron
+规划 | plan; to plan (long-term) | n
+维护 | to defend; to maintain | v
+细胞 | cell (in biology) | n
+攻击 | to attack | v
+海拔 | height above sea level | n
+枪 | gun | n
+事务 | affairs; routine work | n
+天然 | natural | adj
+相应 | corresponding | v
+一时 | for a while; for the moment | n
+英雄 | hero | n
+招生 | to enrol new students | v
+发动 | to launch; to start (an engine) | v
+卷 | to roll up; to curl; (slang) to compete madly | v
+冒 | to give off; to brave; to emerge | v
+上述 | above-mentioned | adj
+招 | to recruit; to beckon; to attract | v
+至于 | as for; to go so far as to | prep
+公开 | public; open; to make public | adj
+撤销 | to cancel; to revoke | v
+核心 | core; heart | n
+解放 | to liberate; liberation | v
+平等 | equal; equality | adj
+射 | to shoot | v
+石油 | oil; petroleum | n
+团体 | group; organisation | n
+布 | cloth | n
+势力 | force; power; influence | n
+逃 | to escape; to run away | v
+外交 | diplomacy | n
+文物 | cultural relic | n
+一系列 | a series of | adj
+版 | edition; page (of a newspaper) | n
+轮 | wheel; round; turn | m
+遭到 | to suffer; to meet with | v
+扑 | to throw oneself at; to pounce on | v
+显 | to show; to be obvious | v
+业 | line of business; -ry | n
+摆 | to put; to arrange; to swing | v
+划分 | to divide up | v
+折 | to fold; to break; discount | v
+呆 | dull; blank; to stay | adj
+当下 | right now; the present | n
+毒 | poison; poisonous | n
+横 | horizontal; across | adj
+率领 | to lead; to head | v
+泥 | mud | n
+危机 | crisis | n
+爆发 | to break out; to erupt | v
+财富 | wealth | n
+打击 | to strike; blow | v
+加以 | to apply (treatment) to | v
+金属 | metal | n
+生态 | ecology | n
+素质 | quality (of a person) | n
+一带 | area around | n
+不禁 | cannot help (doing) | adv
+恨 | to hate | v
+机制 | mechanism | n
+考察 | to inspect; to study on the spot | v
+投票 | to vote | v
+吓 | to scare; to be frightened | v
+罪 | crime; guilt; suffering | n
+发育 | to grow; to develop physically | v
+户 | household; (measure word for families) | m
+环 | ring; link | n
+流通 | to circulate | v
+协调 | to coordinate; harmonious | v
+原料 | raw material | n
+职务 | post; duties | n
+贷款 | loan; to lend | n
+患者 | patient | n
+局 | bureau; office; game | n
+论坛 | forum | n
+团结 | to unite; united | v
+转移 | to shift; to transfer | v
+改造 | to transform; to remodel | v
+密 | dense; close; secret | adj
+民间 | folk; among the people | n
+盘 | plate; (measure word for dishes, games); to coil | m
+一道 | together; side by side | adv
+顾 | to look after; to attend to | v
+前提 | precondition; premise | n
+性能 | performance; function | n
+版本 | version; edition | n
+犯 | to commit; to offend | v
+局面 | situation; phase | n
+涉及 | to involve; to concern | v
+士兵 | soldier | n
+松 | loose; to loosen; pine | adj
+突破 | to break through; breakthrough | v
+逼 | to force; to press | v
+规范 | standard; to standardise | n
+害 | to harm; to cause trouble | v
+回头 | to turn one’s head; later | v
+公主 | princess | n
+箭 | arrow | n
+灭 | to go out; to put out; to wipe out | v
+社 | agency; society | n
+算是 | to count as; at last | v
+沿海 | coastal; along the coast | n
+侧 | side; to turn sideways | n
+典型 | typical; model | adj
+发行 | to issue; to release | v
+给予 | to give (written) | v
+跪 | to kneel | v
+劳动力 | labour force | n
+嘛 | (it’s obvious!) | pt
+拖 | to drag; to delay; to mop | v
+仪式 | ceremony | n
+印 | to print; mark; seal | v
+原始 | original; primitive | adj
+著作 | work; writings | n
+重建 | to rebuild | v
+祖国 | motherland | n
+编 | to weave; to compile; to make up | v
+动力 | motive power; motivation | n
+立场 | position; standpoint | n
+土壤 | soil | n
+医药 | medicine | n
+异常 | abnormal; unusually | adj
+运行 | to run; to be in operation | v
+初步 | preliminary; first | adj
+此刻 | this moment; now | n
+国王 | king | n
+极为 | extremely | adv
+砍 | to chop; to cut | v
+年度 | year (for a plan, a budget) | n
+死亡 | to die; death | v
+原理 | principle; theory | n
+败 | to lose; to be defeated | v
+补 | to mend; to make up for | v
+道德 | morals; ethics | n
+电力 | electric power | n
+高原 | plateau | n
+日益 | day by day; increasingly | adv
+上级 | superior; higher level | n
+上市 | to go on the market; to be listed | v
+盛 | flourishing; in full bloom; grand | adj
+艘 | (measure word for ships) | m
+系列 | series | n
+转身 | to turn round | v
+资产 | assets; property | n
+坚决 | firm; resolute | adj
+谈判 | to negotiate; negotiation | v
+协会 | association | n
+之所以 | the reason why … | conj
+搭 | to put up; to take (a lift, a plane) | v
+动态 | developments; dynamic | n
+夺 | to seize; to win | v
+基金 | fund | n
+人均 | per person | adj
+地质 | geology | n
+繁殖 | to breed; to reproduce | v
+过渡 | transition; to go through a transition | v
+尖 | sharp; pointed; tip | adj
+塔 | tower; pagoda | n
+听取 | to listen to (a report, advice) | v
+通信 | communication; to correspond | v
+遗产 | heritage; inheritance | n
+称号 | title; name of honour | n
+闯 | to rush; to break through | v
+当选 | to be elected | v
+公众 | the public | n
+股票 | stock; share | n
+合并 | to merge; to combine | v
+后者 | the latter | pron
+决策 | to make policy; decision | v
+肯 | to be willing to | v
+联合国 | the United Nations | n
+两岸 | both banks; mainland China and Taiwan | n
+母 | mother; female (of animals) | n
+捧 | to hold in both hands; to praise | v
+吐 tù | to vomit | v
+吐 tǔ | to spit; to say | v
+扎 | to prick; to plunge into | v
+正义 | justice; just | n
+只得 | to have no choice but to | adv
+秩序 | order (in public, in class) | n
+大师 | great master | n
+港口 | port; harbour | n
+混 | to mix; to muddle along | v
+夹 | to press from both sides; to pick up; clip | v
+模型 | model | n
+曲 | song; tune | n
+荣誉 | honour; glory | n
+塞 | to stuff; to squeeze in; to be blocked | v
+闪 | to flash; to dodge | v
+挖 | to dig | v
+未必 | not necessarily | adv
+文艺 | literature and art | n
+主管 | to be in charge; person in charge | n
+次数 | number of times | n
+公安 | public security; police | n
+流动 | to flow; to move about | v
+露 | dew; to show; to reveal | v
+片刻 | a short while; a moment | n
+识 | to know; to recognise | v
+途径 | way; channel | n
+自我 | oneself; self- | pron
+冲突 | conflict; to clash | n
+出于 | out of; because of | v
+番 | (measure word for times, talks); -fold | m
+军人 | soldier; serviceman | n
+料 | material; to expect | n
+投诉 | to complain (formally); complaint | v
+透 | to pass through; thoroughly | v
+显著 | remarkable; marked | adj
+治理 | to govern; to bring under control | v
+不许 | must not; not to allow | v
+婚姻 | marriage | n
+简介 | brief introduction | n
+就算 | even if | conj
+扩展 | to expand; to extend | v
+狼 | wolf | n
+落后 | to fall behind; backward | v
+能量 | energy | n
+睁 | to open (one’s eyes) | v
+调节 | to adjust; to regulate | v
+供应 | to supply; supply | v
+气氛 | atmosphere; mood | n
+气体 | gas | n
+情形 | situation; circumstances | n
+圈 | circle; lap; ring | n
+探索 | to explore; to probe | v
+透露 | to reveal; to leak | v
+图案 | pattern; design | n
+学会 | to learn (and be able to); learned society | v
+学位 | academic degree | n
+要素 | essential factor | n
+指示 | instructions; to point out | n
+闭 | to close; to shut | v
+测量 | to measure; to survey | v
+高新技术 | advanced new technology | n
+后期 | later stage | n
+继承 | to inherit; to carry on | v
+截止 | to end; to close (at a deadline) | v
+煤 | coal | n
+事项 | item; matter | n
+偷 | to steal; secretly | v
+歇 | to have a rest | v
+形态 | form; shape; pattern | n
+循环 | to circulate; cycle | v
+延伸 | to extend; to stretch | v
+严 | strict; tight | adj
+症状 | symptom | n
+构造 | structure; construction | n
+毫无 | not in the least; without any | v
+黑暗 | dark; darkness | adj
+划 huá | to row; to scratch; to be worth it | v
+码头 | wharf; pier | n
+与其 | rather than | conj
+职位 | position; post | n
+沉重 | heavy; serious | adj
+木材 | timber; wood | n
+确立 | to establish firmly | v
+限 | to limit; limit | v
+针 | needle; injection | n
+唉 | oh dear; (a sigh) | int
+避 | to avoid; to keep away from | v
+草原 | grassland; prairie | n
+出入 | to go in and out; discrepancy | v
+纯 | pure | adj
+高手 | expert; master | n
+个体 | individual | n
+沟 | ditch; gully | n
+姑姑 | aunt (father’s sister) | n
+轨道 | track; orbit | n
+埋 | to bury | v
+密度 | density | n
+专题 | special topic | n
+捉 | to catch; to capture | v
+钻 | to drill; to squeeze into | v
+被迫 | to be forced to | v
+病毒 | virus | n
+粉 | powder; pink; fan | n
+岗位 | post; job | n
+命名 | to name; to give a name to | v
+泡 | to soak; to make (tea); bubble | v
+频率 | frequency | n
+倾向 | tendency; to be inclined to | n
+生成 | to generate; to come into being | v
+输出 | to export; output | v
+言语 | speech; words | n
+样 | kind; look; way | m
+有机 | organic | adj
+战胜 | to defeat; to overcome | v
+周期 | cycle; period | n
+布置 | to arrange; to assign; to decorate | v
+顿时 | at once; immediately | adv
+感染 | to infect; infection | v
+合成 | to compose; synthetic | v
+混合 | to mix; mixed | v
+嫁 | to marry (of a woman) | v
+脑袋 | head | n
+消除 | to eliminate; to remove | v
+胸 | chest | n
+一身 | the whole body; a suit of | num
+占有 | to own; to occupy | v
+障碍 | obstacle; barrier | n
+得以 | to be able to; so that … can | v
+目录 | catalogue; table of contents | n
+能源 | energy resources | n
+排名 | ranking; to rank | v
+为何 | why (written) | adv
+遭受 | to suffer; to sustain | v
+策略 | strategy; tactics | n
+差异 | difference | n
+城镇 | cities and towns | n
+创办 | to found; to set up | v
+跌 | to fall; to drop | v
+夺取 | to seize; to capture | v
+愤怒 | angry; indignant | adj
+赋予 | to give; to entrust with | v
+教训 | lesson; to teach somebody a lesson | n
+评论 | to comment on; review | v
+娶 | to marry (of a man) | v
+适宜 | suitable; appropriate | adj
+消灭 | to wipe out; to die out | v
+以便 | so that; in order to | conj
+引导 | to guide; to lead | v
+杂 | mixed; miscellaneous | adj
+捕 | to catch; to arrest | v
+大都 | mostly; for the most part | adv
+得知 | to learn of; to find out | v
+凡是 | every; all (that …) | adv
+高等 | higher (education) | adj
+妙 | wonderful; ingenious | adj
+模样 | look; appearance | n
+日前 | a few days ago | n
+释放 | to release; to set free | v
+水面 | surface of the water | n
+通道 | passage; channel | n
+无疑 | no doubt; undoubtedly | v
+效应 | effect (in science, in society) | n
+争夺 | to fight over; to contend for | v
+蛋白质 | protein | n
+当初 | at that time; in the first place | n
+渡 | to cross (water) | v
+服从 | to obey | v
+覆盖 | to cover | v
+即便 | even if | conj
+考核 | to assess; to check | v
+抛 | to throw; to leave behind | v
+前者 | the former | pron
+特定 | specific; particular | adj
+也好 | whether …; might as well | pt
+创建 | to found; to create | v
+诞生 | to be born; to come into being | v
+巩固 | to consolidate; solid | v
+患 | to suffer from (an illness) | v
+进展 | to make progress; progress | v
+课题 | research topic; problem | n
+收购 | to buy up; to acquire | v
+爆炸 | to explode; explosion | v
+部位 | part (of the body) | n
+场合 | occasion; situation | n
+冲击 | impact; to pound | v
+大致 | roughly; more or less | adv
+等级 | grade; rank | n
+混乱 | chaos; confused | adj
+基因 | gene | n
+老太太 | old lady | n
+平方米 | square metre | m
+牵 | to lead by the hand; to pull | v
+取代 | to replace | v
+神经 | nerve | n
+太空 | outer space | n
+委托 | to entrust | v
+相连 | to be joined; to be linked | v
+眼光 | eye; judgement; way of looking at things | n
+砖 | brick | n
+岸 | bank; shore; coast | n
+代理 | to act as agent; agent | v
+会见 | to meet with (officially) | v
+街头 | street; street corner | n
+净 | clean; net; only | adj
+俱乐部 | club | n
+雷 | thunder | n
+理性 | reason; rational | adj
+配套 | to form a complete set | v
+频繁 | frequent | adj
+手臂 | arm | n
+特性 | characteristic; property | n
+维生素 | vitamin | n
+为止 | until; up to | v
+兴起 | to rise; to spring up | v
+血液 | blood | n
+一口气 | in one go; one breath | adv
+以往 | in the past; formerly | n
+原本 | originally | adv
+摆脱 | to get rid of; to break away from | v
+趁 | to take advantage of (a time, a chance) | prep
+承诺 | to promise; promise | v
+带领 | to lead; to guide | v
+公告 | announcement; notice | n
+绘画 | painting; drawing | n
+聚集 | to gather; to assemble | v
+可怜 | pitiful; to pity | adj
+贫困 | poor; poverty | adj
+撒 | to scatter; to sprinkle | v
+手法 | technique; trick | n
+推行 | to carry out; to introduce | v
+陷入 | to sink into; to be caught up in | v
+携带 | to carry; to take along | v
+元素 | element | n
+才能 | talent; ability | n
+采购 | to purchase; buyer | v
+当今 | today; the present time | n
+抵抗 | to resist; resistance | v
+渠道 | channel; way | n
+射击 | to shoot; shooting | v
+通用 | in common use; interchangeable | v
+媳妇 | daughter-in-law; wife | n
+协助 | to assist; to help | v
+遭遇 | to meet with; bitter experience | v
+职责 | duty; responsibility | n
+比重 | proportion; share | n
+脖子 | neck | n
+财务 | finance (of a company) | n
+地形 | terrain; topography | n
+定义 | definition; to define | n
+对抗 | to oppose; confrontation | v
+割 | to cut; to mow | v
+号召 | to call on; appeal | v
+技艺 | skill; artistry | n
+景观 | landscape; view | n
+内外 | inside and outside; around | n
+启动 | to start up; to launch | v
+人为 | man-made; artificial | adj
+树立 | to set up; to establish (an example) | v
+选拔 | to select (the best) | v
+一辈子 | all one’s life | n
+总裁 | president; CEO | n
+呈现 | to appear; to present | v
+肥 | fat; fertile; loose | adj
+封闭 | to seal; closed | v
+健全 | sound; to perfect | adj
+截至 | as of; up to | v
+力度 | strength; intensity | n
+免 | to exempt; to avoid | v
+民众 | the people; the public | n
+其间 | in between; during that time | n
+时机 | opportunity; right moment | n
+物体 | object; body | n
+野生 | wild | adj
+不顾 | in spite of; to ignore | v
+层次 | level; arrangement | n
+风光 | scenery; sight | n
+肝 | liver | n
+官方 | official; the authorities | n
+毫不 | not at all | adv
+开创 | to start; to pioneer | v
+口号 | slogan | n
+棉 | cotton | n
+名额 | quota of people; place | n
+模拟 | to simulate; mock (exam) | v
+桥梁 | bridge | n
+收益 | profit; earnings | n
+添加 | to add | v
+误 | to miss; by mistake | v
+险 | danger; nearly | adj
+抑制 | to restrain; to control | v
+占据 | to occupy; to hold | v
+周边 | the surrounding area | n
+单纯 | simple; pure; merely | adj
+顾问 | adviser; consultant | n
+化石 | fossil | n
+履行 | to carry out (a duty, a promise) | v
+丧失 | to lose; to be deprived of | v
+文献 | document; literature (on a subject) | n
+嫌 | to dislike; to mind | v
+小麦 | wheat | n
+议论 | to talk about; to comment | v
+引发 | to trigger; to set off | v
+正面 | front; positive | adj
+指定 | to appoint; designated | v
+大地 | the earth; the land | n
+当代 | the present age; contemporary | n
+定位 | to locate; to position | v
+艰难 | hard; difficult | adj
+前景 | prospects; outlook | n
+数目 | number; amount | n
+一一 | one by one | adv
+依赖 | to depend on | v
+预期 | to expect; expected | v
+转换 | to change; to switch | v
+场面 | scene; occasion | n
+持有 | to hold; to have | v
+当天 | the same day; that day | n
+海岸 | coast; seashore | n
+狠 | ruthless; severe | adj
+活跃 | active; to liven up | adj
+坡 | slope | n
+清晰 | clear; distinct | adj
+仍旧 | still; as before | adv
+水泥 | cement | n
+思路 | train of thought | n
+外界 | the outside world | n
+婴儿 | baby | n
+证实 | to confirm; to verify | v
+中等 | medium; secondary | adj
+爆 | to burst; to explode | v
+创立 | to found; to set up | v
+匆匆 | hurriedly | adj
+感激 | to be grateful | v
+规矩 | rule; manners; well-behaved | n
+和谐 | harmonious; harmony | adj
+汇报 | to report (to a superior); report | v
+技巧 | technique; skill | n
+检验 | to inspect; to test | v
+农产品 | farm produce | n
+庞大 | huge; enormous | adj
+往来 | to come and go; dealings | v
+一律 | all; without exception | adv
+不安 | uneasy; restless | adj
+不料 | unexpectedly | adv
+垂直 | vertical; perpendicular | adj
+干扰 | to disturb; to interfere | v
+高峰 | peak; rush (hour) | n
+拐 | to turn (a corner); to kidnap | v
+广阔 | vast; wide | adj
+极端 | extreme; extremely | adj
+描写 | to describe; to portray | v
+伤口 | wound; cut | n
+诗歌 | poetry; poem | n
+相等 | to be equal | adj
+制品 | products; goods | n
+拆除 | to demolish; to dismantle | v
+从未 | never (before) | adv
+大使 | ambassador | n
+防治 | to prevent and treat | v
+海域 | sea area; waters | n
+精美 | exquisite | adj
+纠正 | to correct; to put right | v
+扣 | to button up; to deduct; button | v
+烂 | rotten; worn-out; soft | adj
+流量 | flow; traffic; mobile data | n
+飘 | to float (in the air); to flutter | v
+起源 | origin; to originate | n
+设想 | to imagine; tentative plan | v
+鲜明 | bright; distinct | adj
+依旧 | still; as before | adv
+涌现 | to emerge in large numbers | v
+造型 | shape; style | n
+支撑 | to support; to prop up | v
+祖先 | ancestor | n
+地域 | region; territory | n
+滴 | drop; to drip | m
+方言 | dialect | n
+会计 | accounting; accountant | n
+井 | well | n
+勉强 | reluctantly; barely; to force | adj
+强化 | to strengthen; to reinforce | v
+认定 | to firmly believe; to determine | v
+试图 | to attempt; to try to | v
+题材 | subject matter; theme | n
+通讯 | communication; news report | n
+眼看 | soon; to watch helplessly | adv
+野 | wild; open country | adj
+液体 | liquid | n
+一向 | always; all along | adv
+用人 | to employ people | v
+终身 | lifelong; all one’s life | n
+穿过 | to pass through | v
+吊 | to hang; to lift with a crane | v
+分散 | to scatter; scattered | v
+幅度 | range; extent | n
+尴尬 | awkward; embarrassed | adj
+回顾 | to look back; review | v
+利息 | interest (on money) | n
+清醒 | clear-headed; to come to | adj
+先前 | before; previously | n
+笑容 | smile | n
+仪器 | instrument; apparatus | n
+枝 | branch; (measure word for flowers) | n
+主导 | leading; dominant | v
+叉 | fork; cross | n
+撑 | to prop up; to be too full | v
+处处 | everywhere; in all respects | adv
+答复 | to reply; answer | v
+调动 | to transfer; to mobilise | v
+发放 | to hand out; to grant | v
+肺 | lung | n
+浮 | to float | v
+罕见 | rare | adj
+检测 | to test; to detect | v
+联想 | to associate (in the mind) | v
+评估 | to assess; assessment | v
+齐全 | complete; fully stocked | adj
+恰好 | just right; as luck would have it | adv
+实质 | essence; substance | n
+拾 | to pick up; to collect | v
+添 | to add | v
+心灵 | soul; mind | n
+叙述 | to narrate; to recount | v
+犹如 | just like; as if | v
+支出 | expenditure; to spend | n
+抄 | to copy; to take (a short cut) | v
+洪水 | flood | n
+壶 | pot; kettle | n
+进而 | and then; going a step further | conj
+脑子 | brain; mind | n
+浓厚 | strong; thick | adj
+披 | to drape over one’s shoulders | v
+期限 | time limit; deadline | n
+前期 | early stage | n
+日后 | in the future; later | n
+融合 | to blend; fusion | v
+书写 | to write | v
+瞬间 | in an instant; moment | n
+探讨 | to inquire into; to discuss | v
+体积 | volume; bulk | n
+透明 | transparent | adj
+延续 | to continue; to go on | v
+一流 | first-class | adj
+中毒 | to be poisoned | v
+补偿 | to compensate; compensation | v
+从业 | to be employed (in a trade) | v
+辅助 | to assist; auxiliary | v
+公正 | fair; impartial | adj
+含义 | meaning; implication | n
+面子 | face (reputation); outside | n
+扭 | to twist; to sprain; to turn | v
+人事 | personnel matters | n
+温和 | gentle; mild | adj
+心脏 | heart | n
+寻求 | to seek | v
+粘 | to stick; to glue | v
+争论 | to argue; debate | v
+固体 | solid | n
+杰出 | outstanding | adj
+近来 | recently | n
+惊人 | astonishing; amazing | adj
+精确 | precise; accurate | adj
+明明 | clearly; obviously (and yet …) | adv
+排除 | to rule out; to remove | v
+期望 | to hope for; expectation | v
+情节 | plot; circumstances | n
+求职 | to look for a job | v
+头脑 | brains; mind | n
+闻名 | well-known | v
+消耗 | to consume; to use up | v
+旋转 | to rotate; to spin | v
+晕 | dizzy; to faint | adj
+转让 | to transfer (ownership) | v

@@ -1,0 +1,52 @@
+# id: lqbzPyUNBu4
+# lv: HSK1
+# title: Are you busy?
+# topic: small talk
+
+{1:你}{2:忙}{3:吗}？
+{3:Are} {1:you} {2:busy}?
+
+{1:很}{2:忙}。
+{1:Very} {2:busy}.
+
+{1:汉语}{2:难}{3:吗}？
+{3:Is} {1:Chinese} {2:difficult}?
+
+{1:不太}{2:难}。
+{1:Not too} {2:difficult}.
+
+{1:你}{2:忙}{3:吗}？
+{3:Are} {1:you} {2:busy}?
+
+{1:很}{2:忙}。
+{1:Very} {2:busy}.
+
+{1:汉语}{2:难}{3:吗}？
+{3:Is} {1:Chinese} {2:difficult}?
+
+{1:不太}{2:难}。
+{1:Not too} {2:difficult}.
+
+{1:你}{2:学}{3:英语}{4:吗}？
+{4:Do} {1:you} {2:study} {3:English}?
+
+{1:不}，{2:学}{3:汉语}。
+{1:No}, I {2:study} {3:Chinese}.
+
+{1:去}{2:北京}{3:吗}？
+{3:Are} you {1:going} to {2:Beijing}?
+
+{1:对}。
+{1:Yes}.
+
+{1:你}{2:学}{3:英语}{4:吗}？
+{4:Do} {1:you} {2:study} {3:English}?
+
+{1:不}，{2:我}{3:学}{4:汉语}。
+{1:No}, {2:I} {3:study} {4:Chinese}.
+
+{1:去}{2:北京}{3:吗}？
+{3:Are} you {1:going} to {2:Beijing}?
+
+{1:对}。
+{1:Yes}.

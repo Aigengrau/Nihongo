@@ -6,7 +6,7 @@
 // wrong here just offers to add it to your real deck.
 import * as data from '../data.js';
 import * as store from '../store.js';
-import { esc, wordHTML, wordPlain, toast, buzz, speak, canSpeak, openWordSheet, cycleSpeechRate, rateLabel } from '../ui.js';
+import { esc, wordHTML, wordPlain, nameOf, toast, buzz, speak, canSpeak, openWordSheet, cycleSpeechRate, rateLabel } from '../ui.js';
 import { newCard } from '../srs.js';
 import { swipeable, swipeHint } from '../swipe.js';
 import { Picker, STRIKES, strikesHTML, rightFx, wrongFx, gameOverFx, best, recordRun } from '../quizgame.js';
@@ -64,7 +64,7 @@ export const modeBar = (mode, base) => `
 export function runDrill({ mode, kind, items, view, signal, lv, base }) {
   const cards = items.map((x) => asCard(x, kind));
   const bar = modeBar(mode, base);
-  const openDetail = (c) => (kind === 'kanji' ? openKanjiSheet(c.raw) : openWordSheet(c.front));
+  const openDetail = (c) => (kind === 'kanji' ? openKanjiSheet(c.raw) : openWordSheet(nameOf(c.raw)));
 
   if (mode === 'cards') return flashcards({ bar, cards, view, signal, openDetail, kind, lv });
   if (mode === 'quiz') return quiz({ bar, cards, view, signal, openDetail, kind, lv });

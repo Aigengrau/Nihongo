@@ -1,0 +1,307 @@
+# word | meaning | part — HSK 1 in teaching order. (你好, 好玩 and 面条 come from words-extra.txt.)
+## Greetings
+你好 | = | phr
+谢谢 | thank you; thanks | v
+不客气 | you’re welcome | phr
+对不起 | sorry; excuse me | phr
+没关系 | it doesn’t matter; that’s OK | phr
+再见 | goodbye | phr
+请 | please; to invite | v
+请问 | excuse me, may I ask … | phr
+喂 | hello (on the phone) | int
+## People
+我 | I; me | pron
+你 | you | pron
+您 | you (polite) | pron
+他 | he; him | pron
+她 | she; her | pron
+它 | it | pron
+我们 | we; us | pron
+你们 | you (all of you) | pron
+他们 | they; them | pron
+她们 | they; them (women) | pron
+它们 | they; them (things, animals) | pron
+大家 | everybody; all of you | pron
+人 | person; people | n
+先生 | Mr; sir; gentleman | n
+女士 | Ms; lady | n
+朋友 | friend | n
+小朋友 | little kid; young friend | n
+男 | male; man | adj
+女 | female; woman | adj
+## First verbs and questions
+是 | to be (am, is, are) | v
+不 | not; no | adv
+也 | also; too | adv
+都 | all; both | adv
+很 | very | adv
+的 | ’s; of (links a description to a noun) | pt
+吗 | (turns a sentence into a yes-no question) | pt
+呢 | and …?; what about …? | pt
+吧 | let’s …; …, right? (suggesting, guessing) | pt
+了 | (a change, or something done) | pt
+叫 | to be called; to call | v
+名字 | name | n
+有 | to have; there is | v
+没有 | not have; there isn’t; haven’t | v
+什么 | what | pron
+谁 | who | pron
+哪 | which | pron
+哪些 | which ones | pron
+哪儿 | where | pron
+哪里 | where | pron
+怎么 | how | pron
+怎么样 | how is …?; how about …? | pron
+几 | how many (up to about ten); a few | num
+多少 | how much; how many | pron
+这 | this | pron
+那 | that | pron
+这些 | these | pron
+那些 | those | pron
+这里 | here | pron
+那里 | there | pron
+这儿 | here | pron
+那儿 | there | pron
+这边 | over here; this side | pron
+那边 | over there; that side | pron
+有的 | some (of them) | pron
+有些 | some; somewhat | pron
+和 | and; with | conj
+## Numbers and measure words
+零 | zero | num
+一 | one | num
+二 | two | num
+两 | two (of something) | num
+三 | three | num
+四 | four | num
+五 | five | num
+六 | six | num
+七 | seven | num
+八 | eight | num
+九 | nine | num
+十 | ten | num
+百 | hundred | num
+千 | thousand | num
+半 | half | num
+一半 | half of it | num
+第 | (makes first, second, third …) | pre
+个 | (the measure word for most things and people) | m
+口 | (measure word for family members); mouth | m
+本 | (measure word for books) | m
+件 | (measure word for clothes, matters) | m
+块 | yuan (in speech); piece | m
+元 | yuan (Chinese money) | m
+岁 | years old | m
+些 | some; a few | m
+一些 | some; a few | num
+一点儿 | a little; a bit | num
+有点儿 | a bit (too) … | adv
+多 | many; much; more | adj
+少 | few; little; less | adj
+## Family
+家 | home; family | n
+家人 | family members | n
+爸爸 | dad; father | n
+妈妈 | mum; mother | n
+哥哥 | older brother | n
+姐姐 | older sister | n
+弟弟 | younger brother | n
+妹妹 | younger sister | n
+孩子 | child; children | n
+儿子 | son | n
+女儿 | daughter | n
+男朋友 | boyfriend | n
+女朋友 | girlfriend | n
+们 | (plural, for people) | suf
+## Time
+今天 | today | n
+明天 | tomorrow | n
+昨天 | yesterday | n
+今年 | this year | n
+明年 | next year | n
+去年 | last year | n
+年 | year | n
+月 | month; moon | n
+日 | day; the …th (in dates) | n
+号 | the …th (in dates); number; size | n
+天 | day; sky | n
+星期 | week | n
+星期天 | Sunday | n
+星期日 | Sunday | n
+早上 | early morning | n
+上午 | morning | n
+中午 | noon; midday | n
+下午 | afternoon | n
+晚上 | evening; night | n
+白天 | daytime | n
+现在 | now | n
+点 | o’clock; dot; a little | m
+分 | minute; point; cent | m
+分钟 | minute | n
+小时 | hour | n
+时间 | time | n
+时候 | time; moment; when | n
+早 | early | adj
+晚 | late | adj
+## Eating and drinking
+吃 | to eat | v
+喝 | to drink | v
+饭 | meal; cooked rice | n
+早饭 | breakfast | n
+午饭 | lunch | n
+晚饭 | dinner | n
+米饭 | cooked rice | n
+面条 | = | n
+面包 | bread | n
+包子 | steamed stuffed bun | n
+饺子 | dumpling | n
+鸡蛋 | egg | n
+菜 | dish; vegetables | n
+水果 | fruit | n
+苹果 | apple | n
+水 | water | n
+茶 | tea | n
+牛奶 | milk | n
+杯子 | cup; glass | n
+好吃 | tasty; delicious | adj
+做饭 | to cook | v
+## Doing things
+做 | to do; to make | v
+看 | to look; to watch; to read | v
+听 | to listen; to hear | v
+说 | to say; to speak | v
+说话 | to talk; to speak | v
+读 | to read (aloud) | v
+写 | to write | v
+看见 | to see | v
+听见 | to hear | v
+见 | to see; to meet | v
+来 | to come | v
+去 | to go | v
+回 | to go back; to return | v
+到 | to arrive; to; until | v
+在 | to be at; at; in; (doing right now) | v
+正在 | in the middle of doing | adv
+住 | to live; to stay | v
+坐 | to sit; to go by (bus, train) | v
+开 | to open; to drive; to turn on | v
+开车 | to drive | v
+买 | to buy | v
+卖 | to sell | v
+给 | to give; to; for | v
+找 | to look for; to give change | v
+问 | to ask | v
+穿 | to wear; to put on | v
+睡 | to sleep | v
+睡觉 | to sleep; to go to bed | v
+起床 | to get up | v
+休息 | to rest | v
+玩 | to play; to have fun | v
+唱 | to sing | v
+歌 | song | n
+打电话 | to make a phone call | phr
+## Wanting, knowing, feeling
+想 | to want to; to think; to miss | v
+要 | to want; to need; will | v
+不要 | don’t | adv
+能 | can; to be able to | v
+会 | can (know how to); will | v
+可以 | can; may | v
+喜欢 | to like | v
+爱 | to love | v
+觉得 | to think; to feel | v
+知道 | to know | v
+认识 | to know (a person); to recognise | v
+高兴 | happy; glad | adj
+忙 | busy | adj
+## Describing
+好 | good; well | adj
+对 | right; correct; to, towards | adj
+大 | big | adj
+小 | small | adj
+新 | new | adj
+冷 | cold | adj
+热 | hot | adj
+贵 | expensive | adj
+真 | really; real | adv
+太 | too (much) | adv
+非常 | very; extremely | adv
+漂亮 | pretty; beautiful | adj
+好看 | good-looking; worth watching | adj
+好听 | nice to listen to | adj
+好玩 | = | adj
+## Things
+东西 | thing; stuff | n
+衣服 | clothes | n
+钱 | money | n
+手机 | mobile phone | n
+电话 | telephone; phone call | n
+电脑 | computer | n
+电视 | television | n
+电影 | film; movie | n
+书 | book | n
+桌子 | table; desk | n
+椅子 | chair | n
+车 | car; vehicle | n
+出租车 | taxi | n
+火车 | train | n
+飞机 | aeroplane | n
+猫 | cat | n
+狗 | dog | n
+## Places
+中国 | China | n
+国 | country | n
+学校 | school | n
+小学 | primary school | n
+中学 | secondary school | n
+大学 | university | n
+医院 | hospital | n
+商店 | shop | n
+店 | shop | n
+书店 | bookshop | n
+超市 | supermarket | n
+饭店 | restaurant; hotel | n
+电影院 | cinema | n
+公司 | company | n
+房间 | room | n
+里 | in; inside | n
+上 | on; up; last (week, month) | n
+下 | under; down; next (week, month) | n
+前 | in front; before; ago | n
+后 | behind; after | n
+外 | outside | n
+外边 | outside | n
+## School and work
+学习 | to study; to learn | v
+学 | to learn; to study | v
+上学 | to go to school | v
+上课 | to have a class; to go to class | v
+下课 | class is over | v
+课 | class; lesson | n
+老师 | teacher | n
+学生 | student; pupil | n
+同学 | classmate | n
+大学生 | university student | n
+中学生 | secondary school pupil | n
+小学生 | primary school pupil | n
+读书 | to read; to study; to be at school | v
+汉语 | Chinese (the language) | n
+中文 | Chinese (language and writing) | n
+汉字 | Chinese character | n
+字 | character; word | n
+工作 | to work; job | v
+上班 | to go to work; to be at work | v
+下班 | to finish work | v
+医生 | doctor | n
+问题 | question; problem | n
+事 | matter; thing to do | n
+## Weather and health
+天气 | weather | n
+雨 | rain | n
+下雨 | to rain | v
+雪 | snow | n
+病 | illness; to be ill | n
+生病 | to fall ill; to be ill | v
+看病 | to see a doctor | v
+还 | still; also; even more | adv
+再 | again (next time); then | adv

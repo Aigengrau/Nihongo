@@ -1,0 +1,100 @@
+@@ spoken | What people really say | 聊 | Textbook sentences are complete; spoken ones are not. These are the small words and ready-made replies that make Chinese sound like people talking.
+STAGE easy | Small talk | HSK2 | Replies that fit almost anywhere.
+STAGE real | Among friends | HSK3 | Particles, fillers, feelings.
+STAGE rich | With colour | HSK5 | Four-character phrases and sayings.
+@ replies | easy | phrases | Ready replies | One-second answers for everyday moments
+- 行。 | OK. | Also 好, 可以, 没问题. 行 is the most casual.
+- 没事儿。 | It’s nothing; never mind.
+- 没问题。 | No problem.
+- 随便。 | Whatever; I don’t mind. | Careful: with the wrong tone it sounds annoyed. 都可以 is safer.
+- 当然了。 | Of course.
+- 我也是。 | Me too.
+- 不一定。 | Not necessarily.
+- 再说吧。 | We’ll see. | Usually a soft “no”.
+- 算了。 | Forget it.
+- 差不多。 | More or less.
+- 真的吗？ | Really?
+- 不会吧？ | You’re kidding?
+- 怪不得！ | No wonder!
+- 原来如此。 | So that’s how it is.
+@ greet | easy | phrases | Hello without 你好 | What people who know each other say
+NOTE 你好 is for strangers. Friends, neighbours and colleagues greet by naming what they see, and no real answer is expected.
+- 吃了吗？ | Eaten yet? | An old greeting, still heard from older people. Answer: 吃了，你呢？
+- 早！ | Morning!
+- 去哪儿啊？ | Off somewhere? | Not nosy: “I see you’re going out”.
+- 下班了？ | Finished work?
+- 好久不见！ | Long time no see!
+- 最近怎么样？ | How have you been?
+- 还行吧。 | Not bad.
+- 老样子。 | Same as ever.
+- 我先走了。 | I’m off. | What you say when leaving first.
+- 慢走啊。 | Take care. | Said to a guest who is leaving: “walk slowly”.
+- 回头见。 | See you later.
+@ particles | real | transform | The little word at the end | The same sentence, a different face
+COLS ja:Sentence | plain:Without it
+NOTE These carry the feeling that English puts into its voice. Without them a sentence can sound like an order.
+- 走吧。 | 走。 | Let’s go. | 吧 suggests.
+- 好啊！ | 好。 | Sure, great! | 啊 is warm and willing.
+- 我知道嘛。 | 我知道。 | I know that, you know. | 嘛: isn’t it obvious?
+- 那就去呗。 | 那就去。 | Well, go then. | 呗: what’s the problem?
+- 下雨啦！ | 下雨了。 | It’s raining! | 啦 is 了 with a smile or a cry.
+- 你去哪儿呀？ | 你去哪儿？ | So where are you going? | 呀 is 啊 after a vowel.
+- 哦，这样啊。 | 这样。 | Oh, I see. | 哦 takes in news.
+- 可好吃了！ | 很好吃。 | It’s really good! | 可……了 insists.
+- 我还没吃呢。 | 我还没吃。 | I haven’t eaten yet, actually. | 呢 keeps the matter open.
+@ fillers | real | phrases | Thinking aloud | What fills the gap while you search for a word
+- 那个…… | um, er … | Said nèige by many. It has nothing to do with any English word it may remind you of.
+- 就是说…… | I mean …
+- 怎么说呢…… | how shall I put it …
+- 然后呢…… | and then …
+- 反正…… | anyway …
+- 其实吧…… | actually, well …
+- 你知道吗，…… | you know what …
+- 对了，…… | oh, by the way …
+- 说实话，…… | to be honest …
+- 我觉得吧，…… | the way I see it …
+@ feelings | real | phrases | Feelings | From delighted to fed up
+- 太棒了！ | Fantastic!
+- 真厉害！ | Amazing! Well done!
+- 笑死我了！ | That’s hilarious! | ……死了 exaggerates anything: 累死了, 饿死了.
+- 累死了。 | I’m dead tired.
+- 吓我一跳！ | You made me jump!
+- 烦死了！ | So annoying!
+- 我受不了了。 | I can’t stand it any more.
+- 真倒霉。 | Just my luck.
+- 别生气嘛。 | Come on, don’t be angry.
+- 加油！ | You can do it! | Literally “add fuel”: for exams, races, hard days.
+- 辛苦了。 | Thanks for your hard work. | Said to anyone who has made an effort for you.
+- 恭喜恭喜！ | Congratulations!
+@ polite-no | real | phrases | Saying no | Refusing without the word 不
+NOTE A flat 不 shuts the door. People give a reason, leave the future open, or thank you first.
+- 不好意思，我今天有事。 | Sorry, I have something on today. | 有事 needs no further explanation.
+- 可能不太方便。 | That might not be convenient.
+- 我考虑一下。 | I’ll think about it. | In business, mostly “no”.
+- 下次吧。 | Next time.
+- 心意我领了。 | I appreciate the thought.
+- 哪里哪里。 | Oh, not at all. | The modest answer to praise. 谢谢 is fine too.
+- 您太客气了。 | You’re too kind.
+@ four | rich | transform | Four characters | Fixed phrases everybody uses, no classical learning required
+COLS ja:Phrase | plain:In plain words
+- 乱七八糟 | 很乱 | in a complete mess
+- 马马虎虎 | 还可以 | so-so; careless
+- 不可思议 | 很难相信 | unbelievable
+- 自言自语 | 跟自己说话 | to talk to oneself
+- 半途而废 | 做到一半就不做了 | to give up halfway
+- 一举两得 | 做一件事，有两个好处 | to kill two birds with one stone
+- 人山人海 | 人非常多 | packed with people
+- 莫名其妙 | 不知道为什么 | baffling; for no reason
+- 迫不及待 | 急得不能等 | can’t wait
+- 画蛇添足 | 做多余的事 | to spoil it by adding too much | “To draw a snake and add feet.”
+- 入乡随俗 | 到哪儿就按哪儿的习惯做 | when in Rome, do as the Romans do
+- 各有千秋 | 每个都有自己的好处 | each has its own merits
+@ sayings | rich | phrases | Sayings | Quoted in speeches and at dinner tables
+- 百闻不如一见。 | Seeing once beats hearing a hundred times.
+- 活到老，学到老。 | Live and learn.
+- 一分钱一分货。 | You get what you pay for.
+- 罗马不是一天建成的。 | Rome wasn’t built in a day.
+- 有志者事竟成。 | Where there’s a will there’s a way.
+- 千里之行，始于足下。 | A journey of a thousand miles begins with a single step. | From Laozi.
+- 失败是成功之母。 | Failure is the mother of success.
+- 说曹操，曹操到。 | Speak of the devil. | Cao Cao was a warlord of the third century.

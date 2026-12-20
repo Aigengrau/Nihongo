@@ -1,0 +1,92 @@
+@@ numbers | Numbers and counting things | 数 | Chinese counts in ten-thousands, needs a measure word for everything, and reads phone numbers digit by digit. A short track that pays off every day.
+STAGE basic | Counting | HSK1 | Up to a hundred, prices, phone numbers.
+STAGE things | Counting things | HSK2 | Measure words by what they have in common.
+STAGE big | Big numbers | HSK4 | Ten thousand, a hundred million, per cent.
+@ digits | basic | transform | From 0 to 100 | Say the number before you look
+COLS n:Number | ja:Chinese
+- 0 | 零 | zero
+- 2 | 二 | two | Counting is 二; two of something is 两.
+- 10 | 十 | ten
+- 12 | 十二 | twelve: ten, two
+- 20 | 二十 | twenty: two tens
+- 35 | 三十五 | thirty-five
+- 99 | 九十九 | ninety-nine
+- 100 | 一百 | one hundred
+- 105 | 一百零五 | a hundred and five | The empty place is said: 零.
+- 150 | 一百五十 | a hundred and fifty | Often just 一百五.
+- 2026 | 二〇二六年 | the year 2026 | Years are read digit by digit.
+@ phone | basic | phrases | Phone numbers, prices, floors | Where numbers sound different
+- 我的电话是幺三八…… | My number is 138 … | On the phone 1 is yāo, so nobody hears 7 (qī).
+- 三块五。 | 3.50 yuan. | The last unit is left out.
+- 两块钱。 | Two yuan.
+- 八毛。 | 0.80 yuan. | 毛 is a tenth of a yuan.
+- 在三层。 | On the third floor. | Ground level is 一层, the first.
+- 二零一房间。 | Room 201.
+- 五路车。 | Bus number five.
+- 一号线。 | Line 1.
+- 打八折。 | 20 per cent off. | You pay eight tenths.
+- 买一送一。 | Buy one, get one free.
+@ mw-shape | things | transform | Measure words by shape | What a thing looks like decides how it is counted
+COLS ja:Chinese | mw:Counted by
+- 一张票 | 张：平的 | a ticket | 张: flat, like paper, tables, beds, faces.
+- 一条路 | 条：长的 | a road | 条: long and bending, like rivers, fish, trousers.
+- 一支笔 | 支：细长的 | a pen | 支: a thin stick.
+- 一根香蕉 | 根：长而硬的 | a banana | 根: long and firm.
+- 一颗星星 | 颗：小而圆的 | a star | 颗: small and round, like teeth, hearts, beads.
+- 一块蛋糕 | 块：一部分 | a piece of cake | 块: a lump or slice, and money.
+- 一片叶子 | 片：薄的 | a leaf | 片: thin, like slices and pills.
+- 一把伞 | 把：能用手拿的 | an umbrella | 把: has a handle, or fits the hand; also chairs.
+- 一朵花 | 朵：花和云 | a flower | 朵: flowers and clouds.
+@ mw-kind | things | transform | Measure words by kind | One for each family of things
+COLS ja:Chinese | mw:Counted by
+- 一位老师 | 位：有礼貌 | a teacher | 位 is the polite 个 for people.
+- 一本书 | 本：书 | a book
+- 一件衣服 | 件：上衣、事情 | a piece of clothing | Trousers and skirts take 条.
+- 一双鞋 | 双：两只 | a pair of shoes
+- 一只猫 | 只：动物 | a cat | Horses take 匹, cows 头, fish and snakes 条.
+- 一辆车 | 辆：车 | a car
+- 一架飞机 | 架：飞机 | a plane
+- 一艘船 | 艘：船 | a ship
+- 一家商店 | 家：公司和商店 | a shop
+- 一座山 | 座：很大，不动 | a mountain | Also bridges and big buildings.
+- 一台电脑 | 台：机器 | a computer
+- 一首歌 | 首：歌和诗 | a song
+- 一封信 | 封：信 | a letter
+- 一顿饭 | 顿：饭 | a meal
+- 一场雨 | 场：从开始到结束 | a shower of rain | Also matches, films, illnesses.
+@ mw-verb | things | phrases | Counting how often | Measure words for actions go after the verb
+- 我去过三次。 | I’ve been three times. | 次 counts occasions.
+- 请再说一遍。 | Please say it once more. | 遍: from beginning to end.
+- 看了他一眼。 | Gave him a glance. | “One eye.”
+- 打了我一下。 | Gave me a slap. | 下: one short go.
+- 跑了一趟。 | Made the trip. | 趟: there and back.
+- 哭了一场。 | Had a good cry.
+- 骂了他一顿。 | Gave him a telling-off.
+@ wan | big | transform | Ten thousand and up | The comma sits after four digits, not three
+COLS n:Number | ja:Chinese
+NOTE 万 is 10,000 and 亿 is 100,000,000. To read a big number, mark off four digits from the right. A million is a hundred 万.
+- 1,000 | 一千 | one thousand
+- 10,000 | 一万 | ten thousand
+- 25,000 | 两万五 | twenty-five thousand | Short for 两万五千.
+- 100,000 | 十万 | a hundred thousand
+- 1,000,000 | 一百万 | a million
+- 10,000,000 | 一千万 | ten million
+- 100,000,000 | 一亿 | a hundred million
+- 1,400,000,000 | 十四亿 | 1.4 billion | The population of China, roughly.
+@ parts | big | transform | Parts, per cent, about | Percentages start with the hundred
+COLS n:Number | ja:Chinese
+- 50 % | 百分之五十 | fifty per cent
+- 1/3 | 三分之一 | a third
+- ½ | 一半 | half
+- 3.14 | 三点一四 | three point one four
+- -5 °C | 零下五度 | minus five degrees
+- 2× | 两倍 | twice as much
+- ~10 | 十个左右 | about ten
+- 10+ | 十多个 | more than ten
+- 2–3 | 两三个 | two or three
+@ luck | big | phrases | Lucky and unlucky | Why some numbers cost more
+- 八 | eight | Sounds like 发, to get rich. Phone numbers with 8s are sold at a premium.
+- 六 | six | 六六大顺: everything goes smoothly.
+- 九 | nine | Sounds like 久, long-lasting: 99 roses for a wedding.
+- 四 | four | Sounds like 死, death. Many buildings have no fourth floor.
+- 二百五 | 250 | “A fool”. Nobody sets this as a price.

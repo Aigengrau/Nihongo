@@ -14,7 +14,7 @@
  *  - Range requests are answered with a real 206, or Safari's <audio> silently
  *    refuses to play.
  */
-const BUILD = 'v1.7.0';
+const BUILD = 'v1.8.0';
 const SHELL = `shell-${BUILD}`;
 // Versioned with the build: a fixed name meant shipped data corrections
 // could never reach anyone who had already installed.
@@ -52,6 +52,12 @@ const SHELL_FILES = [
   './js/lang/es/text.js',
   './js/lang/es/conj.js',
   './js/lang/es/letters.js',
+  './js/lang/zh/pack.js',
+  './js/lang/zh/dict.js',
+  './js/lang/zh/tokenize.js',
+  './js/lang/zh/text.js',
+  './js/lang/zh/conj.js',
+  './js/lang/zh/letters.js',
   './js/screens/home.js',
   './js/screens/browse.js',
   './js/screens/review.js',
@@ -129,6 +135,21 @@ const CORE = {
     './data/es/levels/a1/vocab.json',
     './data/es/levels/a1/roots.json',
     './data/es/levels/a1/grammar.json',
+  ],
+  zh: [
+    './data/zh/index.json',
+    './data/zh/pinyin.json',
+    './data/zh/dict/common.json',
+    './data/zh/register.json',
+    './data/zh/tracks/index.json',
+    './data/zh/i1.json',
+    './data/zh/sentence-words.json',
+    './data/zh/stories/index.json',
+    './data/zh/videos/index.json',
+    './data/zh/audio.json',
+    './data/zh/levels/hsk1/vocab.json',
+    './data/zh/levels/hsk1/hanzi.json',
+    './data/zh/levels/hsk1/grammar.json',
   ],
 };
 // Its first file is how a language is recognised as being in use here.
@@ -395,7 +416,7 @@ const NOTIF_TAG = 'nihongo-notify';
 const NOTIF_PREFIX = 'notif:';
 const NOTIF_GRACE = 2 * 60 * 60 * 1000;
 // One database per language (pack.db in js/lang/*/pack.js).
-const NOTIF_DBS = { ja: 'nihongo', ar: 'nihongo-ar', es: 'nihongo-es' };
+const NOTIF_DBS = { ja: 'nihongo', ar: 'nihongo-ar', es: 'nihongo-es', zh: 'nihongo-zh' };
 /** A reminder's link, naming its language so the app opens in the right one. */
 const inLang = (url, lang) => (/[?&]lang=/.test(url) ? url : `${url}${url.includes('?') ? '&' : '?'}lang=${lang}`);
 const langOf = (url) => /[?&]lang=([a-z]+)/.exec(url || '')?.[1] || 'ja';

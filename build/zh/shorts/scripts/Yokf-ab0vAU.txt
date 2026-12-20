@@ -1,0 +1,52 @@
+# id: Yokf-ab0vAU
+# lv: HSK5
+# title: Mum, Dad, don't go
+# topic: family
+
+{1:春节}{2:过后}，
+{2:After} the {1:Spring Festival},
+
+{1:爸爸妈妈}
+{1:Mum and Dad}
+
+{1:又}{2:得}{3:离开家}去{4:外地}{5:打工}了。
+{2:had to} {3:leave home} {1:again} to {5:work} {4:far away}.
+
+{1:吃完}{2:晚饭}，
+{1:After eating} {2:dinner},
+
+{1:爸爸}{2:在}{3:整理}{4:行李}，
+{1:Dad} {2:was} {3:packing} the {4:luggage},
+
+{1:妈妈}{2:嘱咐}{3:睿睿}：
+and {1:Mum} {2:told} {3:Ruirui}:
+
+“在{1:家}{2:要}{3:听}{4:爷爷奶奶}的|{3:话}，
+"At {1:home} you {2:must} {3:listen to} {4:Grandpa and Grandma},
+
+{1:好好}{2:学习}，{3:别}{4:淘气}。”
+{2:study} {1:hard}, and {3:don't} be {4:naughty}."
+
+{1:睿睿}{2:低着头}{3:坐}在{4:沙发上}，
+{1:Ruirui} {3:sat} {4:on the sofa} {2:with his head down},
+
+{1:眼里}{2:含着}{3:泪}。
+{3:tears} {2:welling} {1:in his eyes}.
+
+他{1:知道}，{2:明天}{3:一早}，
+He {1:knew} that {3:early} {2:tomorrow}
+
+{1:爸爸妈妈}{2:又}{3:要}{4:离开}了。
+{1:Mum and Dad} {3:would} {4:leave} {2:again}.
+
+他{1:鼓足}{2:勇气}{3:说}：
+He {1:summoned all} his {2:courage} and {3:said}:
+
+“{1:爸爸妈妈}，
+"{1:Mum, Dad},
+
+{1:你们}{2:能不能}{3:不走}？”
+{2:could} {1:you} please {3:not go}?"
+
+{1:点击}{2:下方}{3:链接}{4:观看}{5:完整}{6:视频}。
+{1:Tap} the {3:link} {2:below} to {4:watch} the {5:full} {6:video}.

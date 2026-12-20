@@ -1,0 +1,40 @@
+# id: U-TKKGXcZL0
+# lv: HSK2
+# title: Dahuang's new home
+# topic: animals
+
+{1:从前}，{2:有}{3:一只}{4:黄色的}{5:小狗}，
+{1:Once upon a time} {2:there was} {3:a} {5:little} {4:yellow} {5:dog}
+
+{1:每天}在{2:街上}{3:找}{4:吃的}。
+that {3:looked for} {4:food} {2:on the street} {1:every day}.
+
+{1:有时候}{2:天气}{3:不好}，
+{1:Sometimes} the {2:weather} was {3:bad},
+
+{1:它}{2:又}{3:冷}，{2:又}{4:饿}。
+and {1:it} was {2:both} {3:cold} and {4:hungry}.
+
+{1:有一天}，{2:小明}{3:看到了}{4:它}，
+{1:One day}, {2:Xiaoming} {3:saw} {4:it}
+
+{1:心里}{2:很}{3:难受}。
+and felt {2:very} {3:sad} {1:at heart}.
+
+{1:小明}把{2:它}{3:带回了}{4:家}，
+{1:Xiaoming} {3:took} {2:it} {4:home}
+
+{1:并}{2:给它}{3:起了}{4:一个}{5:名字}：
+{1:and} {3:gave} {2:it} {4:a} {5:name}:
+
+“{1:大黄}”。
+"{1:Dahuang}", Big Yellow.
+
+他{1:给大黄}{2:洗澡}，
+He {2:gave} {1:Dahuang} {2:a bath}
+
+{1:给它吃}{2:好吃的}。
+and {1:fed it} {2:nice things}.
+
+{1:点击}{2:下方}{3:链接}{4:观看}{5:完整}{6:视频}。
+{1:Tap} the {3:link} {2:below} to {4:watch} the {5:full} {6:video}.

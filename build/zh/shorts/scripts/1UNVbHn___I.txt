@@ -1,0 +1,88 @@
+# id: 1UNVbHn___I
+# lv: HSK6
+# title: Breakfast first, or teeth first?
+# topic: health
+
+{1:早上}{2:起床}{3:到底}是{4:先}{5:刷牙}{6:还是}{4:先}{7:吃饭}？
+{2:Getting up} {1:in the morning}, what do you {3:actually} do {4:first}: {5:brush your teeth} {6:or} {7:eat}?
+
+{1:这个}{2:问题}就{3:好比}{4:先有}{5:鸡}{6:还是}{4:先有}{7:蛋}。
+{1:This} {2:question} is {3:like} {4:which came first}, the {5:chicken} {6:or} the {7:egg}.
+
+{1:一项}{2:调查}{3:显示}，
+{1:A} {2:survey} {3:shows}
+
+{1:79.9%}{2:的人}是{3:饭前}{4:刷牙}，
+that {1:79.9%} {2:of people} {4:brush} {3:before eating}
+
+{1:11.3%}{2:的人}是{3:饭后}{4:刷牙}，
+and {1:11.3%} {2:of people} {4:brush} {3:after eating},
+
+{1:还有}{2:一部分人}{3:看}{4:心情}。
+{1:and then} {2:some people} {3:go by} their {4:mood}.
+
+{1:其实}{2:刷牙的}{3:目的}就是{4:为了}{5:清除}{6:牙菌斑}，
+{1:In fact} the {3:purpose} {2:of brushing} is {4:to} {5:remove} {6:plaque}
+
+{1:保持}{2:口腔}{3:健康}。
+and {1:keep} the {2:mouth} {3:healthy}.
+
+{1:早上}{2:起床}{3:有}{4:口气}，
+{3:Having} {4:bad breath} when you {2:get up} {1:in the morning}
+
+{1:是因为}{2:口腔里的}{3:唾液}和{4:蛋白酶}
+is {1:because} the {3:saliva} and {4:proteases} {2:in the mouth},
+
+{1:经过}{2:微生物}{3:一整晚的}{4:辛勤}{5:工作}，
+{1:after} {3:a whole night's} {4:hard} {5:work} by the {2:microbes},
+
+被{1:分解}{2:发酵}{3:产生的}。
+are {1:broken down} and {2:ferment}, and that {3:produces it}.
+
+{1:很多人}{2:认为}{3:先}{4:刷牙}{5:不仅}{6:清新}{7:口气}，
+{1:Many people} {2:think} that {4:brushing} {3:first} {5:not only} {6:freshens} the {7:breath}
+
+{1:打开}{2:胃口}，
+and {1:opens up} the {2:appetite},
+
+{1:还能}{2:清除}{3:工作了}{4:一晚上的}{5:细菌}
+it {1:can also} {2:remove} the {5:bacteria} that {3:have worked} {4:all night}
+
+{1:产生的}{2:牙菌斑}。
+and the {2:plaque} they {1:make}.
+
+{1:但}{2:正确的}{3:做法}{4:其实}是{5:先}{6:吃饭}{7:再}{8:刷牙}。
+{1:But} the {2:right} {3:way} is {4:actually} to {6:eat} {5:first} and {7:then} {8:brush}.
+
+{1:食物}{2:其实}{3:像}{4:刷毛}{3:一样}，
+{1:Food} is {2:in fact} {3:like} {4:bristles}:
+
+{1:在}{2:你}{3:咀嚼}的{1:时候}能{4:起到}{5:自洁}的{6:作用}。
+{1:while} {2:you} {3:chew}, it {4:has} a {5:self-cleaning} {6:effect}.
+
+{1:而且}，
+{1:What is more},
+
+{1:饭后}{2:刷牙}{3:能}把{4:牙垢}{5:和}{6:牙菌斑}{7:一锅端}。
+{2:brushing} {1:after a meal} {3:can} {7:clear out} {4:tartar} {5:and} {6:plaque} {7:in one go}.
+
+{1:有}{2:实验}{3:证明}，
+{1:There are} {2:experiments} that {3:prove}
+
+在{1:喝完}{2:饮料}{3:20}{4:分钟}{5:内}{6:刷牙}，
+that {6:brushing} {5:within} {3:20} {4:minutes} of {1:finishing} a {2:drink}
+
+{1:对牙齿}{2:损伤}{3:最大}，
+{2:damages} {1:the teeth} {3:most},
+
+{1:特别是}{2:吃了}{3:带}{4:酸性}{5:物质}的{6:食物}。
+{1:especially} if you {2:ate} {6:food} {3:with} {4:acid} {5:substances}.
+
+{1:所以}{2:需要}{3:提醒的}是，{4:饭后}要{5:立即}{6:漱口}，
+{1:So} one thing {2:needs} {3:a reminder}: {6:rinse your mouth} {5:straight} {4:after eating},
+
+{1:但是}{2:刷牙}{3:要}{4:在30分钟后}。
+{1:but} {2:brushing} {3:should} wait until {4:30 minutes later}.
+
+{1:你}是{2:什么时候}{3:刷牙}的{4:呢}？
+{4:And} {2:when} do {1:you} {3:brush your teeth}?

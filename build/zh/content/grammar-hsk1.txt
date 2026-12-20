@@ -1,0 +1,216 @@
+# @ id | pattern | meaning        then: detail, F: how to build it, N: note, R: related, X: Chinese | English | the part to blank
+@ shi | A 是 B | A is B
+是 joins two nouns: who or what something is. It never changes — I am, you are, she is are all 是.
+F: noun + 是 + noun
+N: Not for describing: “I am busy” is 我很忙, with 很, never 我是忙.
+R: hen-adj, bu
+X: 我是学生。 | I am a student. | 是
+X: 他是我的老师。 | He is my teacher. | 是
+X: 这是什么？ | What is this? | 是
+@ hen-adj | 很 + adjective | is (tall, busy, good)
+Describing words come straight after the person or thing, with no 是. A bare adjective sounds unfinished, so plain statements lean on 很, which hardly means “very” here.
+F: noun + 很 + adjective
+N: To really say “very”, stress 很, or use 非常 or 太……了.
+N: In a question or after 不 the 很 drops out: 你忙吗？ 我不忙。
+R: shi, tai-le
+X: 今天很冷。 | It is cold today. | 很冷
+X: 我妈妈很忙。 | My mother is busy. | 很
+X: 这个菜很好吃。 | This dish is tasty. | 很好吃
+@ bu | 不 + verb | do not, am not, will not
+不 goes right before the verb or adjective and says no to habits, wishes, facts and the future.
+F: 不 + verb · 不 + adjective
+N: Before a falling tone 不 is said bú: 不是 bú shì, 不去 bú qù.
+N: 有 is the one verb that never takes 不: it is 没有.
+R: meiyou, mei-le
+X: 我不喝咖啡。 | I don’t drink coffee. | 不
+X: 他不是医生。 | He is not a doctor. | 不是
+X: 明天我不去学校。 | Tomorrow I’m not going to school. | 不去
+@ ma | …… 吗？ | yes-or-no questions
+Put 吗 at the end of a sentence and it becomes a question. Nothing else moves.
+F: sentence + 吗？
+N: There is no word for “yes”. Answer with the verb: 你去吗？ 去。／ 不去。
+R: v-not-v, ne
+X: 你是中国人吗？ | Are you Chinese? | 吗
+X: 你喜欢喝茶吗？ | Do you like drinking tea? | 吗
+X: 你爸爸在家吗？ | Is your father at home? | 吗
+@ ne | …… 呢？ | and you? what about …?
+呢 after a noun throws the same question back, or asks where someone or something is.
+F: noun + 呢？
+R: ma
+X: 我很好，你呢？ | I’m fine, and you? | 呢
+X: 我喝茶，你呢？ | I’ll have tea. What about you? | 呢
+X: 妈妈呢？ | Where’s mum? | 呢
+@ de | 的 | ’s; belonging to; that is …
+Whatever describes a noun goes in front of it, and 的 ties the two together.
+F: owner + 的 + noun · description + 的 + noun
+N: With family and close groups 的 is usually dropped: 我妈妈, 我家, 我们学校.
+N: The noun can be left out when it is clear: 这是我的 “this is mine”.
+R: de-clause
+X: 这是我的书。 | This is my book. | 的
+X: 她是我朋友的妹妹。 | She is my friend’s little sister. | 的
+X: 那个大的很贵。 | That big one is expensive. | 的
+@ you | 有 | to have; there is
+One verb for owning and for existing. With a place in front, 有 is “there is”.
+F: person + 有 + thing · place + 有 + thing
+R: meiyou, zai
+X: 我有两个哥哥。 | I have two older brothers. | 有
+X: 学校里有很多学生。 | There are many students at the school. | 有
+X: 你有时间吗？ | Do you have time? | 有
+@ meiyou | 没有 | not have; there is not
+The opposite of 有. In speech it is often just 没.
+F: person or place + 没有 + thing
+R: you, mei-le
+X: 我没有妹妹。 | I don’t have a little sister. | 没有
+X: 家里没有水。 | There is no water at home. | 没有
+X: 今天我没有课。 | I have no classes today. | 没有
+@ zai | 在 + place | to be somewhere
+在 is the verb for where things are. English “is” splits in two: what something is takes 是, where it is takes 在.
+F: person or thing + 在 + place
+R: zai-v, you
+X: 我在家。 | I am at home. | 在
+X: 你在哪儿？ | Where are you? | 在
+X: 书在桌子上。 | The book is on the table. | 在
+@ zai-v | 在 + place + verb | to do something somewhere
+The place comes before the verb, not after it as in English.
+F: person + 在 + place + verb
+N: Order inside the sentence: who, when, where, what they do. 我明天在家学习。
+R: zai, time-order
+X: 他在医院工作。 | He works at a hospital. | 在医院
+X: 我们在饭店吃饭。 | We eat at a restaurant. | 在饭店
+X: 她在学校学习汉语。 | She studies Chinese at school. | 在学校
+@ measure | number + 个 + noun | one, two, three of something
+Between a number and a noun stands a measure word. 个 is the one for people and for most things; books take 本, cups of tea take 杯.
+F: number + measure word + noun
+N: “Two” of something is 两, not 二: 两个人, 两本书.
+N: 这 and 那 need the measure word too: 这个人, 那本书.
+R: ji-duoshao
+X: 我有三个好朋友。 | I have three good friends. | 三个
+X: 我想买一本书。 | I want to buy a book. | 一本
+X: 我要两杯茶。 | I’d like two cups of tea. | 两杯
+@ ji-duoshao | 几 · 多少 | how many, how much
+几 expects a small number, up to about ten, and needs a measure word. 多少 is for anything, and for prices.
+F: 几 + measure word + noun · 多少 + noun
+R: measure, money
+X: 你家有几个人？ | How many people are in your family? | 几
+X: 这个多少钱？ | How much is this? | 多少
+X: 你们学校有多少学生？ | How many students does your school have? | 多少
+@ money | ……块 | prices and money
+Prices run from big to small: 十五块. 块 is the everyday word for the yuan; 元 is the one printed on price tags.
+F: number + 块
+R: ji-duoshao
+X: 这个苹果三块钱。 | This apple is three yuan. | 三块
+X: 这本书二十块。 | This book is twenty yuan. | 块
+X: 那件衣服一百多块。 | That piece of clothing is a bit over a hundred yuan. | 一百多块
+@ question-words | 什么 · 谁 · 哪儿 | what, who, where
+Question words stay where the answer will be; the sentence does not turn around.
+F: 你吃什么？ → 我吃米饭。 · 他是谁？ → 他是我哥哥。
+N: No 吗 with these words.
+R: ma, ji-duoshao
+X: 你叫什么名字？ | What is your name? | 什么
+X: 那个人是谁？ | Who is that person? | 谁
+X: 你想去哪儿？ | Where do you want to go? | 哪儿
+@ zenme | 怎么 + verb | how to …
+怎么 before a verb asks for the way something is done. Before a whole statement it asks “how come?”.
+F: 怎么 + verb
+R: question-words
+X: 这个字怎么读？ | How do you read this character? | 怎么
+X: 你怎么去学校？ | How do you get to school? | 怎么
+X: 你怎么没来？ | How come you didn’t come? | 怎么
+@ time-order | time + verb | when things happen
+The time goes before the verb, either right after the subject or in front of everything. Inside the time the big units come first: year, month, day, hour.
+F: subject + time + verb · time + subject + verb
+N: 我明天去 or 明天我去, never 我去明天.
+R: clock
+X: 我明天去北京。 | I’m going to Beijing tomorrow. | 明天
+X: 你晚上做什么？ | What are you doing in the evening? | 晚上
+X: 我早上六点起床。 | I get up at six in the morning. | 早上六点
+@ clock | ……点……分 | telling the time
+点 is the hour, 分 the minutes, 半 half. The part of the day comes first: 下午三点.
+F: part of day + number + 点 + number + 分
+R: time-order
+X: 现在八点十分。 | It’s ten past eight now. | 八点十分
+X: 我们下午两点上课。 | We have class at two in the afternoon. | 两点
+X: 现在几点？ | What time is it now? | 几点
+@ le-done | verb + 了 | something got done
+了 after the verb says the action is complete. It is not a past tense: what counts is that it happened, yesterday or tomorrow.
+F: verb + 了 + number or description + noun
+N: Habits in the past take no 了: 以前我每天喝咖啡.
+N: The negative drops it: 我没买.
+R: mei-le, le-change
+X: 我买了三个苹果。 | I bought three apples. | 了
+X: 她今天喝了两杯茶。 | She drank two cups of tea today. | 了
+X: 我昨天看了一个电影。 | I watched a film yesterday. | 看了
+@ le-change | …… 了 | it’s different now
+了 at the very end announces news: things have changed, or are about to.
+F: sentence + 了
+R: le-done, kuai-le
+X: 下雨了。 | It has started raining. | 了
+X: 我八岁了。 | I’m eight now. | 了
+X: 太晚了，我回家了。 | It’s too late; I’m off home. | 回家了
+@ mei-le | 没 + verb | did not, have not
+To say something did not happen, put 没 or 没有 before the verb. 了 disappears, because nothing was completed.
+F: 没（有）+ verb
+N: 不 is for “don’t, won’t”, 没 for “didn’t, haven’t”: 我不去 “I’m not going”, 我没去 “I didn’t go”.
+R: bu, le-done
+X: 我今天没吃早饭。 | I didn’t eat breakfast today. | 没
+X: 他昨天没来上课。 | He didn’t come to class yesterday. | 没
+X: 我没看见你的手机。 | I didn’t see your phone. | 没看见
+@ xiang-yao | 想 · 要 | would like to, want to
+想 + verb is a wish, 要 + verb a firm intention or an order in a shop. “Don’t want to” is 不想; 不要 mostly tells others “don’t!”.
+F: 想 / 要 + verb · 要 + thing
+R: hui-neng
+X: 我想喝水。 | I’d like to drink some water. | 想
+X: 我要一杯咖啡。 | I’ll have a cup of coffee. | 要
+X: 我不想去医院。 | I don’t want to go to the hospital. | 不想
+@ hui-neng | 会 · 能 · 可以 | can
+会: you have learned how. 能: nothing stops you. 可以: you are allowed. English uses “can” for all three.
+F: 会 / 能 / 可以 + verb
+N: 会 also looks ahead: 明天会下雨 “it will rain tomorrow”.
+R: xiang-yao
+X: 我会说汉语。 | I can speak Chinese. | 会
+X: 你明天能来吗？ | Can you come tomorrow? | 能
+X: 我可以坐这儿吗？ | May I sit here? | 可以
+@ ye-dou | 也 · 都 | also; all
+Both stand right before the verb, after the subject. 都 sums up what came before it. Together the order is 也都.
+F: subject + 也 / 都 + verb
+N: 也 never opens a sentence the way “also” can.
+R: he
+X: 我也是学生。 | I’m a student too. | 也
+X: 我们都喜欢中国菜。 | We all like Chinese food. | 都
+X: 他们都不在家。 | None of them is at home. | 都
+@ he | 和 | and
+和 joins nouns only. Two sentences or two verbs are simply put side by side, or joined with 也.
+F: noun + 和 + noun
+R: ye-dou
+X: 我和我哥哥都是医生。 | My brother and I are both doctors. | 和
+X: 我买了水果和牛奶。 | I bought fruit and milk. | 和
+X: 桌子和椅子都很新。 | The table and the chairs are all new. | 和
+@ tai-le | 太……了 | too …; so …!
+太 and 了 wrap the adjective. It can complain or admire: 太贵了 “too expensive”, 太好了 “great!”.
+F: 太 + adjective + 了
+N: In the negative there is no 了: 不太好 “not very good”.
+R: hen-adj
+X: 今天太热了！ | It’s too hot today! | 太
+X: 这件衣服太小了。 | These clothes are too small. | 太小了
+X: 太好了，我们走！ | Great, let’s go! | 太好了
+@ ba | …… 吧 | let’s; I suppose
+吧 softens the end of a sentence: a suggestion, or a guess you want confirmed.
+F: sentence + 吧
+R: ma
+X: 我们去吃饭吧。 | Let’s go and eat. | 吧
+X: 你是老师吧？ | You’re a teacher, aren’t you? | 吧
+X: 坐吧，喝点儿水。 | Have a seat, drink some water. | 吧
+@ qu-do | 去 + place + verb | go somewhere to do something
+Verbs follow one another in the order things happen: first go, then do. No “to” in between.
+F: 去 / 来 + place + verb
+R: zai-v
+X: 我去商店买东西。 | I’m going to the shop to buy things. | 去商店
+X: 他来中国学习汉语。 | He came to China to study Chinese. | 来中国
+X: 下午我们去看电影。 | In the afternoon we’re going to see a film. | 去看
+@ weekday | 星期…… · ……月……号 | days and dates
+Monday to Saturday are 星期一 to 星期六, counted; Sunday is 星期天 or 星期日. Dates go month, then day.
+F: ……月……号，星期……
+R: clock, time-order
+X: 今天星期几？ | What day is it today? | 星期几
+X: 今天是五月三号。 | Today is the third of May. | 五月三号
+X: 星期天我不工作。 | I don’t work on Sundays. | 星期天

@@ -1,0 +1,178 @@
+# word(s) | Chinese | English: written for words no Tatoeba sentence shows well. HSK1 to HSK4.
+不客气 | 不客气，再见！ | You’re welcome. Goodbye!
+有的 | 有的人喜欢喝茶，有的人喜欢喝水。 | Some people like tea, some like water.
+一点儿 | 我会说一点儿汉语。 | I can speak a little Chinese.
+有点儿 | 今天有点儿冷。 | It’s a bit cold today.
+包子 | 早上我吃了两个包子。 | I had two steamed buns this morning.
+中学生 | 我女儿是中学生。 | My daughter is at secondary school.
+上来 | 你快上来吧，我在三楼。 | Come on up, I’m on the third floor.
+药店 | 药店在医院旁边。 | The pharmacy is next to the hospital.
+个子 | 他个子很高。 | He is tall.
+本子 | 请把名字写在本子上。 | Please write your name in the notebook.
+办 | 这件事很难办。 | This is hard to deal with.
+东北 | 我爷爷是东北人。 | My grandfather is from the northeast.
+比如 | 我喜欢运动，比如跑步、游泳。 | I like sport, running and swimming for example.
+西北, 东南 | 西北很冷，东南很热。 | The northwest is cold and the southeast is hot.
+西南 | 云南在中国的西南。 | Yunnan is in the southwest of China.
+半天 | 我等了你半天！ | I’ve been waiting for you for ages!
+初中 | 我弟弟在上初中。 | My younger brother is at junior high school.
+常用 | 这些都是常用词。 | These are all common words.
+复习 | 明天考试，今天要好好复习。 | There’s an exam tomorrow, so today I must revise properly.
+对话 | 请听下面的对话。 | Please listen to the following dialogue.
+外地 | 他常常去外地工作。 | He often goes to work in other parts of the country.
+得分 | 这场比赛他得分最多。 | He scored the most in this match.
+路边 | 路边有一家小饭馆。 | There is a small restaurant by the road.
+球场 | 球场上有很多人在踢球。 | There are lots of people playing football on the pitch.
+前年, 后年 | 我是前年来的，后年回国。 | I came the year before last and go home the year after next.
+小区 | 我们小区里有一个小公园。 | There is a little park on our estate.
+高铁 | 坐高铁去上海要四个半小时。 | It takes four and a half hours to Shanghai by high-speed train.
+爱人 | 这是我爱人，他是医生。 | This is my husband; he’s a doctor.
+难听 | 他唱歌真难听！ | His singing is awful!
+短裤 | 夏天我喜欢穿短裤。 | I like wearing shorts in summer.
+方便面 | 没时间做饭，就吃方便面吧。 | There’s no time to cook, so let’s have instant noodles.
+关机 | 他的手机关机了。 | His phone is switched off.
+开机 | 电脑开机很慢。 | The computer is slow to start up.
+外卖 | 今天不做饭了，叫外卖吧。 | Let’s not cook today. Let’s order a takeaway.
+聊天儿 | 奶奶喜欢和邻居聊天儿。 | Grandma likes chatting with the neighbours.
+了 liǎo | 这事儿什么时候能了？ | When will this matter be over and done with?
+为 wéi | 大家都选他为班长。 | Everyone chose him as class monitor.
+着 zháo | 孩子睡着了，小点儿声。 | The child’s asleep, keep your voice down.
+得 dé | 她得了第一名。 | She came first.
+之后 | 吃完饭之后我们去散步。 | After dinner we go for a walk.
+之前 | 来中国之前，我没学过汉语。 | Before coming to China I had never studied Chinese.
+定 | 时间定在星期五下午。 | The time is set for Friday afternoon.
+通 | 前面的路不通。 | The road ahead is blocked.
+考生 | 考生请带好身份证。 | Exam candidates, please bring your ID cards.
+院长 | 她是这家医院的院长。 | She is the director of this hospital.
+厂 | 这个厂有三百个工人。 | This factory has three hundred workers.
+弄 | 谁把我的电脑弄坏了？ | Who broke my computer?
+加上 | 加上你，一共十个人。 | With you, that makes ten people.
+西部, 北部 | 西部山多，北部冬天很冷。 | The west has many mountains, and the north is cold in winter.
+末 | 那是九十年代末的事了。 | That was back at the end of the nineties.
+下降 | 明天气温会下降。 | The temperature will fall tomorrow.
+年底 | 这座桥年底就能建好。 | This bridge will be finished by the end of the year.
+压 | 别把鸡蛋压坏了。 | Don’t crush the eggs.
+多数, 少数 | 多数人同意，少数人反对。 | The majority agree, a minority are against.
+粗, 细 | 这根绳子太粗，有细一点儿的吗？ | This rope is too thick. Is there a thinner one?
+卫生 | 用手抓着吃不卫生。 | Eating with your hands isn’t hygienic.
+招聘 | 我们公司正在招聘新人。 | Our company is recruiting new people.
+及时 | 你来得真及时！ | You’ve come just in time!
+负责人 | 他是这个活动的负责人。 | He’s the person in charge of this event.
+此次 | 此次活动一共有五百人参加。 | Five hundred people took part in this event.
+高考 | 高考以后，他想去旅行。 | After the university entrance exam he wants to travel.
+博士 | 她正在读博士。 | She is doing a PhD.
+总结 | 请你总结一下今天的会议。 | Please sum up today’s meeting.
+做法 | 这个菜的做法很简单。 | This dish is easy to make.
+今后 | 今后我会更努力。 | From now on I’ll work harder.
+网页, 网址 | 这个网页打不开，网址对吗？ | This page won’t open. Is the address right?
+本科 | 他本科学的是历史。 | He studied history as an undergraduate.
+积累 | 词汇要慢慢积累。 | Vocabulary has to be built up slowly.
+演 | 他在电影里演一个警察。 | He plays a policeman in the film.
+现有 | 现有的材料还不够。 | The materials we have are not enough yet.
+鲜 | 这条鱼真鲜！ | This fish is so fresh!
+景点 | 北京有很多有名的景点。 | Beijing has many famous sights.
+办事 | 他办事很认真。 | He handles things conscientiously.
+办理 | 请到二楼办理入住。 | Please go to the second floor to check in.
+低于 | 这里冬天的气温低于零度。 | In winter the temperature here is below zero.
+师傅 | 师傅，请在前面停车。 | Driver, please stop up ahead.
+不满 | 顾客对服务很不满。 | The customers are dissatisfied with the service.
+琴 | 她每天练两个小时琴。 | She practises her instrument two hours a day.
+景区 | 节假日景区里人特别多。 | The scenic area is especially crowded on public holidays.
+节假日 | 节假日车票很难买。 | Tickets are hard to get on public holidays.
+千克 | 一千克就是两斤。 | One kilogram is two jin.
+父子 | 父子俩长得一模一样。 | Father and son look exactly alike.
+母女 | 母女俩一起去逛街了。 | Mother and daughter have gone shopping together.
+母子 | 医生说，母子平安。 | The doctor says mother and child are well.
+父女 | 父女俩都喜欢下棋。 | Father and daughter both like playing chess.
+网友 | 很多网友都同意他的看法。 | Many Internet users agree with him.
+报考 | 我想报考北京大学。 | I want to apply for the Peking University exam.
+旅客 | 各位旅客，火车马上就要进站了。 | Passengers, the train is about to arrive.
+得意 | 考了第一名，他非常得意。 | He was very pleased with himself for coming first.
+起到 | 这个办法起到了很好的作用。 | This method had a very good effect.
+便于 | 小词典便于随身带着。 | A small dictionary is easy to carry around.
+少量 | 菜里只放了少量的盐。 | There’s only a small amount of salt in the dish.
+巧 | 真巧，我也是今天生日！ | What a coincidence, it’s my birthday today too!
+不便 | 给您带来不便，非常抱歉。 | We are very sorry for the inconvenience.
+以内 | 三十分钟以内一定送到。 | It’ll be delivered within thirty minutes, guaranteed.
+大赛, 获奖 | 她在唱歌大赛中获奖了。 | She won a prize in the singing competition.
+中年 | 门口站着一个中年男人。 | A middle-aged man is standing at the door.
+小吃 | 这条街上有各种小吃。 | There are all kinds of snacks in this street.
+多样 | 这里的文化丰富多样。 | The culture here is rich and varied.
+京剧, 话剧 | 爷爷爱看京剧，我爱看话剧。 | Grandpa loves Peking opera and I love plays.
+入学 | 新生九月一日入学。 | New students start on the first of September.
+乘客 | 请乘客们坐好，车要开了。 | Passengers, please be seated, we’re about to leave.
+前方 | 前方到站是北京南站。 | The next stop is Beijing South.
+降价, 高价 | 他高价买的手机，第二天就降价了。 | The phone he bought at a high price was reduced the very next day.
+师生 | 全校师生都参加了活动。 | All the teachers and students of the school took part.
+幽默 | 我们老师很幽默。 | Our teacher is very funny.
+健身 | 他每周去健身三次。 | He works out three times a week.
+试题, 笔试 | 笔试的试题不太难。 | The questions in the written exam weren’t too hard.
+演唱 | 这首歌是谁演唱的？ | Who sings this song?
+暂停 | 比赛因为下雨暂停了。 | The match was suspended because of rain.
+播放 | 店里播放着轻松的音乐。 | Relaxing music was playing in the shop.
+笨 | 你不笨，只是练习得不够。 | You’re not stupid, you just haven’t practised enough.
+回复 | 我还没收到他的回复。 | I haven’t had his reply yet.
+老年 | 他老年时住在海边。 | In his old age he lived by the sea.
+假日 | 假日里，公园很热闹。 | On holidays the park is lively.
+乒乓球 | 我们去打乒乓球吧。 | Let’s go and play table tennis.
+游玩 | 很多人周末来这里游玩。 | Many people come here for an outing at the weekend.
+摄氏度 | 今天最高气温三十摄氏度。 | Today’s high is thirty degrees Celsius.
+背包 | 我的背包里有水和面包。 | There’s water and bread in my backpack.
+词语 | 请用这个词语写一个句子。 | Please write a sentence with this word.
+转机 | 我要在香港转机。 | I have to change planes in Hong Kong.
+操场 | 学生们在操场上跑步。 | The students are running in the playground.
+白酒 | 白酒太厉害了，我只喝啤酒。 | Baijiu is too strong; I only drink beer.
+降温 | 明天要降温，多穿点儿衣服。 | It’s getting colder tomorrow, so wrap up.
+复印 | 请帮我复印两份。 | Please make two copies for me.
+期中, 期末 | 期中考试不难，期末考试很难。 | The mid-term exam was easy, the final one hard.
+红包 | 过年的时候，孩子们最喜欢收红包。 | At New Year children love getting red envelopes best.
+快递 | 我的快递到了吗？ | Has my parcel come?
+干杯 | 为我们的友谊干杯！ | To our friendship. Cheers!
+坏处 | 抽烟对身体只有坏处。 | Smoking does your body nothing but harm.
+打针 | 小孩子都怕打针。 | Children are all afraid of injections.
+车速 | 车速太快了，慢一点儿！ | You’re going too fast. Slow down!
+干活儿 | 他干活儿又快又好。 | He works fast and well.
+结账 | 服务员，结账！ | Waiter, the bill, please!
+零花钱 | 妈妈每周给我二十块零花钱。 | Mum gives me twenty yuan pocket money a week.
+电动车, 车位 | 电动车不用找车位。 | With an electric bike you don’t need to find a parking space.
+预习 | 上课以前要预习生词。 | Prepare the new words before class.
+# Written after reading the Tatoeba ones through: words they used in another sense.
+你好 | 你好，请问你是王老师吗？ | Hello, are you Teacher Wang, please?
+再见 | 老师，再见！明天见！ | Goodbye, teacher! See you tomorrow!
+再见 | 他说了再见，就走了。 | He said goodbye and left.
+喂 | 喂，你好，李医生在吗？ | Hello, is Dr Li there?
+喂 | 喂，你现在在哪儿？ | Hello, where are you now?
+们 | 同学们，早上好！ | Good morning, class!
+们 | 孩子们在外边玩。 | The children are playing outside.
+百 | 这本书一百块钱。 | This book is a hundred yuan.
+千 | 这个手机三千块钱。 | This phone is three thousand yuan.
+分 | 现在八点十分。 | It's ten past eight.
+分 | 电影七点二十分开始。 | The film starts at twenty past seven.
+点 | 现在三点，我四点回家。 | It's three o'clock; I'm going home at four.
+日 | 今天是十月一日。 | Today is the first of October.
+地 | 他高兴地说：“我有工作了！” | He said happily: “I've got a job!”
+时 | 我小时候住在北京，上学时很少坐车。 | I lived in Beijing as a child, and when I went to school I rarely took the bus.
+出 | 雨停了，出太阳了。 | The rain has stopped and the sun is out.
+起来 | 太阳出来了，快起来吧！ | The sun's out, get up!
+米 | 这条路有一百米长。 | This road is a hundred metres long.
+米 | 我家离地铁站只有五百米。 | My home is only five hundred metres from the underground.
+刻 | 现在八点一刻。 | It's a quarter past eight.
+刻 | 我们三点三刻见面吧。 | Let's meet at a quarter to four.
+刮 | 外边刮大风了。 | A strong wind is blowing outside.
+刮 | 昨天晚上刮了一夜的风。 | The wind blew all last night.
+园 | 这个花园里有很多树。 | There are many trees in this garden.
+过节 | 过节的时候，我们都回家吃饭。 | At festivals we all go home to eat.
+过节 | 你们家怎么过节？ | How does your family celebrate festivals?
+做客 | 欢迎你来我家做客。 | You're welcome to come to our home as a guest.
+做客 | 明天我去朋友家做客。 | Tomorrow I'm visiting a friend at home.
+晚点 | 我们的飞机晚点了一个小时。 | Our plane was an hour late.
+干 | 你在干什么呢？ | What are you doing?
+干 | 这个周末你想干什么？ | What do you want to do this weekend?
+一边 | 他喜欢一边吃饭一边看手机。 | He likes to look at his phone while eating.
+的话 | 明天下雨的话，我们就不去了。 | If it rains tomorrow, we won't go.
+的话 | 你有时间的话，给我打个电话。 | If you have time, give me a call.
+有关 | 这本书跟中国历史有关。 | This book is about Chinese history.
+常见 | 这个字很常见。 | This character is very common.
+游戏 | 孩子们在玩游戏。 | The children are playing a game.
+银行卡 | 我的银行卡找不到了。 | I can't find my bank card.
+放心 | 放心吧，我会照顾好自己的。 | Don't worry, I'll look after myself.

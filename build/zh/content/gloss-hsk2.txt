@@ -1,0 +1,201 @@
+只 | only; just | adv
+就 | just; then; right away | adv
+等 | to wait; and so on | v
+着 zhe | (an action or state that goes on) | pt
+地 | -ly (before a verb) | pt
+地 dì | ground; floor; land | n
+得 de | (says how something is done) | pt
+但 | but | conj
+从 | from | prep
+时 | when; time; hour | n
+只 zhī | (measure word for animals, one of a pair) | m
+过 | to cross; to pass; to spend (time) | v
+过 guo | (has ever done) | pt
+自己 | oneself; on one’s own | pron
+出 | to go out; to come out | v
+最 | the most; -est | adv
+高 | tall; high | adj
+已经 | already | adv
+让 | to let; to make (somebody do) | v
+走 | to walk; to leave | v
+这样 | like this; so | pron
+长 | long | adj
+长 zhǎng | to grow; to grow up; head of … | v
+门 | door; gate | n
+起来 | to get up; up (after a verb) | v
+开始 | to start; to begin | v
+正 | just (doing); exactly | adv
+比 | than; to compare | prep
+因为 | because | conj
+打 | to hit; to play (ball); to make (a call) | v
+跟 | with; and; to follow | prep
+笑 | to laugh; to smile | v
+可能 | maybe; possible | adv
+出来 | to come out | v
+所以 | so; therefore | conj
+万 | ten thousand | num
+手 | hand | n
+但是 | but; however | conj
+头 | head; first | n
+路 | road; way; bus number | n
+每 | every; each | pron
+名 | (polite measure word for people); name | m
+进 | to enter; to go in | v
+虽然 | although | conj
+间 | (measure word for rooms); between | m
+站 | to stand; station; stop | v
+啊 | ah; (warm or surprised tone) | pt
+快 | fast; quick; soon | adj
+拿 | to take; to hold | v
+那么 | so; like that; then | pron
+这么 | so; this much; like this | pron
+运动 | sport; to exercise | n
+次 | time (once, twice) | m
+近 | near; close | adj
+过去 | to go over; the past | v
+往 | towards | prep
+下来 | to come down | v
+边 | side; edge | n
+旅游 | to travel; tourism | v
+位 | (polite measure word for people) | m
+鱼 | fish | n
+准备 | to prepare; to plan to | v
+一起 | together | adv
+事情 | matter; thing; affair | n
+面 | noodles; side; face | n
+别 | don’t | adv
+送 | to give (a present); to see off; to deliver | v
+远 | far | adj
+完 | to finish; finished | v
+花 | flower | n
+左 | left | n
+动 | to move | v
+条 | (measure word for long thin things) | m
+希望 | to hope; hope | v
+教 | to teach | v
+回来 | to come back | v
+跑 | to run | v
+眼睛 | eye | n
+告诉 | to tell | v
+下去 | to go down; to go on | v
+过来 | to come over | v
+出去 | to go out | v
+还是 | or (in a question); still | conj
+离 | (away) from | prep
+飞 | to fly | v
+为什么 | why | pron
+右 | right (side) | n
+介绍 | to introduce | v
+那样 | like that | pron
+药 | medicine | n
+周 | week | n
+身体 | body; health | n
+机场 | airport | n
+考试 | to take an exam; exam | v
+画 | to draw; to paint; picture | v
+经常 | often | adv
+外国 | foreign country | n
+姓 | family name; to be surnamed | v
+游 | to swim; to travel | v
+进来 | to come in | v
+有时 | sometimes | adv
+肉 | meat | n
+帮 | to help | v
+错 | wrong; mistaken | adj
+楼 | building; floor | n
+回去 | to go back | v
+意思 | meaning | n
+考 | to take (an exam); to test | v
+里面 | inside | n
+词 | word | n
+球 | ball | n
+题 | question (in a test); topic | n
+不错 | not bad; pretty good | adj
+包 | bag; to wrap | n
+前面 | in front; ahead | n
+上面 | on top; above | n
+忘 | to forget | v
+进去 | to go in | v
+高中 | senior high school | n
+班 | class; shift | n
+坏 | bad; broken | adj
+妻子 | wife | n
+后面 | behind; at the back | n
+红色 | red | n
+丈夫 | husband | n
+打开 | to open; to turn on | v
+外面 | outside | n
+懂 | to understand | v
+上来 | to come up | v
+下面 | below; underneath; next | n
+门口 | doorway; entrance | n
+旁边 | beside; next to | n
+上去 | to go up | v
+笔 | pen | n
+床 | bed | n
+洗 | to wash | v
+一会儿 | a little while | num
+鸟 | bird | n
+颜色 | colour | n
+奶奶 | grandma (father’s mother) | n
+踢 | to kick; to play (football) | v
+累 | tired | adj
+绿色 | green | n
+白色 | white | n
+路上 | on the way; on the road | n
+慢 | slow | adj
+记得 | to remember | v
+酒店 | hotel | n
+快乐 | happy; joyful | adj
+网上 | online | n
+黑色 | black | n
+票 | ticket | n
+阴 | cloudy; overcast | adj
+爷爷 | grandpa (father’s father) | n
+足球 | football; soccer | n
+便宜 | cheap | adj
+姓名 | full name | n
+疼 | to hurt; sore | adj
+出门 | to go out; to leave home | v
+咖啡 | coffee | n
+从小 | since childhood | adv
+过年 | to celebrate the New Year | v
+舒服 | comfortable; well | adj
+地铁 | underground; metro | n
+生日 | birthday | n
+帮忙 | to help; to lend a hand | v
+游泳 | to swim | v
+车站 | station; bus stop | n
+出国 | to go abroad | v
+晴 | sunny; clear | adj
+上网 | to go online | v
+不好意思 | sorry; excuse me; embarrassed | phr
+爱好 | hobby | n
+走路 | to walk | v
+左边 | the left side | n
+商场 | shopping centre; mall | n
+右边 | the right side | n
+教室 | classroom | n
+裤子 | trousers; pants | n
+门票 | entrance ticket | n
+机票 | plane ticket | n
+篮球 | basketball | n
+快要 | about to; soon | adv
+小时候 | when (I) was little; childhood | n
+药店 | pharmacy; chemist’s | n
+有意思 | interesting | phr
+个子 | height (of a person) | n
+跳舞 | to dance | v
+手表 | watch | n
+饭馆 | restaurant | n
+开学 | school starts; term begins | v
+本子 | notebook | n
+书包 | school bag | n
+跑步 | to run; to jog | v
+公交车 | bus | n
+绿茶 | green tea | n
+没意思 | boring | phr
+红茶 | black tea | n
+洗手间 | toilet; bathroom | n
+奶茶 | milk tea | n
+打车 | to take a taxi | v

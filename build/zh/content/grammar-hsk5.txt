@@ -1,0 +1,120 @@
+@ yushi-yinci | 于是 · 因此 · 从而 | so, therefore, thereby
+于是 tells what someone did next, 因此 draws a conclusion, 从而 names what the first action made possible.
+F: event，于是 / 因此 + result · action，从而 + effect
+R: yinwei-suoyi
+X: 外面下雨了，于是我们决定待在家里。 | It started raining, so we decided to stay at home. | 于是
+X: 他经验丰富，因此被选为队长。 | He is experienced, and was therefore chosen as team captain. | 因此
+X: 公司改进了技术，从而降低了成本。 | The company improved its technology and thereby cut costs. | 从而
+@ jiaru | 假如 · 万一 · 要是 | suppose; in case; if
+假如 imagines, 万一 fears the worst and unlikely case, 要是 is the everyday if.
+F: 假如 / 万一 / 要是 + case，（就）+ result
+R: ruguo-jiu
+X: 假如你是我，你会怎么做？ | If you were me, what would you do? | 假如
+X: 带上雨伞吧，万一下雨呢？ | Take an umbrella. What if it rains? | 万一
+X: 要是有时间，我就去看你。 | If I have time I’ll come and see you. | 要是
+@ ningke | 宁可……也不…… · 与其……不如…… | would rather … than
+宁可 chooses the lesser evil; 与其 A 不如 B rejects A for B.
+F: 宁可 A，也不 B · 与其 A，不如 B
+R: geng-zui
+X: 我宁可走路，也不坐他的车。 | I’d rather walk than ride in his car. | 宁可
+X: 与其在家等，不如出去找他。 | Rather than wait at home, we’d better go and look for him. | 与其
+X: 他宁可饿着，也不吃肉。 | He would rather go hungry than eat meat. | 也不
+@ jinguan-fangmian | 一方面……另一方面…… | on the one hand …, on the other
+Two sides of one matter, with equal weight.
+F: 一方面 + A，另一方面（又）+ B
+R: yibian
+X: 她一方面想出国，另一方面又舍不得家人。 | On the one hand she wants to go abroad, on the other she can’t bear to leave her family. | 另一方面
+X: 旅游一方面可以放松，另一方面可以增长见识。 | Travel relaxes you on the one hand, and broadens the mind on the other. | 一方面可以放松
+X: 这一方面是因为天气，另一方面是因为交通。 | This is due partly to the weather and partly to the traffic. | 另一方面
+@ zhiyu | 至于 · 关于 · 对于 | as for; about; towards
+关于 names the topic, 对于 the thing an opinion is about, 至于 switches to a new point.
+F: 关于 + topic · 对于 + noun，view · 至于 + new point，…
+R: dui-laishuo
+X: 关于这个问题，我们明天再讨论。 | We’ll discuss this question tomorrow. | 关于
+X: 对于他的意见，我完全同意。 | I fully agree with his view. | 对于
+X: 我先去看看，至于买不买，以后再说。 | I’ll have a look first; as for buying, we’ll see later. | 至于
+@ jiyu | 根据 · 按照 · 通过 | according to; following; by means of
+根据 is what a judgement rests on, 按照 the rule or plan you follow, 通过 the way you get there.
+F: 根据 / 按照 / 通过 + noun，verb
+R: yu-written
+X: 根据调查，年轻人更喜欢在网上购物。 | According to the survey, young people prefer to shop online. | 根据
+X: 请按照说明书操作。 | Please operate it according to the instructions. | 按照
+X: 通过这次活动，我认识了很多朋友。 | Through this event I made many friends. | 通过
+@ zai-xia | 在……下 · 在……中 · 在……上 | under, in the course of, in terms of
+A frame around a noun phrase: 下 for conditions and help, 中 for a process, 上 for an aspect.
+F: 在 + noun phrase + 下 / 中 / 上
+R: zai
+X: 在老师的帮助下，他进步很快。 | With the teacher’s help he made rapid progress. | 帮助下
+X: 在这种情况下，我们应该冷静。 | In a situation like this we should stay calm. | 情况下
+X: 在学习过程中，他遇到了很多困难。 | He met many difficulties in the course of his studies. | 过程中
+@ jiashang | 加上 · 此外 · 另外 | plus; besides; in addition
+Adding one more point. 此外 belongs in writing, 另外 works everywhere.
+F: fact，加上 / 此外 / 另外 + fact
+R: budan
+X: 他很累，加上感冒了，所以没来。 | He was tired, and had a cold on top of that, so he didn’t come. | 加上
+X: 酒店很干净，此外，服务也很好。 | The hotel is clean; besides, the service is good. | 此外
+X: 另外，我还有一个问题。 | I have one more question. | 另外
+@ bi-budao | 比起 · 相比 · 不如 | compared with; not as good as
+不如 alone carries “not as good as”; an adjective after it says in what.
+F: 和 / 跟 A 相比，B … · A 不如 B（+ adjective）
+R: bi, meiyou-adj
+X: 和去年相比，今年的收入增加了不少。 | Compared with last year, income has gone up quite a bit this year. | 相比
+X: 我的汉语不如他流利。 | My Chinese isn’t as fluent as his. | 不如
+X: 说得再多，也不如做一次。 | However much you talk, it’s not worth doing it once. | 不如
+@ chabuduo-jihu | 几乎 · 差点儿 · 简直 | almost, nearly, simply
+几乎 is close to a fact, 差点儿 a near miss, 简直 an exaggeration.
+F: 几乎 / 差点儿 / 简直 + verb or adjective
+N: With something unwelcome 差点儿 and 差点儿没 mean the same: it did not happen.
+R: number-about
+X: 我差点儿忘了带护照。 | I nearly forgot to bring my passport. | 差点儿
+X: 他几乎每天都加班。 | He works overtime almost every day. | 几乎
+X: 这个消息简直让人不敢相信。 | The news is simply unbelievable. | 简直
+@ fanzheng | 反正 · 毕竟 · 总之 | anyway; after all; in short
+Three ways to close an argument: it makes no difference, remember the main thing, to sum up.
+F: 反正 / 毕竟 / 总之 + statement
+R: daodi
+X: 反正时间还早，我们慢慢走吧。 | It’s still early anyway, so let’s take our time. | 反正
+X: 他毕竟还是个孩子。 | He’s still a child, after all. | 毕竟
+X: 总之，安全最重要。 | In short, safety comes first. | 总之
+@ shi-ling | 使 · 令 · 使得 | to make, to cause (written)
+The written side of 让: it makes someone feel or become something. It does not give orders.
+F: cause + 使 / 令 + person or thing + feeling or change
+R: rang-jiao
+X: 他的话使我很感动。 | His words moved me. | 使
+X: 这个结果令人满意。 | The result is satisfying. | 令
+X: 虚心使人进步。 | Modesty helps one to make progress. | 使
+@ jiang | 将 | will; (written 把)
+In print 将 is both the future and the formal twin of 把.
+F: 将 + verb · 将 + object + verb
+R: ba-structure
+X: 会议将于明天上午举行。 | The meeting will be held tomorrow morning. | 将
+X: 请将手机关闭。 | Please switch off your phones. | 将
+X: 新机场将在明年完成。 | The new airport will be completed next year. | 将
+@ suo | 所 + verb + 的 | that which; what
+所 points back at the object of the verb. It adds nothing but a formal tone, and can often be left out.
+F: subject + 所 + verb + 的（+ noun）
+R: de-clause
+X: 这正是我所担心的。 | This is exactly what I am worried about. | 所
+X: 他所说的都是事实。 | What he says is all fact. | 所
+X: 据我所知，他还没结婚。 | As far as I know he isn’t married yet. | 所
+@ fei-buke | 非……不可 · 不……不行 | absolutely must; insist on
+Two negatives that make a very firm yes.
+F: 非（得）+ verb + 不可
+R: bixu
+X: 他非去不可。 | He absolutely insists on going. | 不可
+X: 这件事非你去不行。 | It has to be you who goes and does this. | 不行
+X: 今天非完成这份报告不可。 | This report must be finished today without fail. | 非
+@ you-you | 又……又…… · 既……又…… | both … and …
+Two qualities at once, both good or both bad. 既 makes it a little more formal.
+F: 又 + A + 又 + B · 既 + A + 又 / 也 + B
+R: budan
+X: 这个房间又大又亮。 | This room is both big and bright. | 又大
+X: 她既聪明又努力。 | She is both clever and hard-working. | 既
+X: 孩子们又唱又跳。 | The children sang and danced. | 又跳
+@ you-suo | 有所 · 加以 · 进行 + two-syllable verb | formal verbs
+Reports like to wrap a plain verb: 进行调查 for 调查, 加以解决 for 解决, 有所提高 “improved somewhat”.
+F: 进行 + verb-noun · 加以 + verb · 有所 + verb
+R: jiang
+X: 我们正在对这个问题进行研究。 | We are carrying out research on this problem. | 进行
+X: 最近他的成绩有所提高。 | His marks have improved somewhat lately. | 有所
+X: 发现错误要及时加以改正。 | Mistakes must be corrected as soon as they are found. | 加以

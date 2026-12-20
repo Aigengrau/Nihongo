@@ -1,0 +1,55 @@
+# id: 4u6FFYON7tU
+# lv: HSK4
+# title: One minute is so long
+# topic: health
+
+{1:最近}{2:天气}{3:很}{4:热}，
+{1:Recently} the {2:weather} has been {3:very} {4:hot}.
+
+{1:晚上}{2:冬冬}{3:吃了}{4:很多}{5:西瓜}，
+{1:In the evening} {2:Dongdong} {3:ate} {4:a lot of} {5:watermelon}
+
+{1:还}{2:喝了}{3:很多}{4:冷饮}。
+and {1:also} {2:drank} {3:a lot of} {4:cold drinks}.
+
+{1:第二天}{2:早上}，
+{1:The next} {2:morning}
+
+他{1:拉肚子}了，
+he had {1:diarrhoea},
+
+{1:所以}{2:吃了}{3:一片}{4:止泻药}。
+{1:so} he {2:took} {3:a} {4:tablet for it}.
+
+{1:冬冬}{2:出门}去{3:看}{4:姥姥}。
+{1:Dongdong} {2:went out} to {3:see} his {4:grandma}.
+
+在{1:地铁上}，
+On the {1:underground}
+
+他{1:肚子}{2:还是}{3:疼}。
+his {1:stomach} {2:still} {3:hurt}.
+
+他{1:很}{2:着急}：
+He was {1:very} {2:worried}:
+
+“{1:糟了}！{2:快}{3:憋不住了}！
+"{1:Oh no}! I {2:nearly} {3:can't hold it in}!
+
+{1:怎么办}呀？”
+{1:What should I do}?"
+
+{1:还有}{2:一分钟}{3:才}{4:到}{5:下一站}。
+There was {1:still} {2:a minute} to go {3:before} they {4:reached} the {5:next stop}.
+
+他{1:第一次}{2:觉得}{3:一分钟}{4:这么}{5:长}。
+{1:For the first time} he {2:felt} that {3:one minute} was {4:so} {5:long}.
+
+{1:到站}{2:后}，他{3:马上}{4:下车}，
+{2:After} {1:pulling in}, he {4:got off} {3:at once}
+
+{1:跑去}{2:车站}的{3:厕所}。
+and {1:ran} to the {2:station} {3:toilet}.
+
+{1:点击}{2:下方}{3:链接}{4:观看}{5:完整}{6:视频}。
+{1:Tap} the {3:link} {2:below} to {4:watch} the {5:full} {6:video}.

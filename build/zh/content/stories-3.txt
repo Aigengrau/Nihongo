@@ -1,0 +1,34 @@
+@ zh-horse | 塞翁失马 | HSK6 | A classical tale
+古时候，边境附近住着一位老人，人们都叫他塞翁。 | In ancient times an old man lived near the frontier, whom people called Sai Weng.
+有一天，他的马无缘无故地跑到了境外。 | One day, for no reason, his horse ran off across the border.
+邻居们纷纷前来安慰他，他却平静地说：“这怎么就不是一种福气呢？” | The neighbours came to comfort him, but he said calmly: “How do you know this is not a blessing?”
+几个月以后，那匹马居然带着一匹骏马回来了。 | A few months later the horse came back, bringing a fine steed with it.
+大家都来祝贺，老人反而皱起了眉头：“谁知道这会不会带来灾祸？” | Everyone came to congratulate him, but the old man frowned: “Who knows whether this won’t bring misfortune?”
+果然，他的儿子骑那匹马时摔了下来，腿断了。 | Sure enough, his son fell while riding that horse, and broke his leg.
+面对众人的同情，老人依然不慌不忙：“或许这也是一件好事。” | Faced with everyone’s sympathy, the old man remained unhurried: “Perhaps this too is a good thing.”
+一年后战争爆发，年轻人都被迫参军，大多数再也没有回来。 | A year later war broke out. The young men were forced into the army, and most never came back.
+唯独老人的儿子因为腿伤留在家中，父子俩平安地活了下来。 | Only the old man’s son stayed at home because of his leg, and father and son lived on in safety.
+后来人们就用“塞翁失马，焉知非福”来形容坏事可以变成好事。 | Ever since, people have said “Sai Weng lost his horse: who knows if it is not a blessing?” when bad luck turns out well.
+@ zh-translator | 翻译的困境 | HSK6 | Language
+从事翻译工作二十年，我最害怕的并不是生僻的术语。 | In twenty years as a translator, what I have feared most is not obscure terminology.
+真正棘手的，往往是那些看似简单的词。 | The truly thorny ones are often words that look simple.
+比如“缘分”，词典给出的解释是“命运”，可两者相差甚远。 | Take yuanfen: the dictionary says “fate”, yet the two are far apart.
+命运是沉重的，缘分却轻盈，它只负责让两个人相遇。 | Fate is heavy; yuanfen is light. All it does is let two people meet.
+至于相遇之后如何，则完全取决于他们自己。 | What happens after they meet depends entirely on them.
+有一次，一位外国作家问我，书中那句“没有缘分”该怎么译。 | Once a foreign writer asked me how to translate “we had no yuanfen” in a book.
+我思考了整整一个下午，提出了七八种方案，他都不满意。 | I thought for a whole afternoon and proposed seven or eight versions; none satisfied him.
+最后他合上笔记本，说：“也许我们该直接保留这个词。” | At last he closed his notebook and said: “Perhaps we should simply keep the word.”
+那一刻我意识到，翻译不是消除距离，而是诚实地展示距离。 | At that moment I realised that translation does not remove the distance; it shows it honestly.
+书出版以后，有读者来信说：“我不完全懂这个词，但我有过。” | When the book came out a reader wrote: “I don’t fully understand this word, but I have had it.”
+@ zh-old-street | 老街要不要拆 | HSK6 | Debate
+市政府公布了改造方案，这条拥有三百年历史的老街面临拆除。 | The city has published its redevelopment plan, and this street with three hundred years of history faces demolition.
+消息一出，居民们的意见便分成了截然不同的两派。 | As soon as the news was out, the residents split into two sharply opposed camps.
+支持者认为，老房子阴暗潮湿，存在严重的安全隐患。 | Supporters argue that the old houses are dark and damp, and a serious safety risk.
+“保护文化固然重要，可总不能让我们一辈子住在危房里吧？” | “Protecting culture matters, of course, but you can’t make us live in unsafe houses all our lives, can you?”
+反对者则担心，一旦推倒，失去的就不只是几面墙。 | Opponents fear that once it is torn down, more than a few walls will be lost.
+“新楼到处都有，而这样的街道，全城只剩下这一条。” | “There are new buildings everywhere; of streets like this, the city has only this one left.”
+争论持续了半年，双方谁也说服不了谁。 | The argument went on for half a year, and neither side could persuade the other.
+转机来自一位年轻的设计师，他提出了“修旧如旧”的构想。 | The turning point came from a young designer, who proposed the idea of “repairing the old as old”.
+外墙和屋顶保持原貌，内部则重新铺设管道、加固结构。 | Outer walls and roofs keep their original look, while inside pipes are relaid and the structure reinforced.
+如今，老街上既有晒太阳的老人，也有拍照的游客。 | Today the old street has both old people sitting in the sun and tourists taking photographs.
+当然，也有人抱怨太吵——不过，那就是另一场争论了。 | Some complain, of course, that it’s too noisy. But that is another argument.

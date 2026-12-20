@@ -1,0 +1,156 @@
+@ zhiyao | 只要……就…… | as long as
+One condition is enough. Compare 只有, where it is the only one that will do.
+F: 只要 + condition，（subject）就 + result
+R: zhiyou-cai, ruguo-jiu
+X: 只要努力，就能学好。 | As long as you work hard, you can learn it well. | 只要
+X: 只要你喜欢，我就高兴。 | As long as you like it, I’m happy. | 就
+X: 只要不下雨，我们就去爬山。 | As long as it doesn’t rain, we’ll go hiking. | 只要
+@ zhiyou-cai | 只有……才…… | only if; only when
+Nothing but this will work. 才 is required in the second half.
+F: 只有 + condition，（subject）才 + result
+R: zhiyao
+X: 只有多练习，才能说得流利。 | Only with a lot of practice can you speak fluently. | 只有
+X: 只有周末我才有时间。 | I only have time at weekends. | 才
+X: 只有他才知道答案。 | Only he knows the answer. | 只有
+@ buguan | 不管 / 无论……都…… | no matter
+The first half must hold a question: a question word, a choice, or 多.
+F: 不管 / 无论 + question word or choice，都 + result
+N: 无论 is the written twin of 不管.
+R: jishi
+X: 不管多忙，他都会给妈妈打电话。 | However busy he is, he always phones his mum. | 不管
+X: 无论你去哪儿，我都支持你。 | Wherever you go, I support you. | 无论
+X: 不管下不下雨，比赛都会举行。 | The match will be held whether it rains or not. | 不管
+@ jishi | 即使……也…… | even if
+A case that may or may not be real, and changes nothing. In speech 就算 does the same.
+F: 即使 + case，也 + result all the same
+R: buguan, jinguan
+X: 即使失败了，也不要放弃。 | Even if you fail, don’t give up. | 即使
+X: 即使很累，他也坚持跑步。 | Even when he’s tired he keeps up his running. | 也
+X: 即使你不说，我也知道。 | Even if you don’t say it, I know. | 即使
+@ jinguan | 尽管……但是…… | even though
+A fact that is granted, and did not stop anything. Stronger than 虽然.
+F: 尽管 + fact，但是 / 还是 + result
+R: suiran-danshi, jishi
+X: 尽管很紧张，但是她表现得很好。 | Even though she was nervous, she did very well. | 尽管
+X: 尽管时间不够，我们还是完成了任务。 | Although there wasn’t enough time, we still finished the task. | 尽管
+X: 尽管他道歉了，我还是很生气。 | Even though he apologised, I’m still angry. | 尽管
+@ jiran | 既然……就…… | since; now that
+Starts from something both sides already know and draws the consequence.
+F: 既然 + known fact，就 + consequence
+R: yinwei-suoyi
+X: 既然来了，就多住几天吧。 | Now that you’re here, stay a few more days. | 既然
+X: 既然你不想去，那就算了。 | Since you don’t want to go, forget it. | 既然
+X: 既然决定了，就别后悔。 | Now that you’ve decided, don’t regret it. | 就
+@ bing | 并 + 不 / 没 | not at all (as you may think)
+并 before a negative corrects an expectation. On its own in writing it joins two verbs: “and also”.
+F: 并 + 不 / 没 + verb
+R: bu
+X: 这件事并不难。 | This isn’t actually difficult. | 并
+X: 我并没有生气。 | I’m not angry, you know. | 并
+X: 事情并不像你想的那么简单。 | It’s not as simple as you think. | 并
+@ jiran-jingran | 竟然 · 果然 · 居然 | to my surprise; just as expected
+竟然 and 居然 say you did not see it coming; 果然 says you did.
+F: subject + 竟然 / 居然 / 果然 + verb
+R: daodi
+X: 他竟然忘了我的生日。 | He actually forgot my birthday! | 竟然
+X: 天气预报说会下雨，果然下了。 | The forecast said rain, and sure enough it rained. | 果然
+X: 这么贵的手机，他居然买了两个。 | Such an expensive phone, and he bought two! | 居然
+@ daodi | 到底 | on earth; after all
+In a question 到底 demands a straight answer. It never goes with 吗.
+F: 到底 + question
+R: jiran-jingran
+X: 你到底去不去？ | Are you going or not? | 到底
+X: 这到底是怎么回事？ | What on earth is going on? | 到底
+X: 他到底是谁？ | Who is he, anyway? | 到底
+@ que | 却 | yet, however
+Marks a contrast, always after the subject and before the verb. It can join 但是.
+F: subject + 却 + verb
+R: suiran-danshi
+X: 他很有钱，却不快乐。 | He’s rich, yet not happy. | 却
+X: 我等了一个小时，他却没来。 | I waited an hour, but he didn’t come. | 却
+X: 外面很冷，屋子里却很暖和。 | It’s cold outside, but warm in the room. | 却
+@ yu-written | 由 · 于 · 以 | by; in, from; with
+Three small words of writing. 由 names who is in charge, 于 follows the verb and gives the place or time, 以 the means.
+F: 由 + person + verb · verb + 于 + place / time · 以 + means + verb
+R: gei-dui
+X: 这个活动由他负责。 | He is in charge of this event. | 由
+X: 她出生于上海。 | She was born in Shanghai. | 于
+X: 他以优秀的成绩毕业了。 | He graduated with excellent marks. | 以
+@ suizhe | 随着……，…… | as …, along with …
+One change pulls another along. The first half is a noun phrase, usually ending in 发展, 变化, 提高.
+F: 随着 + noun phrase + 的 + change，result
+R: yue-yue
+X: 随着年龄的增长，他变得更成熟了。 | As he grew older, he became more mature. | 随着
+X: 随着经济的发展，人们的生活越来越好。 | With the growth of the economy, life is getting better and better. | 随着
+X: 随着时间的流逝，伤口慢慢好了。 | As time went by, the wound slowly healed. | 随着
+@ dui-laishuo | 对……来说 | for; as far as … is concerned
+Whose point of view it is.
+F: 对 + person + 来说，statement
+R: gei-dui
+X: 对我来说，家人最重要。 | For me, family matters most. | 来说
+X: 对外国人来说，声调很难。 | For foreigners the tones are hard. | 对
+X: 这个价格对学生来说太高了。 | This price is too high for students. | 来说
+@ yi-weile | 为了 | in order to; for the sake of
+The aim comes first, the action after it.
+F: 为了 + aim，action
+R: yinwei-suoyi
+X: 为了健康，他每天跑步。 | He runs every day for his health. | 为了
+X: 为了学好汉语，她去了中国。 | She went to China in order to learn Chinese well. | 为了
+X: 我们这样做是为了保护环境。 | We do this to protect the environment. | 为了
+@ shenzhi | 甚至 | even; so much so that
+Climbs to the strongest example.
+F: A，B，甚至 C
+R: lian-dou
+X: 他忙得甚至没时间吃饭。 | He is so busy he doesn’t even have time to eat. | 甚至
+X: 有些人甚至一天工作十五个小时。 | Some people even work fifteen hours a day. | 甚至
+X: 这首歌大人喜欢，孩子喜欢，甚至老人也喜欢。 | Adults love this song, children love it, even old people do. | 甚至
+@ verb-qilai | verb + 起来 · 下来 · 下去 | start, settle, keep on
+Beyond “up” and “down”: 起来 is something starting, 下来 coming to rest or being kept, 下去 carrying on into the future.
+F: verb / adjective + 起来 / 下来 / 下去
+R: complex-direction
+X: 大家都笑了起来。 | Everybody burst out laughing. | 起来
+X: 天黑下来了。 | It has got dark. | 下来
+X: 请你说下去。 | Please go on. | 下去
+@ bude-bu | 不得不 · 只好 | have to, have no choice but
+Two ways to say there is no way round it. 只好 is the softer one: “might as well”.
+F: subject + 不得不 / 只好 + verb
+R: bixu
+X: 车坏了，我不得不走路回家。 | The car broke down, so I had to walk home. | 不得不
+X: 没有公交车了，我们只好打车。 | There were no more buses, so we had to take a taxi. | 只好
+X: 为了工作，他不得不离开家乡。 | He had to leave his home town for work. | 不得不
+@ bixu | 必须 · 应该 · 得 | must, should, have to
+必须 is a rule, 应该 advice, 得 (said děi) the everyday “got to”.
+F: 必须 / 应该 / 得 + verb
+N: The opposite of 得 and 必须 is 不用 or 不必 “need not”.
+R: bude-bu, hui-neng
+X: 考试的时候必须带身份证。 | You must bring your ID to the exam. | 必须
+X: 你应该早点儿睡觉。 | You should go to bed earlier. | 应该
+X: 我得走了。 | I’ve got to go. | 得
+@ kending | 一定 · 可能 · 也许 | surely, maybe
+How sure you are. 可能 and 也许 can also open the sentence.
+F: 一定 / 可能 / 也许 + verb
+R: hui-neng
+X: 他一定会来。 | He will definitely come. | 一定
+X: 她可能生病了。 | She may be ill. | 可能
+X: 也许明天会更好。 | Maybe tomorrow will be better. | 也许
+@ fenshu | ……分之…… · 倍 | fractions, per cent, times
+The whole comes first: 三分之一 is “of three parts, one”. Per cent is 百分之.
+F: whole + 分之 + part · number + 倍
+R: bi
+X: 百分之八十的学生通过了考试。 | Eighty per cent of the students passed the exam. | 百分之八十
+X: 我已经看了三分之一。 | I’ve already read a third. | 三分之一
+X: 今年的价格是去年的两倍。 | This year’s price is twice last year’s. | 两倍
+@ fanwen | 难道……吗？ · 不是……吗？ | surely not? isn’t it?
+Questions that expect no answer. The speaker is sure, and a little impatient.
+F: 难道 + statement + 吗？ · 不是 + statement + 吗？
+R: ma, daodi
+X: 难道你不知道吗？ | You mean you don’t know? | 难道
+X: 你不是说要帮我吗？ | Didn’t you say you’d help me? | 不是
+X: 难道我说错了吗？ | Did I say something wrong, then? | 难道
+@ yaoshi-fouze | 否则 · 要不然 | otherwise, or else
+否则 in writing, 要不然 or 不然 in speech.
+F: condition，否则 / 不然 + consequence
+R: ruguo-jiu
+X: 快点儿，否则就迟到了。 | Hurry up, or we’ll be late. | 否则
+X: 多穿点儿，不然会感冒的。 | Put more on or you’ll catch a cold. | 不然
+X: 你必须休息，否则病会更严重。 | You must rest, otherwise your illness will get worse. | 否则

@@ -1,0 +1,37 @@
+# id: BHX8cwqP9Qs
+# lv: HSK3
+# title: Who took my delivery?
+# topic: at work
+
+{1:小张}{2:走到}{3:前台}，
+{1:Xiao Zhang} {2:walked up to} the {3:front desk}
+
+{1:发现}{2:外卖}{3:不见了}！
+and {1:found} that his {2:delivery} {3:was gone}!
+
+他{1:问}{2:前台}的{3:同事}：
+He {1:asked} his {3:colleague} at the {2:front desk}:
+
+“{1:我的}{2:外卖}{3:呢}？”
+"{3:Where is} {1:my} {2:delivery}?"
+
+{1:对方}{2:摇摇头}，{3:说}：
+{1:The other} {2:shook their head} and {3:said}:
+
+“{1:刚才}{2:这里}{3:还}{4:放着}啊。”
+"It was {3:still} {4:lying} {2:here} {1:just now}."
+
+{1:小张}{2:皱眉}，
+{1:Xiao Zhang} {2:frowned}
+
+{1:到处}{2:找}。
+and {2:looked} {1:everywhere}.
+
+他{1:走进}{2:休息区}，
+He {1:walked into} the {2:break area}
+
+{1:看见}{2:同事}{3:小王}
+and {1:saw} his {2:colleague} {3:Xiao Wang}
+
+{1:正}{2:吃着}{3:和}{4:自己}{5:点}的{6:一模一样}的{7:饭}。
+{1:just} {2:eating} {6:exactly the same} {7:meal} {3:as} he {4:himself} had {5:ordered}.

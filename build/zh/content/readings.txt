@@ -1,0 +1,292 @@
+# Characters and words said in more than one way: which reading is taught, and from which level.
+# word | pinyin | level. A word that is not here has one reading worth teaching, or is said as CC-CEDICT says first.
+啊 | a | 2
+唉 | āi | 6
+把 | bǎ | 3
+吧 | ba | 1
+薄 | báo | 0
+背 | bèi | 4
+背 | bēi | 5
+比 | bǐ | 2
+边 | biān | 2
+便 | biàn | 5
+便宜 | pián yi | 2
+别 | bié | 2
+并 | bìng | 4
+播种 | bō zhǒng | 6
+藏 | cáng | 0
+草 | cǎo | 2
+侧 | cè | 0
+曾 | céng | 0
+叉 | chā | 0
+查 | chá | 0
+差 | chà | 0
+厂 | chǎng | 0
+场 | chǎng | 0
+朝 | cháo | 0
+车 | chē | 0
+称 | chēng | 0
+乘 | chéng | 0
+尺 | chǐ | 0
+冲 | chōng | 0
+臭 | chòu | 0
+出来 | chū lái | 0
+处 | chù | 0
+传 | chuán | 0
+刺 | cì | 0
+答 | dá | 0
+打 | dǎ | 0
+大 | dà | 0
+大都 | dà dōu | 0
+大方 | dà fang | 0
+大夫 | dài fu | 0
+大爷 | dà ye | 0
+待 | dāi | 0
+单 | dān | 0
+弹 | tán | 0
+当 | dāng | 0
+当年 | dāng nián | 0
+当时 | dāng shí | 0
+当天 | dāng tiān | 0
+挡 | dǎng | 0
+倒 | dào | 0
+倒 | dǎo | 4
+倒车 | dào chē | 0
+地 | de | 0
+地 | dì | 2
+地道 | dì dao | 0
+地方 | dì fang | 0
+的 | de | 0
+得 | de | 0
+得 | děi | 3
+得 | dé | 4
+得了 | dé le | 0
+底 | dǐ | 0
+调 | tiáo | 0
+调 | diào | 5
+东西 | dōng xi | 0
+都 | dōu | 0
+读 | dú | 0
+度 | dù | 0
+多少 | duō shao | 0
+恶心 | ě xin | 0
+发 | fā | 0
+番 | fān | 0
+分 | fēn | 0
+服 | fú | 0
+盖 | gài | 0
+干 | gàn | 0
+干 | gān | 3
+高中 | gāo zhōng | 0
+告诉 | gào su | 0
+个 | gè | 0
+给 | gěi | 0
+跟前 | gēn qián | 0
+更 | gèng | 0
+工夫 | gōng fu | 0
+故事 | gù shi | 0
+广 | guǎng | 0
+过 | guò | 0
+过 | guo | 2
+过来 | guò lái | 0
+过去 | guò qù | 0
+哈 | hā | 0
+咳 | ké | 0
+还 | hái | 0
+还 | huán | 3
+汗 | hàn | 0
+好 | hǎo | 0
+好 | hào | 5
+好吃 | hǎo chī | 0
+好处 | hǎo chu | 0
+好学 | hào xué | 0
+号 | hào | 0
+喝 | hē | 0
+合 | hé | 0
+和 | hé | 0
+横 | héng | 0
+化 | huà | 0
+划 | huà | 0
+划 | huá | 6
+会 | huì | 0
+混 | hùn | 0
+几 | jǐ | 0
+夹 | jiā | 0
+假 | jiǎ | 0
+间 | jiān | 0
+见 | jiàn | 0
+将 | jiāng | 0
+降 | jiàng | 0
+角 | jiǎo | 0
+脚 | jiǎo | 0
+教 | jiāo | 0
+教学 | jiào xué | 0
+节 | jié | 0
+结 | jié | 0
+结果 | jié guǒ | 0
+结实 | jiē shi | 0
+解 | jiě | 0
+金子 | jīn zi | 0
+尽 | jìn | 0
+尽快 | jǐn kuài | 0
+尽量 | jǐn liàng | 0
+精神 | jīng shén | 0
+句 | jù | 0
+据 | jù | 0
+卷 | juǎn | 0
+卡 | kǎ | 0
+开通 | kāi tōng | 0
+看 | kàn | 0
+看 | kān | 6
+看好 | kàn hǎo | 0
+可 | kě | 0
+空 | kōng | 0
+空 | kòng | 5
+空地 | kòng dì | 0
+款式 | kuǎn shì | 0
+啦 | la | 0
+老公 | lǎo gōng | 0
+了 | le | 0
+了 | liǎo | 4
+累 | lèi | 0
+离 | lí | 0
+俩 | liǎ | 0
+凉 | liáng | 0
+量 | liàng | 0
+量 | liáng | 5
+淋 | lín | 0
+令 | lìng | 0
+露 | lù | 0
+率 | lǜ | 0
+落 | luò | 0
+吗 | ma | 0
+嘛 | ma | 0
+埋 | mái | 0
+免 | miǎn | 0
+摸 | mō | 0
+嗯 | èn | 0
+哪 | nǎ | 0
+那 | nà | 0
+难 | nán | 0
+呢 | ne | 0
+泥 | ní | 0
+鸟 | niǎo | 0
+弄 | nòng | 0
+女 | nǚ | 0
+女人 | nǚ rén | 0
+哦 | ò | 0
+胖 | pàng | 0
+跑 | pǎo | 0
+泡 | pào | 0
+喷 | pēn | 0
+匹 | pǐ | 0
+片 | piàn | 0
+漂 | piāo | 0
+铺 | pū | 0
+妻子 | qī zi | 0
+骑 | qí | 0
+起来 | qǐ lái | 0
+浅 | qiǎn | 0
+强 | qiáng | 0
+抢 | qiǎng | 0
+切 | qiē | 0
+亲 | qīn | 0
+区 | qū | 0
+曲 | qǔ | 0
+圈 | quān | 0
+人家 | rén jia | 0
+撒 | sǎ | 0
+塞 | sāi | 0
+散 | sàn | 0
+扫 | sǎo | 0
+扇 | shàn | 0
+上 | shàng | 0
+稍 | shāo | 0
+少 | shǎo | 0
+生意 | shēng yi | 0
+省 | shěng | 0
+盛 | shèng | 0
+狮子 | shī zi | 0
+识 | shí | 0
+拾 | shí | 0
+属 | shǔ | 0
+数 | shù | 0
+数 | shǔ | 4
+刷 | shuā | 0
+说 | shuō | 0
+说法 | shuō fǎ | 0
+孙子 | sūn zi | 0
+汤 | tāng | 0
+趟 | tàng | 0
+提 | tí | 0
+挑 | tiāo | 0
+听 | tīng | 0
+通 | tōng | 0
+同 | tóng | 0
+同行 | tóng háng | 0
+头 | tóu | 0
+土地 | tǔ dì | 0
+吐 | tù | 0
+吐 | tǔ | 6
+哇 | wā | 0
+歪 | wāi | 0
+万 | wàn | 0
+为 | wèi | 0
+为 | wéi | 4
+喂 | wéi | 0
+温和 | wēn hé | 0
+系 | xì | 0
+吓 | xià | 0
+鲜 | xiān | 0
+行 | xíng | 0
+行 | háng | 4
+压 | yā | 0
+言语 | yán yǔ | 0
+要 | yào | 0
+页 | yè | 0
+乙 | yǐ | 0
+与 | yǔ | 0
+雨 | yǔ | 0
+远 | yuǎn | 0
+约 | yuē | 0
+晕 | yūn | 0
+脏 | zāng | 0
+扎 | zhā | 0
+炸 | zhà | 0
+炸 | zhá | 5
+粘 | zhān | 0
+占 | zhàn | 0
+长 | cháng | 0
+长 | zhǎng | 2
+涨 | zhǎng | 0
+折 | zhé | 0
+着 | zhe | 0
+着 | zháo | 4
+挣 | zhèng | 0
+正 | zhèng | 0
+只 | zhǐ | 0
+只 | zhī | 2
+中 | zhōng | 0
+种 | zhǒng | 0
+种 | zhòng | 4
+重 | zhòng | 0
+重 | chóng | 4
+重点 | zhòng diǎn | 0
+粥 | zhōu | 0
+转 | zhuǎn | 0
+转 | zhuàn | 5
+转动 | zhuàn dòng | 0
+赚 | zhuàn | 0
+追 | zhuī | 0
+子 | zǐ | 0
+足 | zú | 0
+钻 | zuān | 0
+谁 | shéi | 0
+血 | xiě | 0
+实在 | shí zài | 0
+熟 | shú | 0
+编辑 | biān jí | 0
+受不了 | shòu bu liǎo | 0
+刚刚 | gāng gāng | 0
+下载 | xià zài | 0
+学生 | xué sheng | 0

@@ -1,0 +1,7 @@
+# word | pinyin | level | meaning | part — what the syllabus leaves out or spells with 儿
+你好 | nǐ hǎo | 1 | hello | phr
+好玩 | hǎo wán | 1 | fun; amusing | adj
+面条 | miàn tiáo | 1 | noodles | n
+小孩 | xiǎo hái | 2 | child; kid | n
+女孩 | nǚ hái | 2 | girl | n
+男孩 | nán hái | 2 | boy | n

@@ -1,0 +1,79 @@
+# id: way54gXIy5A
+# lv: HSK5
+# title: Where have you been lately?
+# topic: travel
+
+{1:最近}{2:你}{3:去}{4:哪里}了？
+{4:Where} have {2:you} {3:been} {1:lately}?
+
+{1:我}{2:刚}从{3:法国}的{4:巴黎}{5:旅行}{6:回来}。
+{1:I've} {2:just} {6:come back} from a {5:trip} to {4:Paris}, {3:France}.
+
+{1:哇}，{2:听说}{3:那里}{4:很美}！
+{1:Wow}, {2:I hear} it's {4:beautiful} {3:there}!
+
+你{1:觉得}{2:最}{3:值得去的}{4:景点}是{5:哪里}？
+{5:Which} {4:sight} do you {1:think} is {2:most} {3:worth visiting}?
+
+我{1:觉得}{2:艾菲尔铁塔}{3:最}{4:有代表性}了！
+I {1:think} the {2:Eiffel Tower} {4:stands for the place} {3:most}!
+
+{1:在那里}，{2:你}{3:可以}{4:俯瞰}{5:整个}{6:巴黎}的{7:美景}。
+{1:From there} {2:you} {3:can} {4:look down on} the {7:beauty} of the {5:whole} of {6:Paris}.
+
+{1:那}{2:你}有{3:乘坐过}{4:塞纳河}的{5:游船}吗？
+{1:And} have {2:you} ever {3:taken} a {5:boat trip} on the {4:Seine}?
+
+{1:有|的}！{2:我}{3:乘坐}{4:游船}{5:欣赏了}{6:沿途}的{7:风景}，
+{1:I have}! {2:I} {3:took} a {4:boat} and {5:enjoyed} the {7:scenery} {6:along the way},
+
+{1:特别是}在{2:晚上}，{3:河边的}{4:建筑}{5:灯光}{6:璀璨}，{7:很美}。
+{1:especially} in the {2:evening}, when the {5:lights} on the {4:buildings} {3:by the river} {6:sparkle}: {7:beautiful}.
+
+{1:听起来}{2:好}{3:棒}啊！
+That {1:sounds} {2:really} {3:great}!
+
+{1:除了}{2:艾菲尔铁塔}，{3:还有}{4:什么地方}{5:推荐}吗？
+{1:Apart from} the {2:Eiffel Tower}, {4:where} {3:else} do you {5:recommend}?
+
+{1:我}{2:还}{3:去了}{4:卢浮宫}，
+{1:I} {2:also} {3:went} to the {4:Louvre},
+
+{1:那里的}{2:艺术}{3:收藏}{4:非常}{5:丰富}，
+{1:where} the {2:art} {3:collection} is {4:extremely} {5:rich},
+
+{1:包括}{2:著名的}《{3:蒙娜丽莎}》。
+{1:including} the {2:famous} {3:Mona Lisa}.
+
+{1:好的}，{2:我会}{4:记住}的。
+{1:Good}, {2:I'll} {4:remember} that.
+
+{1:请问}{2:你}{3:住在}{4:哪里}？
+{1:May I ask} {4:where} {2:you} {3:stayed}?
+
+{1:我}{2:住在}{3:一家}{4:酒店}，
+{1:I} {2:stayed} in {3:a} {4:hotel}
+
+{1:离}{2:蒙田大道}{3:很近}，
+{3:very near} {1:to} {2:Avenue Montaigne},
+
+{1:交通}{2:也}{3:很}{4:方便}。
+and {1:getting around} was {3:very} {4:easy} {2:too}.
+
+{1:那里的}{2:消费}{3:怎么样}？
+{3:What are} the {2:prices} {3:like} {1:there}?
+
+{1:巴黎的}{2:消费}{3:相对}{4:较高}，
+{2:Prices} {1:in Paris} are {3:relatively} {4:high},
+
+{1:但是}{2:体验到了}{3:法国的}{4:美食}{5:和}{6:浪漫}{7:氛围}，
+{1:but} I {2:got to experience} {3:French} {4:food} {5:and} the {6:romantic} {7:atmosphere},
+
+{1:我觉得}{2:很}{3:值得}。
+and {1:I think} it was {2:well} {3:worth it}.
+
+{1:特别是}{2:法式}{3:面包}{4:和}{5:奶酪}，
+{1:Especially} the {2:French} {3:bread} {4:and} {5:cheese}:
+
+{1:味道}{2:真的}{3:很棒}！
+the {1:taste} is {2:really} {3:great}!

@@ -1,0 +1,13 @@
+Where the Chinese build's raw files come from. They go to build/cache/raw/zh/ (git-ignored).
+
+complete.min.json    https://raw.githubusercontent.com/drkameleon/complete-hsk-vocabulary/main/complete.min.json   MIT
+                     levels t1-t6: the syllabus published in November 2025, examined since July 2026
+hsk30.csv            https://raw.githubusercontent.com/ivankra/hsk30/master/hsk30-expanded.csv                     MIT
+cedict.txt.gz        https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz                    CC BY-SA 4.0
+jieba.txt            https://raw.githubusercontent.com/fxsjy/jieba/master/jieba/dict.txt                           MIT
+large_zh.msgpack.gz  https://raw.githubusercontent.com/rspeer/wordfreq/master/wordfreq/data/large_zh.msgpack.gz    CC BY-SA 4.0
+os2018_zh_50k.txt    https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/zh_cn/zh_cn_50k.txt   CC BY-SA 4.0
+hanzi.txt            https://raw.githubusercontent.com/skishore/makemeahanzi/master/dictionary.txt                 LGPL 3 or later
+audio-tree.json      https://api.github.com/repos/hugolpz/audio-cmn/git/trees/master?recursive=1                   recordings CC BY-SA 4.0
+cmn_sentences.tsv.bz2, cmn-eng_links.tsv.bz2   https://downloads.tatoeba.org/exports/per_language/cmn/             CC BY 2.0 FR
+commons.json         fetch/commons.py                                                                              each file its own, CC BY-SA or freer

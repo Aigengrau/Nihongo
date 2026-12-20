@@ -1,0 +1,37 @@
+# id: jHpNzNGb8eU
+# lv: HSK3
+# title: Shall we go to the supermarket?
+# topic: shopping
+
+{1:晓梅}，{2:这个周末}{3:要不要}{4:一起}{5:去}{6:超市}{7:买东西}？
+{1:Xiaomei}, {3:do you want} to {5:go} {7:shopping} at the {6:supermarket} {4:together} {2:this weekend}?
+
+{1:好啊}，{2:正好}{3:我家}{4:也}{5:缺}{6:一些}{7:菜}。
+{1:Yes}, {2:as it happens} {3:we're} {5:short of} {6:some} {7:vegetables} {4:too}.
+
+{1:那}{2:我们}{3:周六}{4:早上}{5:八点}在{6:超市}{7:入口}{8:碰面}，{9:行吗}？
+{1:Then} {2:we'll} {8:meet} at the {6:supermarket} {7:entrance} at {5:eight} on {3:Saturday} {4:morning}, {9:all right}?
+
+{1:好的}，{2:我们}{3:到时候}
+{1:OK}, and {3:then} {2:we}
+
+{1:可以}{2:一起}{3:挑选}{4:新鲜的}{5:蔬菜}{6:和}{7:水果}。
+{1:can} {3:choose} {4:fresh} {5:vegetables} {6:and} {7:fruit} {2:together}.
+
+{1:对了}，{2:我}{3:还想}{4:买}{5:点}{6:鱼肉}{7:和}{8:豆腐}。
+{1:Oh yes}, {2:I} {3:also want} to {4:buy} {5:some} {6:fish} {7:and} {8:tofu}.
+
+{1:嗯}，{2:然后}{3:还}{4:可以}{5:去}{6:熟食区}{7:看看}。
+{1:Mm}, {2:then} we {4:can} {3:also} {5:go} and {7:have a look} at the {6:cooked food section}.
+
+{1:如果}{2:还}|{3:有}{4:时间}，
+{1:If} we {2:still} {3:have} {4:time},
+
+{1:我们}{2:可以}{3:去}{4:旁边的}{5:面包店}{6:买}{7:点}{8:面包}。
+{1:we} {2:can} {3:go} to the {5:bakery} {4:next door} and {6:buy} {7:some} {8:bread}.
+
+{1:好}，{2:那}{3:我们}{4:周六}{5:在}{6:超市}{7:见}。
+{1:Good}, {2:then} {3:we'll} {7:meet} {5:at} the {6:supermarket} on {4:Saturday}.
+
+{1:好的}，{2:到时候}{3:见}！
+{1:OK}, {3:see} you {2:then}!

@@ -9,7 +9,7 @@
 // (stability past ~21 days), so this never front-loads the hard direction.
 import * as data from '../data.js';
 import * as store from '../store.js';
-import { esc, wordHTML, toast, buzz, speak, canSpeak, openWordSheet } from '../ui.js';
+import { esc, wordHTML, lineHTML, nameOf, toast, buzz, speak, canSpeak, openWordSheet } from '../ui.js';
 import { review as schedule, RATING, STATE, newCard } from '../srs.js';
 import { bumpToday, touchStreak } from '../progress.js';
 import { L } from '../lang/index.js';
@@ -104,7 +104,8 @@ export async function produce({ view, setChrome, signal }) {
     const target = L.produce.target(w);
     // Distractor tiles from other words' kana, so the answer is not the only
     // thing on screen.
-    const noise = new Set();
+    const noise = new Set(L.produce.decoys?.(target, w) || []);
+    const glue = L.produce.glue || '';
     const alphabet = L.produce.alphabet;
     while (noise.size < Math.min(6, Math.max(3, Math.round(target.length * 0.7)))) {
       const ch = alphabet[Math.floor(Math.random() * alphabet.length)];
@@ -132,16 +133,16 @@ export async function produce({ view, setChrome, signal }) {
         </div>
 
         <div class="card" style="margin-top:10px;min-height:66px;display:grid;place-items:center">
-          <div class="jp-lg" ${L.attr} id="built">${built.length
+          <div class="jp-lg${L.produce.latin ? ' latin' : ''}" ${L.produce.latin ? L.readingAttr : L.attr} id="built">${built.length
             // `built` holds tile positions (two tiles can carry the same kana);
             // what goes on screen is the kana on them, not the positions.
-            ? esc(built.map((n) => tiles[n]).join(''))
+            ? esc(built.map((n) => tiles[n]).join(glue))
             : `<span class="faint" style="font-size:16px;font-family:var(--ui)" dir="ltr">${L.produce.hint}</span>`}</div>
         </div>
 
-        <div class="kana-grid" id="tiles" ${L.rtl ? 'dir="rtl"' : ''} style="grid-template-columns:repeat(6,minmax(0,1fr));margin-top:10px">
+        <div class="kana-grid" id="tiles" ${L.rtl ? 'dir="rtl"' : ''} style="grid-template-columns:repeat(${L.produce.cols || 6},minmax(0,1fr));margin-top:10px">
           ${tiles.map((t, n) => `<button class="kana-cell" data-t="${n}" ${built.includes(n) ? 'disabled style="opacity:.3"' : ''}>
-            <span class="k" ${L.attr}>${esc(t)}</span></button>`).join('')}
+            <span class="k${L.produce.latin ? ' latin' : ''}" ${L.produce.latin ? L.readingAttr : L.attr}>${esc(t)}</span></button>`).join('')}
         </div>
 
         <div class="row" style="margin-top:12px;gap:8px">
@@ -158,7 +159,7 @@ export async function produce({ view, setChrome, signal }) {
         paint();
       }, { signal });
       view.querySelector('#back').addEventListener('click', () => { built.pop(); paint(); }, { signal });
-      view.querySelector('#check').addEventListener('click', () => grade(built.map((n) => tiles[n]).join('')), { signal });
+      view.querySelector('#check').addEventListener('click', () => grade(built.map((n) => tiles[n]).join(glue)), { signal });
       view.querySelector('#skip').addEventListener('click', () => grade(null), { signal });
     };
 
@@ -174,15 +175,15 @@ export async function produce({ view, setChrome, signal }) {
           <div class="jp-lg" ${L.attr} style="color:${ok ? 'var(--green)' : 'var(--accent)'}">
             ${wordHTML(w)}</div>
           <div class="jp-md muted" ${L.readingAttr}>${esc(w.r)}</div>
-          ${attempt && !ok ? `<div class="small muted">you built <b ${L.attr}>${esc(attempt)}</b></div>` : ''}
+          ${attempt && !ok ? `<div class="small muted">you built <b ${L.produce.latin ? L.readingAttr : L.attr}>${esc(attempt)}</b></div>` : ''}
           <div style="font-size:17px;font-weight:600;margin-top:8px">${esc(w.m.slice(0, 3).join(', '))}</div>
           ${ex ? `<div style="margin-top:10px;border-top:1px solid var(--line);padding-top:10px">
-            <div class="jp-sm" ${L.attr}>${esc(ex[0])}</div><div class="ex-en">${esc(ex[1])}</div></div>` : ''}
+            <div class="jp-sm" ${L.attr}>${lineHTML(ex[0])}</div><div class="ex-en">${esc(ex[1])}</div></div>` : ''}
         </div>
         <button class="btn btn-block btn-ghost" style="margin-top:10px" id="detail">Full details</button>
         <button class="btn btn-block btn-primary" style="margin-top:8px" id="next">Next</button>`;
 
-      view.querySelector('#detail').addEventListener('click', () => openWordSheet(w.w), { signal });
+      view.querySelector('#detail').addEventListener('click', () => openWordSheet(nameOf(w)), { signal });
       view.querySelector('#next').addEventListener('click', async () => {
         const rating = attempt === null ? RATING.AGAIN : ok ? RATING.GOOD : RATING.AGAIN;
         const { card: next, log } = schedule(card, rating);

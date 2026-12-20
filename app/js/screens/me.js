@@ -46,7 +46,7 @@ export async function saved({ view, setChrome, signal }) {
             ? (c.due <= Date.now() ? 'due now' : `in ${humanInterval((c.due - Date.now()) / 86400000)}`)
             : 'not studied';
           return `<div class="wrow">
-            <button class="wrow-main" data-word="${esc(r.word)}" style="text-align:left">
+            <button class="wrow-main" data-word="${esc(r.key || r.word)}" style="text-align:left">
               <span class="wrow-jp" ${L.attr}>${esc(r.word)}</span>
               <span class="wrow-en">${esc(r.meaning || '')}</span>
             </button>

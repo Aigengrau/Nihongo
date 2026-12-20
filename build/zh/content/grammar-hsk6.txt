@@ -1,0 +1,112 @@
+@ zhi | 之 | ’s, of; it (classical)
+The old 的, alive in fixed phrases, fractions and titles: ……之一 “one of”, ……之间 “between”, 总之 “in short”.
+F: noun + 之 + 一 / 间 / 前 / 后 / 中
+R: de, fenshu
+X: 这是世界上最大的城市之一。 | This is one of the largest cities in the world. | 之一
+X: 朋友之间应该互相信任。 | Friends should trust one another. | 之间
+X: 三天之内必须完成。 | It must be completed within three days. | 之内
+@ er | 而 | and, but, so as to
+One character that joins almost anything in writing: two qualities, a contrast, or a manner and an action.
+F: A + 而 + B · 为 + aim + 而 + verb
+R: que, he
+X: 他的话简短而有力。 | His words are short and powerful. | 而
+X: 问题不在于钱，而在于时间。 | The problem is not money but time. | 而
+X: 我们为梦想而努力。 | We work hard for our dreams. | 而
+@ bushi-ershi | 不是……而是…… · 不是……就是…… | not … but …; either … or …
+而是 corrects what was said first; 就是 leaves only two options.
+F: 不是 A，而是 B · 不是 A，就是 B
+R: haishi
+X: 我不是不想去，而是没有时间。 | It’s not that I don’t want to go, but that I don’t have time. | 而是
+X: 他周末不是睡觉，就是玩游戏。 | At weekends he either sleeps or plays games. | 就是
+X: 成功靠的不是运气，而是坚持。 | Success rests not on luck but on perseverance. | 而是
+@ fanfan | 凡是……都…… | whatever, every single
+A rule without exceptions.
+F: 凡是 + noun phrase，都 + verb
+R: question-any
+X: 凡是参加的人都有礼物。 | Everyone who takes part gets a present. | 凡是
+X: 凡是他说的，我都相信。 | Whatever he says, I believe it. | 凡是
+X: 凡是去过那里的人，都说风景很美。 | Everyone who has been there says the scenery is beautiful. | 凡是
+@ chufei | 除非……才…… / 否则…… | unless; only if
+除非 names the only way. With 否则 or 不然 it tells what happens without it.
+F: 除非 + condition，才 + result · 除非 + condition，否则 + result
+R: zhiyou-cai, yaoshi-fouze
+X: 除非你亲自去请，否则他不会来。 | He won’t come unless you go and invite him yourself. | 除非
+X: 除非下大雪，比赛才会取消。 | Only heavy snow would cancel the match. | 除非
+X: 他从不迟到，除非堵车。 | He is never late, unless there’s a traffic jam. | 除非
+@ napa | 哪怕……也…… | even if it were only
+Like 即使, with more feeling, and at home in speech.
+F: 哪怕 + extreme case，也 / 都 + result
+R: jishi
+X: 哪怕只有一点希望，也不能放弃。 | Even if there’s only a little hope, we can’t give up. | 哪怕
+X: 哪怕再忙，也要按时吃饭。 | However busy you are, you must eat at regular times. | 哪怕
+X: 哪怕全世界都反对，我也支持你。 | Even if the whole world is against it, I’m on your side. | 哪怕
+@ shuobushang | 谈不上 · 说不上 · 算不上 | hardly; cannot be called
+Turns down a word as too strong.
+F: 谈不上 / 算不上 + adjective or noun
+R: complement-potential
+X: 我们只是认识，谈不上熟悉。 | We’ve only met; you couldn’t say we know each other well. | 谈不上
+X: 这算不上什么大事。 | This is no big deal. | 算不上
+X: 味道还可以，但算不上特别好。 | The taste is all right, but hardly outstanding. | 算不上
+@ yizhi-yu | 以至于 · 以致 | so … that; with the result that
+以至于 for any far-reaching result, 以致 for bad ones.
+F: cause，以至于 / 以致 + result
+R: yushi-yinci
+X: 他太累了，以至于坐着就睡着了。 | He was so tired that he fell asleep sitting up. | 以至于
+X: 由于粗心，以致出现了严重的错误。 | Carelessness led to serious mistakes. | 以致
+X: 变化太快，以至于很多人跟不上。 | The change was so fast that many people could not keep up. | 以至于
+@ jian-yu | 鉴于 · 由于 · 出于 | in view of; owing to; out of
+Three sources of a decision: the situation, the cause, the motive.
+F: 鉴于 / 由于 / 出于 + noun，result
+R: yinwei-suoyi
+X: 由于天气原因，航班取消了。 | The flight was cancelled owing to the weather. | 由于
+X: 出于安全考虑，请不要靠近。 | For safety reasons, please keep away. | 出于
+X: 鉴于目前的情况，我们决定推迟会议。 | In view of the present situation we have decided to postpone the meeting. | 鉴于
+@ bufang | 不妨 · 何必 · 何况 | might as well; why bother; let alone
+不妨 makes a gentle suggestion, 何必 talks someone out of it, 何况 drives an argument home.
+F: 不妨 + verb · 何必 + verb + 呢？ · A，何况 B（呢）？
+R: fanwen
+X: 你不妨试一试。 | You might as well give it a try. | 不妨
+X: 这点小事，何必生气呢？ | Why get angry over such a small thing? | 何必
+X: 大人都搬不动，何况孩子呢？ | Even adults can’t lift it, let alone a child. | 何况
+@ yidan | 一旦……就…… | once, the moment that
+Looks at a turning point after which there is no going back.
+F: 一旦 + event，就 + consequence
+R: yi-jiu
+X: 一旦决定，就不要改变。 | Once you’ve decided, don’t change. | 一旦
+X: 这种病一旦发现，就要马上治疗。 | Once this illness is found it must be treated at once. | 一旦
+X: 机会一旦失去，就很难再有。 | Once lost, a chance rarely comes again. | 一旦
+@ rutong | 如同 · 仿佛 · 似的 | as if, like
+Comparisons in writing. 似的 closes the phrase that 像 or 仿佛 opened; it is said shì de.
+F: 仿佛 / 如同 + image · 像 + image + 似的
+R: bi
+X: 时间仿佛停止了。 | It was as if time had stopped. | 仿佛
+X: 她高兴得像个孩子似的。 | She was as happy as a child. | 似的
+X: 他们如同一家人。 | They are like one family. | 如同
+@ wei-suo | 为……所…… | to be … by (written passive)
+The written passive. The verb usually has two syllables and nothing follows it.
+F: thing + 为 + doer + 所 + verb
+R: bei, suo
+X: 这种方法已为大家所接受。 | This method has been accepted by all. | 所
+X: 他的努力不为人所知。 | His efforts are not known to others. | 所
+X: 这首歌为年轻人所喜爱。 | This song is loved by young people. | 所
+@ yi-wei | 以……为…… | take … as …
+Names a centre, a standard, an example.
+F: 以 + A + 为 + B
+R: yu-written
+X: 这里的人以米饭为主食。 | People here have rice as their staple food. | 为
+X: 我们应该以他为榜样。 | We should take him as our example. | 为
+X: 公司以服务客户为目标。 | The company’s goal is to serve its customers. | 为
+@ bujin | 不仅如此 · 反而 · 反之 | what is more; on the contrary; conversely
+反而 stands inside the clause and marks the opposite of what you would expect; 反之 opens a new one.
+F: subject + 反而 + verb · statement，反之，statement
+R: budan, que
+X: 吃了药，病反而更重了。 | After the medicine the illness got worse instead. | 反而
+X: 他没生气，反而笑了。 | He wasn’t angry; on the contrary, he laughed. | 反而
+X: 多运动身体就好，反之，容易生病。 | Plenty of exercise keeps you well; without it, you easily fall ill. | 反之
+@ suowei | 所谓 | so-called; what is meant by
+Opens a definition, or keeps its distance from someone else’s word.
+F: 所谓 + word，（就是）+ explanation
+R: suo
+X: 所谓成功，就是做自己喜欢的事。 | Success means doing what you love. | 所谓
+X: 这就是他所谓的“帮助”。 | So this is what he calls “help”. | 所谓
+X: 所谓朋友，就是在困难时帮助你的人。 | A friend is someone who helps you when things are hard. | 所谓

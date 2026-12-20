@@ -1,0 +1,99 @@
+# @ id | title | level | topic        then: Chinese | English
+@ zh-my-family | 我的一家人 | HSK1 | Family
+你好！我叫李明，我是学生。 | Hello! My name is Li Ming, and I’m a student.
+我家有四个人：爸爸、妈妈、妹妹和我。 | There are four people in my family: Dad, Mum, my little sister and me.
+我爸爸是医生，他在医院工作。 | My dad is a doctor; he works at a hospital.
+他很忙，晚上八点才回家。 | He is busy and doesn’t get home until eight in the evening.
+我妈妈是老师，她很喜欢看书。 | My mum is a teacher, and she loves reading.
+妹妹今年六岁，她也上学了。 | My little sister is six this year, and she goes to school now too.
+我们家还有一只小猫。 | We also have a little cat at home.
+小猫不喜欢喝水，喜欢喝牛奶。 | The cat doesn’t like drinking water; it likes milk.
+星期天我们都在家，一起做饭、看电视。 | On Sundays we are all at home, and we cook and watch television together.
+我很爱我的家。 | I love my family very much.
+@ zh-fruit-shop | 买水果 | HSK1 | Shopping
+今天是星期六，天气很好。 | Today is Saturday, and the weather is lovely.
+我和妈妈去商店买水果。 | Mum and I go to the shop to buy fruit.
+“你们好！想买什么？” | “Hello! What would you like to buy?”
+“苹果多少钱？”妈妈问。 | “How much are the apples?” asks Mum.
+“三块钱一个，很好吃！” | “Three yuan each, and they’re delicious!”
+“太贵了！”妈妈说。 | “Too expensive!” says Mum.
+“五个十块钱！” | “Five for ten yuan!”
+“好，我买五个苹果。” | “All right, I’ll take five apples.”
+回家以后，我吃了一个苹果。 | When we got home I ate one of the apples.
+真好吃！妈妈很会买东西。 | So good! Mum really knows how to shop.
+@ zh-where-phone | 我的手机在哪儿？ | HSK1 | At home
+早上七点，爸爸起床了。 | It’s seven in the morning, and Dad is up.
+“我的手机呢？我的手机在哪儿？” | “My phone? Where is my phone?”
+妈妈说：“在桌子上吗？” | “Is it on the table?” says Mum.
+“没有，桌子上有书，没有手机。” | “No, there are books on the table, but no phone.”
+“在椅子上吗？” | “Is it on the chair?”
+“也没有。” | “Not there either.”
+我说：“爸爸，我打你的电话。” | “Dad,” I say, “I’ll call your number.”
+喂？一个小朋友说话了。 | “Hello?” says a small voice.
+是妹妹！她在床上玩爸爸的手机。 | It’s my little sister! She is in bed, playing with Dad’s phone.
+@ zh-late-bus | 今天真不顺 | HSK2 | A bad morning
+昨天晚上我看电影看到十二点。 | Last night I watched films until midnight.
+今天早上，我八点才起床！ | This morning I didn’t get up until eight!
+我九点要上班，公司离我家很远。 | I have to be at work at nine, and the office is far from home.
+我没吃早饭，穿上衣服就跑出去了。 | I skipped breakfast, put on my clothes and ran out.
+外面正在下雨，可是我没带伞。 | It was raining outside, but I hadn’t brought an umbrella.
+公交车来了，人太多，我上不去。 | The bus came, but there were too many people and I couldn’t get on.
+我只能打车，可是路上的车也很多。 | I had to take a taxi, but there was a lot of traffic too.
+到公司的时候，已经九点半了。 | By the time I got to the office it was half past nine.
+公司的门没开，一个人也没有。 | The door was shut, and there was nobody there.
+我看了看手机：今天是星期六！ | I looked at my phone: today is Saturday!
+@ zh-birthday | 奶奶的生日 | HSK2 | Family
+下个星期三是奶奶的生日，她快七十岁了。 | Next Wednesday is Grandma’s birthday; she’ll soon be seventy.
+我想送她一件礼物，可是不知道送什么好。 | I want to give her a present, but I don’t know what to give.
+姐姐说：“奶奶常常说冷，送一件毛衣吧。” | “Grandma often says she’s cold,” says my sister. “Give her a jumper.”
+我们一起去了商场，试了很多件。 | We went to the shopping centre together and tried many of them.
+红的比黑的好看，但是也比黑的贵。 | The red one was nicer than the black one, but also more expensive.
+最后我们买了红的。 | In the end we bought the red one.
+生日那天，奶奶穿上了新毛衣。 | On her birthday, Grandma put on the new jumper.
+“真漂亮！”她高兴地说，“不过，有点儿大。” | “How pretty!” she said happily. “But it’s a bit big.”
+我说：“没关系，我们可以去换。” | “That’s all right,” I said, “we can go and change it.”
+奶奶笑了：“不用换，我多吃点儿蛋糕就行了！” | Grandma laughed: “No need. I’ll just eat a bit more cake!”
+@ zh-lost-in-beijing | 第一次坐地铁 | HSK2 | Getting around
+我来北京学习汉语，今天是第二天。 | I’ve come to Beijing to learn Chinese, and today is my second day.
+我想去看天安门，同学说坐地铁最快。 | I want to see Tiananmen, and a classmate says the underground is fastest.
+地铁站很大，我不知道怎么走。 | The station is huge, and I don’t know which way to go.
+我问一个女孩：“请问，去天安门坐几号线？” | I ask a girl, “Excuse me, which line goes to Tiananmen?”
+她说得很快，我没听懂。 | She speaks fast, and I don’t understand.
+“对不起，请再说一遍，慢一点儿。” | “Sorry, please say that again, a little slower.”
+她笑了笑，说：“坐一号线，三站就到了。” | She smiles and says, “Take Line 1; it’s three stops.”
+“我也去那儿，你跟我一起走吧！” | “I’m going there too. Come with me!”
+在地铁上，我们一直用汉语聊天儿。 | On the train we talked in Chinese the whole way.
+天安门很漂亮，但是我最高兴的是有了一个新朋友。 | Tiananmen was beautiful, but what made me happiest was having a new friend.
+@ zh-neighbour-dog | 邻居的狗 | HSK3 | Neighbours
+我家楼上住着一位老人，他养了一只大黄狗。 | An old man lives upstairs from me, and he keeps a big yellow dog.
+每天早上五点，狗就开始叫，把我吵醒。 | Every morning at five the dog starts barking and wakes me up.
+我越来越生气，决定上楼去找他。 | I got angrier and angrier, and decided to go up and see him.
+门一打开，大黄狗就高兴地跑了过来。 | The moment the door opened, the dog came running to me happily.
+“真不好意思，”老人说，“我的耳朵不好，听不见它叫。” | “I’m so sorry,” said the old man. “My hearing is bad; I can’t hear it bark.”
+“它每天五点叫我起床，因为我要吃药。” | “It wakes me at five every day, because I have to take my medicine.”
+听了他的话，我一点儿也不生气了。 | When I heard that, I wasn’t angry at all any more.
+我给他买了一个会发光的闹钟。 | I bought him an alarm clock that lights up.
+现在狗不叫了，我可以睡到七点。 | Now the dog doesn’t bark, and I can sleep until seven.
+可是每个周末，我都带着它去公园跑步。 | But every weekend I take it running in the park.
+@ zh-wrong-bag | 谁的行李箱？ | HSK3 | Travel
+坐了十二个小时的飞机，我终于到上海了。 | After a twelve-hour flight I finally arrived in Shanghai.
+我拿了行李箱，打车去宾馆。 | I picked up my suitcase and took a taxi to the hotel.
+到了房间，我打开箱子一看：里面都是小孩儿的衣服！ | In the room I opened the suitcase: it was full of children’s clothes!
+我把别人的箱子拿走了。 | I had taken someone else’s case.
+箱子里有一张照片，还有一个电话号码。 | In the case there was a photo, and a phone number as well.
+我马上打了过去，接电话的是一位妈妈。 | I rang at once, and it was a mother who answered.
+“太好了！您的箱子在我这儿，里面都是书，对吗？” | “Wonderful! I have your case here. It’s full of books, isn’t it?”
+“对，我是来这儿教英语的。” | “Yes, I’ve come here to teach English.”
+“真的吗？我儿子正想找一位英语老师呢！” | “Really? My son is looking for an English teacher right now!”
+就这样，我拿回了箱子，还找到了第一个学生。 | And so I got my case back, and found my first student too.
+@ zh-first-dumplings | 包饺子 | HSK3 | Food
+春节快到了，王阿姨请我去她家包饺子。 | The Spring Festival was near, and Auntie Wang invited me to her home to make dumplings.
+我从来没包过，所以又高兴又担心。 | I had never made them, so I was both happy and worried.
+她先把面和菜准备好，然后教我怎么做。 | First she got the dough and the filling ready, then she taught me how.
+“放一点儿就行，放多了会破的。” | “Just a little; if you put in too much they’ll burst.”
+她包的饺子像小船，我包的像……石头。 | Her dumplings looked like little boats. Mine looked like… stones.
+王阿姨在一个饺子里放了一块糖。 | Auntie Wang put a sweet inside one of the dumplings.
+“谁吃到它，谁明年就有好运气。” | “Whoever gets it will have good luck next year.”
+吃饭的时候，大家都慢慢地吃，等着那块糖。 | At dinner everybody ate slowly, waiting for the sweet.
+我咬了一口：“真甜！” | I took a bite: “It’s sweet!”
+大家都笑了，原来那个最难看的饺子就是我包的。 | Everyone laughed: the ugliest dumpling turned out to be one I had made.

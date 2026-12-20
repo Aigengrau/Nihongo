@@ -2,7 +2,7 @@
 // Grammar has its own screen — it is taught, not just listed (screens/grammar.js).
 import * as data from '../data.js';
 import * as store from '../store.js';
-import { esc, wordHTML, buzz, speak, openSheet, openWordSheet } from '../ui.js';
+import { esc, wordHTML, lineHTML, nameOf, buzz, speak, openSheet, openWordSheet } from '../ui.js';
 import { stage } from '../progress.js';
 import { runDrill, modeBar } from './drill.js';
 import * as quiz from '../quizgame.js';
@@ -60,7 +60,7 @@ export async function words({ params, view, setChrome, signal }) {
     const row = e.target.closest('[data-id]');
     if (!row) return;
     const w = list.find((x) => x.id === +row.dataset.id);
-    if (w) openWordSheet(w.w);
+    if (w) openWordSheet(nameOf(w));
   });
   render();
 }
@@ -85,7 +85,7 @@ export async function kanjiList({ params, query, view, setChrome, signal }) {
     <div class="kana-grid" style="grid-template-columns:repeat(${L.char.cols || 4},minmax(0,1fr))">
       ${list.map((k) => `<button class="kana-cell" data-c="${esc(k.c)}">
         <span class="k" ${L.attr} style="font-size:${L.char.cell || 28}px">${esc(k.c)}</span>
-        <span class="r">${esc((k.m[0] || '').slice(0, L.char.cellMeaning || 10))}</span>
+        <span class="r">${esc(L.char.brief ? L.char.brief(k) : (k.m[0] || '').slice(0, L.char.cellMeaning || 10))}</span>
       </button>`).join('')}
     </div>`;
 
@@ -117,6 +117,10 @@ const modeOf = (id) => P.modes.find((m) => m.id === id) || P.modes[0];
 const modeSeg = (script) => (P.modes.length < 2 ? '' : `<div class="seg" role="group" aria-label="Script">
   ${P.modes.map((m) => `<button data-s="${m.id}" aria-pressed="${m.id === script}">${esc(m.label)}</button>`).join('')}
 </div>`);
+// Letters that are written in our own alphabet (pinyin) take the screen's font.
+const PA = P.attr || L.attr;
+const PF = P.latin ? ' latin' : '';
+const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 00-2.5-4v8a4.5 4.5 0 002.5-4z"/></svg>';
 const kanaQuizId = (script, set) => `kana:${script}:${set}`;
 
 export async function kana({ view, setChrome, signal }) {
@@ -146,7 +150,7 @@ export async function kana({ view, setChrome, signal }) {
         <div class="kana-grid" style="margin-bottom:6px;grid-template-columns:repeat(${P.cols},minmax(0,1fr))" ${L.rtl ? 'dir="rtl"' : ''}>
           ${row.cells.map((c) => c
             ? `<button class="kana-cell" data-id="${c.id}" data-known="${known.has(c.id) ? 1 : 0}">
-                 <span class="k" ${L.attr}>${esc(P.glyph(c, script))}</span>
+                 <span class="k${PF}${P.latin && P.glyph(c, script).length > 6 ? ' long' : ''}" ${PA}>${esc(P.glyph(c, script))}</span>
                  <span class="r" dir="ltr">${esc(P.sound(c))}</span>
                </button>`
             : `<span class="kana-cell empty" aria-hidden="true"></span>`).join('')}
@@ -192,6 +196,8 @@ export async function kana({ view, setChrome, signal }) {
     });
     body.querySelector('#letterSay').addEventListener('click', () => speak(P.say(c, script)));
     body.addEventListener('click', (e) => {
+      const syl = e.target.closest('[data-syl]');
+      if (syl) return speak({ w: syl.dataset.han, r: syl.dataset.syl });
       const w = e.target.closest('[data-word]');
       if (w) { speak(w.dataset.word); openWordSheet(w.dataset.word); }
     });
@@ -243,10 +249,12 @@ export async function kanaQuiz({ view, setChrome, signal }) {
     if (signal?.aborted || over) return;
     disarm();
     const c = picker.next();
-    const reverse = asked >= 3 && !sameSound(c) && Math.random() < 0.3;
+    // Some things can only be asked by ear: a tone is what you hear, not what you read.
+    const ear = !!P.ear?.(c);
+    const reverse = !ear && asked >= 3 && !sameSound(c) && Math.random() < 0.3;
     const look = P.confuse(c, script)
       .map((ch) => pool.find((x) => P.glyph(x, P.modes[0].id) === ch || glyph(x) === ch)).filter(Boolean);
-    const label = (o) => (reverse ? glyph(o) : sound(o));
+    const label = (o) => (ear ? P.earLabel(o) : reverse ? glyph(o) : sound(o));
     const opts = [c];
     for (const o of [...quiz.shuffle(look), ...quiz.shuffle(pool)]) {
       if (opts.length >= 4) break;
@@ -266,20 +274,24 @@ export async function kanaQuiz({ view, setChrome, signal }) {
       </div>
       <div class="qz-stage">
         <div class="review-card qz-card" id="card">
-          <div class="qz-prompt">${reverse ? 'Which one is this sound?' : (P.ask || 'How do you read this?')}</div>
-          ${reverse
+          <div class="qz-prompt">${ear ? esc(P.earAsk(c)) : reverse ? 'Which one is this sound?' : (P.ask || 'How do you read this?')}</div>
+          ${ear ? `<button class="vbar-btn listen-play" id="replay" aria-label="Play again" style="margin:14px auto">${PLAY}</button>` : reverse
             ? `<div class="qz-glyph" style="font-family:var(--ui)${P.soundSize ? `;font-size:${P.soundSize}px` : ''}">${esc(sound(c))}</div>`
-            : `<div class="qz-glyph" ${L.attr}>${esc(glyph(c))}</div>`}
+            : `<div class="qz-glyph${PF}" ${PA}>${esc(glyph(c))}</div>`}
           <div class="qz-reveal" id="reveal" hidden></div>
         </div>
       </div>
       <div class="qz-options" id="opts">
-        ${shown.map((o) => `<button class="btn qz-opt ${reverse ? 'jp' : ''}" ${reverse ? L.attr : ''}
+        ${shown.map((o) => `<button class="btn qz-opt ${reverse || (ear && !P.latin) ? 'jp' : ''}${ear || reverse ? PF : ''}" ${ear || reverse ? PA : ''}
           data-id="${o.id}">${esc(label(o))}</button>`).join('')}
       </div>
       <p class="small faint center" style="margin-top:12px">${known.size} of ${k.flat.length} marked learned on the chart</p>`;
 
     bindSettings();
+    if (ear) {
+      speak(P.say(c, script));
+      view.querySelector('#replay').addEventListener('click', (e) => { e.stopPropagation(); speak(P.say(c, script)); }, { signal });
+    }
     const opts$ = view.querySelector('#opts');
     opts$.addEventListener('click', (e) => {
       const b = e.target.closest('[data-id]');
@@ -308,7 +320,7 @@ export async function kanaQuiz({ view, setChrome, signal }) {
       quiz.wrongFx({ card: view.querySelector('#card'), picked: b, answer: answerBtn, strikes: view.querySelector('.qz-strikes') });
       const reveal = view.querySelector('#reveal');
       reveal.hidden = false;
-      reveal.innerHTML = `<span ${L.attr}><b>${esc(glyph(c))}</b></span> is <b>${esc(sound(c))}</b>`;
+      reveal.innerHTML = `<span ${PA}><b>${esc(glyph(c))}</b></span> is <b>${esc(sound(c))}</b>`;
       if (strikes >= quiz.STRIKES) { timer = setTimeout(gameOver, 1300); return; }
       // A pause long enough to take the right answer in — tap to skip it.
       view.insertAdjacentHTML('beforeend', '<p class="qz-tapon">tap anywhere to continue</p>');
@@ -338,15 +350,15 @@ export async function kanaQuiz({ view, setChrome, signal }) {
         <div class="qz-over-n" style="margin-top:10px">${score}</div>
         <div class="small muted">${r.isNew ? '<span class="qz-new">NEW BEST</span>' : `best ${r.best}`} · ${esc(label)}</div>
         ${missed.length ? `<div class="small faint" style="margin-top:16px">Missed — tap to hear</div>
-          <div class="qz-missed">${missed.map((c) => `<button class="btn" data-say="${esc(P.say(c, script))}">
-            <span ${L.attr} style="font-size:20px">${esc(glyph(c))}</span>&nbsp;${esc(sound(c))}</button>`).join('')}</div>` : ''}
+          <div class="qz-missed">${missed.map((c, n) => `<button class="btn" data-say="${n}">
+            <span ${PA} style="font-size:20px">${esc(glyph(c))}</span>&nbsp;${esc(sound(c))}</button>`).join('')}</div>` : ''}
       </div>
       <button class="btn btn-primary btn-block" id="again" style="margin-top:12px">Play again</button>
       <a class="btn btn-block btn-ghost" href="#/kana" style="margin-top:8px">Back to the chart</a>`;
     view.querySelector('#again').addEventListener('click', start, { signal });
     view.querySelector('.qz-missed')?.addEventListener('click', (e) => {
       const b = e.target.closest('[data-say]');
-      if (b) speak(b.dataset.say);
+      if (b) speak(P.say(missed[+b.dataset.say], script));
     }, { signal });
   };
 
@@ -375,7 +387,7 @@ export async function kanaQuiz({ view, setChrome, signal }) {
 // ---------------------------------------------------------------- conjugation drill
 export async function conjugate({ params, view, setChrome, signal }) {
   const lv = params[0];
-  setChrome({ title: `${lv} conjugation`, back: true });
+  setChrome({ title: `${lv} ${(L.conj.title || 'conjugation').toLowerCase()}`, back: true });
   const [list, table] = await Promise.all([data.vocab(lv), data.conjugations()]);
   // Only drill forms the learner has actually met at this level. Asking an N5
   // beginner for the causative is not a hard question, it is an unfair one.
@@ -397,7 +409,8 @@ export async function conjugate({ params, view, setChrome, signal }) {
     const [key, label] = avail[Math.floor(Math.random() * avail.length)];
     const answer = t.forms[key];
 
-    const wrong = new Set();
+    // Where the language knows better wrong answers than another word's forms.
+    const wrong = new Set(L.conj.decoys?.(answer, key, t) || []);
     for (let guard = 0; wrong.size < 3 && guard < 200; guard++) {
       const o = drillable[Math.floor(Math.random() * drillable.length)];
       const v = table[o.id]?.forms[key];
@@ -419,7 +432,7 @@ export async function conjugate({ params, view, setChrome, signal }) {
         <div style="font-size:17px;font-weight:650;margin-top:8px">→ ${esc(label)}</div>
       </div>
       <div class="stack" style="margin-top:12px" id="opts">
-        ${opts.map((o) => `<button class="btn btn-block jp-sm" ${L.attr} data-a="${esc(o)}" style="min-height:54px">${esc(o)}</button>`).join('')}
+        ${opts.map((o) => `<button class="btn btn-block jp-sm" ${L.attr} data-a="${esc(o)}" style="min-height:54px">${lineHTML(o)}</button>`).join('')}
       </div>`;
 
     view.querySelector('#opts').addEventListener('click', (e) => {

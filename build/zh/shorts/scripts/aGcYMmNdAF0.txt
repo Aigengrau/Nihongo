@@ -1,0 +1,31 @@
+# id: aGcYMmNdAF0
+# lv: HSK2
+# title: Xiaoyu does the laundry
+# topic: at home
+
+{1:小雨}{2:说}：“{3:我}{4:一起}{5:洗}吧。”
+{1:Xiaoyu} {2:said}, "{3:I'll} {5:wash} them all {4:together}."
+
+{1:她}把{2:新}{3:裙子}、{4:爸爸}的{5:衬衫}和{6:妈妈}的{7:裙子}都{8:放进}{9:洗衣机}。
+{1:She} {8:put} the {2:new} {3:dress}, {4:Dad's} {5:shirt} and {6:Mum's} {7:dress} {8:into} the {9:washing machine}.
+
+她{1:倒了}{2:一点儿}{3:洗衣液}，{4:按下}{5:开关}，{6:洗衣机}{7:开始}{8:洗衣服}了。
+She {1:poured in} {2:a little} {3:detergent}, {4:pressed} the {5:switch}, and {6:the machine} {7:started} {8:washing}.
+
+{1:想到}{2:明天}就{3:能}{4:穿上}{5:新裙子}，{6:小雨}{7:很开心}。
+{1:Thinking} that she {3:could} {4:wear} her {5:new dress} {2:tomorrow}, {6:Xiaoyu} was {7:very happy}.
+
+{1:过了一会儿}，{2:衣服}{3:洗好了}。
+{1:After a while}, the {2:clothes} were {3:done}.
+
+{1:小雨}{2:打开}{3:洗衣机}，把{4:衣服}{5:拿出来}。
+{1:Xiaoyu} {2:opened} the {3:machine} and {5:took out} the {4:clothes}.
+
+她{1:看到}{2:爸爸}的{3:白}{4:衬衫}，{5:吓了一跳}：
+She {1:saw} {2:Dad's} {3:white} {4:shirt} and {5:got a fright}:
+
+“{1:啊}？{2:怎么}{3:变成}{4:粉红色}了？”
+"{1:Oh}? {2:How} did it {3:turn} {4:pink}?"
+
+{1:点击}{2:下方}{3:链接}，{4:收看}{5:完整版}{6:影片}。
+{1:Tap} the {3:link} {2:below} to {4:watch} the {5:full} {6:video}.

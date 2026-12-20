@@ -1,0 +1,52 @@
+# id: D93nih7PC8I
+# lv: HSK4
+# title: Getting ill on holiday
+# topic: travel
+
+{1:楚楚}{2:请了}{3:年假}，
+{1:Chuchu} {2:took} her {3:annual leave}
+
+{1:一个人}{2:来}{3:大阪}{4:旅游}。
+and {2:came} to {3:Osaka} {1:alone} {4:on holiday}.
+
+{1:这里的}{2:街道}{3:很}{4:干净}，
+The {2:streets} {1:here} are {3:very} {4:clean},
+
+{1:东西}{2:也}{3:很}{4:好吃}。
+and the {1:food} is {3:very} {4:tasty} {2:too}.
+
+她{1:去了}{2:环球影城}{3:和}{4:大阪城}，
+She {1:went} to {2:Universal Studios} {3:and} {4:Osaka Castle}
+
+{1:玩儿得}{2:特别}{3:开心}。
+and {1:had} a {2:really} {3:happy} {1:time}.
+
+{1:还}{2:逛了}{3:商业街}，
+She {1:also} {2:strolled around} the {3:shopping street}
+
+{1:买了}{2:很多}{3:东西}。
+and {1:bought} {2:lots of} {3:things}.
+
+{1:第三天}{2:早上}{3:醒来}，
+{3:Waking up} on the {2:morning} of the {1:third day},
+
+{1:楚楚}{2:有点}{3:头疼}，
+{1:Chuchu} had {2:a bit of} a {3:headache}
+
+{1:还}{2:有些}{3:咳嗽}。
+and {1:also} {2:something of} a {3:cough}.
+
+“{1:糟了}，{2:不是}{3:感冒了}{4:吧}？”
+"{1:Oh no}, I {2:haven't} {3:caught a cold}, {4:have I}?"
+
+她{1:赶紧}{2:吃了}{3:随身}{4:带来的}{5:药}。
+She {1:quickly} {2:took} the {5:medicine} she had {4:brought} {3:with her}.
+
+“{1:可能}是{2:这两天}{3:太累了}，
+"{1:Maybe} I was {3:too tired} {2:these last two days},
+
+{1:行程}{2:安排}{3:太紧}。”
+the {1:trip} was {2:planned} {3:too tightly}."
+
+{1:点击}{2:下方}{3:链接}{4:观看}{5:完整}{6:视频}。
+{1:Tap} the {3:link} {2:below} to {4:watch} the {5:full} {6:video}.

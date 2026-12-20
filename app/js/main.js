@@ -127,7 +127,7 @@ async function render() {
       // The screen may have been abandoned mid-await; do not paint over its successor.
       if (token !== currentToken) return;
       if (e?.name === 'OfflineDataError') {
-        const lv = /levels\/([a-z]\d)\//.exec(e.path || '')?.[1]?.toUpperCase();
+        const lv = /levels\/([a-z]+\d)\//.exec(e.path || '')?.[1]?.toUpperCase();
         view.innerHTML = `<div class="empty"><div class="empty-mark">⇣</div>
           <p><b>${lv ? `${lv} is not downloaded yet.` : 'This is not downloaded yet.'}</b></p>
           <p class="small" style="margin-top:8px">Connect once to fetch it, or open the level

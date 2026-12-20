@@ -1,0 +1,173 @@
+@ guo | verb + 过 | have ever done
+过 marks experience: it has happened at least once, never mind when. The negative keeps it: 没……过.
+F: verb + 过 · 没 + verb + 过
+R: le-done
+X: 我去过上海。 | I have been to Shanghai. | 过
+X: 你吃过中国菜吗？ | Have you ever eaten Chinese food? | 过
+X: 我没看过这个电影。 | I’ve never seen this film. | 没看过
+@ zai-ing | 在 / 正在 + verb | to be doing right now
+在 before the verb shows the action going on; 正在 stresses “just now”. A 呢 at the end often joins in.
+F: 在 / 正在 + verb（+ 呢）
+N: The negative is 没在, or just 没: 我没在睡觉.
+R: zhe
+X: 他在打电话。 | He is on the phone. | 在
+X: 我正在做饭呢。 | I’m cooking right now. | 正在
+X: 外面正在下雨。 | It is raining outside. | 正在
+@ bi | A 比 B + adjective | A is more … than B
+比 does all the work: no “more”, no 很. Any difference is added at the end.
+F: A 比 B + adjective（+ 一点儿 / 多了 / number）
+N: 很 and 非常 cannot stand in this sentence: 他比我高得多, not 他比我很高.
+N: The negative is 没有: 我没有他高 “I’m not as tall as he is”.
+R: meiyou-adj, geng-zui
+X: 今天比昨天冷。 | Today is colder than yesterday. | 比
+X: 我姐姐比我大两岁。 | My older sister is two years older than me. | 比
+X: 这个比那个便宜一点儿。 | This one is a little cheaper than that one. | 比
+@ meiyou-adj | A 没有 B（那么）+ adjective | A is not as … as B
+The natural way to say one thing falls short of another.
+F: A 没有 B（这么 / 那么）+ adjective
+R: bi
+X: 我没有我哥哥高。 | I’m not as tall as my brother. | 没有
+X: 这里没有北京那么冷。 | It isn’t as cold here as in Beijing. | 没有
+X: 坐公交车没有坐地铁快。 | The bus is not as fast as the underground. | 没有
+@ geng-zui | 更 · 最 | even more; most
+更 compares with something already said, 最 picks the top of the group. Both stand right before the adjective or a verb of feeling.
+F: 更 / 最 + adjective · 最 + 喜欢
+R: bi
+X: 今天很冷，明天更冷。 | It’s cold today, and even colder tomorrow. | 更
+X: 我最喜欢吃鱼。 | I like fish best. | 最
+X: 他是我们班最高的学生。 | He is the tallest student in our class. | 最高
+@ de-result | verb + 得 + adjective | to do something well, badly, fast
+得 links an action to a verdict on it. The verdict comes after, unlike 慢慢地走, which says how to go about it.
+F: verb + 得 + 很 / 不 + adjective · verb + object + verb + 得 + adjective
+N: With an object, say the verb twice or move the object forward: 他说汉语说得很好 or 他汉语说得很好.
+R: di-adverb
+X: 你说得很好。 | You speak very well. | 得
+X: 他跑得很快。 | He runs fast. | 得
+X: 昨天我睡得不好。 | I didn’t sleep well last night. | 得
+@ v-not-v | verb + 不 + verb | … or not?
+Say the verb, then say it again with 不 (or 没): the listener picks one. It means the same as 吗 and is a touch more direct.
+F: verb + 不 + verb · 有没有 · adjective + 不 + adjective
+N: Two-syllable words repeat only their first syllable: 喜不喜欢, 高不高兴.
+N: Never together with 吗.
+R: ma
+X: 你去不去？ | Are you going or not? | 去不去
+X: 你有没有时间？ | Do you have time? | 有没有
+X: 这件衣服好不好看？ | Does this look nice? | 好不好看
+@ haishi | A 还是 B？ | A or B? (a question)
+还是 asks the listener to choose. In a statement “or” is 或者.
+F: A 还是 B？
+R: huozhe
+X: 你喝茶还是喝咖啡？ | Will you have tea or coffee? | 还是
+X: 我们今天去还是明天去？ | Do we go today or tomorrow? | 还是
+X: 你喜欢红的还是白的？ | Do you like the red one or the white one? | 还是
+@ yinwei-suoyi | 因为……所以…… | because …, (so) …
+Chinese likes both halves of the pair, where English uses only one. Either can be dropped, but the cause usually comes first.
+F: 因为 + cause，所以 + result
+R: suiran-danshi
+X: 因为下雨，所以我没去跑步。 | Because it was raining, I didn’t go running. | 所以
+X: 因为太贵了，我没买。 | I didn’t buy it because it was too expensive. | 因为
+X: 我生病了，所以今天不上班。 | I’m ill, so I’m not working today. | 所以
+@ suiran-danshi | 虽然……但是…… | although …, …
+Another matched pair: 但是 stays, even though English would not say “although … but”.
+F: 虽然 + fact，但是 + what happens anyway
+R: yinwei-suoyi
+X: 虽然很累，但是我很高兴。 | Although I’m tired, I’m happy. | 但是
+X: 虽然下雨，但是他还是去了。 | Although it was raining, he still went. | 虽然
+X: 汉语很难，但是很有意思。 | Chinese is hard, but very interesting. | 但是
+@ jiu-cai | 就 · 才 | already, as early as; only then
+就 says it came sooner or went easier than expected; 才 says later or harder. With 才 there is no 了 at the end.
+F: time + 就 + verb + 了 · time + 才 + verb
+R: yi-jiu
+X: 他六点就起床了。 | He was up as early as six. | 就
+X: 她十点才起床。 | She didn’t get up until ten. | 才
+X: 我昨天晚上十二点才睡觉。 | I didn’t go to bed until midnight last night. | 才
+@ cong-dao | 从……到…… | from … to …
+For places and for times.
+F: 从 + start + 到 + end
+R: li
+X: 我从星期一到星期五上班。 | I work from Monday to Friday. | 从
+X: 从我家到学校很近。 | It’s very near from my home to the school. | 到
+X: 他从早上八点工作到晚上六点。 | He works from eight in the morning to six in the evening. | 到
+@ li | A 离 B + 远 / 近 | how far apart
+离 measures a distance between two points. It is not “from” with movement; that is 从.
+F: A 离 B + 很远 / 很近 / distance
+R: cong-dao
+X: 我家离公司很远。 | My home is far from the office. | 离
+X: 车站离这儿不远。 | The station isn’t far from here. | 离
+X: 学校离我家很近。 | The school is very near my home. | 离
+@ duration | verb + 了 + length of time | for how long
+When something happens goes before the verb; how long it lasts goes after it.
+F: verb + 了 + time · verb + object + verb + 了 + time
+N: With a second 了 at the end it is still going on: 我学了两年了 “I’ve been learning for two years”.
+R: time-order, le-done
+X: 我等了半个小时。 | I waited for half an hour. | 半个小时
+X: 她学了两年汉语了。 | She has been learning Chinese for two years. | 两年
+X: 他每天游泳一个小时。 | He swims for an hour every day. | 一个小时
+@ de-clause | clause + 的 + noun | the … that …
+Chinese has no “who” or “that”: the whole description goes in front of the noun, followed by 的.
+F: what it is about + 的 + noun
+N: Read it backwards into English: 我昨天买的书, “I yesterday bought 的 book”, is “the book I bought yesterday”.
+R: de
+X: 这是我昨天买的书。 | This is the book I bought yesterday. | 的
+X: 穿红衣服的人是我妹妹。 | The person wearing red is my little sister. | 穿红衣服的
+X: 我喜欢妈妈做的菜。 | I like the food my mum makes. | 的
+@ shi-de | 是……的 | it was … that … (when, where, how)
+When everyone knows that it happened, and you ask or tell when, where, how or with whom, frame that detail with 是……的.
+F: 是 + detail + verb + 的
+N: 是 can be dropped, 的 cannot. No 了 in these sentences.
+R: le-done
+X: 你是什么时候来的？ | When did you come? | 的
+X: 我是坐飞机来的。 | I came by plane. | 是
+X: 这个菜是我妈妈做的。 | It was my mother who made this dish. | 是
+@ kuai-le | 要 / 快……了 | about to
+Something is just around the corner.
+F: 快（要）/ 就要 + verb + 了
+N: With an exact time only 就要 works: 电影八点就要开始了.
+R: le-change
+X: 快下雨了。 | It’s about to rain. | 快
+X: 我们要下课了。 | Class is about to finish. | 要
+X: 我的生日快到了。 | My birthday is coming up. | 快到了
+@ gen-yiqi | 和 / 跟……一起 | together with
+The companion comes before the verb, with 一起 right after.
+F: 和 / 跟 + person + 一起 + verb
+R: he
+X: 我和朋友一起去旅游。 | I’m travelling with friends. | 一起
+X: 你想跟我一起去吗？ | Do you want to go with me? | 一起
+X: 我们一起吃晚饭吧。 | Let’s have dinner together. | 一起
+@ verb-twice | verb + verb | a bit; have a go
+Doubling a verb makes it short and light: have a look, give it a try. It softens a request.
+F: verb + verb · verb + 一 + verb · AB → ABAB
+N: Done already, 了 goes between: 我看了看.
+R: yixia
+X: 你看看这个。 | Have a look at this. | 看看
+X: 我想休息休息。 | I’d like to rest a bit. | 休息休息
+X: 你来试试吧。 | Come and give it a try. | 试试
+@ yixia | verb + 一下 | just for a moment
+Like doubling, 一下 makes an action quick or a request friendly.
+F: verb + 一下
+R: verb-twice
+X: 请等一下。 | Please wait a moment. | 一下
+X: 我介绍一下，这是我同学。 | Let me introduce you: this is my classmate. | 一下
+X: 你能帮我一下吗？ | Could you give me a hand? | 一下
+@ bie | 别 / 不要 + verb | don’t …
+别 tells someone not to do something, or to stop: 别……了.
+F: 别 + verb（+ 了）
+R: bu
+X: 别说话！ | Don’t talk! | 别
+X: 别忘了带手机。 | Don’t forget to take your phone. | 别
+X: 别等了，他不来了。 | Stop waiting; he’s not coming. | 别
+@ direction | verb + 来 / 去 | towards me, away from me
+来 after a verb brings the movement towards the speaker, 去 takes it away: 进来 “come in”, 进去 “go in”.
+F: 上 / 下 / 进 / 出 / 回 / 过 / 起 + 来 / 去
+N: A place goes in the middle: 回家去, 进教室来.
+R: complex-direction
+X: 请进来。 | Please come in. | 进来
+X: 他出去了。 | He has gone out. | 出去
+X: 你什么时候回来？ | When are you coming back? | 回来
+@ yi-jiu | 一……就…… | as soon as
+Two things in quick succession, or one that always brings on the other.
+F: 一 + verb，就 + verb
+R: jiu-cai
+X: 我一回家就做饭。 | As soon as I get home I cook. | 就
+X: 他一看书就想睡觉。 | Whenever he reads he gets sleepy. | 一
+X: 我一到北京就给你打电话。 | I’ll call you as soon as I get to Beijing. | 就

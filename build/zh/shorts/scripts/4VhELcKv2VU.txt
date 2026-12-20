@@ -1,0 +1,31 @@
+# id: 4VhELcKv2VU
+# lv: HSK1
+# title: The kitten is missing
+# topic: animals
+
+{1:每天}{2:早上}，
+{1:Every} {2:morning},
+
+{1:花花}都会在|{2:家门口}{3:等}{4:小明}。
+{1:Huahua} {3:waits for} {4:Xiaoming} at the {2:front door}.
+
+{1:可是}{2:今天}，{3:花花}{4:不见了}。
+{1:But} {2:today}, {3:Huahua} {4:has disappeared}.
+
+{1:小明}{2:很}{3:着急}。
+{1:Xiaoming} is {2:very} {3:worried}.
+
+{1:他}在{2:桌子}{3:下}{4:找}，
+{1:He} {4:looks} {3:under} the {2:table},
+
+在{1:沙发}{2:上}{3:找}，
+{3:looks} {2:on} the {1:sofa},
+
+{1:可是}{2:都}{3:没有找到}。
+{1:but} {3:doesn't find} her {2:anywhere}.
+
+“{1:花花}，{2:你}{3:在}{4:哪里}？”
+"{1:Huahua}, {4:where} {3:are} {2:you}?"
+
+{1:小明}{2:大声地}{3:叫}。
+{1:Xiaoming} {3:calls} {2:loudly}.

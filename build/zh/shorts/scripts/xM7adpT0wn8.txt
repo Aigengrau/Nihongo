@@ -1,0 +1,52 @@
+# id: xM7adpT0wn8
+# lv: HSK4
+# title: The Dragon Boat Festival
+# topic: festivals
+
+{1:今天}是{2:阴历}{3:五月}{4:初五}，
+{1:Today} is the {4:fifth day} of the {3:fifth month} in the {2:lunar calendar},
+
+{1:端午节}。
+the {1:Dragon Boat Festival}.
+
+{1:爸爸妈妈}{2:带着}{3:桐桐}
+{1:Mum and Dad} are {2:taking} {3:Tongtong}
+
+{1:回}|{2:老家}{3:过节}。
+{1:back} to their {2:home town} to {3:celebrate}.
+
+{1:这是}{2:桐桐}
+{1:This is} {2:Tongtong's}
+
+{1:第一次}在{2:奶奶家}{3:过}{4:端午节}。
+{1:first time} {3:spending} the {4:Dragon Boat Festival} at {2:Grandma's}.
+
+{1:早上}，{2:爷爷}去{3:买菜}，
+{1:In the morning} {2:Grandpa} went {3:food shopping}
+
+{1:还}{2:带回来了}{3:一些}{4:菖蒲}{5:和}{6:艾草}。
+and {1:also} {2:brought back} {3:some} {4:sweet flag} {5:and} {6:mugwort}.
+
+{1:爸爸}把{2:它们}{3:挂}在{4:门口}，
+{1:Dad} {3:hung} {2:them} by the {4:door}
+
+{1:说}{2:可以}{3:祛病}{4:辟邪}。
+and {1:said} they {2:could} {3:drive out illness} and {4:keep evil away}.
+
+{1:妈妈}{2:和}{3:奶奶}{4:在}{5:包}{6:粽子}。
+{1:Mum} {2:and} {3:Grandma} {4:are} {5:wrapping} {6:zongzi}, rice dumplings.
+
+{1:桌子上}{2:放着}{3:泡好的}{4:糯米}
+{1:On the table} {2:lie} {3:soaked} {4:sticky rice}
+
+{1:和}{2:各种}{3:馅料}。
+{1:and} {2:all kinds of} {3:fillings}.
+
+{1:桐桐}{2:也}{3:想}{4:学}{5:包}{6:粽子}，
+{1:Tongtong} {3:wants} to {4:learn} to {5:wrap} {6:zongzi} {2:too},
+
+{1:可}{2:怎么}{3:都}{4:包不好}。
+{1:but} {2:however} she tries, she {4:can't get them right} {3:at all}.
+
+{1:点击}{2:下方}{3:链接}{4:观看}{5:完整}{6:视频}。
+{1:Tap} the {3:link} {2:below} to {4:watch} the {5:full} {6:video}.

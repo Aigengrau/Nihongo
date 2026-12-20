@@ -1,0 +1,115 @@
+@@ regions | North, south, Taiwan, online | 地 | Everybody is taught the same Mandarin, and everybody flavours it. Words from one region are marked in their own colour wherever they turn up in the app.
+STAGE words | Same thing, other word | HSK3 | Where the mainland and Taiwan part ways.
+STAGE north | Beijing and the north | HSK4 | The curled r and the words that go with it.
+STAGE south | The south | HSK4 | Shanghai, Guangdong, Sichuan.
+STAGE net | Online | HSK4 | What comments and chats are written in.
+@ tw-life | words | transform | Taiwan: everyday things | Both sides understand both words; these are the ones people use
+COLS standard:Mainland | taiwan:Taiwan
+- 出租车 | 计程车 | taxi
+- 公交车 | 公车 | bus
+- 地铁 | 捷运 | underground, metro
+- 自行车 | 脚踏车 | bicycle
+- 摩托车 | 机车 | scooter, motorbike | In slang 机车 is also “annoying, fussy”.
+- 宾馆 / 酒店 | 饭店 | hotel | On the mainland 饭店 is mostly a restaurant.
+- 盒饭 | 便当 | packed lunch
+- 方便面 | 泡面 | instant noodles
+- 土豆 | 马铃薯 | potato | In Taiwan 土豆 is the peanut.
+- 菠萝 | 凤梨 | pineapple
+- 酸奶 | 优格 | yoghurt
+- 空调 | 冷气 | air conditioning
+- 圆珠笔 | 原子笔 | ballpoint pen
+- 幼儿园 | 幼稚园 | nursery school
+- 服务员 | 服务生 | waiter
+- 普通话 | 国语 | Mandarin
+@ tw-tech | words | transform | Taiwan: phones and computers | Invented twice, so named twice
+COLS standard:Mainland | taiwan:Taiwan
+- 视频 | 影片 | video
+- 短信 | 简讯 | text message
+- 软件 | 软体 | software
+- 网络 | 网路 | network, internet
+- 鼠标 | 滑鼠 | mouse
+- 打印 | 列印 | to print
+- 信息 | 资讯 | information
+- 质量 | 品质 | quality
+- U盘 | 随身碟 | USB stick
+- 充电宝 | 行动电源 | power bank
+- 在线 | 线上 | online
+- 博客 | 部落格 | blog
+@ tw-talk | words | transform | Taiwan: how it sounds | Small habits you will hear within an hour
+COLS standard:Mainland | taiwan:Taiwan
+- 早上好 | 早安 | good morning
+- 晚上好 | 晚安 | good evening; good night | On the mainland 晚安 is only said before sleep.
+- 不客气 | 不会 | you’re welcome
+- 我去过了 | 我有去过 | I’ve been there | 有 before the verb marks the past.
+- 很好吃 | 超好吃 | really tasty
+- 打包 | 外带 | to take away (food)
+- 便宜一点儿 | 算便宜一点 | a bit cheaper, please | No curled r.
+- 垃圾（lā jī） | 垃圾（lè sè） | rubbish | The same characters, read differently.
+@ erhua | north | transform | The curled r | Beijing adds 儿; the rest of the country mostly leaves it off
+COLS standard:Elsewhere | north:Beijing
+- 一点 | 一点儿 | a little
+- 哪里 | 哪儿 | where
+- 这里 | 这儿 | here
+- 那里 | 那儿 | there
+- 聊天 | 聊天儿 | to chat
+- 今天 | 今儿 | today
+- 明天 | 明儿 | tomorrow
+- 昨天 | 昨儿 | yesterday
+- 朋友 | 哥们儿 | mate, buddy
+- 没事 | 没事儿 | it’s nothing
+- 门口 | 门口儿 | doorway
+@ north-words | north | transform | Words from the north | From Beijing to the northeast
+COLS standard:Standard | north:The north
+- 什么 | 啥 | what
+- 不用 | 甭 | no need to
+- 看 | 瞅 | to look | Also 瞧, a little older.
+- 很 | 倍儿 | very, dead … | 倍儿好: “dead good”. Beijing.
+- 聊天儿 | 侃大山 / 唠嗑 | to chat for hours | 侃大山 is Beijing, 唠嗑 the northeast.
+- 散步 | 遛弯儿 | to take a stroll
+- 小气 | 抠门儿 | stingy
+- 角落 | 旮旯儿 | corner, nook
+- 脏 | 埋汰 | dirty | The northeast.
+- 外婆 | 姥姥 | grandmother (mother’s side) | Both are known everywhere; the south says 外婆.
+- 巷子 | 胡同 | alley
+- 红薯 | 白薯 / 地瓜 | sweet potato | 白薯 in Beijing, 地瓜 in the northeast and in Taiwan.
+@ south-words | south | transform | Words from the south | Mandarin as it is spoken from Shanghai to Guangzhou and Chengdu
+COLS standard:Standard | south:The south
+- 知道 | 晓得 | to know | Sichuan, Shanghai, Hunan.
+- 很好 | 蛮好 | quite good | 蛮 is “quite, really”.
+- 什么 | 啥子 | what | Sichuan.
+- 舒服 | 巴适 | comfortable, great | Sichuan.
+- 聊天儿 | 摆龙门阵 | to sit and chat | Sichuan.
+- 漂亮 | 靓 | pretty | Guangdong. A young man is 靓仔, a young woman 靓女, also to call a waiter.
+- 帅哥 | 靓仔 | handsome; young man | Guangdong.
+- 自行车 | 单车 | bicycle | Guangdong; also in 共享单车, shared bikes, everywhere.
+- 洗澡 | 冲凉 | to shower | Guangdong.
+- 谈恋爱 | 拍拖 | to go out with someone | Guangdong.
+- 结账 | 埋单 | to pay the bill | From Cantonese; as 买单 it is now said everywhere.
+- 勺子 | 调羹 | spoon | Shanghai and around.
+- 胡同 | 弄堂 | lane between houses | Shanghai.
+- 姥爷 | 外公 | grandfather (mother’s side)
+@ net-words | net | transform | Online | Words born in comments and now said aloud
+COLS net:Online | standard:Plainly
+- 内卷 | 过度竞争 | a rat race; everyone working harder for the same prize
+- 躺平 | 不想再拼命 | to lie flat: opt out of the race
+- 摆烂 | 干脆不管了 | to let it all go to pot
+- 摸鱼 | 上班时偷懒 | to slack off at work | “To touch fish.”
+- 社恐 | 害怕和人打交道 | socially anxious
+- 社牛 | 跟谁都能聊 | afraid of nobody, talks to anyone
+- 破防 | 突然很难过或很感动 | to be hit where it hurts, to lose one’s cool
+- 种草 | 让人想买 | to make someone want to buy something
+- 吃瓜 | 看热闹 | to watch the drama from the side | “Eating melon.”
+- 颜值 | 长相 | looks, as a score
+- 学霸 | 成绩特别好的学生 | top student
+- 打工人 | 上班的人 | working stiff
+- 剧透 | 提前说出故事 | spoiler
+- 甩锅 | 把责任推给别人 | to pass the blame
+- 搭子 | 一起做一件事的伙伴 | a buddy for one thing: meals, gym, trips
+- 网红 | 在网上很有名的人 | internet celebrity
+@ net-numbers | net | phrases | Numbers that talk | Typed because they sound like words
+- 666 | brilliant, smooth | 六 liù sounds like 溜, smooth.
+- 88 | bye-bye | bā bā.
+- 520 | I love you | wǔ èr líng, close to wǒ ài nǐ. The twentieth of May is a second Valentine’s Day.
+- 233 | ha ha ha | From the number of a laughing picture on an old forum.
+- 996 | nine to nine, six days a week | A working week to complain about.
+- yyds | the greatest of all time | The first letters of 永远的神.

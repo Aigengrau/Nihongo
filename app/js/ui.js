@@ -38,12 +38,38 @@ export const setAid = (v) => { aid = v; };
  * look the same without it (`amb`: كَتَبَ and كُتُب are both كتب) always keep it.
  */
 export function wordHTML(w, marks = true) {
-  if (w.f) return ruby(w.f, w.w);
+  // Kana over kanji may stay on a question; pinyin would be the answer to it.
+  if (w.f && (marks || w.amb || !L.marks.ruby)) return ruby(w.f, w.w);
   return esc(marks || w.amb ? w.w : L.strip(w.w));
 }
 
 /** A word as a question: without its reading aid, unless the learner always wants it. */
-export const wordPlain = (w) => esc(w.amb || aid === 'always' ? w.w : L.strip(w.w));
+export const wordPlain = (w) => (L.marks.ruby && w.f && (w.amb || aid === 'always') ? ruby(w.f, w.w)
+  : esc(w.amb || aid === 'always' ? w.w : L.strip(w.w)));
+
+/** What a word is called in the dictionary: its spelling, or — where one
+ *  spelling is two words (长 cháng, 长 zhǎng) — the spelling and how it is said. */
+export const nameOf = (w) => w.b || w.w;
+
+/**
+ * A line of the language as plain markup, not tappable: for buttons, examples
+ * and answers. Where the reading goes above the text (pinyin) it carries it;
+ * everywhere else this is just the text. Before the dictionary has arrived the
+ * line goes up bare and is completed when it has.
+ */
+const rubyLine = (s) => tokenize(s, dict.lookup).map((t) => (t.r ? ruby(L.furigana(t.s, t.r), t.s) : esc(t.s))).join('');
+export function lineHTML(s) {
+  if (!L.marks.ruby || !aidInText() || !s) return esc(s);
+  return dict.isLoaded() ? rubyLine(s) : `<span data-late="${esc(s)}">${esc(s)}</span>`;
+}
+if (L.marks.ruby) {
+  dict.load().then(() => {
+    for (const n of document.querySelectorAll('[data-late]')) {
+      n.innerHTML = n.classList.contains('wtext') ? tappable(n.dataset.late) : rubyLine(n.dataset.late);
+      n.removeAttribute('data-late');
+    }
+  }).catch(() => { /* the text is already there without it */ });
+}
 
 // ---------- toast ----------
 let toastTimer;
@@ -72,7 +98,8 @@ store.setting('voiceURI', '').then((v) => { voicePref = v || ''; });
 /** Every voice this device offers for the language, best first. */
 export function langVoices() {
   if (voices === null) voices = speechSynthesis?.getVoices?.() || [];
-  const mine = voices.filter((v) => v.lang?.toLowerCase().replace('_', '-').startsWith(L.voice));
+  const lang = (v) => v.lang?.toLowerCase().replace('_', '-') || '';
+  const mine = voices.filter((v) => lang(v).startsWith(L.voice) && !L.voiceNot?.test(lang(v)));
   // Network and "enhanced"/"premium" voices are the natural-sounding ones;
   // the compact offline voices are what made words sound synthetic.
   const score = (v) => (/natural|neural|premium|enhanced|online|wavenet/i.test(v.name) ? 4 : 0)
@@ -246,19 +273,21 @@ export async function knownWords() {
       const state = c.state === 2 && c.S > 14 ? 'known' : c.state === 0 ? 'new' : 'learning';
       for (const k of L.vocabKeys(w)) if (k) m.set(k, state);
     }
-    for (const s of await store.all('saved')) if (!m.has(s.word)) m.set(s.word, 'learning');
+    for (const s of await store.all('saved')) if (!m.has(s.key || s.word)) m.set(s.key || s.word, 'learning');
     return m;
   } catch { return new Map(); }
 }
 
 export function tappable(text, { tokens = null, knownMap = null, furigana = aidInText() } = {}) {
   const toks = tokens || (dict.isLoaded() ? tokenize(text, dict.lookup) : null);
-  if (!toks) return `<span class="wtext">${esc(furigana ? text : L.strip(text))}</span>`;
+  if (!toks) return `<span class="wtext"${L.marks.ruby && furigana ? ` data-late="${esc(text)}"` : ''}>${esc(furigana ? text : L.strip(text))}</span>`;
 
   const chip = (t) => {
     const state = knownMap?.get(t.base || t.s) || 'new';
     let inner = esc(furigana ? t.s : L.strip(t.s));
-    if (furigana && L.hasReadingAid(t.s)) {
+    if (furigana && L.marks.ruby) {
+      if (t.r) inner = ruby(L.furigana(t.s, t.r), t.s);       // said by the sentence itself
+    } else if (furigana && L.hasReadingAid(t.s)) {
       // Prefer the JLPT entry's segmentation: those readings are verified and
       // come pre-aligned from JmdictFurigana. Falling back to "first kana form
       // in the dictionary" guesses badly on names — 中山 is なかやま, not ちゅうやま —
@@ -379,14 +408,16 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
   // ("tooth") is an N5 word read は, so it would be accepted as the headword
   // for the particle は and the sheet would read "歯 — indicates sentence topic".
   const coherent = !entry || !known
-    || entry.kanji?.includes(known.w) || entry.kana?.includes(known.w);
+    || entry.kanji?.includes(nameOf(known)) || entry.kana?.includes(known.w);
   const vocab = coherent ? known : null;
 
-  const headword = vocab?.w || entry?.kanji?.[0] || entry?.kana?.[0] || surface;
+  const headword = vocab?.w || entry?.word || entry?.kanji?.[0] || entry?.kana?.[0] || surface;
+  // What it is saved under: the same, except where one spelling is two words.
+  const name = vocab ? nameOf(vocab) : (entry?.word && entry.kanji?.[0]) || headword;
   const reading = vocab?.r || entry?.kana?.[0] || '';
   const segs = vocab?.f || null;
 
-  let isSaved = !!(await store.get('saved', headword));
+  let isSaved = !!(await store.get('saved', name));
   const inflected = info?.inflection?.length
     ? `<p class="small muted" style="margin-top:6px">${L.sheet.inflection(surface, info, esc)}</p>`
     : '';
@@ -445,7 +476,7 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
 
     ${examples.length ? `<h3 class="section-title">Examples</h3>
       ${examples.map(([ja, en]) => `<div class="ex">
-        <div class="jp-sm" ${L.attr}>${esc(ja)}</div>
+        <div class="jp-sm" ${L.attr}>${lineHTML(ja)}</div>
         <div class="ex-en">${esc(en)}</div>
       </div>`).join('')}` : ''}
 
@@ -461,31 +492,33 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
   `;
 
   body.querySelector('#sheetSpeak')?.addEventListener('click', () => speak({ w: headword, r: reading }));
-  // A root (or a kanji) named in the sheet opens its own card.
-  body.querySelector('[data-char]')?.addEventListener('click', async (e) => {
-    const { openChar } = await import('./kanji.js');
-    openChar(e.currentTarget.dataset.char);
-  });
+  // A root, a kanji or a character named in the sheet opens its own card.
+  for (const b of body.querySelectorAll('[data-char]')) {
+    b.addEventListener('click', async () => {
+      const { openChar } = await import('./kanji.js');
+      if (!(await openChar(b.dataset.char))) toast(`${L.char.Title} ${b.dataset.char}: no card of its own`);
+    });
+  }
 
   body.querySelector('#sheetSave')?.addEventListener('click', async (ev) => {
     const btn = ev.currentTarget;
     btn.disabled = true;
     if (isSaved) {
-      await store.del('saved', headword);
-      await store.del('cards', `saved:${headword}:rec`);
+      await store.del('saved', name);
+      await store.del('cards', `saved:${name}:rec`);
       isSaved = false;
       toast('Removed from your words');
       btn.textContent = '☆ Save to my words';
       btn.classList.add('btn-primary');
     } else {
       await store.put('saved', {
-        key: headword, word: headword, reading,
+        key: name, word: headword, reading,
         meaning: senses[0]?.gloss || '', lv: vocab?.lv || null,
         vocabId: vocab?.id ?? null, added: Date.now(),
       });
       // If this word is already in a level deck, or was saved before, keep the
       // existing card — re-saving must never wipe its stability and due date.
-      const key = `saved:${headword}:rec`;
+      const key = `saved:${name}:rec`;
       const existing = await store.get('cards', key);
       const levelCard = vocab ? await store.get('cards', `vocab:${vocab.id}:rec`) : null;
       if (levelCard) {
@@ -501,6 +534,7 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
         // queue. A timestamp would have parked it behind all 8,050 level words.
         await store.put('cards', newCard(key, 'saved', {
           word: headword, reading, vocabId: vocab?.id ?? null, lv: vocab?.lv ?? null, ord: -Date.now(),
+          ...(name === headword ? {} : { name }),
         }));
       }
       isSaved = true;
@@ -524,7 +558,7 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
         ${Object.entries(rows.forms).map(([k, v]) => `
           <div class="spread" style="padding:9px 0;border-top:1px solid var(--line)">
             <span class="small muted">${esc(labels[k] || k)}</span>
-            <span class="jp-sm" ${L.attr}>${esc(v)}</span>
+            <span class="jp-sm" ${L.attr}>${lineHTML(v)}</span>
           </div>`).join('')}
       </div>
       <button class="btn btn-block btn-ghost" style="margin-top:14px" data-close>Close</button>`);

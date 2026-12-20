@@ -297,7 +297,7 @@ export async function level({ params, view, setChrome }) {
       ${tile(`#/words/${lv}`, L.icon.all, 'All words', `${s.vocab ?? 0} words · flashcards, quiz, match, listen`)}
       ${tile(`#/kanji/${lv}`, L.icon.browse, L.char.browse, `${s.kanji ?? 0} ${L.char.unit} · flashcards, quiz, match`)}
       ${tile(`#/grammar/${lv}`, L.icon.grammar, 'Grammar', `${s.grammar ?? 0} points — learn, practise, review`)}
-      ${tile(`#/conjugate/${lv}`, L.icon.conj, 'Conjugation drill', L.conj.sub)}
+      ${tile(`#/conjugate/${lv}`, L.icon.conj, L.conj.title || 'Conjugation drill', L.conj.sub)}
       ${tile('#/produce', L.icon.say, 'Say it yourself', `English in, ${L.name} out — unlocks as you master words`)}
       ${tile(`#/read/${lv}`, L.icon.read, 'Short stories', 'Reading with tap-to-look-up')}
       ${tile(`#/listen/${lv}`, L.icon.listen, 'Listen', `${L.name} audio with big ${L.code} + EN subtitles`)}

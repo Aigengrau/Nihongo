@@ -1,0 +1,19 @@
+# id: pto3yyX-Txc
+# lv: B2
+# title: Before the telephone
+# topic: history
+
+{1:فِي مُنْتَصَفِ} {2:الْقَرْنِ} {3:التَّاسِعَ عَشَرَ}،
+{1:In the middle of} {3:the nineteenth} {2:century},
+
+{1:كَانَ} {2:النَّاسُ} {1:يَعْتَمِدُونَ} {3:عَلَى الرَّسَائِلِ} {4:الْمَكْتُوبَةِ} {5:وَالْبَرْقِيَّاتِ}
+{2:people} {1:relied} {3:on} {4:written} {3:letters} {5:and telegrams}
+
+{1:لِلتَّوَاصُلِ} {2:عَبْرَ} {3:الْمَسَافَاتِ} {4:الطَّوِيلَة}.
+{1:to communicate} {2:across} {4:long} {3:distances}.
+
+{1:لَمْ يَكُنْ بِإِمْكَانِ} {3:شَخْصٍ} {4:فِي نِيُويُورْك}
+{3:A person} {4:in New York} {1:could not}
+
+{1:أَنْ يَتَحَدَّثَ} {2:مُبَاشَرَةً} {3:مَعَ شَخْصٍ} {4:فِي لَنْدَنَ} {5:أَوْ} {6:فِي بَارِيسَ}.
+{1:speak} {2:directly} {3:with someone} {4:in London} {5:or} {6:in Paris}.

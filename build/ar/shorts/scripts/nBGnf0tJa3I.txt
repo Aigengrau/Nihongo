@@ -1,0 +1,16 @@
+# id: nBGnf0tJa3I
+# lv: B1
+# title: At the barber's
+# topic: everyday
+
+{1:كَيْفَ} {2:تُرِيدُ} {3:أَنْ أَقُصَّ} {4:شَعْرَك}؟
+{1:How} {2:would you like} {3:me to cut} {4:your hair}?
+
+{1:أُرِيدُهُ} {2:قَصِيرًا} {3:مِنَ الْجَانِبَيْن}.
+{1:I'd like it} {2:short} {3:on the sides}.
+
+{1:وَمَاذَا عَنِ} {2:الْجُزْءِ} {3:الْعُلْوِيّ}؟
+{1:And what about} {3:the top} {2:part}?
+
+{1:دَعْهُ} {2:أَطْوَلَ} {3:قَلِيلًا}، {4:مِنْ فَضْلِك}.
+{1:Leave it} {3:a little} {2:longer}, {4:please}.

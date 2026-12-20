@@ -1,0 +1,10 @@
+# id: bEbDo6c5Hpc
+# lv: A1
+# title: At the vegetable market, part 2
+# topic: shopping
+
+{1:تَفَضَّلْ}، {2:هٰذَا} {3:الْخِيَار}.
+{1:Here you go}, {2:these} are {3:the cucumbers}.
+
+{1:الْمَطْلُوب} {2:عِشْرُونَ} {3:جُنَيْهًا}.
+{1:That comes to} {2:twenty} {3:pounds}.

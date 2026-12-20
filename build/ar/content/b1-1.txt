@@ -1,0 +1,183 @@
+# word | meaning | part of speech
+## Holding a conversation
+لَقَدْ|indeed; has/have (stresses a past action)|part
+رَغْمَ|despite; in spite of|prep
+عَبْرَ|across; through; via|prep
+ضِمْنَ|within; among|prep
+وَرَاءَ|behind; beyond|prep
+بَدَلَ|instead of|prep
+حَوَالَيْ|about; approximately|prep
+بِوَاسِطَةِ|by means of|prep
+تُجَاهَ|towards (a person, an issue)|prep
+حِينَ|when; at the time of|conj
+حَيْثُ|where; since|conj
+كَأَنَّ|as if|conj
+لَعَلَّ|perhaps; hopefully|part
+مُجَدَّدًا|again; anew|adv
+بِالضَّبْطِ|exactly|adv
+غَالِبًا|mostly; often|adv
+نَادِرًا|rarely|adv
+حَالِيًّا|currently|adv
+خَاصَّةً|especially|adv
+مُبَاشَرَةً|directly; immediately|adv
+بِالتَّأْكِيدِ|certainly|adv
+عَلَى الْأَقَلّ|at least|phr
+عَلَى سَبِيلِ الْمِثَال|for example|phr
+فِي الْوَاقِع|in fact; actually|phr
+بِالنِّسْبَةِ إِلَى|as for; with regard to|phr
+مِنْ أَجْل|for the sake of; for|phr
+فِي النِّهَايَة|in the end|phr
+لِلْأَسَف|unfortunately|phr
+بِسُرْعَة|quickly|phr
+بِبُطْء|slowly|phr
+## Verbs
+بَدَا|to seem; to appear|v
+ظَهَرَ|to appear|v
+حَصَلَ|to happen; (with عَلَى) to get|v
+تَمَّ|to be completed; to take place|v
+جَعَلَ|to make (someone do); to turn into|v
+اِعْتَبَرَ|to consider|v
+تَوَقَّعَ|to expect|v
+أَثَّرَ|to affect; to influence|v
+اِهْتَمَّ|to care about; to be interested in|v
+أَكَّدَ|to confirm; to stress|v
+ذَكَرَ|to mention|v
+وَصَفَ|to describe|v
+نَاقَشَ|to discuss|v
+اِقْتَرَحَ|to suggest|v
+نَصَحَ|to advise|v
+شَجَّعَ|to encourage|v
+أَقْنَعَ|to convince|v
+شَكَّ|to doubt|v
+وَثِقَ|to trust|v
+صَدَّقَ|to believe (someone)|v
+كَذَبَ|to lie; to tell a lie|v
+اِعْتَرَفَ|to admit; to confess|v
+أَنْكَرَ|to deny|v
+اِكْتَشَفَ|to discover|v
+أَدْرَكَ|to realise|v
+تَأَكَّدَ|to make sure|v
+عَثَرَ|to come across; to find|v
+حَدَّدَ|to specify; to set|v
+قَارَنَ|to compare|v
+قَاسَ|to measure|v
+حَسَبَ|to calculate|v
+تَرْجَمَ|to translate|v
+نَشَرَ|to publish; to spread|v
+سَجَّلَ|to record; to register|v
+مَارَسَ|to practise; to exercise|v
+تَدَرَّبَ|to train; to practise|v
+شَارَكَ|to take part; to share|v
+نَظَّمَ|to organise|v
+أَدَارَ|to manage; to run|v
+أَنْتَجَ|to produce|v
+صَنَعَ|to make; to manufacture|v
+اِخْتَرَعَ|to invent|v
+طَوَّرَ|to develop|v
+حَسَّنَ|to improve (something)|v
+تَحَسَّنَ|to get better|v
+نَمَا|to grow|v
+زَرَعَ|to plant|v
+حَقَّقَ|to achieve; to realise|v
+فَازَ|to win|v
+خَسِرَ|to lose (a game, money)|v
+رَبِحَ|to win; to earn|v
+كَسَبَ|to earn; to gain|v
+وَفَّرَ|to provide; to save|v
+اِسْتَأْجَرَ|to rent; to hire|v
+اِنْتَقَلَ|to move (house); to transfer|v
+نَقَلَ|to move; to transport|v
+وَصَّلَ|to deliver; to connect|v
+سَلَّمَ|to hand over; to greet|v
+تَلَقَّى|to receive|v
+قَدَّمَ|to offer; to present; to introduce|v
+مَنَحَ|to grant|v
+قَبِلَ|to accept|v
+اِتَّخَذَ|to take (a decision, a measure)|v
+تَنَاقَشَ|to debate with each other|v
+تَعَامَلَ|to deal with|v
+تَعَاوَنَ|to cooperate|v
+تَعَرَّفَ|to get to know|v
+تَوَاصَلَ|to stay in touch; to communicate|v
+اِحْتَفَلَ|to celebrate|v
+دَعَا|to invite; to call|v
+اِسْتَقْبَلَ|to receive; to welcome|v
+وَدَّعَ|to say goodbye to|v
+اِفْتَرَقَ|to part; to separate|v
+طَلَّقَ|to divorce|v
+رَبَّى|to raise; to bring up|v
+اِعْتَنَى|to take care of|v
+عَالَجَ|to treat (a patient); to deal with|v
+عَانَى|to suffer|v
+تَأَلَّمَ|to feel pain|v
+جَرَحَ|to wound; to hurt|v
+شُفِيَ|to be cured|v
+نَزَفَ|to bleed|v
+تَنَفَّسَ|to breathe|v
+غَضِبَ|to get angry|v
+قَلِقَ|to worry|v
+فَرِحَ|to be glad|v
+حَزِنَ|to be sad|v
+اِشْتَاقَ|to miss; to long for|v
+تَمَنَّى|to wish|v
+اِحْتَرَمَ|to respect|v
+أَزْعَجَ|to bother; to annoy|v
+سَامَحَ|to forgive|v
+سَاءَ|to become bad; to displease|v
+صَرَخَ|to shout; to scream|v
+هَمَسَ|to whisper|v
+سَكَتَ|to be silent|v
+اِخْتَفَى|to disappear|v
+أَخْفَى|to hide (something)|v
+هَرَبَ|to run away; to escape|v
+تَبِعَ|to follow|v
+تَابَعَ|to continue; to follow up|v
+وَاجَهَ|to face; to confront|v
+دَافَعَ|to defend|v
+هَاجَمَ|to attack|v
+قَتَلَ|to kill|v
+أَنْقَذَ|to save; to rescue|v
+حَمَى|to protect|v
+قَبَضَ|to seize; to arrest (with عَلَى)|v
+أَطْلَقَ|to release; to launch; to fire|v
+اِنْتَبَهَ|to pay attention|v
+رَكَّزَ|to concentrate|v
+تَجَاهَلَ|to ignore|v
+تَخَيَّلَ|to imagine|v
+تَعَوَّدَ|to get used to|v
+اِضْطُرَّ|to be forced to|v
+اِسْتَحَقَّ|to deserve|v
+تَطَلَّبَ|to require|v
+اِسْتَغْرَقَ|to take (time)|v
+أَضَافَ|to add|v
+أَزَالَ|to remove|v
+مَسَحَ|to wipe; to delete|v
+خَلَطَ|to mix|v
+قَلَبَ|to turn over|v
+سَحَبَ|to pull; to withdraw|v
+رَمَى|to throw|v
+أَمْسَكَ|to hold; to catch|v
+ضَغَطَ|to press|v
+لَفَّ|to wrap; to turn|v
+عَلَّقَ|to hang; to comment|v
+أَشْعَلَ|to light; to set fire to|v
+أَطْفَأَ|to switch off; to put out|v
+شَغَّلَ|to switch on; to operate|v
+حَمَّلَ|to load; to download|v
+طَبَعَ|to print|v
+مَزَحَ|to joke|v
+طَارَ|to fly|v
+هَبَطَ|to land; to go down|v
+غَرِقَ|to drown; to sink|v
+عَبَرَ|to cross|v
+دَارَ|to turn; to revolve|v
+اِقْتَرَبَ|to approach|v
+اِبْتَلَعَ|to swallow|v
+شَمَّ|to smell|v
+ذَاقَ|to taste|v
+اِسْتَمَعَ|to listen|v
+اِسْتَمْتَعَ|to enjoy|v
+اِشْتَكَى|to complain|v
+تَجَوَّلَ|to wander around|v
+اِسْتَعَدَّ|to get ready|v
+وَاصَلَ|to keep on; to continue|v

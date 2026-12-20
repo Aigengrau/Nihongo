@@ -1,0 +1,113 @@
+@@ dialects | The four big dialects | لهجات | Nobody grows up speaking the Arabic of this course: it is learnt at school, and at home people speak a dialect. The distance is about that between Latin and Italian, and the dialects differ from each other as Spanish does from Portuguese. The good news is that a few dozen words and a handful of rules account for most of the gap. Learn to recognise all four and to speak one — Egyptian or Levantine, if you have no reason to choose another, because films, songs and series have made them familiar everywhere.
+STAGE s1 | The words that change most | A1 | Question words, “want”, “now”, “not”. Forty words that tell you within a sentence where somebody is from.
+STAGE s2 | How the grammar moves | A2 | Small prefixes and endings that do a lot of work. Once you hear them, a dialect stops being noise.
+STAGE s3 | Listening for the accent | A2 | One letter often gives the region away. Recognition, not imitation.
+@ questions | s1 | transform | Question words | The first thing you will hear, and the part that differs most.
+NOTE The spelling is what people type to each other; dialects have no official one, so you will also see others.
+COLS msa:Standard | egyptian:Egyptian | levantine:Levantine | gulf:Gulf | maghrebi:Maghrebi
+- مَاذَا | إِيه | شُو | شُنُو · إِيش | شْنُو · آش | what? | Egyptian puts it last: عايز إيه؟ “you want what?”
+- لِمَاذَا | لِيه | لِيش · لَيْش | لِيش | عْلَاش | why? |
+- أَيْنَ | فِين | وَيْن | وَيْن | فِين | where? | Cairo and Casablanca agree here, and so do Beirut and Dubai.
+- مَتَى | إِمْتَى | إِيمْتَى | مَتَى | فُوقَاش · إِمْتَى | when? | فوقاش is Moroccan.
+- كَيْفَ | إِزَّاي | كِيف | كِيف · شْلُون | كِيفَاش | how? | شلونك؟ “how are you?” — literally “what is your colour?”
+- مَنْ | مِين | مِين | مِنُو · مِين | شْكُون | who? |
+- كَمْ | كَام | كَمْ · قَدِّيش | كَمْ | شْحَال | how many? how much? | قديش is for a price or an amount.
+- بِكَمْ | بِكَام | بْقَدِّيش · بِكَمْ | بْكَمْ | بْشْحَال | how much is it? |
+@ everyday-words | s1 | transform | Words you need every hour | “I want”, “now”, “good”, “a lot”.
+COLS msa:Standard | egyptian:Egyptian | levantine:Levantine | gulf:Gulf | maghrebi:Maghrebi
+- أُرِيدُ | عَايِز · عَاوِز | بَدِّي | أَبِي · أَبْغَى | بْغِيت | I want | A woman says عايزة in Egypt. The others do not change.
+- الْآنَ | دِلْوَقْتِي | هَلَّأ | الْحِين | دَابَا · تَوَّا | now | دابا is Moroccan, توّا Tunisian and Libyan.
+- جَيِّد | كُوَيِّس | مْنِيح | زِين | مَزْيَان | good, fine |
+- جِدًّا · كَثِيرًا | أَوِي · كِتِير | كْتِير | وَايِد · مَرَّة | بَزَّاف | very, a lot | وايد is the Emirates and Kuwait; مرّة is Saudi.
+- هٰكَذَا | كِدَه | هَيْك | كِذَا · جِذِي | هَكَّا | like this, so |
+- أَيْضًا | كَمَان · بَرْضُه | كَمَان | بَعَد | حْتَّى · زَادَة | also | زادة is Tunisian.
+- فَقَطْ | بَسّ | بَسّ | بَسّ | غِير · بَرْكَا | only; enough! | بس is also “but”. Shouted, it means “stop it”.
+- شَيْء | حَاجَة | شِي | شَي | حَاجَة | thing |
+- لَا شَيْء | وَلَا حَاجَة | وَلَا شِي | وَلَا شَي | وَالُو | nothing |
+- هُنَا | هِنَا | هُون | هِنِي · هِنَا | هْنَا | here |
+- هُنَاكَ | هِنَاك | هُونِيك | هْنَاك | تْمَّا | there |
+- يَنْظُرُ | بُصّ | شُوف · اِطَّلَّع | شُوف · طَالِع | شُوف | look! | شوف is understood everywhere.
+- اِذْهَبْ | رُوح | رُوح | رُوح | سِير | go! |
+- سَيَّارَة | عَرَبِيَّة | سِيَّارَة | سَيَّارَة | طُومُوبِيل | car |
+- خُبْز | عِيش | خِبْز | خُبِز | خُبْز | bread | عيش in Egypt is bread — and literally “life”. In the Gulf عيش is rice.
+- رَجُل | رَاجِل | رِجَّال · زَلَمَة | رَيَّال · رِجَّال | رَاجِل | man | زلمة is Jordanian and Palestinian.
+- اِمْرَأَة | سِتّ | مَرَا · سِتّ | حُرْمَة | مْرَا | woman |
+- طِفْل | عَيِّل | وَلَد | يَاهِل | وْلِيد | child |
+- مَال | فِلُوس | مَصَارِي | فْلُوس | فْلُوس | money |
+@ hello | s1 | transform | Hello, how are you, thank you | What people actually say at the door.
+COLS msa:Standard | egyptian:Egyptian | levantine:Levantine | gulf:Gulf | maghrebi:Maghrebi
+- كَيْفَ حَالُكَ؟ | إِزَّيَّك؟ | كِيفَك؟ | شْلُونَك؟ | لَابَاس؟ | How are you? | To a woman the vowel before ك changes: إزّيِّك, كيفِك, شلونِج.
+- بِخَيْر | كُوَيِّس، الْحَمْدُ لِلّٰه | مْنِيح، الْحَمْدُ لِلّٰه | زِين، الْحَمْدُ لِلّٰه | لَابَاس، الْحَمْدُ لِلّٰه | Fine, thank God | الحمد لله alone is a complete answer anywhere.
+- شُكْرًا | مُتَشَكِّر · شُكْرًا | يِسْلَمُو · مِرْسِي | مَشْكُور | شُكْرًا · بَارَكَ اللّٰهُ فِيك | Thank you | يسلمو is short for “may your hands be safe”.
+- عَفْوًا | الْعَفْو | تِكْرَم · أَهْلَا وَسَهْلَا | حَيَّاك اللّٰه | بْلَا جْمِيل | You're welcome |
+- مِنْ فَضْلِكَ | لَوْ سَمَحْت | إِذَا بِتْرِيد · عْمِلْ مَعْرُوف | لَوْ سَمَحْت | عَافَاك | Please |
+- هَيَّا | يَلَّا | يَلَّا | يَلَّا | يَالَّاه | Let's go, come on | One word for hurry up, goodbye, and “shall we?”.
+- حَسَنًا | مَاشِي | مَاشِي · أُوكِي | زِين · تَمَام | وَاخَّا | OK | واخّا is pure Morocco.
+@ out-and-about | s1 | transform | Directions and petrol | What you hear when you stop someone in the street, or stop for fuel.
+COLS msa:Standard | egyptian:Egyptian | levantine:Levantine | gulf:Gulf | maghrebi:Maghrebi
+- نَعَمْ | آه · أَيْوَه | آه · أَيْوَا | إِيه · إِي | إِيوَا | yes | The Gulf's إيه is “yes”; the same spelling in Cairo is “what?”.
+- بِالضَّبْطِ | بِالظَّبْط | بِالزَّبْط | بِالضَّبْط | — | exactly | Cairo and Beirut turn this ض into a heavy z.
+- سَتَمْشِي | هَتِمْشِي | رَحْ تِمْشِي | رَاح تِمْشِي | غَادِي تْمْشِي | you will walk |
+- سَتَدُورُ | هَتْحَوِّل · هَتْلِفّ | رَحْ تْلِفّ | رَاح تْلِفّ | غَادِي تْدُور | you will turn | تحوّل is really “change over”; with يمين or شمال it is a turn.
+- سَتَجِدُهُ | هَتْلَاقِيه | رَحْ تْلَاقِيه | رَاح تْلَاقِيه | غَادِي تْلْقَاه | you will find it |
+- دَقَائِقُ | دَقَايِق | دَقَايِق | دَقَايِق | دْقَايِق | minutes | The catch in the middle of the standard word softens to a y.
+- اِمْلَأْ | اِمْلَا | عَبِّي | عَبِّي | عَمَّر | fill it up! |
+- أَمْلَأُ | أَمْلَا | بْعَبِّي | أَعَبِّي | نْعَمَّر | I fill up |
+- سَيَكُونُ | هَيْكُون | رَحْ يْكُون | بِيكُون | غَادِي يْكُون | it will be | In Egypt and the Levant بيكون is “it usually is”.
+- قَلِيلًا | شْوَيَّة | شْوَيّ | شْوَيّ | شْوِيَّة | a little |
+- مِئَة | مِيَّة | مِيَّة | مِيَة | مْيَا | a hundred |
+@ small-talk | s1 | transform | Small talk | Three things friends say to each other all day.
+COLS msa:Standard | egyptian:Egyptian | levantine:Levantine | gulf:Gulf | maghrebi:Maghrebi
+- حَقًّا؟ | بِجَدّ؟ | عَنْ جَدّ؟ | صِدْق؟ | بْصَّحّ؟ | really? |
+- أَنْتِ تَمْزَحِينَ | بِتْهَزَّرِي | عَمْ تِمْزَحِي | تِمْزَحِين | كَتْضَحْكِي | you're joking (to a woman) | To a man: بتهزّر, عم تمزح, تمزح, كتضحك.
+- أَمَلُّ | بَزْهَق | بِزْهَق | أَمِلّ | كَنْمَلّ | I get bored |
+- لَا تَمَلِّينَ | مَبْتِزْهَقِيش | مَا بْتِزْهَقِي | مَا تْمِلِّين | مَا كَتْمَلِّيش | you don't get bored (to a woman) |
+@ not | s2 | transform | Saying “not” | The clearest border on the map: west of Sinai a ـش closes the verb.
+NOTE Egypt and the Maghreb wrap the verb in مَا … ـش. The Levant uses مَا alone, or both. The Gulf uses مَا.
+COLS msa:Standard | egyptian:Egyptian | levantine:Levantine | gulf:Gulf | maghrebi:Maghrebi
+- لَيْسَ | مِشْ | مِشْ · مُو | مُو · مُبْ | مَاشِي · مُوشْ | not | In front of a noun, an adjective or a place. مُبْ is the Emirates and Qatar.
+- لَا أَعْرِف | مَا عْرَفْش · مِشْ عَارِف | مَا بَعْرِف | مَا أَدْرِي | مَا عْرَفْتْش | I don't know |
+- لَا أُرِيد | مِشْ عَايِز | مَا بَدِّي | مَا أَبِي | مَا بْغِيتْش | I don't want |
+- لَيْسَ عِنْدِي | مَا عَنْدِيش | مَا عِنْدِي | مَا عِنْدِي | مَا عَنْدِيش | I don't have |
+- لَيْسَ كَبِيرًا | مِشْ كِبِير | مُو كْبِير · مِشْ كْبِير | مُو كِبِير | مَاشِي كْبِير | it isn't big | مش in Lebanon, Jordan and Palestine, مو in Syria and the Gulf.
+- لَا يُوجَد | مَفِيش · مَا فِيش | مَا فِي | مَا فِي · مَاكُو | مَا كَايْنْش | there isn't any | ماكو is Iraq and Kuwait.
+- يُوجَد | فِيه | فِي | فِي · أَكُو | كَايْن | there is |
+@ tense-prefixes | s2 | transform | “I'm doing” and “I will” | Dialects hang the time on the front of the verb.
+COLS msa:Standard | egyptian:Egyptian | levantine:Levantine | gulf:Gulf | maghrebi:Maghrebi
+- سَـ | هَـ | رَحْ | رَاح · بَـ | غَادِي · بَاشْ | will | Everything after it is the bare verb.
+- أَشْرَبُ | بَاشْرَب | بِشْرَب · عَمْ بِشْرَب | أَشْرَب · قَاعِد أَشْرَب | كَنْشْرَب | I drink, I am drinking | عم in the Levant and قاعد in the Gulf stress “right now”.
+- سَأَشْرَبُ | هَاشْرَب | رَحْ إِشْرَب | بَاشْرَب · رَاح أَشْرَب | غَادِي نْشْرَب | I will drink | Careful: باشرب is “I drink” in Cairo and “I will drink” in Dubai.
+- نَشْرَبُ | بْنِشْرَب | مْنِشْرَب | نِشْرَب | كَنْشْرْبُو | we drink |
+- شَرِبْتُ | شِرِبْت | شْرِبْت | شِرَبْت | شْرَبْت | I drank |
+@ this-dialect | s2 | transform | This, that, and “of” | Standard Arabic glues possession on. Dialects also have a word for it.
+COLS msa:Standard | egyptian:Egyptian | levantine:Levantine | gulf:Gulf | maghrebi:Maghrebi
+- هٰذَا | دَه | هَيْدَا · هَادَا | هَاذَا | هَادَا | this (m.) | Egyptian puts it after the noun: الكتاب ده.
+- هٰذِهِ | دِي | هَيْدِي · هَايْ | هَاذِي | هَادِي | this (f.) |
+- هٰؤُلَاءِ | دُول | هُودِي · هَدُول | هَذُول | هَادُو | these |
+- الَّذِي | اللِّي | يَلِّي · اللِّي | اللِّي | اللِّي | who, which | One word for every gender and number. A relief.
+- — | بِتَاع | تَبَع | مَال · حَقّ | دْيَال · تَاع | of, belonging to | Standard Arabic has no such word: it puts the two nouns side by side.
+- كِتَابِي | الْكِتَاب بْتَاعِي | الْكْتَاب تَبَعِي | الْكِتَاب مَالِي · حَقِّي | الْكْتَاب دْيَالِي | my book | The endings كتابي still work everywhere.
+@ sound-of-qaf | s3 | transform | The letter ق | Ask someone to say قَهْوَة and قَلْب and you will know where they learnt to speak.
+COLS msa:Standard | place:Where | sound:What you hear
+- قَلْب | Cairo, Beirut, Damascus | ʾalb | heart | The ق becomes a catch in the throat, as in “uh-oh”.
+- قَلْب | Gulf, Upper Egypt, Bedouin speech | galb | heart | A hard g.
+- قَلْب | Fez, parts of Algeria, mountain Druze | qalb | heart | The old sound survives.
+- جَمِيل | Cairo | gamīl | beautiful | In Cairo ج is a hard g — Gamal, not Jamal.
+- جَمِيل | Beirut, Damascus, Tunis | zhamīl | beautiful | Like the s in “measure”.
+- رِجَّال | Kuwait, Emirates | rayyāl | man | ج can soften all the way to y.
+- كَيْفَ حَالُكِ | Gulf, to a woman | chēf ḥālich | how are you | ك turns into ch beside an i.
+- ثَلَاثَة | Cairo, Beirut | talāta | three | th becomes t or s; dh becomes d or z.
+- بَيْت | everywhere but the mountains | bēt | house | ay → ē, and aw → ō: yōm “day”.
+@ understood-everywhere | s3 | phrases | Words that travel | Say these in any Arab city and nobody will blink.
+- يَلَّا | Come on; let's go; right then | Also how you end a phone call: يلّا، سلام.
+- خَلَاص | Enough; it's over; done; OK then | The most useful word in spoken Arabic.
+- مَا شَاءَ اللّٰه | How wonderful (God has willed it) | Say it when you admire a child, a house, a car — praise without it can sound like envy.
+- حَبِيبِي | my dear, my friend | Men say it to men all day long. To a woman حبيبتي is warmer: take care.
+- وَاللّٰه | Really; I swear | Every second sentence. Not as solemn as it looks.
+- إِنْ شَاءَ اللّٰه | God willing | It can mean yes, probably, or politely no. Listen to the voice.
+- عَادِي | It's normal; no big deal | The calmest word in the language.
+- طَيِّب | OK; good; well then | Opens half of all sentences.
+- يَعْنِي | I mean; like; sort of | As a whole answer, with a shrug: “so-so”.
+- مَعْلِيش | Never mind; sorry | Covers everything from a spilt coffee to a lost ticket.
+- أَهْلًا وَسَهْلًا | Welcome | The answer is أهلاً بك, or just the same again.
+- مَبْرُوك | Congratulations | For a new job, a baby, a haircut. The answer: الله يبارك فيك.

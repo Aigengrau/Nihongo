@@ -2,11 +2,12 @@
 // Grammar has its own screen — it is taught, not just listed (screens/grammar.js).
 import * as data from '../data.js';
 import * as store from '../store.js';
-import { esc, ruby, buzz, speak, openWordSheet } from '../ui.js';
+import { esc, wordHTML, buzz, speak, openSheet, openWordSheet } from '../ui.js';
 import { stage } from '../progress.js';
 import { runDrill, modeBar } from './drill.js';
 import * as quiz from '../quizgame.js';
 import { openKanjiSheet } from '../kanji.js';
+import { L } from '../lang/index.js';
 
 // ---------------------------------------------------------------- words
 export async function words({ params, view, setChrome, signal }) {
@@ -26,14 +27,15 @@ export async function words({ params, view, setChrome, signal }) {
 
   const render = () => {
     const filtered = q
-      ? list.filter((w) => w.w.includes(q) || w.r.includes(q) || w.m.some((m) => m.toLowerCase().includes(q.toLowerCase())))
+      ? list.filter((w) => L.matches(w, q) || w.m.some((m) => m.toLowerCase().includes(q.toLowerCase())))
       : list;
     const slice = filtered.slice(0, shown);
     view.querySelector('#list').innerHTML = slice.map((w) => {
       const st = stage(byVocab.get(w.id));
       return `<button class="wrow" data-id="${w.id}">
         <span class="wrow-main">
-          <span class="wrow-jp" lang="ja">${w.f ? ruby(w.f, w.w) : esc(w.w)}</span>
+          <span class="wrow-jp" ${L.attr}>${wordHTML(w)}</span>${L.listReading && w.r ? `
+          <span class="wrow-r" ${L.readingAttr}>${esc(w.r)}</span>` : ''}
           <span class="wrow-en">${esc(w.m.slice(0, 3).join(', '))}</span>
         </span>
         <span class="tile-end small">${st === 'new' ? '' : `<span class="pos-tag">${st}</span>`}</span>
@@ -45,7 +47,7 @@ export async function words({ params, view, setChrome, signal }) {
 
   view.innerHTML = `
     ${modeBar('list', `/words/${lv}`)}
-    <input class="search" id="q" type="search" placeholder="Search Japanese or English"
+    <input class="search" id="q" type="search" placeholder="Search ${L.name} or English"
       autocomplete="off" style="margin-top:12px">
     <p class="small faint" style="margin:10px 2px" id="count"></p>
     <div class="list" id="list"></div>
@@ -67,7 +69,7 @@ export async function words({ params, view, setChrome, signal }) {
 export async function kanjiList({ params, query, view, setChrome, signal }) {
   const lv = params[0];
   const mode = params[1] || 'list';
-  setChrome({ title: `${lv} kanji`, back: true });
+  setChrome({ title: `${lv} ${L.char.many}`, back: true });
   const list = await data.kanji(lv);
 
   if (mode !== 'list') {
@@ -78,12 +80,12 @@ export async function kanjiList({ params, query, view, setChrome, signal }) {
   view.innerHTML = `
     ${modeBar('list', `/kanji/${lv}`)}
     <a class="btn btn-primary btn-block" href="#/kanji/${lv}/quiz" style="margin-top:10px">
-      Quiz me on ${lv} kanji${top ? `<span style="opacity:.85;font-weight:600"> · best ${top}</span>` : ''}</a>
-    <p class="small faint" style="margin:12px 2px">${list.length} characters, most common first.</p>
-    <div class="kana-grid" style="grid-template-columns:repeat(4,minmax(0,1fr))">
+      Quiz me on ${lv} ${L.char.many}${top ? `<span style="opacity:.85;font-weight:600"> · best ${top}</span>` : ''}</a>
+    <p class="small faint" style="margin:12px 2px">${list.length} ${L.char.unit}, most common first.</p>
+    <div class="kana-grid" style="grid-template-columns:repeat(${L.char.cols || 4},minmax(0,1fr))">
       ${list.map((k) => `<button class="kana-cell" data-c="${esc(k.c)}">
-        <span class="k" lang="ja" style="font-size:28px">${esc(k.c)}</span>
-        <span class="r">${esc((k.m[0] || '').slice(0, 10))}</span>
+        <span class="k" ${L.attr} style="font-size:${L.char.cell || 28}px">${esc(k.c)}</span>
+        <span class="r">${esc((k.m[0] || '').slice(0, L.char.cellMeaning || 10))}</span>
       </button>`).join('')}
     </div>`;
 
@@ -104,23 +106,27 @@ export async function kanjiList({ params, query, view, setChrome, signal }) {
   }
 }
 
-// ---------------------------------------------------------------- kana
-const KANA_SETS = {
-  base: { label: 'Basic 46', kinds: ['base'] },
-  dakuten: { label: '+ が ぱ', kinds: ['base', 'dakuten'] },
-  all: { label: 'All 104', kinds: ['base', 'dakuten', 'yoon'] },
-};
-const SCRIPT_NAME = { hira: 'Hiragana', kata: 'Katakana' };
+// ---------------------------------------------------------------- the script
+// Kana, or the alphabet: the stage before the first level. What its characters
+// are, how they look and how they sound belongs to the language (pack.script);
+// the chart and the quiz are the same for every one of them.
+const P = L.script;
+const KANA_SETS = P.sets;
+const FIRST_SET = Object.keys(KANA_SETS)[0];
+const modeOf = (id) => P.modes.find((m) => m.id === id) || P.modes[0];
+const modeSeg = (script) => `<div class="seg" role="group" aria-label="Script">
+  ${P.modes.map((m) => `<button data-s="${m.id}" aria-pressed="${m.id === script}">${esc(m.label)}</button>`).join('')}
+</div>`;
 const kanaQuizId = (script, set) => `kana:${script}:${set}`;
 
 export async function kana({ view, setChrome, signal }) {
-  setChrome({ title: 'Kana', back: true });
+  setChrome({ title: P.title, back: true });
   const k = await data.kana();
   const progress = (await store.get('progress', 'kana')) || { key: 'kana', known: [] };
   const known = new Set(progress.known);
-  let script = await store.setting('kanaScript', 'hira');
-  let set = await store.setting('kanaQuizSet', 'base');
-  if (!KANA_SETS[set]) set = 'base';
+  let script = modeOf(await store.setting('kanaScript', P.modes[0].id)).id;
+  let set = await store.setting('kanaQuizSet', FIRST_SET);
+  if (!KANA_SETS[set]) set = FIRST_SET;
 
   const render = async () => {
     const top = await quiz.best(kanaQuizId(script, set));
@@ -128,22 +134,20 @@ export async function kana({ view, setChrome, signal }) {
     // The quiz is the main thing to do here, so it sits at the top rather
     // than under a hundred-odd cells of chart.
     view.innerHTML = `
-      <div class="seg" role="group" aria-label="Script">
-        <button data-s="hira" aria-pressed="${script === 'hira'}">ひらがな</button>
-        <button data-s="kata" aria-pressed="${script === 'kata'}">カタカナ</button>
-      </div>
+      ${modeSeg(script)}
       <a class="btn btn-primary btn-block" id="quiz" href="#/kana/quiz" style="margin-top:10px">
         Quiz me${top ? `<span style="opacity:.85;font-weight:600"> · best ${top}</span>` : ''}</a>
       <p class="small faint" style="margin:12px 2px">
-        ${known.size} of ${k.flat.length} learned. Tap a character to hear it and mark it known.
+        ${known.size} of ${k.flat.length} learned. ${P.sheet ? P.sheet.hint : `Tap a ${P.unit} to hear it and mark it known.`}
       </p>
       <div id="kanaRows">
       ${k.rows.map((row) => `
-        <div class="kana-grid" style="margin-bottom:6px">
+        ${row.title ? `<h3 class="section-title">${esc(row.title)}</h3>${row.note ? `<p class="small faint" style="margin:0 2px 8px">${esc(row.note)}</p>` : ''}` : ''}
+        <div class="kana-grid" style="margin-bottom:6px;grid-template-columns:repeat(${P.cols},minmax(0,1fr))" ${L.rtl ? 'dir="rtl"' : ''}>
           ${row.cells.map((c) => c
             ? `<button class="kana-cell" data-id="${c.id}" data-known="${known.has(c.id) ? 1 : 0}">
-                 <span class="k" lang="ja">${esc(script === 'hira' ? c.hira : c.kata)}</span>
-                 <span class="r">${esc(c.romaji)}</span>
+                 <span class="k" ${L.attr}>${esc(P.glyph(c, script))}</span>
+                 <span class="r" dir="ltr">${esc(P.sound(c))}</span>
                </button>`
             : `<span class="kana-cell empty" aria-hidden="true"></span>`).join('')}
         </div>`).join('')}
@@ -156,11 +160,41 @@ export async function kana({ view, setChrome, signal }) {
       const cell = e.target.closest('[data-id]');
       if (!cell) return;
       const c = k.flat.find((x) => x.id === +cell.dataset.id);
-      speak(script === 'hira' ? c.hira : c.kata);
+      speak(P.say(c, script));
+      // A letter has more to show than a sound — its four shapes, its name — so
+      // there the mark is made from its own sheet.
+      if (P.sheet) return openLetter(c, cell);
       if (known.has(c.id)) known.delete(c.id); else known.add(c.id);
       cell.dataset.known = known.has(c.id) ? 1 : 0;
       await store.put('progress', { key: 'kana', known: [...known] });
     }, { signal });
+  };
+  /** One letter: how it is written in each position, what it is called, what it says. */
+  const openLetter = (c, cell) => {
+    const body = openSheet(`${P.sheet.html(c, esc)}
+      <div class="row" style="margin-top:14px;gap:8px">
+        <button class="btn" id="letterSay">🔊 Hear it</button>
+        <button class="btn btn-block ${known.has(c.id) ? '' : 'btn-primary'}" id="letterKnown"></button>
+      </div>
+      <button class="btn btn-block btn-ghost" style="margin-top:8px" data-close>Close</button>`);
+    const mark = body.querySelector('#letterKnown');
+    const paint = () => {
+      mark.textContent = known.has(c.id) ? '✓ Learned — unmark' : 'I know this one';
+      mark.classList.toggle('btn-primary', !known.has(c.id));
+    };
+    paint();
+    mark.addEventListener('click', async () => {
+      if (known.has(c.id)) known.delete(c.id); else known.add(c.id);
+      cell.dataset.known = known.has(c.id) ? 1 : 0;
+      paint();
+      buzz();
+      await store.put('progress', { key: 'kana', known: [...known] });
+    });
+    body.querySelector('#letterSay').addEventListener('click', () => speak(P.say(c, script)));
+    body.addEventListener('click', (e) => {
+      const w = e.target.closest('[data-word]');
+      if (w) { speak(w.dataset.word); openWordSheet(w.dataset.word); }
+    });
   };
   await render();
 }
@@ -171,11 +205,11 @@ export async function kana({ view, setChrome, signal }) {
  * set is kept in progress.
  */
 export async function kanaQuiz({ view, setChrome, signal }) {
-  setChrome({ title: 'Kana quiz', back: true });
+  setChrome({ title: `${P.title} quiz`, back: true });
   const k = await data.kana();
-  let script = await store.setting('kanaScript', 'hira');
-  let set = await store.setting('kanaQuizSet', 'base');
-  if (!KANA_SETS[set]) set = 'base';
+  let script = modeOf(await store.setting('kanaScript', P.modes[0].id)).id;
+  let set = await store.setting('kanaQuizSet', FIRST_SET);
+  if (!KANA_SETS[set]) set = FIRST_SET;
 
   // Two correct in a row marks a character known on the chart; a miss takes
   // the mark back off, so "learned" reflects the quiz and not only taps.
@@ -184,7 +218,8 @@ export async function kanaQuiz({ view, setChrome, signal }) {
   const streaks = new Map();
   const persist = () => store.put('progress', { key: 'kana', known: [...known] }).catch(() => {});
 
-  const glyph = (c) => (script === 'hira' ? c.hira : c.kata);
+  const glyph = (c) => P.glyph(c, script);
+  const sound = (c) => P.sound(c);
   let pool, picker, score, strikes, asked, missed, top, timer, over;
   // The "tap anywhere to continue" listener lives on the screen's root, which
   // outlasts each question, so it gets its own switch: left armed, it would
@@ -193,7 +228,7 @@ export async function kanaQuiz({ view, setChrome, signal }) {
   const disarm = () => { clearTimeout(timer); cont?.abort(); cont = null; };
 
   const start = async () => {
-    pool = k.flat.filter((c) => KANA_SETS[set].kinds.includes(c.kind));
+    pool = k.flat.filter((c) => KANA_SETS[set].kinds.includes(c.kind) && !c.noQuiz);
     picker = new quiz.Picker(pool, (c) => c.id);
     score = 0; strikes = 0; asked = 0; missed = []; over = false;
     top = await quiz.best(kanaQuizId(script, set));
@@ -202,16 +237,16 @@ export async function kanaQuiz({ view, setChrome, signal }) {
 
   // ぢ and じ are both "ji", づ and ず both "zu": never offer two buttons that
   // read the same, and never ask "which one is ji" when two answers are right.
-  const sameSound = (c) => pool.filter((x) => x.romaji === c.romaji).length > 1;
+  const sameSound = (c) => pool.filter((x) => sound(x) === sound(c)).length > 1;
 
   const ask = () => {
     if (signal?.aborted || over) return;
     disarm();
     const c = picker.next();
     const reverse = asked >= 3 && !sameSound(c) && Math.random() < 0.3;
-    const look = (script === 'hira' ? c.confuseH : c.confuseK)
-      .map((ch) => pool.find((x) => glyph(x) === ch)).filter(Boolean);
-    const label = (o) => (reverse ? glyph(o) : o.romaji);
+    const look = P.confuse(c, script)
+      .map((ch) => pool.find((x) => P.glyph(x, P.modes[0].id) === ch || glyph(x) === ch)).filter(Boolean);
+    const label = (o) => (reverse ? glyph(o) : sound(o));
     const opts = [c];
     for (const o of [...quiz.shuffle(look), ...quiz.shuffle(pool)]) {
       if (opts.length >= 4) break;
@@ -221,11 +256,8 @@ export async function kanaQuiz({ view, setChrome, signal }) {
     const shown = quiz.shuffle(opts);
 
     view.innerHTML = `
-      <div class="seg" role="group" aria-label="Script">
-        <button data-s="hira" aria-pressed="${script === 'hira'}">ひらがな</button>
-        <button data-s="kata" aria-pressed="${script === 'kata'}">カタカナ</button>
-      </div>
-      <div class="seg" role="group" aria-label="Which kana" style="margin-top:6px">
+      ${modeSeg(script)}
+      <div class="seg" role="group" aria-label="Which set" style="margin-top:6px">
         ${Object.entries(KANA_SETS).map(([id, s]) => `<button data-set="${id}" aria-pressed="${id === set}">${esc(s.label)}</button>`).join('')}
       </div>
       <div class="qz-head">
@@ -234,15 +266,15 @@ export async function kanaQuiz({ view, setChrome, signal }) {
       </div>
       <div class="qz-stage">
         <div class="review-card qz-card" id="card">
-          <div class="qz-prompt">${reverse ? 'Which one is this sound?' : 'How do you read this?'}</div>
+          <div class="qz-prompt">${reverse ? 'Which one is this sound?' : (P.ask || 'How do you read this?')}</div>
           ${reverse
-            ? `<div class="qz-glyph" style="font-family:var(--ui)">${esc(c.romaji)}</div>`
-            : `<div class="qz-glyph" lang="ja">${esc(glyph(c))}</div>`}
+            ? `<div class="qz-glyph" style="font-family:var(--ui)${P.soundSize ? `;font-size:${P.soundSize}px` : ''}">${esc(sound(c))}</div>`
+            : `<div class="qz-glyph" ${L.attr}>${esc(glyph(c))}</div>`}
           <div class="qz-reveal" id="reveal" hidden></div>
         </div>
       </div>
       <div class="qz-options" id="opts">
-        ${shown.map((o) => `<button class="btn qz-opt ${reverse ? 'jp' : ''}" ${reverse ? 'lang="ja"' : ''}
+        ${shown.map((o) => `<button class="btn qz-opt ${reverse ? 'jp' : ''}" ${reverse ? L.attr : ''}
           data-id="${o.id}">${esc(label(o))}</button>`).join('')}
       </div>
       <p class="small faint center" style="margin-top:12px">${known.size} of ${k.flat.length} marked learned on the chart</p>`;
@@ -260,7 +292,7 @@ export async function kanaQuiz({ view, setChrome, signal }) {
       streaks.set(c.id, run);
       if (ok && run >= 2) known.add(c.id); else if (!ok) known.delete(c.id);
       persist();
-      speak(glyph(c));
+      speak(P.say(c, script));
 
       if (ok) {
         score++;
@@ -276,7 +308,7 @@ export async function kanaQuiz({ view, setChrome, signal }) {
       quiz.wrongFx({ card: view.querySelector('#card'), picked: b, answer: answerBtn, strikes: view.querySelector('.qz-strikes') });
       const reveal = view.querySelector('#reveal');
       reveal.hidden = false;
-      reveal.innerHTML = `<span lang="ja"><b>${esc(glyph(c))}</b></span> is <b>${esc(c.romaji)}</b>`;
+      reveal.innerHTML = `<span ${L.attr}><b>${esc(glyph(c))}</b></span> is <b>${esc(sound(c))}</b>`;
       if (strikes >= quiz.STRIKES) { timer = setTimeout(gameOver, 1300); return; }
       // A pause long enough to take the right answer in — tap to skip it.
       view.insertAdjacentHTML('beforeend', '<p class="qz-tapon">tap anywhere to continue</p>');
@@ -296,7 +328,7 @@ export async function kanaQuiz({ view, setChrome, signal }) {
     over = true;
     disarm();
     quiz.gameOverFx();
-    const label = `${SCRIPT_NAME[script]} · ${KANA_SETS[set].label}`;
+    const label = `${modeOf(script).name} · ${KANA_SETS[set].label}`;
     const r = await quiz.recordRun(kanaQuizId(script, set), label, { score, asked });
     if (signal?.aborted) return;
     view.innerHTML = `
@@ -306,8 +338,8 @@ export async function kanaQuiz({ view, setChrome, signal }) {
         <div class="qz-over-n" style="margin-top:10px">${score}</div>
         <div class="small muted">${r.isNew ? '<span class="qz-new">NEW BEST</span>' : `best ${r.best}`} · ${esc(label)}</div>
         ${missed.length ? `<div class="small faint" style="margin-top:16px">Missed — tap to hear</div>
-          <div class="qz-missed">${missed.map((c) => `<button class="btn" data-say="${esc(glyph(c))}">
-            <span lang="ja" style="font-size:20px">${esc(glyph(c))}</span>&nbsp;${esc(c.romaji)}</button>`).join('')}</div>` : ''}
+          <div class="qz-missed">${missed.map((c) => `<button class="btn" data-say="${esc(P.say(c, script))}">
+            <span ${L.attr} style="font-size:20px">${esc(glyph(c))}</span>&nbsp;${esc(sound(c))}</button>`).join('')}</div>` : ''}
       </div>
       <button class="btn btn-primary btn-block" id="again" style="margin-top:12px">Play again</button>
       <a class="btn btn-block btn-ghost" href="#/kana" style="margin-top:8px">Back to the chart</a>`;
@@ -345,38 +377,28 @@ export async function conjugate({ params, view, setChrome, signal }) {
   const lv = params[0];
   setChrome({ title: `${lv} conjugation`, back: true });
   const [list, table] = await Promise.all([data.vocab(lv), data.conjugations()]);
-  const drillable = list.filter((w) => table[w.id]);
+  // Only drill forms the learner has actually met at this level. Asking an N5
+  // beginner for the causative is not a hard question, it is an unfair one.
+  const FORMS = L.levels.slice(0, L.levels.indexOf(lv) + 1).flatMap((l) => L.conj.byLevel[l]);
+  const forms = (t) => FORMS.filter(([k]) => t.forms[k]);
+  const drillable = list.filter((w) => table[w.id] && forms(table[w.id]).length);
 
   if (!drillable.length) {
-    view.innerHTML = `<div class="empty"><div class="empty-mark">活</div><p>No conjugation tables at this level.</p></div>`;
+    view.innerHTML = `<div class="empty"><div class="empty-mark">${L.icon.conj}</div><p>No conjugation tables at this level.</p></div>`;
     return;
   }
 
-  // Only drill forms the learner has actually met at this level. Asking an N5
-  // beginner for the causative is not a hard question, it is an unfair one.
-  const BY_LEVEL = {
-    N5: [['polite_nonpast', 'polite (ます)'], ['polite_past', 'polite past (ました)'],
-         ['nai_form', 'negative (ない)'], ['ta_form', 'past (た)'], ['te_form', 'て-form']],
-    N4: [['potential', 'potential'], ['volitional', 'volitional'],
-         ['conditional_ba', 'conditional (ば)'], ['nakatta_form', 'past negative (なかった)']],
-    N3: [['passive', 'passive'], ['causative', 'causative']],
-    N2: [['conditional_tara', 'conditional (たら)']],
-    N1: [],
-  };
-  const order = ['N5', 'N4', 'N3', 'N2', 'N1'];
-  const FORMS = order.slice(0, order.indexOf(lv) + 1).flatMap((l) => BY_LEVEL[l]);
   let asked = 0, right = 0;
 
   const ask = () => {
     const w = drillable[Math.floor(Math.random() * drillable.length)];
     const t = table[w.id];
-    const avail = FORMS.filter(([k]) => t.forms[k]);
-    if (!avail.length) return ask();
+    const avail = forms(t);
     const [key, label] = avail[Math.floor(Math.random() * avail.length)];
     const answer = t.forms[key];
 
     const wrong = new Set();
-    while (wrong.size < 3) {
+    for (let guard = 0; wrong.size < 3 && guard < 200; guard++) {
       const o = drillable[Math.floor(Math.random() * drillable.length)];
       const v = table[o.id]?.forms[key];
       if (v && v !== answer) wrong.add(v);
@@ -392,12 +414,12 @@ export async function conjugate({ params, view, setChrome, signal }) {
         <span class="bar" style="flex:1"><i style="width:${asked ? (right / asked) * 100 : 0}%"></i></span>
         <span>${right} right</span></div>
       <div class="review-card" style="margin-top:12px">
-        <div class="jp-lg" lang="ja">${w.f ? ruby(w.f, w.w) : esc(w.w)}</div>
+        <div class="jp-lg" ${L.attr}>${wordHTML(w)}</div>
         <div class="muted">${esc(w.m[0] || '')} · <b>${esc(t.cls)}</b></div>
         <div style="font-size:17px;font-weight:650;margin-top:8px">→ ${esc(label)}</div>
       </div>
       <div class="stack" style="margin-top:12px" id="opts">
-        ${opts.map((o) => `<button class="btn btn-block jp-sm" lang="ja" data-a="${esc(o)}" style="min-height:54px">${esc(o)}</button>`).join('')}
+        ${opts.map((o) => `<button class="btn btn-block jp-sm" ${L.attr} data-a="${esc(o)}" style="min-height:54px">${esc(o)}</button>`).join('')}
       </div>`;
 
     view.querySelector('#opts').addEventListener('click', (e) => {

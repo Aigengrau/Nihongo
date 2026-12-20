@@ -1,5 +1,5 @@
-// Shorts: a vertical feed of short Japanese videos to swipe through, with
-// hand-made Japanese + English subtitles under each one.
+// Shorts: a vertical feed of short videos to swipe through, with hand-made
+// subtitles in the language and in English under each one.
 //
 // Every subtitle line was written for that Short (build/shorts/scripts/): the
 // Japanese corrected against what is said, a natural English translation, and
@@ -17,6 +17,7 @@ import * as store from '../store.js';
 import * as dict from '../dict.js';
 import { splitAt } from '../tokenize.js';
 import { esc, tappable, bindWordTaps, toast, buzz, knownWords, loadFurigana, openSheet, closeSheet } from '../ui.js';
+import { L } from '../lang/index.js';
 
 const PALETTE = 8;   // group colours; .g1 … .g8 in app.css
 const PLAY = '<path d="M8 5v14l11-7z"/>';
@@ -40,7 +41,7 @@ function loadYT() {
   return ytReady;
 }
 
-const LV_ORDER = ['N5', 'N4', 'N3', 'N2', 'N1'];
+const LV_ORDER = L.levels;
 
 /** Unseen first, nearest your level first, shuffled within that. */
 function order(items, level, seen) {
@@ -89,18 +90,18 @@ export async function feed({ view, setChrome, signal }) {
   try { all = (await data.shorts()).items || []; } catch { /* handled below */ }
   if (signal?.aborted) return;
   if (!all.length) {
-    view.innerHTML = `<div class="empty"><div class="empty-mark">縦</div><p><b>No Shorts here yet.</b></p>
+    view.innerHTML = `<div class="empty"><div class="empty-mark">${L.icon.shorts}</div><p><b>No Shorts here yet.</b></p>
       <p class="small" style="margin-top:8px">Run <code>npm run build:shorts</code> to compile them.</p></div>`;
     return;
   }
 
   const [level, seenArr, opts] = await Promise.all([
-    store.setting('level', 'N5'),
+    store.setting('level', L.levels[0]),
     store.setting('shortsSeen', []),
     store.setting('shortsOpts', {}),
   ]);
   const seen = new Set(seenArr || []);
-  const o = { en: true, furi: false, speed: 1, linePause: false, autoNext: false, levels: [], ...(opts || {}) };
+  const o = { en: true, furi: !!L.marks.inText, speed: 1, linePause: false, autoNext: false, levels: [], ...(opts || {}) };
   const saveOpts = () => store.setSetting('shortsOpts', o);
   const [, , known] = await Promise.all([dict.ready(), loadFurigana(), knownWords()]);
   if (signal?.aborted) return;
@@ -131,7 +132,7 @@ export async function feed({ view, setChrome, signal }) {
           <span class="fmeta-t">${esc(v.title)}</span>
           <span class="fmeta-n" data-n></span>
         </div>
-        <div class="fja" lang="ja" data-ja></div>
+        <div class="fja" ${L.attr} data-ja></div>
         <div class="fen" data-en></div>
         <div class="fctl">
           <button class="vbar-btn" data-act="prev" aria-label="Previous line"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6l8.5 6V6z"/></svg></button>
@@ -145,7 +146,7 @@ export async function feed({ view, setChrome, signal }) {
 
   const render = () => {
     feedEl.innerHTML = items.map(slideHtml).join('')
-      + `<section class="fslide fend"><div class="empty"><div class="empty-mark">終</div>
+      + `<section class="fslide fend"><div class="empty"><div class="empty-mark">${L.icon.end}</div>
           <p><b>That is every Short for now.</b></p>
           <p class="small" style="margin-top:8px">Swipe back up to watch any again — the second time through is when it sinks in.</p>
           <button class="btn" style="margin-top:14px" id="reshuffle">Shuffle and start again</button></div></section>`;
@@ -426,7 +427,7 @@ export async function feed({ view, setChrome, signal }) {
       <h2>Subtitles</h2>
       <div class="card" style="margin-top:12px">
         <label class="switch"><span>English translation</span><input type="checkbox" data-o="en" ${o.en ? 'checked' : ''}></label>
-        <label class="switch"><span>Furigana over kanji</span><input type="checkbox" data-o="furi" ${o.furi ? 'checked' : ''}></label>
+        <label class="switch"><span>${esc(L.marks.feed)}</span><input type="checkbox" data-o="furi" ${o.furi ? 'checked' : ''}></label>
         <label class="switch"><span>Pause after each line</span><input type="checkbox" data-o="linePause" ${o.linePause ? 'checked' : ''}></label>
         <label class="switch"><span>Go to the next Short when one ends</span><input type="checkbox" data-o="autoNext" ${o.autoNext ? 'checked' : ''}></label>
       </div>
@@ -436,7 +437,7 @@ export async function feed({ view, setChrome, signal }) {
         ${lvBtns.map((l) => `<button data-lv="${l}" aria-pressed="${o.levels.includes(l)}">${l}</button>`).join('')}
       </div>
       <p class="small faint" style="margin-top:12px">${all.length} Shorts · a word and its translation share a colour ·
-        tap a Japanese word to look it up, an English one to see where it came from.</p>
+        tap ${/^[AEIOU]/.test(L.name) ? 'an' : 'a'} ${L.name} word to look it up, an English one to see where it came from.</p>
       <button class="btn btn-block btn-ghost" style="margin-top:14px" data-close>Done</button>`);
     body.addEventListener('change', (e) => {
       const k = e.target.dataset.o;

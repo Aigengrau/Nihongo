@@ -1,0 +1,87 @@
+@@ business | Arabic at work | عمل | In most Arab workplaces people write standard Arabic and speak their dialect. So the skill is twofold: emails with a fixed frame, which are easy once you have the frame, and meetings, where warmth comes before business. Ask about the family, accept the coffee, and only then open the file.
+STAGE s1 | Introducing yourself | A2 | Name, position, company, what you do.
+STAGE s2 | Emails | B1 | The opening, the body and the closing barely change. Fill in the middle.
+STAGE s3 | Meetings and calls | B1 | Opening, proposing, disagreeing politely, closing.
+STAGE s4 | Looking for a job | B2 | The interview, and the words of a contract.
+@ introductions | s1 | phrases | Who you are | One sentence each, and you have introduced yourself.
+- اِسْمِي … وَأَعْمَلُ مُهَنْدِسًا. | My name is … and I work as an engineer. | The profession takes ـًا; a woman says مهندسةً.
+- أَعْمَلُ فِي شَرِكَةِ … | I work at …
+- أَنَا مَسْؤُولٌ عَنِ الْمَبِيعَات. | I am responsible for sales. | A woman says مسؤولةٌ.
+- تَشَرَّفْنَا. | Pleased to meet you. | “We are honoured.” The answer: الشرف لنا.
+- هٰذِهِ بِطَاقَتِي. | Here is my card.
+- مَا طَبِيعَةُ عَمَلِكُمْ؟ | What line of work are you in?
+- عِنْدِي خِبْرَةُ خَمْسِ سَنَوَات. | I have five years' experience.
+- أَعْمَلُ عَمَلًا حُرًّا. | I work freelance.
+- مَقَرُّنَا فِي دُبَيّ. | We are based in Dubai.
+@ people-at-work | s1 | transform | Titles | Use a title until you are told not to, and then go on using it. It goes with the first name: الأستاذ أحمد.
+COLS m:To a man | f:To a woman
+- الْأُسْتَاذ | الْأُسْتَاذَة | Mr, Ms | Safe for anyone with an office job.
+- الدُّكْتُور | الدُّكْتُورَة | Dr | For doctors and anybody with a doctorate. Never drop it.
+- الْمُهَنْدِس | الْمُهَنْدِسَة | Engineer | A title in Arabic, written م. before the name.
+- السَّيِّد | السَّيِّدَة | Mr, Mrs | In letters.
+- حَضْرِتَك | حَضْرِتِك | you (polite) | Egypt, spoken.
+- سَعَادَةُ السَّفِير | سَعَادَةُ السَّفِيرَة | His or Her Excellency the Ambassador | For ambassadors and senior officials.
+@ email-frame | s2 | template | The email | Every formal email is built on these parts, in this order.
+NOTE حضرتكم and the plural ـكم are polite even when you write to one person.
+SLOT السَّيِّد … الْمُحْتَرَم، | Dear Mr … | محترم means “respected”. || السَّيِّدَة … الْمُحْتَرَمَة، || الْأُسْتَاذ … الْمُحْتَرَم، || إِلَى مَنْ يَهُمُّهُ الْأَمْر،
+SLOT تَحِيَّةً طَيِّبَةً وَبَعْد، | Kind greetings, and now to business | وبعد closes the greeting. || السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللّٰهِ وَبَرَكَاتُه، || أَتَمَنَّى أَنْ تَكُونُوا بِخَيْر.
+SLOT أَكْتُبُ إِلَيْكُمْ بِخُصُوصِ … | I am writing to you about … | The subject. || بِالْإِشَارَةِ إِلَى رِسَالَتِكُمْ بِتَارِيخِ … || أَوَدُّ أَنْ أَسْتَفْسِرَ عَنْ …
+SLOT أَرْجُو إِرْسَالَ … | Please send … | The request. || نَرْجُو مِنْكُمْ … || هَلْ بِإِمْكَانِكُمْ … ؟ || تَجِدُونَ فِي الْمُرْفَقِ …
+SLOT فِي انْتِظَارِ رَدِّكُمْ، | I look forward to your reply | The last line before the closing. || شُكْرًا لِتَعَاوُنِكُمْ. || شُكْرًا عَلَى وَقْتِكُمْ.
+SLOT مَعَ أَطْيَبِ التَّحِيَّات، | With best wishes | Then your name. || وَتَفَضَّلُوا بِقَبُولِ فَائِقِ الِاحْتِرَام، || مَعَ خَالِصِ الشُّكْر،
+CUSHION إِذَا أَمْكَنَ | if possible
+CUSHION فِي أَقْرَبِ وَقْتٍ مُمْكِن | as soon as possible
+CUSHION عِنْدَمَا يُنَاسِبُكُم | when it suits you
+CUSHION نَعْتَذِرُ عَنِ التَّأْخِير | we apologise for the delay
+CUSHION لَا تَتَرَدَّدُوا فِي التَّوَاصُلِ مَعَنَا | do not hesitate to contact us
+@ soften | s2 | transform | From blunt to polite | The same request, three ways.
+COLS plain:Plain | polite:Polite | formal:Formal, written
+- أَرْسِلِ الْمِلَفّ. | مُمْكِن تُرْسِل الْمِلَفّ؟ | نَرْجُو التَّكَرُّمَ بِإِرْسَالِ الْمِلَفّ. | Send the file.
+- أُرِيدُ مَوْعِدًا. | هَلْ يُمْكِنُ أَنْ نُحَدِّدَ مَوْعِدًا؟ | نَوَدُّ تَحْدِيدَ مَوْعِدٍ يُنَاسِبُكُمْ. | I want an appointment.
+- لَا أَسْتَطِيع. | لِلْأَسَفِ لَا أَسْتَطِيعُ الْيَوْم. | نَعْتَذِرُ عَنْ عَدَمِ تَمَكُّنِنَا مِنْ ذٰلِكَ. | I can't.
+- أَنْتَ مُخْطِئ. | أَظُنُّ أَنَّ هُنَاكَ سُوءَ فَهْم. | نَوَدُّ تَوْضِيحَ النُّقْطَةِ التَّالِيَة. | You're wrong.
+- أَيْنَ الرَّدّ؟ | هَلْ وَصَلَتْكَ رِسَالَتِي؟ | نَوَدُّ تَذْكِيرَكُمْ بِرِسَالَتِنَا السَّابِقَة. | Where is the answer?
+- اِنْتَظِرْ. | لَحْظَة مِنْ فَضْلِكَ. | نَرْجُو الِانْتِظَار. | Wait.
+@ meeting | s3 | phrases | In the meeting | Opening, steering and closing.
+- هَلْ نَبْدَأ؟ | Shall we begin?
+- عِنْدِي ثَلَاثُ نِقَاط. | I have three points.
+- مَا رَأْيُكُمْ؟ | What do you think?
+- أَقْتَرِحُ أَنْ نُؤَجِّلَ الْقَرَار. | I suggest we postpone the decision.
+- أَتَّفِقُ مَعَكَ، وَلٰكِنْ … | I agree with you, but …
+- دَعُونَا نَعُودُ إِلَى الْمَوْضُوع. | Let's come back to the subject.
+- هَلْ يُمْكِنُكَ أَنْ تُوَضِّحَ ذٰلِكَ؟ | Could you explain that?
+- مَا الْمَوْعِدُ النِّهَائِيّ؟ | What is the deadline?
+- سَأَتَأَكَّدُ وَأُخْبِرُكُمْ. | I'll check and let you know.
+- إِنْ شَاءَ اللّٰه نُنْهِيهِ هٰذَا الْأُسْبُوع. | God willing, we'll finish it this week. | If it matters, follow up with a written date.
+- شُكْرًا لِحُضُورِكُمْ. | Thank you for coming.
+@ phone | s3 | phrases | On the phone | Greetings first, always, even on a two-minute call.
+- أَلُو؟ | Hello?
+- مَعَكَ … مِنْ شَرِكَةِ … | This is … from … | “With you is …”
+- هَلْ يُمْكِنُنِي أَنْ أَتَحَدَّثَ مَعَ الْمُدِيرَة؟ | May I speak to the manager? (a woman)
+- هُوَ فِي اجْتِمَاعٍ الْآن. | He is in a meeting now. | HEAR it.
+- سَأَتَّصِلُ لَاحِقًا. | I'll call later.
+- هَلْ تُرِيدُ أَنْ تَتْرُكَ رِسَالَة؟ | Would you like to leave a message?
+- الصَّوْتُ غَيْرُ وَاضِح. | The line isn't clear.
+- أَرْسِلْ لِي رِسَالَةً عَلَى الْوَاتْسَاب. | Send me a message on WhatsApp. | Where a lot of business really happens.
+@ interview | s4 | phrases | The job interview | The question first, then an answer to adapt.
+- حَدِّثْنَا عَنْ نَفْسِكَ. | Tell us about yourself. | HEAR it; the usual opening.
+- دَرَسْتُ الْهَنْدَسَةَ وَعَمِلْتُ فِي شَرِكَتَيْن. | I studied engineering and have worked at two companies.
+- لِمَاذَا تُرِيدُ الْعَمَلَ مَعَنَا؟ | Why do you want to work with us? | HEAR it.
+- أَبْحَثُ عَنْ فُرْصَةٍ لِأَتَطَوَّر. | I am looking for an opportunity to develop.
+- مَا نِقَاطُ قُوَّتِكَ؟ | What are your strengths? | HEAR it. Weaknesses: نقاط ضعفك.
+- أَعْمَلُ جَيِّدًا ضِمْنَ فَرِيق. | I work well in a team.
+- مَتَى يُمْكِنُكَ أَنْ تَبْدَأ؟ | When can you start? | HEAR it.
+- أَسْتَطِيعُ أَنْ أَبْدَأَ بَعْدَ شَهْر. | I can start in a month.
+- مَا الرَّاتِبُ الَّذِي تَتَوَقَّعُهُ؟ | What salary do you expect? | HEAR it.
+- مَا الْخُطْوَةُ التَّالِيَة؟ | What is the next step?
+@ contract-words | s4 | phrases | Words in a contract | Recognition: know these before you sign.
+- عَقْدُ عَمَل | employment contract
+- الطَّرَفُ الْأَوَّل | the first party | Usually the employer; you are الطرف الثاني.
+- الرَّاتِبُ الْأَسَاسِيّ | basic salary | Allowances, بَدَلَات, come on top.
+- سَاعَاتُ الْعَمَل | working hours
+- إِجَازَةٌ سَنَوِيَّة | annual leave
+- إِجَازَةٌ مَرَضِيَّة | sick leave
+- فَتْرَةُ التَّجْرِبَة | probation period
+- التَّأْمِينُ الصِّحِّيّ | health insurance
+- إِنْهَاءُ الْعَقْد | termination of the contract
+- التَّوْقِيع | signature

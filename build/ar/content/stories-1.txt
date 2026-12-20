@@ -1,0 +1,100 @@
+# @ id | title | level | topic      then: Arabic | English
+@ a1-the-small-key | The Small Key | A1 | A woman looks for her key all over the house, and it is closer than she thinks.
+هٰذِهِ سَارَة. | This is Sara.
+سَارَة مُدَرِّسَةٌ فِي مَدْرَسَةٍ كَبِيرَة. | Sara is a teacher at a big school.
+الْيَوْمَ عِنْدَهَا دَرْسٌ فِي الصَّبَاح. | Today she has a lesson in the morning.
+لٰكِنْ أَيْنَ الْمِفْتَاح؟ | But where is the key?
+الْمِفْتَاحُ لَيْسَ عَلَى الطَّاوِلَة. | The key is not on the table.
+الْمِفْتَاحُ لَيْسَ فِي الْحَقِيبَة. | The key is not in the bag.
+تَذْهَبُ سَارَة إِلَى الْمَطْبَخ. | Sara goes to the kitchen.
+هُنَاكَ خُبْزٌ وَقَهْوَة، لٰكِنْ لَا مِفْتَاح. | There is bread and coffee, but no key.
+تَنْظُرُ تَحْتَ السَّرِيرِ وَتَحْتَ الْكُرْسِيّ. | She looks under the bed and under the chair.
+تَقُولُ: يَا أُمِّي، أَيْنَ مِفْتَاحِي؟ | She says: “Mum, where is my key?”
+تَضْحَكُ أُمُّهَا وَتَقُولُ: مَا هٰذَا فِي يَدِكِ؟ | Her mother laughs and says: “What is that in your hand?”
+تَنْظُرُ سَارَة إِلَى يَدِهَا. | Sara looks at her hand.
+الْمِفْتَاحُ فِي يَدِهَا! | The key is in her hand!
+تَقُولُ سَارَة: شُكْرًا يَا أُمِّي، أَنَا تَعْبَانَة. | Sara says: “Thank you, mum. I'm tired.”
+تَقُولُ أُمُّهَا: اِشْرَبِي قَهْوَتَكِ، الْمَدْرَسَةُ قَرِيبَة. | Her mother says: “Drink your coffee. The school is close by.”
+@ a1-the-orange-cat | The Cat and the Fish | A1 | A boy buys fish for dinner, and a cat has the same idea.
+عُمَر وَلَدٌ صَغِير. | Omar is a little boy.
+يَسْكُنُ مَعَ أُمِّهِ وَأَبِيهِ فِي بَيْتٍ قُرْبَ الْبَحْر. | He lives with his mother and father in a house near the sea.
+تَقُولُ أُمُّهُ: يَا عُمَر، نُرِيدُ سَمَكًا لِلْعَشَاء. | His mother says: “Omar, we want fish for dinner.”
+يَذْهَبُ عُمَر إِلَى السُّوق. | Omar goes to the market.
+فِي السُّوقِ رَجُلٌ عِنْدَهُ سَمَكٌ كَثِير. | At the market there is a man with a lot of fish.
+يَسْأَلُ عُمَر: بِكَمْ هٰذِهِ السَّمَكَة؟ | Omar asks: “How much is this fish?”
+يَقُولُ الرَّجُل: بِخَمْسَةِ دَنَانِير. | The man says: “Five dinars.”
+يَدْفَعُ عُمَر وَيَأْخُذُ السَّمَكَة. | Omar pays and takes the fish.
+فِي الطَّرِيقِ يَرَى قِطًّا صَغِيرًا. | On the way he sees a little cat.
+الْقِطُّ جَائِعٌ جِدًّا. | The cat is very hungry.
+يَنْظُرُ الْقِطُّ إِلَى السَّمَكَة، وَيَنْظُرُ عُمَر إِلَى الْقِطّ. | The cat looks at the fish, and Omar looks at the cat.
+يَقُولُ عُمَر: لَا، هٰذِهِ لِأُمِّي. | Omar says: “No, this is for my mother.”
+لٰكِنَّ الْقِطَّ يَمْشِي مَعَهُ إِلَى الْبَيْت. | But the cat walks home with him.
+تَفْتَحُ أُمُّهُ الْبَابَ وَتَقُولُ: مَنْ هٰذَا؟ | His mother opens the door and says: “Who is this?”
+يَقُولُ عُمَر: هٰذَا صَدِيقِي، وَهُوَ يُحِبُّ السَّمَك. | Omar says: “This is my friend, and he likes fish.”
+تَضْحَكُ أُمُّهُ، وَيَأْكُلُ الْقِطُّ مَعَهُم. | His mother laughs, and the cat eats with them.
+@ a1-wrong-bus | The Wrong Bus | A1 | A student takes the wrong bus on her first day and meets someone who did the same.
+الْيَوْمُ هُوَ الْأَوَّلُ فِي الْجَامِعَة. | Today is the first day at university.
+لَيْلَى طَالِبَةٌ جَدِيدَة. | Layla is a new student.
+خَرَجَتْ مِنَ الْبَيْتِ فِي السَّاعَةِ السَّابِعَة. | She left the house at seven o'clock.
+رَكِبَتِ الْحَافِلَةَ وَجَلَسَتْ قُرْبَ النَّافِذَة. | She got on the bus and sat by the window.
+بَعْدَ نِصْفِ سَاعَةٍ سَأَلَتِ السَّائِق: أَيْنَ الْجَامِعَة؟ | After half an hour she asked the driver: “Where is the university?”
+قَالَ السَّائِق: الْجَامِعَة؟ هٰذِهِ الْحَافِلَةُ تَذْهَبُ إِلَى الْمَطَار! | The driver said: “The university? This bus goes to the airport!”
+نَزَلَتْ لَيْلَى مِنَ الْحَافِلَة. | Layla got off the bus.
+كَانَتْ هُنَاكَ بِنْتٌ عِنْدَ الْمَحَطَّة. | There was a girl at the bus stop.
+قَالَتِ الْبِنْت: مَرْحَبًا، هَلْ تَعْرِفِينَ أَيْنَ الْجَامِعَة؟ | The girl said: “Hello, do you know where the university is?”
+ضَحِكَتْ لَيْلَى وَقَالَتْ: لَا، أَنَا أَيْضًا فِي الْحَافِلَةِ الْخَطَأ! | Layla laughed and said: “No, I was on the wrong bus too!”
+اِنْتَظَرَتَا مَعًا وَشَرِبَتَا الشَّاي. | They waited together and drank tea.
+وَصَلَتَا إِلَى الْجَامِعَةِ فِي السَّاعَةِ الْعَاشِرَة. | They arrived at the university at ten o'clock.
+كَانَ الدَّرْسُ قَدِ انْتَهَى. | The lesson was already over.
+لٰكِنْ عِنْدَ لَيْلَى الْآنَ صَدِيقَةٌ جَدِيدَة. | But now Layla has a new friend.
+@ a2-the-neighbours-bread | The Neighbour's Bread | A2 | Somebody leaves warm bread at the door every Friday, and Karim wants to know who.
+اِنْتَقَلَ كَرِيم إِلَى شَقَّةٍ جَدِيدَةٍ فِي الشَّهْرِ الْمَاضِي. | Karim moved to a new flat last month.
+لَمْ يَعْرِفْ أَحَدًا فِي الْمَبْنَى. | He did not know anybody in the building.
+فِي يَوْمِ الْجُمْعَةِ فَتَحَ الْبَابَ فَوَجَدَ خُبْزًا سَاخِنًا. | On Friday he opened the door and found warm bread.
+نَظَرَ يَمِينًا وَيَسَارًا، لٰكِنَّهُ لَمْ يَرَ أَحَدًا. | He looked right and left, but he did not see anyone.
+أَكَلَ الْخُبْزَ مَعَ الْعَسَل، وَكَانَ لَذِيذًا جِدًّا. | He ate the bread with honey, and it was delicious.
+فِي الْجُمْعَةِ التَّالِيَةِ وَجَدَ الْخُبْزَ مَرَّةً ثَانِيَة. | The next Friday he found the bread again.
+سَأَلَ جَارَهُ فِي الطَّابَقِ الْأَوَّل، فَقَالَ إِنَّهُ لَا يَعْرِف. | He asked his neighbour on the first floor, who said he did not know.
+قَرَّرَ كَرِيم أَنْ يَسْتَيْقِظَ مُبَكِّرًا وَأَنْ يَنْتَظِرَ خَلْفَ الْبَاب. | Karim decided to wake up early and wait behind the door.
+فِي السَّاعَةِ السَّادِسَةِ سَمِعَ صَوْتًا خَفِيفًا. | At six o'clock he heard a faint sound.
+فَتَحَ الْبَابَ بِسُرْعَة. | He opened the door quickly.
+كَانَتْ هُنَاكَ امْرَأَةٌ عَجُوزٌ تَحْمِلُ سَلَّةً صَغِيرَة. | There was an old woman carrying a small basket.
+قَالَتْ: آسِفَة يَا ابْنِي، هَلْ أَيْقَظْتُكَ؟ | She said: “I'm sorry, my son, did I wake you?”
+قَالَ: لَا يَا خَالَتِي، لٰكِنْ لِمَاذَا لَمْ تَقُولِي لِي؟ | He said: “No, auntie, but why didn't you tell me?”
+قَالَتْ: كَانَ ابْنِي يَسْكُنُ فِي هٰذِهِ الشَّقَّة، وَكُنْتُ أَخْبِزُ لَهُ كُلَّ جُمْعَة. | She said: “My son used to live in this flat, and I baked for him every Friday.”
+سَافَرَ الْآنَ إِلَى بَلَدٍ بَعِيد، لٰكِنَّ يَدَيَّ لَا تَعْرِفَانِ ذٰلِكَ. | “Now he has gone to a distant country, but my hands do not know that.”
+دَعَاهَا كَرِيم إِلَى الدَّاخِل، وَصَنَعَ الشَّاي. | Karim invited her in and made tea.
+وَمُنْذُ ذٰلِكَ الْيَوْمِ يَأْكُلَانِ الْخُبْزَ مَعًا كُلَّ جُمْعَة. | And since that day they eat the bread together every Friday.
+@ a2-the-old-phone | Grandfather's Phone | A2 | A grandfather cannot use his new phone, but he remembers something more useful.
+اِشْتَرَتْ هُدَى هَاتِفًا جَدِيدًا لِجَدِّهَا. | Huda bought a new phone for her grandfather.
+قَالَ الْجَدّ: هٰذَا جَمِيل، لٰكِنْ أَيْنَ الْأَرْقَام؟ | The grandfather said: “It's beautiful, but where are the numbers?”
+شَرَحَتْ لَهُ هُدَى كُلَّ شَيْء، ثُمَّ شَرَحَتْ مَرَّةً أُخْرَى. | Huda explained everything to him, then explained it once more.
+فِي الْيَوْمِ التَّالِي خَرَجَ الْجَدُّ وَالْحَفِيدَةُ إِلَى الْجَبَل. | The next day the grandfather and his granddaughter went out to the mountain.
+كَانَ الْجَوُّ جَمِيلًا، فَمَشَيَا سَاعَاتٍ كَثِيرَة. | The weather was beautiful, so they walked for many hours.
+فَجْأَةً تَوَقَّفَتْ هُدَى وَقَالَتْ: أَيْنَ نَحْنُ؟ | Suddenly Huda stopped and said: “Where are we?”
+أَخْرَجَتْ هَاتِفَهَا، لٰكِنَّهُ كَانَ لَا يَعْمَل. | She took out her phone, but it was not working.
+أَخْرَجَ الْجَدُّ هَاتِفَهُ أَيْضًا، لٰكِنَّهُ نَسِيَ كَيْفَ يَفْتَحُهُ! | The grandfather took out his phone too, but he had forgotten how to open it!
+خَافَتْ هُدَى لِأَنَّ اللَّيْلَ كَانَ قَرِيبًا. | Huda was afraid because night was near.
+قَالَ الْجَدّ: لَا تَخَافِي، اُنْظُرِي إِلَى السَّمَاء. | The grandfather said: “Don't be afraid. Look at the sky.”
+هَلْ تَرَيْنَ تِلْكَ النَّجْمَة؟ إِنَّهَا دَائِمًا فِي الشَّمَال. | “Do you see that star? It is always in the north.”
+وَالْقَرْيَةُ جَنُوبَ الْجَبَل، إِذَنْ نَمْشِي مِنْ هُنَا. | “And the village is south of the mountain, so we walk this way.”
+بَعْدَ سَاعَةٍ وَصَلَا إِلَى الْبَيْت. | After an hour they reached home.
+قَالَتْ هُدَى: أَنْتَ أَفْضَلُ مِنَ الْهَاتِفِ يَا جَدِّي. | Huda said: “You are better than the phone, grandpa.”
+ضَحِكَ الْجَدُّ وَقَالَ: نَعَمْ، وَأَنَا لَا أَحْتَاجُ إِلَى كَهْرَبَاء! | The grandfather laughed and said: “Yes, and I don't need electricity!”
+@ a2-two-umbrellas | Two Umbrellas | A2 | It rains every day, and a man keeps taking the wrong umbrella from the café.
+كَانَ الْمَطَرُ يَنْزِلُ كُلَّ يَوْمٍ فِي ذٰلِكَ الشِّتَاء. | It rained every day that winter.
+كَانَ سَامِي يَشْرَبُ قَهْوَتَهُ فِي الْمَقْهَى قَبْلَ الْعَمَل. | Sami used to drink his coffee in the café before work.
+وَكَانَ يَضَعُ مِظَلَّتَهُ السَّوْدَاءَ قُرْبَ الْبَاب. | And he used to put his black umbrella by the door.
+فِي يَوْمِ الْأَحَدِ وَصَلَ إِلَى الْمَكْتَبِ وَفَتَحَ الْمِظَلَّة. | On Sunday he got to the office and opened the umbrella.
+كَانَ اسْمٌ مَكْتُوبًا دَاخِلَهَا: نَادِيَة. | A name was written inside it: Nadia.
+قَالَ سَامِي: هٰذِهِ لَيْسَتْ مِظَلَّتِي! | Sami said: “This is not my umbrella!”
+فِي الْيَوْمِ التَّالِي كَتَبَ وَرَقَةً صَغِيرَةً وَوَضَعَهَا فِي الْمِظَلَّة. | The next day he wrote a little note and put it in the umbrella.
+كَتَبَ: آسِف، أَخَذْتُ مِظَلَّتَكِ. سَامِي. | He wrote: “Sorry, I took your umbrella. Sami.”
+عِنْدَمَا خَرَجَ أَخَذَ الْمِظَلَّةَ الثَّانِيَة. | When he left, he took the other umbrella.
+فَوَجَدَ فِيهَا وَرَقَةً أَيْضًا. | And he found a note in it as well.
+كَانَ مَكْتُوبًا: لَا بَأْس، وَأَنَا أَخَذْتُ مِظَلَّتَك. نَادِيَة. | It said: “Never mind, I took yours too. Nadia.”
+بَعْدَ أُسْبُوعٍ كَانَتْ فِي الْمِظَلَّتَيْنِ أَوْرَاقٌ كَثِيرَة. | After a week there were many notes in the two umbrellas.
+أَخِيرًا سَأَلَ سَامِي النَّادِل: مَنْ هِيَ نَادِيَة؟ | At last Sami asked the waiter: “Who is Nadia?”
+قَالَ النَّادِل: هِيَ هُنَا كُلَّ يَوْم، عَلَى الطَّاوِلَةِ خَلْفَك. | The waiter said: “She is here every day, at the table behind you.”
+اِلْتَفَتَ سَامِي، وَكَانَتِ امْرَأَةٌ تَبْتَسِمُ لَهُ. | Sami turned round, and a woman was smiling at him.
+فِي ذٰلِكَ الْيَوْمِ تَوَقَّفَ الْمَطَر، لٰكِنَّهُمَا لَمْ يُلَاحِظَا. | That day the rain stopped, but they did not notice.

@@ -11,7 +11,8 @@
 // Also writes a plain-text draft per Short (build/cache/shorts-draft/) — the
 // starting point for writing its script.
 //
-//   node build/shorts/fetch.mjs        # fetch whatever is missing
+//   node build/shorts/fetch.mjs            # fetch whatever is missing
+//   node build/shorts/fetch.mjs --lang ar  # the same for Arabic
 import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
@@ -19,9 +20,11 @@ import { fileURLToPath } from 'node:url';
 import { asrWords } from './asr.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
-const CATALOG = path.join(ROOT, 'build/shorts/catalog.json');
-const ASR = path.join(ROOT, 'build/cache/shorts-asr');
-const DRAFT = path.join(ROOT, 'build/cache/shorts-draft');
+const LANG = process.argv.includes('--lang') ? process.argv[process.argv.indexOf('--lang') + 1] : 'ja';
+const at = LANG === 'ja' ? ['build', 'build/cache'] : [`build/${LANG}`, `build/cache/${LANG}`];
+const CATALOG = path.join(ROOT, at[0], 'shorts/catalog.json');
+const ASR = path.join(ROOT, at[1], 'shorts-asr');
+const DRAFT = path.join(ROOT, at[1], 'shorts-draft');
 const YTDLP = path.join(ROOT, 'build/bin', process.platform === 'win32' ? 'yt-dlp.exe' : 'yt-dlp');
 
 fs.mkdirSync(ASR, { recursive: true });
@@ -32,12 +35,12 @@ let fetched = 0;
 for (const v of catalog) {
   const out = path.join(ASR, `${v.id}.json3`);
   if (!fs.existsSync(out)) {
-    const r = spawnSync(YTDLP, ['--no-update', '--skip-download', '--write-auto-subs', '--sub-langs', 'ja-orig',
+    const r = spawnSync(YTDLP, ['--no-update', '--skip-download', '--write-auto-subs', '--sub-langs', `${LANG}-orig`,
       '--sub-format', 'json3', '-o', path.join(ASR, '%(id)s.%(ext)s'), `https://www.youtube.com/shorts/${v.id}`],
     { encoding: 'utf8', env: { ...process.env, PYTHONIOENCODING: 'utf-8' } });
-    const got = path.join(ASR, `${v.id}.ja-orig.json3`);
+    const got = path.join(ASR, `${v.id}.${LANG}-orig.json3`);
     if (fs.existsSync(got)) { fs.renameSync(got, out); fetched++; }
-    else { console.log(`${v.id}: no Japanese speech track (${(r.stderr || '').trim().split('\n').pop()})`); continue; }
+    else { console.log(`${v.id}: no ${LANG} speech track (${(r.stderr || '').trim().split('\n').pop()})`); continue; }
   }
   // Draft: one line per pause in the speech, with its time.
   const words = asrWords(out);

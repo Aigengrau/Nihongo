@@ -1,0 +1,193 @@
+# word | meaning | part of speech
+## Written Arabic
+إِذْ|since; for; when|conj
+لَا سِيَّمَا|especially; particularly|phr
+عِلْمًا بِأَنَّ|bearing in mind that|phr
+مِنْ شَأْنِهِ أَنْ|it is likely to; it would|phr
+لَا بُدَّ مِنْ|it is inevitable; one must|phr
+بِحَيْثُ|so that; in such a way that|conj
+نَظَرًا لِـ|in view of; due to|phr
+فِي ضَوْءِ|in light of|phr
+بِغَضِّ النَّظَرِ عَنْ|regardless of|phr
+عَلَى صَعِيدِ|at the level of|phr
+مِنْ ثَمَّ|hence; from there|phr
+إِلَى حَدٍّ مَا|to some extent|phr
+عَلَى وَشْكِ|on the verge of|phr
+بِمَثَابَةِ|tantamount to; serving as|phr
+فِي حِينِ أَنَّ|whereas|phr
+إِثْرَ|following; in the wake of|prep
+إِبَّانَ|during (a period)|prep
+حِيَالَ|regarding; towards|prep
+قُبَيْلَ|shortly before|prep
+لَدُنْ|from; at|prep
+عَسَى|perhaps; may it be that|v
+لَيْتَ|if only; I wish|part
+كَيْلَا|so that… not|conj
+أَيْ|that is; i.e.|part
+آنَذَاكَ|at that time|adv
+ثَمَّةَ|there is; there|adv
+قَطْعًا|definitely; not at all|adv
+حَتْمًا|inevitably|adv
+عَبَثًا|in vain|adv
+سِرًّا|secretly|adv
+جَهْرًا|aloud; openly|adv
+طَوْعًا|voluntarily|adv
+ضِمْنًا|implicitly|adv
+مَلِيًّا|at length; thoughtfully|adv
+لِلْوَهْلَةِ الْأُولَى|at first glance|phr
+رَأْسًا عَلَى عَقِب|upside down|phr
+عَلَى قَدَمٍ وَسَاق|in full swing|phr
+لَا غُبَارَ عَلَيْهِ|beyond reproach|phr
+## Verbs
+أَبْدَى|to show; to express|v
+أَتَاحَ|to make possible; to provide|v
+أَتْقَنَ|to master|v
+أَحَالَ|to refer (someone to)|v
+أَحْبَطَ|to thwart; to frustrate|v
+أَخْفَقَ|to fail|v
+أَخَلَّ|to breach; to upset (a balance)|v
+أَدْلَى|to make (a statement); to cast (a vote)|v
+أَرْجَأَ|to postpone|v
+أَرْغَمَ|to compel|v
+أَزْهَرَ|to flourish; to bloom|v
+أَسْفَرَ|to result in|v
+أَشَادَ|to praise; to commend|v
+أَشْرَفَ|to supervise|v
+أَضْفَى|to lend (a quality) to|v
+أَطَاحَ|to overthrow|v
+أَعَاقَ|to hinder|v
+أَعْرَبَ|to express; to state|v
+أَغْرَى|to tempt|v
+أَفْضَى|to lead to|v
+أَفْلَتَ|to slip away; to escape|v
+أَقَرَّ|to approve; to acknowledge|v
+أَقْدَمَ|to venture; to undertake|v
+أَلْحَقَ|to inflict; to attach|v
+أَلْقَى|to throw; to deliver (a speech)|v
+أَلَحَّ|to insist; to press|v
+أَلْهَمَ|to inspire|v
+أَمْعَنَ|to look closely; to persist|v
+أَنْذَرَ|to warn|v
+أَهَّلَ|to qualify|v
+أَوْحَى|to inspire; to suggest|v
+أَوْشَكَ|to be about to|v
+أَوْصَى|to recommend; to bequeath|v
+اِبْتَكَرَ|to innovate; to devise|v
+اِتَّسَمَ|to be characterised by|v
+اِتَّهَمَ|to accuse|v
+اِجْتَاحَ|to sweep through; to invade|v
+اِجْتَازَ|to pass through; to pass (a test)|v
+اِحْتَدَمَ|to flare up; to rage|v
+اِحْتَكَرَ|to monopolise|v
+اِخْتَرَقَ|to penetrate; to hack|v
+اِزْدَادَ|to increase; to grow|v
+اِزْدَهَرَ|to prosper|v
+اِسْتَأْنَفَ|to resume; to appeal|v
+اِسْتَبْعَدَ|to rule out; to exclude|v
+اِسْتَحْوَذَ|to take over; to seize|v
+اِسْتَدْرَجَ|to lure|v
+اِسْتَدْعَى|to summon; to call for|v
+اِسْتَعْرَضَ|to review; to show off|v
+اِسْتَسْلَمَ|to surrender|v
+اِسْتَشَارَ|to consult|v
+اِسْتَعَانَ|to seek help from|v
+اِسْتَغْنَى|to do without|v
+اِسْتَنْكَرَ|to condemn; to deplore|v
+اِسْتَنْفَدَ|to exhaust; to use up|v
+اِسْتَهَانَ|to underestimate|v
+اِسْتَهْدَفَ|to target|v
+اِسْتَوْعَبَ|to absorb; to grasp|v
+اِسْتَوْلَى|to take possession of|v
+اِشْتَبَكَ|to clash|v
+اِشْتَبَهَ|to suspect|v
+اِصْطَدَمَ|to collide|v
+اِضْمَحَلَّ|to fade away; to dwindle|v
+اِقْتَبَسَ|to quote; to adapt|v
+اِقْتَحَمَ|to storm; to break into|v
+اِقْتَضَى|to require; to necessitate|v
+اِلْتَمَسَ|to seek; to request|v
+اِنْحَازَ|to side with; to be biased|v
+اِنْحَدَرَ|to descend|v
+اِنْدَمَجَ|to merge; to integrate|v
+اِنْصَرَفَ|to leave; to turn to|v
+اِنْعَكَسَ|to be reflected|v
+اِنْغَمَسَ|to be immersed in|v
+اِنْقَرَضَ|to become extinct|v
+اِنْكَبَّ|to devote oneself to|v
+اِنْهَمَكَ|to be absorbed in|v
+بَادَرَ|to take the initiative|v
+بَاشَرَ|to begin; to proceed with|v
+بَثَّ|to broadcast|v
+بَرَزَ|to stand out; to emerge|v
+بَلْوَرَ|to crystallise; to formulate|v
+تَآمَرَ|to conspire|v
+تَأَقْلَمَ|to adapt; to acclimatise|v
+تَأَمَّلَ|to contemplate; to reflect|v
+تَبَنَّى|to adopt|v
+تَجَلَّى|to become manifest|v
+تَحَاشَى|to shun; to avoid|v
+تَحَدَّى|to challenge; to defy|v
+تَدَارَكَ|to make up for; to remedy|v
+تَدَهْوَرَ|to deteriorate|v
+تَذَبْذَبَ|to fluctuate|v
+تَذَمَّرَ|to grumble|v
+تَرَاكَمَ|to accumulate|v
+تَرَاوَحَ|to range between|v
+تَرَعْرَعَ|to grow up; to be raised|v
+تَزَامَنَ|to coincide|v
+تَسَلَّلَ|to sneak in; to infiltrate|v
+تَشَبَّثَ|to cling to|v
+تَصَدَّعَ|to crack|v
+تَصَدَّى|to confront; to tackle|v
+تَضَافَرَ|to combine (of efforts)|v
+تَطَرَّقَ|to touch on (a subject)|v
+تَعَثَّرَ|to stumble; to falter|v
+تَعَهَّدَ|to pledge|v
+تَفَاقَمَ|to worsen; to escalate|v
+تَفَشَّى|to spread (disease); to be rampant|v
+تَفَوَّقَ|to excel; to surpass|v
+تَقَاعَسَ|to fail to act; to slack|v
+تَلَاشَى|to vanish; to fade|v
+تَمَرَّدَ|to rebel|v
+تَمَسَّكَ|to hold on to|v
+تَنَاقَضَ|to contradict|v
+تَنَكَّرَ|to disguise oneself; to disown|v
+تَوَاطَأَ|to collude|v
+تَوَرَّطَ|to get involved (in trouble)|v
+تَوَغَّلَ|to penetrate deep into|v
+جَسَّدَ|to embody|v
+جَنَّدَ|to recruit; to mobilise|v
+حَثَّ|to urge|v
+حَجَبَ|to block; to conceal|v
+حَسَمَ|to settle (a matter)|v
+حَفَّزَ|to motivate|v
+خَاضَ|to wade into; to engage in|v
+خَلَّفَ|to leave behind|v
+دَحَضَ|to refute|v
+رَاوَدَ|to cross (one's mind)|v
+رَسَّخَ|to consolidate; to establish firmly|v
+رَصَدَ|to observe; to monitor|v
+رَوَّجَ|to promote; to market|v
+سَادَ|to prevail|v
+سَخَّرَ|to harness|v
+سَرَدَ|to narrate|v
+شَابَهَ|to resemble|v
+شَنَّ|to launch (an attack, a campaign)|v
+صَاغَ|to formulate; to word|v
+صَادَرَ|to confiscate|v
+ضَاهَى|to match; to rival|v
+طَغَى|to overwhelm; to dominate|v
+عَزَّزَ|to strengthen; to reinforce|v
+عَكَسَ|to reflect|v
+غَرَسَ|to instil; to plant|v
+فَنَّدَ|to refute|v
+كَمَنَ|to lie in; to be hidden|v
+لَوَّحَ|to wave; to hint|v
+نَاشَدَ|to appeal to|v
+نَجَمَ|to result from; to stem from|v
+نَوَّهَ|to point out; to commend|v
+هَمَّشَ|to marginalise|v
+هَيْمَنَ|to dominate|v
+وَاكَبَ|to keep pace with|v
+وَظَّفَ|to employ; to make use of|v
+وَطَّدَ|to strengthen; to cement (ties)|v

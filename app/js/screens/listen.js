@@ -1,4 +1,4 @@
-// Listen mode: Japanese audio with big dual-language subtitles.
+// Listen mode: spoken text with big dual-language subtitles.
 //
 // This exists because no open video API carries Japanese-audio material with
 // both Japanese and English subtitles (TED is English audio; Commons has none;
@@ -12,13 +12,14 @@ import * as data from '../data.js';
 import * as store from '../store.js';
 import * as dict from '../dict.js';
 import { esc, tappable, bindWordTaps, toast, speak, canSpeak, loadFurigana, knownWords,
-  SPEECH_RATES, getSpeechRate, setSpeechRate, rateLabel, jaVoice } from '../ui.js';
+  SPEECH_RATES, getSpeechRate, setSpeechRate, rateLabel, langVoice, aidInText } from '../ui.js';
+import { L } from '../lang/index.js';
 
 const CHEV = `<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
 // ---------------------------------------------------------------- list
 export async function list({ params, view, setChrome }) {
-  const lv = params[0] || (await store.setting('level', 'N5'));
+  const lv = params[0] || (await store.setting('level', L.levels[0]));
   setChrome({ title: 'Listen', back: true });
   const stories = (await data.storyIndex()).filter((s) => s.lv === lv);
 
@@ -28,14 +29,13 @@ export async function list({ params, view, setChrome }) {
     </div>
 
     ${canSpeak() ? '' : `<div class="card" style="margin-top:12px;border-color:var(--amber)">
-      <div style="font-weight:700">No Japanese voice on this device</div>
-      <p class="small muted" style="margin-top:6px">Listen mode needs a Japanese text-to-speech voice.
-      On Android install <b>Google Text-to-speech</b> and add Japanese under
-      Settings → System → Languages → Text-to-speech. iPhones have one built in.
+      <div style="font-weight:700">No ${L.name} voice on this device</div>
+      <p class="small muted" style="margin-top:6px">Listen mode needs a text-to-speech voice for ${L.name}.
+      ${L.ttsHelp}
       The subtitles and word lookup still work without it.</p></div>`}
 
     <p class="small muted" style="margin:12px 2px">
-      Listen to a story with big Japanese and English subtitles. Tap any word to look it up —
+      Listen to a story with big ${L.name} and English subtitles. Tap any word to look it up —
       it pauses while you read.
     </p>
 
@@ -49,7 +49,7 @@ export async function list({ params, view, setChrome }) {
     <h2 class="section-title">Stories</h2>
     ${stories.length ? `<div class="stack">${stories.map((s) => `
       <a class="tile" href="#/listen/s/${esc(s.id)}">
-        <span class="tile-ico">聴</span>
+        <span class="tile-ico">${L.icon.listen}</span>
         <span class="tile-main"><span class="tile-title">${esc(s.title)}</span>
           <span class="tile-sub">${s.lines ?? ''} lines${s.topic ? ` · ${esc(s.topic)}` : ''}</span></span>
         <span class="tile-end">${CHEV}</span></a>`).join('')}</div>`
@@ -77,7 +77,7 @@ export async function player({ params, view, setChrome, signal }) {
     }
   }
   if (!doc.lines?.length) {
-    view.innerHTML = `<div class="empty"><div class="empty-mark">聴</div><p>Nothing to listen to here.</p></div>`;
+    view.innerHTML = `<div class="empty"><div class="empty-mark">${L.icon.listen}</div><p>Nothing to listen to here.</p></div>`;
     return;
   }
 
@@ -118,8 +118,8 @@ export async function player({ params, view, setChrome, signal }) {
     const mine = utter;
     try {
       const u = new SpeechSynthesisUtterance(line.ja);
-      u.lang = 'ja-JP';
-      const v = jaVoice();
+      u.lang = L.tts;
+      const v = langVoice();
       if (v) u.voice = v;
       u.rate = getSpeechRate();
       u.onend = () => {
@@ -183,12 +183,12 @@ export async function player({ params, view, setChrome, signal }) {
     </div>
 
     ${canSpeak() ? '' : `<p class="small faint center" style="margin-top:10px">
-      No Japanese voice available — use the arrows to step through and tap words to read.</p>`}
+      No ${L.name} voice available — use the arrows to step through and tap words to read.</p>`}
 
     <h3 class="section-title">Whole text</h3>
     <div class="stack" id="all">
       ${doc.lines.map((l, n) => `<button class="subline" data-n="${n}" data-active="${n === 0}">
-        <span class="ja" lang="ja">${esc(l.ja)}</span>
+        <span class="ja" ${L.attr}>${esc(aidInText() || !L.marks.inText ? l.ja : L.strip(l.ja))}</span>
         ${l.en ? `<span class="en">${esc(l.en)}</span>` : ''}
       </button>`).join('')}
     </div>`;
@@ -204,7 +204,7 @@ export async function player({ params, view, setChrome, signal }) {
     // while it is being read does not have the chip swapped out from under it.
     if (shownLine !== idx || shownEn !== showEn) {
       $('#stage').innerHTML = `
-        <div class="listen-ja" lang="ja" id="ja">${tappable(line.ja, { knownMap: known, furigana: true })}</div>
+        <div class="listen-ja" ${L.attr} id="ja">${tappable(line.ja, { knownMap: known, furigana: L.marks.inText ? aidInText() : true })}</div>
         ${showEn && line.en ? `<div class="listen-en">${esc(line.en)}</div>` : ''}`;
       const prevActive = view.querySelector('#all [data-active="true"]');
       if (prevActive) prevActive.dataset.active = 'false';
@@ -281,7 +281,7 @@ async function buildSentences(lv) {
       if (seen.has(sid)) continue;
       seen.add(sid);
       const s = sents[sid];
-      if (!s || s[0].length > 34) continue;
+      if (!s || s[0].length > L.sentenceMax) continue;
       lines.push({ ja: s[0], en: s[1] });
       break;
     }

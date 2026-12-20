@@ -1,8 +1,10 @@
 // Loads the shipped study data. Everything is fetched once and memoised; the
 // service worker handles the offline story, so this layer stays simple.
 
+import { L } from './lang/index.js';
+
 const cache = new Map();
-const BASE = './data';
+const BASE = L.data;
 
 /** Thrown when data simply has not been downloaded yet, rather than being broken. */
 export class OfflineDataError extends Error {
@@ -26,25 +28,25 @@ async function json(path) {
   return p;
 }
 
-export const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
-export const LEVEL_NAMES = {
-  N5: 'Absolute beginner',
-  N4: 'Basic conversation',
-  N3: 'The bridge',
-  N2: 'Work-ready',
-  N1: 'Full fluency',
-};
+export const LEVELS = L.levels;
+export const LEVEL_NAMES = L.levelNames;
 
 export const index = () => json('index.json');
-export const kana = () => json('kana.json');
-export const conjugations = () => json('conjugations.json');
+/** The script chart: kana, or the alphabet. */
+export const kana = () => json(`${L.script.file}.json`);
+let conjP = null;
+export const conjugations = () => {
+  conjP ||= json('conjugations.json').then(L.conj.decode).catch((e) => { conjP = null; throw e; });
+  return conjP;
+};
 export const sentences = () => json('sentences.json');
 export const i1 = () => json('i1.json');
 export const sentenceWords = () => json('sentence-words.json');
 
 const lc = (lv) => String(lv).toLowerCase();
 export const vocab = (lv) => json(`levels/${lc(lv)}/vocab.json`);
-export const kanji = (lv) => json(`levels/${lc(lv)}/kanji.json`);
+/** The level's building blocks: kanji, or roots. */
+export const kanji = (lv) => json(`levels/${lc(lv)}/${L.char.file}.json`);
 export const grammar = (lv) => json(`levels/${lc(lv)}/grammar.json`);
 
 export const videoIndex = () => json('videos/index.json').catch(() => []);
@@ -52,6 +54,8 @@ export const shorts = () => json('shorts.json');
 export const video = (id) => json(`videos/${id}.json`);
 export const storyIndex = () => json('stories/index.json').catch(() => []);
 export const story = (id) => json(`stories/${id}.json`);
+export const trackIndex = () => json('tracks/index.json');
+export const track = (id) => json(`tracks/${id}.json`);
 
 /** Every vocab item across all levels, indexed by id — used by saved words and lookups. */
 let allVocabP = null;
@@ -63,8 +67,7 @@ export function allVocab() {
       for (const list of lists) {
         for (const w of list) {
           byId.set(w.id, w);
-          if (!byWord.has(w.w)) byWord.set(w.w, w);
-          if (w.r && !byWord.has(w.r)) byWord.set(w.r, w);
+          for (const k of L.vocabKeys(w)) if (k && !byWord.has(k)) byWord.set(k, w);
         }
       }
       return { byId, byWord, list: lists.flat() };

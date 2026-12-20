@@ -1,0 +1,305 @@
+## Around the house
+مَنْزِل|house; home|n
+طَابَق|floor; storey|n
+جِدَار|wall|n
+سَقْف|ceiling; roof|n
+أَرِيكَة|sofa|n
+خِزَانَة|cupboard; wardrobe|n
+ثَلَّاجَة|fridge|n
+مِرْآة|mirror|n
+مِصْبَاح|lamp|n
+تِلْفَاز|television|n
+مِلْعَقَة|spoon|n
+سِكِّين|knife|n
+شَوْكَة|fork|n
+طَبَق|plate; dish|n
+زُجَاجَة|bottle|n
+صَابُون|soap|n
+مِنْشَفَة|towel|n
+وِسَادَة|pillow|n
+غَسَّالَة|washing machine|n
+دَرَج|stairs|n
+مِصْعَد|lift; elevator|n
+أَثَاث|furniture|n
+إِيجَار|rent|n
+كَهْرَبَاء|electricity|n
+قُمَامَة|rubbish|n
+## Food
+سُوبَرْمَارْكِت|supermarket|n
+مَخْبَز|bakery|n
+مَقْهًى|café|n
+وَجْبَة|meal|n
+زَيْت|oil|n
+زُبْدَة|butter|n
+عَسَل|honey|n
+لَيْمُون|lemons; lemon|n
+عِنَب|grapes|n
+بِطِّيخ|watermelon|n
+زَيْتُون|olives|n
+بَصَل|onions|n
+ثُوم|garlic|n
+بَطَاطِس|potatoes|n
+طَمَاطِم|tomatoes|n
+خِيَار|cucumber; choice|n
+شُورْبَة|soup|n
+حَلْوَى|sweets; dessert|n
+كَعْكَة|cake|n
+شُوكُولَاتَة|chocolate|n
+مَشْرُوب|drink|n
+طَعْم|taste|n
+حُلْو|sweet|adj
+مُرّ|bitter|adj
+طَازَج|fresh|adj
+نَبَاتِيّ|vegetarian|adj
+نَادِل|waiter|n
+فَاتُورَة|bill; invoice|n
+عَطْشَان|thirsty|adj
+## City, travel, nature
+عَاصِمَة|capital city|n
+مَرْكَز|centre|n
+مَيْدَان|square (in a city)|n
+جِسْر|bridge|n
+مَبْنًى|building|n
+مَتْحَف|museum|n
+كَنِيسَة|church|n
+مَلْعَب|playground; stadium|n
+مَسْبَح|swimming pool|n
+سِينَمَا|cinema|n
+مَسْرَح|theatre|n
+شَاطِئ|beach; shore|n
+جَزِيرَة|island|n
+بُحَيْرَة|lake|n
+غَابَة|forest|n
+رَمْل|sand|n
+حَجَر|stone|n
+نَجْم|star|n
+سَحَاب|clouds|n
+عَاصِفَة|storm|n
+هَوَاء|air|n
+طَقْس|weather|n
+دَرَجَة|degree; step; grade|n
+حَرَارَة|heat; temperature|n
+مِظَلَّة|umbrella|n
+خَرِيطَة|map|n
+رَصِيف|pavement; platform|n
+مِينَاء|port; harbour|n
+سِفَارَة|embassy|n
+تَأْشِيرَة|visa|n
+حُدُود|borders|n
+شِمَال|north; left|n
+جَنُوب|south|n
+شَرْق|east|n
+غَرْب|west|n
+مَوْقِف|stop; parking place; attitude|n
+إِشَارَة|signal; sign; traffic light|n
+حَادِث|accident|n
+سُرْعَة|speed|n
+بَنْزِين|petrol|n
+زِيَارَة|visit|n
+حَجْز|booking; reservation|n
+## Body and health
+جِسْم|body|n
+ظَهْر|back|n
+بَطْن|belly; stomach|n
+مَعِدَة|stomach|n
+سِنّ|tooth; age|n
+لِسَان|tongue; language|n
+أَنْف|nose|n
+رَقَبَة|neck|n
+كَتِف|shoulder|n
+ذِرَاع|arm|n
+إِصْبَع|finger|n
+رُكْبَة|knee|n
+قَدَم|foot|n
+دَم|blood|n
+صِحَّة|health|n
+مَرَض|illness; disease|n
+أَلَم|pain|n
+صُدَاع|headache|n
+حُمَّى|fever|n
+عَمَلِيَّة|operation; process|n
+مَوْعِد|appointment; date|n
+حَامِل|pregnant|adj
+## Clothes and things
+مِعْطَف|coat|n
+بِنْطَال|trousers|n
+تَنُّورَة|skirt|n
+قُبَّعَة|hat|n
+جَوْرَب|sock|n
+نَظَّارَة|glasses|n
+خَاتَم|ring|n
+حِزَام|belt|n
+مِحْفَظَة|wallet|n
+عُلْبَة|box; tin; packet|n
+صُنْدُوق|box; chest|n
+كِيس|bag (plastic, paper)|n
+جَرِيدَة|newspaper|n
+مَجَلَّة|magazine|n
+لُعْبَة|toy; game|n
+كَامِيرَا|camera|n
+زِرّ|button|n
+نُقُود|money; cash|n
+سِعْر|price|n
+بِطَاقَة|card|n
+حِسَاب|account; calculation; bill|n
+## School, work, language
+فَصْل|classroom; season; chapter|n
+جُمْلَة|sentence|n
+حَرْف|letter (of the alphabet)|n
+نَصّ|text|n
+صَفْحَة|page|n
+قَامُوس|dictionary|n
+وَاجِب|homework; duty|n
+لَوْح|board; panel|n
+مَادَّة|subject (at school); material|n
+تَارِيخ|history; date|n
+عِلْم|science; knowledge|n
+رِيَاضِيَّات|mathematics|n
+فَنّ|art|n
+أُسْتَاذ|professor; teacher; sir|n
+تِلْمِيذ|pupil|n
+دِرَاسَة|study; studies|n
+نَتِيجَة|result|n
+شَهَادَة|certificate; degree|n
+وَظِيفَة|job; position|n
+اِجْتِمَاع|meeting|n
+رَاتِب|salary|n
+زَبُون|customer|n
+مَصْنَع|factory|n
+مِهْنَة|profession|n
+مَشْرُوع|project|n
+عُنْوَان|address; title|n
+بَرِيد|post; mail|n
+إِنْتَرْنَت|internet|n
+مَوْقِع|site; website; location|n
+بَرْنَامَج|programme; program|n
+مَعْلُومَات|information|n
+## Ideas
+سَبَب|reason; cause|n
+مِثَال|example|n
+طَرِيقَة|way; method|n
+نَوْع|kind; type|n
+عَدَد|number (of); quantity|n
+جُزْء|part|n
+مَرَّة|time (once, twice…)|n
+بِدَايَة|beginning|n
+نِهَايَة|end|n
+وَسَط|middle|n
+جَانِب|side|n
+فَرْق|difference|n
+خَيْر|good; goodness; well-being|n
+سَعَادَة|happiness|n
+حُبّ|love|n
+حُلْم|dream|n
+حَظّ|luck|n
+رَأْي|opinion|n
+كَلَام|speech; talk; words|n
+حَقّ|right; truth|n
+حَقِيقَة|truth; fact|n
+قَرْن|century; horn|n
+زَمَن|time; era|n
+لَحْظَة|moment|n
+ثَانِيَة|second (of time)|n
+مُنْتَصَف|middle; half-way|n
+فَجْر|dawn|n
+ظُهْر|noon|n
+عَصْر|afternoon; age, era|n
+عِيد|festival; holiday|n
+رَمَضَان|Ramadan|name
+عِيدُ مِيلَاد|birthday|phr
+دِين|religion|n
+عَالَم|world|n
+أَمَل|hope|n
+خَوْف|fear|n
+تَعَب|tiredness|n
+نَوْم|sleep|n
+مُبَارَاة|match; game|n
+فَرِيق|team|n
+سِبَاق|race|n
+هِوَايَة|hobby|n
+صَيْد|hunting; fishing|n
+## Describing
+عَظِيم|great|adj
+رَائِع|wonderful; superb|adj
+مُمْتَاز|excellent|adj
+غَرِيب|strange; stranger|adj
+مُمْتِع|enjoyable; fun|adj
+مُمِلّ|boring|adj
+مُفِيد|useful|adj
+خَطِير|dangerous; serious|adj
+آمِن|safe|adj
+هَادِئ|quiet; calm|adj
+مُزْدَحِم|crowded|adj
+فَارِغ|empty|adj
+مَلِيء|full (of)|adj
+وَاسِع|wide; spacious|adj
+ضَيِّق|narrow; tight|adj
+عَمِيق|deep|adj
+عَالٍ|high; loud|adj
+مُنْخَفِض|low|adj
+جَافّ|dry|adj
+مُبَلَّل|wet|adj
+وَسِخ|dirty|adj
+فَقِير|poor|adj
+غَنِيّ|rich|adj
+مَشْهُور|famous|adj
+مَعْرُوف|well-known|adj
+خَاصّ|special; private|adj
+عَامّ|general; public|adj
+مُخْتَلِف|different|adj
+مُمْكِن|possible|adj
+مُسْتَحِيل|impossible|adj
+ضَرُورِيّ|necessary|adj
+وَاضِح|clear|adj
+بَسِيط|simple|adj
+كَامِل|complete; whole|adj
+وَحِيد|only; alone; lonely|adj
+غَاضِب|angry|adj
+خَائِف|afraid|adj
+قَلِق|worried|adj
+كَسُول|lazy|adj
+مُجْتَهِد|hard-working|adj
+كَرِيم|generous|adj
+شُجَاع|brave|adj
+مَجْنُون|crazy|adj
+مُتَأَكِّد|sure; certain|adj
+مُتَأَخِّر|late|adj
+مُتَزَوِّج|married|adj
+مَيِّت|dead|adj
+عَجُوز|old person; elderly|n
+مُنَاسِب|suitable; convenient|adj
+طَيِّب|good; kind; tasty|adj
+سَمِين|fat|adj
+نَحِيف|thin; slim|adj
+دَافِئ|warm|adj
+مُشْمِس|sunny|adj
+أَخِير|last; final|adj
+قَادِم|coming; next|adj
+مَاضٍ|past; last (week, year)|adj
+يَوْمِيّ|daily|adj
+مَجَّانِيّ|free of charge|adj
+بُنِّيّ|brown|adj
+بُرْتُقَالِيّ|orange (colour)|adj
+وَرْدِيّ|pink|adj
+رَمَادِيّ|grey|adj
+ذَهَب|gold|n
+فِضَّة|silver|n
+## Numbers and places
+ثَالِث|third|adj
+رَابِع|fourth|adj
+خَامِس|fifth|adj
+ثَلَاثُونَ|thirty|num
+أَرْبَعُونَ|forty|num
+خَمْسُونَ|fifty|num
+مَلْيُون|million|num
+رُبْع|quarter|n
+سُورِيَا|Syria|name
+الْعِرَاق|Iraq|name
+الْأُرْدُنّ|Jordan|name
+الْمَغْرِب|Morocco|name
+فِلَسْطِين|Palestine|name
+السُّعُودِيَّة|Saudi Arabia|name
+الْإِمَارَات|the Emirates (UAE)|name
+الْقَاهِرَة|Cairo|name
+أُورُوبَّا|Europe|name
+أَمْرِيكَا|America|name

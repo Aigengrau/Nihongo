@@ -5,7 +5,14 @@
 // Every read is wrapped: a private window or evicted storage must degrade to a
 // working (if forgetful) app, never a blank screen.
 
-const DB_NAME = 'nihongo';
+//
+// One database per language (the pack names it), all with the same stores, so
+// an Arabic card can never land in a Japanese review. Everything below works on
+// the language being studied; the few things that must see the others — backup,
+// reminders — go through peers().
+import { L, LANGS } from './lang/index.js';
+
+const DB_NAME = L.db;
 const DB_VERSION = 1;
 
 /** @type {IDBDatabase|null} */
@@ -23,37 +30,7 @@ export async function open() {
   if (db) return db;
   if (memoryFallback) return null;
   try {
-    db = await new Promise((resolve, reject) => {
-      const req = indexedDB.open(DB_NAME, DB_VERSION);
-      req.onupgradeneeded = (e) => {
-        const d = req.result;
-        // cards: one per thing being learned (word, kanji, grammar point, sentence)
-        if (!d.objectStoreNames.contains('cards')) {
-          const s = d.createObjectStore('cards', { keyPath: 'key' });
-          s.createIndex('due', 'due');
-          s.createIndex('deck', 'deck');
-          s.createIndex('state', 'state');
-        }
-        // reviews: an append-only log, so the scheduler can be retuned later
-        if (!d.objectStoreNames.contains('reviews')) {
-          d.createObjectStore('reviews', { keyPath: 'id', autoIncrement: true })
-            .createIndex('key', 'key');
-        }
-        // saved: words the user explicitly starred while reading or watching
-        if (!d.objectStoreNames.contains('saved')) {
-          const s = d.createObjectStore('saved', { keyPath: 'key' });
-          s.createIndex('added', 'added');
-        }
-        // progress: per-level/lesson completion, streaks, daily counters
-        if (!d.objectStoreNames.contains('progress')) d.createObjectStore('progress', { keyPath: 'key' });
-        // settings: user preferences that should follow an export/import
-        if (!d.objectStoreNames.contains('settings')) d.createObjectStore('settings', { keyPath: 'key' });
-        if (e.oldVersion === 0) seedDefaults(req.transaction);
-      };
-      req.onsuccess = () => resolve(req.result);
-      req.onerror = () => reject(req.error);
-      req.onblocked = () => reject(new Error('blocked'));
-    });
+    db = await openDb(DB_NAME, L);
     db.onversionchange = () => { db.close(); db = null; };
     return db;
   } catch (err) {
@@ -63,9 +40,43 @@ export async function open() {
   }
 }
 
-function seedDefaults(tx) {
+function openDb(name, lang) {
+  return new Promise((resolve, reject) => {
+    const req = indexedDB.open(name, DB_VERSION);
+    req.onupgradeneeded = (e) => {
+      const d = req.result;
+      // cards: one per thing being learned (word, kanji, grammar point, sentence)
+      if (!d.objectStoreNames.contains('cards')) {
+        const s = d.createObjectStore('cards', { keyPath: 'key' });
+        s.createIndex('due', 'due');
+        s.createIndex('deck', 'deck');
+        s.createIndex('state', 'state');
+      }
+      // reviews: an append-only log, so the scheduler can be retuned later
+      if (!d.objectStoreNames.contains('reviews')) {
+        d.createObjectStore('reviews', { keyPath: 'id', autoIncrement: true })
+          .createIndex('key', 'key');
+      }
+      // saved: words the user explicitly starred while reading or watching
+      if (!d.objectStoreNames.contains('saved')) {
+        const s = d.createObjectStore('saved', { keyPath: 'key' });
+        s.createIndex('added', 'added');
+      }
+      // progress: per-level/lesson completion, streaks, daily counters
+      if (!d.objectStoreNames.contains('progress')) d.createObjectStore('progress', { keyPath: 'key' });
+      // settings: user preferences that should follow an export/import
+      if (!d.objectStoreNames.contains('settings')) d.createObjectStore('settings', { keyPath: 'key' });
+      if (e.oldVersion === 0) seedDefaults(req.transaction, lang);
+    };
+    req.onsuccess = () => resolve(req.result);
+    req.onerror = () => reject(req.error);
+    req.onblocked = () => reject(new Error('blocked'));
+  });
+}
+
+function seedDefaults(tx, lang) {
   const s = tx.objectStore('settings');
-  s.put({ key: 'furigana', value: 'auto' });       // always | auto | never
+  s.put({ key: 'furigana', value: lang.marks.start });       // always | auto | never
   s.put({ key: 'newPerDay', value: 10 });
   s.put({ key: 'reviewCap', value: 120 });
   s.put({ key: 'theme', value: 'system' });
@@ -195,17 +206,79 @@ export async function putMany(store, values) {
 // --- settings ------------------------------------------------------------
 const settingsCache = new Map();
 
+// Preferences about the app rather than about a language. They are kept in the
+// database like the rest, and mirrored where every language can see them, so
+// going from Japanese to Arabic does not also turn the lights on.
+const SHARED = new Set(['theme']);
+const mirror = {
+  get: (k) => { try { return JSON.parse(localStorage.getItem(`nihongo:set:${k}`)); } catch { return null; } },
+  set: (k, v) => { try { localStorage.setItem(`nihongo:set:${k}`, JSON.stringify(v)); } catch { /* optional */ } },
+};
+
 export async function setting(key, fallback = null) {
   if (settingsCache.has(key)) return settingsCache.get(key);
-  const row = await get('settings', key);
-  const v = row ? row.value : fallback;
+  const shared = SHARED.has(key) ? mirror.get(key) : null;
+  const row = shared == null ? await get('settings', key) : null;
+  const v = shared ?? (row ? row.value : fallback);
+  if (shared == null && row && SHARED.has(key)) mirror.set(key, v);
   settingsCache.set(key, v);
   return v;
 }
 
 export async function setSetting(key, value) {
   settingsCache.set(key, value);
+  if (SHARED.has(key)) mirror.set(key, value);
   await put('settings', { key, value });
+}
+
+// --- the other languages -------------------------------------------------
+/**
+ * The databases of the languages not being studied right now, for the jobs
+ * that span all of them. Only ones that already exist: looking must not create
+ * an empty Arabic deck on the phone of someone who only studies Japanese.
+ * @returns {Promise<{id:string, all:Function, get:Function, put:Function, del:Function}[]>}
+ */
+let peersP = null;
+export function peers() {
+  peersP ||= (async () => {
+    const out = [];
+    for (const lang of Object.values(LANGS)) {
+      if (lang.id === L.id || !(await hasDb(lang.db))) continue;
+      try { out.push(handle(lang.id, await openDb(lang.db, lang))); } catch { /* leave it out */ }
+    }
+    return out;
+  })();
+  return peersP;
+}
+
+/** Does a database exist, without making it? */
+async function hasDb(name) {
+  try {
+    if (indexedDB.databases) return (await indexedDB.databases()).some((d) => d.name === name);
+    // Older browsers cannot list them: start to open it, and back out of the
+    // upgrade that would create it.
+    return await new Promise((resolve) => {
+      const req = indexedDB.open(name);
+      let made = false;
+      req.onupgradeneeded = () => { made = true; req.transaction.abort(); };
+      req.onsuccess = () => { req.result.close(); resolve(!made); };
+      req.onerror = () => resolve(false);
+      req.onblocked = () => resolve(false);
+    });
+  } catch { return false; }
+}
+
+function handle(id, d) {
+  d.onversionchange = () => { d.close(); peersP = null; };
+  const s = (name, mode) => d.transaction(name, mode).objectStore(name);
+  return {
+    id,
+    db: d,
+    all: (name) => wrap(s(name).getAll()).catch(() => []),
+    get: (name, key) => wrap(s(name).get(key)).then((v) => v ?? null).catch(() => null),
+    put: (name, row) => wrap(s(name, 'readwrite').put(row)).catch(() => null),
+    del: (name, key) => wrap(s(name, 'readwrite').delete(key)).catch(() => null),
+  };
 }
 
 // --- durability ----------------------------------------------------------
@@ -224,68 +297,100 @@ export async function requestPersistence() {
 }
 
 // --- backup --------------------------------------------------------------
-// The user's saved words are irreplaceable. Export must be one tap.
+// The user's saved words are irreplaceable. Export must be one tap, and it must
+// hold every language, whichever one happens to be open.
+//
+// The first language's data stays at the top level of the file, where it has
+// been since the first version: backups made before there was a second language
+// restore as they always did. The others sit under `langs`.
+const STORES = ['cards', 'saved', 'progress', 'settings', 'reviews'];
+const FIRST = 'ja';
+
+const dumpOf = async (all_) => Object.fromEntries(
+  await Promise.all(STORES.map(async (s) => [s, await all_(s)])));
+
 export async function exportAll() {
-  const [cards, reviews, saved, progress, settings] = await Promise.all(
-    ['cards', 'reviews', 'saved', 'progress', 'settings'].map((s) => all(s))
-  );
+  const dumps = { [L.id]: await dumpOf(all) };
+  for (const p of await peers()) dumps[p.id] = await dumpOf(p.all);
+  const first = dumps[FIRST] || { cards: [], reviews: [], saved: [], progress: [], settings: [] };
+  const langs = Object.fromEntries(Object.entries(dumps).filter(([id]) => id !== FIRST));
+  const sum = (s) => Object.values(dumps).reduce((n, d) => n + d[s].length, 0);
   return {
     app: 'nihongo',
     version: 1,
     exported: new Date().toISOString(),
-    counts: { cards: cards.length, reviews: reviews.length, saved: saved.length },
-    cards, reviews, saved, progress, settings,
+    counts: { cards: sum('cards'), reviews: sum('reviews'), saved: sum('saved') },
+    cards: first.cards,
+    reviews: first.reviews,
+    saved: first.saved,
+    progress: first.progress,
+    settings: first.settings,
+    ...(Object.keys(langs).length ? { langs } : {}),
   };
 }
 
 /**
- * Merge a backup into the current database.
+ * Merge a backup into the databases it came from.
  * @param {object} data an object produced by exportAll()
  * @param {'merge'|'replace'} mode merge keeps whichever card was reviewed most recently
  */
 export async function importAll(data, mode = 'merge') {
   if (!data || data.app !== 'nihongo') throw new Error('Not a nihongo backup file');
-  ['cards', 'saved', 'progress', 'settings', 'reviews'].forEach(bump);
-  const stores = ['cards', 'saved', 'progress', 'settings'];
-  if (mode === 'replace') {
-    await open();
-    if (db) {
-      const t = db.transaction([...stores, 'reviews'], 'readwrite');
-      [...stores, 'reviews'].forEach((s) => t.objectStore(s).clear());
-      await new Promise((res, rej) => { t.oncomplete = res; t.onerror = () => rej(t.error); t.onabort = () => rej(t.error); });
-    }
-  }
-  for (const s of stores) {
-    const incoming = data[s] || [];
-    if (mode === 'merge' && s === 'cards') {
-      const existing = new Map((await all('cards')).map((c) => [c.key, c]));
-      const merged = incoming.map((c) => {
-        const cur = existing.get(c.key);
-        return !cur || (c.lastReview ?? 0) > (cur.lastReview ?? 0) ? c : cur;
-      });
-      const untouched = [...existing.values()].filter((c) => !incoming.some((i) => i.key === c.key));
-      await putMany('cards', [...merged, ...untouched]);
+  STORES.forEach(bump);
+  const parts = { [FIRST]: data, ...(data.langs || {}) };
+  for (const [id, part] of Object.entries(parts)) {
+    if (!LANGS[id] || !STORES.some((s) => part[s]?.length)) continue;
+    if (id === L.id) {
+      await open();
+      if (db) await importInto(db, part, mode);
+      else for (const s of STORES) for (const r of part[s] || []) mem.set(memKey(s, r.key ?? r.id), r);
     } else {
-      await putMany(s, incoming);
-    }
-  }
-  if (data.reviews?.length) {
-    await open();
-    if (db) {
-      const t = db.transaction('reviews', 'readwrite');
-      const st = t.objectStore('reviews');
-      // The store has keyPath 'id' with autoIncrement. Passing `id: undefined`
-      // does NOT trigger the key generator — the property is present, so the
-      // key path evaluates to undefined and IndexedDB throws DataError. The
-      // property has to be absent entirely.
-      for (const r of data.reviews) {
-        const row = { ...r };
-        delete row.id;
-        st.put(row);
+      const other = (await peers()).find((p) => p.id === id);
+      if (other) await importInto(other.db, part, mode);
+      else {
+        // Restoring onto a phone that has not opened this language yet.
+        const d = await openDb(LANGS[id].db, LANGS[id]);
+        try { await importInto(d, part, mode); } finally { d.close(); }
+        peersP = null;
       }
-      await new Promise((res, rej) => { t.oncomplete = res; t.onerror = () => rej(t.error); t.onabort = () => rej(t.error); });
     }
   }
   settingsCache.clear();
+  for (const k of SHARED) { try { localStorage.removeItem(`nihongo:set:${k}`); } catch { /* optional */ } }
   return true;
+}
+
+const settled = (t) => new Promise((res, rej) => {
+  t.oncomplete = res;
+  t.onerror = () => rej(t.error);
+  t.onabort = () => rej(t.error);
+});
+
+async function importInto(d, data, mode) {
+  if (mode === 'replace') {
+    const t = d.transaction(STORES, 'readwrite');
+    STORES.forEach((s) => t.objectStore(s).clear());
+    await settled(t);
+  }
+  const cur = new Map((await wrap(d.transaction('cards').objectStore('cards').getAll())).map((c) => [c.key, c]));
+  const t = d.transaction(STORES, 'readwrite');
+  for (const s of STORES) {
+    const st = t.objectStore(s);
+    for (const row of data[s] || []) {
+      if (s === 'cards') {
+        const mine = cur.get(row.key);
+        if (mode === 'merge' && mine && (row.lastReview ?? 0) <= (mine.lastReview ?? 0)) continue;
+        st.put(row);
+      } else if (s === 'reviews') {
+        // The store has keyPath 'id' with autoIncrement. Passing `id: undefined`
+        // does NOT trigger the key generator — the property is present, so the
+        // key path evaluates to undefined and IndexedDB throws DataError. The
+        // property has to be absent entirely.
+        const r = { ...row };
+        delete r.id;
+        st.put(r);
+      } else st.put(row);
+    }
+  }
+  await settled(t);
 }

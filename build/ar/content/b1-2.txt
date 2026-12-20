@@ -1,0 +1,249 @@
+## People and society
+شَخْصِيَّة|personality; character|n
+عَلَاقَة|relationship; connection|n
+صَدَاقَة|friendship|n
+ثِقَة|trust; confidence|n
+اِحْتِرَام|respect|n
+مُجْتَمَع|society; community|n
+مُوَاطِن|citizen|n
+جِنْسِيَّة|nationality|n
+سُكَّان|inhabitants; population|n
+عُضْو|member; organ|n
+جَمْعِيَّة|association|n
+ثَقَافَة|culture|n
+عَادَة|habit; custom|n
+تَقْلِيد|tradition; imitation|n
+قَانُون|law|n
+حُكُومَة|government|n
+دَوْلَة|state; country|n
+وَزِير|minister|n
+سِيَاسَة|politics; policy|n
+اِنْتِخَاب|election; choice|n
+حُرِّيَّة|freedom|n
+عَدَالَة|justice|n
+سَلَام|peace|n
+حَرْب|war|n
+جَيْش|army|n
+جُنْدِيّ|soldier|n
+عَدُوّ|enemy|n
+سِلَاح|weapon|n
+لِصّ|thief|n
+جَرِيمَة|crime|n
+سِجْن|prison|n
+مَحْكَمَة|court (of law)|n
+قَاضٍ|judge|n
+ضَحِيَّة|victim|n
+شَاهِد|witness|n
+قَائِد|leader; commander|n
+بَطَل|hero; champion|n
+فَنَّان|artist|n
+مُؤَلِّف|author|n
+شَاعِر|poet|n
+عَالِم|scientist; scholar|n
+مُتَرْجِم|translator|n
+صُحُفِيّ|journalist|n
+مُسَافِر|traveller; passenger|n
+رَاكِب|passenger; rider|n
+طَيَّار|pilot|n
+فَلَّاح|farmer|n
+طَبَّاخ|cook|n
+حَلَّاق|barber|n
+خَادِم|servant|n
+جِيل|generation|n
+طُفُولَة|childhood|n
+شَبَاب|youth; young people|n
+مِيلَاد|birth|n
+مَوْت|death|n
+زِفَاف|wedding|n
+طَلَاق|divorce|n
+حَفِيد|grandson|n
+تَوْأَم|twin|n
+يَتِيم|orphan|n
+## Work, money, study
+عَقْد|contract; decade|n
+خِدْمَة|service|n
+تِجَارَة|trade; commerce|n
+صِنَاعَة|industry|n
+زِرَاعَة|agriculture|n
+اِقْتِصَاد|economy|n
+سِيَاحَة|tourism|n
+مِيزَانِيَّة|budget|n
+ضَرِيبَة|tax|n
+رِبْح|profit|n
+خَسَارَة|loss|n
+دَيْن|debt|n
+قَرْض|loan|n
+بِضَاعَة|goods; merchandise|n
+مُنْتَج|product|n
+عَمِيل|client; agent|n
+إِعْلَان|advertisement; announcement|n
+خِبْرَة|experience; expertise|n
+مَهَارَة|skill|n
+تَدْرِيب|training|n
+مُقَابَلَة|interview; meeting|n
+فُرْصَة|opportunity; chance|n
+هَدَف|goal; aim|n
+خُطَّة|plan|n
+قَرَار|decision|n
+نَجَاح|success|n
+فَشَل|failure|n
+جُهْد|effort|n
+تَقْرِير|report|n
+مَقَال|article|n
+وَثِيقَة|document|n
+مِلَفّ|file|n
+نُسْخَة|copy; version|n
+تَوْقِيع|signature|n
+بَحْث|research; search|n
+تَجْرِبَة|experience; experiment|n
+مُخْتَبَر|laboratory|n
+مُحَاضَرَة|lecture|n
+كُلِّيَّة|college; faculty|n
+مِنْحَة|scholarship; grant|n
+تَعْلِيم|education; teaching|n
+أَدَب|literature; good manners|n
+رِوَايَة|novel|n
+قَصِيدَة|poem|n
+تَرْجَمَة|translation|n
+لَهْجَة|dialect; accent|n
+قَوَاعِد|grammar; rules|n
+تَعْبِير|expression|n
+مَوْضُوع|topic; subject|n
+نِقَاش|discussion|n
+مُحَادَثَة|conversation|n
+نَصِيحَة|advice|n
+اِقْتِرَاح|suggestion|n
+مُلَاحَظَة|remark; note|n
+إِجَازَة|leave; holiday|n
+زِيّ|uniform; outfit|n
+## Feelings and mind
+شُعُور|feeling|n
+فَرَح|joy|n
+حُزْن|sadness|n
+غَضَب|anger|n
+قَلَق|worry; anxiety|n
+مَلَل|boredom|n
+رَغْبَة|desire; wish|n
+عَقْل|mind; reason|n
+رُوح|spirit; soul|n
+ذَاكِرَة|memory|n
+ذِكْرَى|memory; anniversary|n
+خَيَال|imagination; fiction|n
+ذَكَاء|intelligence|n
+صَبْر|patience|n
+شَجَاعَة|courage|n
+صِدْق|honesty|n
+كَذِب|lying; lies|n
+سِرّ|secret|n
+مُفَاجَأَة|surprise|n
+مِزَاج|mood|n
+ضَغْط|pressure|n
+رَاحَة|rest; comfort|n
+اِهْتِمَام|interest; attention|n
+قُوَّة|strength; power|n
+ضَعْف|weakness|n
+## Nature and world
+طَبِيعَة|nature|n
+بِيئَة|environment|n
+حَيَوَان|animal|n
+نَبَات|plant|n
+عُشْب|grass|n
+وَادٍ|valley|n
+سَاحِل|coast|n
+مَوْج|waves|n
+شَلَّال|waterfall|n
+صَخْرَة|rock|n
+أَسَد|lion|n
+ذِئْب|wolf|n
+فِيل|elephant|n
+قِرْد|monkey|n
+حِمَار|donkey|n
+بَقَرَة|cow|n
+خَرُوف|sheep|n
+مَاعِز|goats|n
+أَرْنَب|rabbit|n
+فَأْر|mouse|n
+ثُعْبَان|snake|n
+سُلَحْفَاة|tortoise; turtle|n
+ذُبَاب|flies|n
+نَحْل|bees|n
+نَمْل|ants|n
+دُبّ|bear|n
+زِلْزَال|earthquake|n
+فَيَضَان|flood|n
+جَفَاف|drought|n
+حَرِيق|fire (a blaze)|n
+رَعْد|thunder|n
+بَرْق|lightning|n
+ضَبَاب|fog|n
+ظِلّ|shade; shadow|n
+نُور|light|n
+ظَلَام|darkness|n
+فَضَاء|space|n
+كَوْكَب|planet|n
+نَهَار|daytime|n
+غُرُوب|sunset|n
+شُرُوق|sunrise|n
+مَوْسِم|season|n
+تُرَاب|dust; soil|n
+خَشَب|wood|n
+حَدِيد|iron|n
+زُجَاج|glass|n
+مَعْدِن|metal|n
+بِلَاسْتِيك|plastic|n
+قُطْن|cotton|n
+نَفْط|oil; petroleum|n
+غَاز|gas|n
+طَاقَة|energy|n
+## Things and places
+آلَة|machine; instrument|n
+جِهَاز|device; apparatus|n
+أَدَاة|tool|n
+مُحَرِّك|engine|n
+بَطَّارِيَّة|battery|n
+شَاشَة|screen|n
+لَوْحَة|painting; sign; board|n
+زَاوِيَة|corner; angle|n
+سَاحَة|yard; square|n
+حَيّ|neighbourhood; alive|n
+ضَاحِيَة|suburb|n
+رِيف|countryside|n
+مَزْرَعَة|farm|n
+قَصْر|palace|n
+قَلْعَة|castle; citadel|n
+بُرْج|tower|n
+هَرَم|pyramid|n
+سُور|wall (of a city)|n
+نَفَق|tunnel|n
+مَمَرّ|corridor; passage|n
+مَدْخَل|entrance|n
+مَخْرَج|exit|n
+بَوَّابَة|gate|n
+مَقْعَد|seat|n
+سَطْح|surface; roof|n
+حَبْل|rope|n
+خَيْط|thread|n
+إِبْرَة|needle|n
+مِقَصّ|scissors|n
+مِطْرَقَة|hammer|n
+غِطَاء|cover; lid; blanket|n
+سَجَّادَة|carpet|n
+سِتَارَة|curtain|n
+شَمْعَة|candle|n
+مُجَوْهَرَات|jewellery|n
+عِطْر|perfume|n
+جِلْد|skin; leather|n
+قُمَاش|cloth; fabric|n
+شَاحِنَة|lorry; truck|n
+دَرَّاجَة نَارِيَّة|motorcycle|phr
+مُرُور|traffic; passing|n
+رُخْصَة|licence; permit|n
+بَهَارَات|spices|n
+دَقِيق|flour; precise|n
+فُلْفُل|pepper|n
+عَدَس|lentils|n
+حِمَّص|chickpeas; hummus|n
+مُكَسَّرَات|nuts|n
+وَصْفَة|recipe; prescription|n
+مِقْلَاة|frying pan|n
+فُرْن|oven|n

@@ -1,0 +1,22 @@
+# id: mTJBObhHuIc
+# lv: A2
+# title: Nothing new (Egyptian)
+# topic: everyday
+
+{1:إِزَّيَّك}؟ {2:عَامِل إِيه}؟ – {3:الْحَمْدُ لِلّٰه}. {4:إِنْتِ} {5:عاملة إِيه}؟
+{1:Hi}, {2:how are you doing}? – {3:Good, thank God}. {5:How are} {4:you}?
+
+{1:وَاللّٰه} {2:مَفِيش} {3:جديد}.
+{1:Honestly}, {2:nothing} {3:new}.
+
+{1:بِجَدّ}؟ {2:بِتْهَزَّرِي}! {3:إِزَّاي} {4:مَفِيش} {5:جديد}؟
+{1:Really}? {2:You're joking}! {3:How can there be} {4:nothing} {5:new}?
+
+{1:وَاللّٰه} {2:مَفِيش} {3:جديد}. {4:كلّ يوم} {5:نَفْس} {6:الْحَاجَة}، {7:نَفْس} {8:اليوم}، {9:مَفِيش} {10:جديد}.
+{1:Honestly}, {2:nothing} {3:new}. {4:Every day} {5:the same} {6:thing}, {7:the same} {8:day}, {9:nothing} {10:new}.
+
+{1:مَبْتِزْهَقِيش}؟ – {2:بَزْهَق} {3:وَاللّٰه}، {4:بَسّ يَعْنِي}…
+{1:Don't you get bored}? – {3:Honestly}, {2:I do}, {4:but well}…
+
+{1:يَلَّا} {2:عادي}، {3:مِشْ مُشْكِلَة}، {4:حصل خير}.
+{1:Oh well}, {2:it's fine}, {3:no problem}, {4:no harm done}.

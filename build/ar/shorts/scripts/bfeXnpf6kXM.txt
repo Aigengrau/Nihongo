@@ -1,0 +1,16 @@
+# id: bfeXnpf6kXM
+# lv: A1
+# title: Who ate the fish?
+# topic: food
+
+{1:هَلْ} {2:أَكَلْتِ} {3:السَّمَك}؟
+{1:Did} {2:you eat} {3:the fish}?
+
+{1:لَا}، {2:شَرِبْتُ} {3:قَهْوَةً} {4:فَقَطْ}.
+{1:No}, {2:I} {4:only} {2:drank} {3:coffee}.
+
+{1:وَمَنْ} {2:أَكَلَ} {3:السَّمَك}؟
+{1:Then who} {2:ate} {3:the fish}?
+
+{1:قِطُّكِ} {2:مَايْكِي}.
+{1:Your cat}, {2:Mikey}.

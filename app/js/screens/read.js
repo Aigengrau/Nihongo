@@ -4,11 +4,12 @@ import * as data from '../data.js';
 import * as store from '../store.js';
 import { esc, tappable, bindWordTaps, toast, speak, canSpeak, loadFurigana, knownWords } from '../ui.js';
 import * as dict from '../dict.js';
+import { L } from '../lang/index.js';
 
 const CHEV = `<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
 export async function list({ params, view, setChrome }) {
-  const lv = params[0] || (await store.setting('level', 'N5'));
+  const lv = params[0] || (await store.setting('level', L.levels[0]));
   setChrome({ title: 'Read', back: true });
   const stories = (await data.storyIndex()).filter((s) => s.lv === lv);
 
@@ -25,8 +26,8 @@ export async function list({ params, view, setChrome }) {
     </a>
 
     <a class="tile" href="#/read/s/paste" style="margin-top:9px">
-      <span class="tile-ico">貼</span>
-      <span class="tile-main"><span class="tile-title">Paste Japanese text</span>
+      <span class="tile-ico">${L.icon.paste}</span>
+      <span class="tile-main"><span class="tile-title">${esc(L.paste.tile)}</span>
         <span class="tile-sub">Anything at all — subtitles, an article, a message from work</span></span>
       <span class="tile-end">${CHEV}</span>
     </a>
@@ -34,7 +35,7 @@ export async function list({ params, view, setChrome }) {
     <h2 class="section-title">Short stories</h2>
     ${stories.length ? `<div class="stack">${stories.map((s) => `
       <a class="tile" href="#/read/s/${esc(s.id)}">
-        <span class="tile-ico">読</span>
+        <span class="tile-ico">${L.icon.read}</span>
         <span class="tile-main"><span class="tile-title">${esc(s.title)}</span>
           <span class="tile-sub">${s.lines ?? ''} lines${s.topic ? ` · ${esc(s.topic)}` : ''}</span></span>
         <span class="tile-end">${CHEV}</span></a>`).join('')}</div>`
@@ -58,20 +59,20 @@ export async function reader({ params, view, setChrome }) {
     catch { view.innerHTML = `<div class="empty"><p>Story not found.</p></div>`; return; }
   }
   if (!doc.lines.length) {
-    view.innerHTML = `<div class="empty"><div class="empty-mark">読</div>
+    view.innerHTML = `<div class="empty"><div class="empty-mark">${L.icon.read}</div>
       <p>Nothing to read here yet.</p></div>`;
     return;
   }
 
   let showEn = false;
-  let showFuri = (await store.setting('furigana', 'auto')) !== 'never';
+  let showFuri = (await store.setting('furigana', L.marks.start)) !== 'never';
   const render = () => {
     view.innerHTML = `
       <div class="spread">
         <div><h2 style="font-size:17px">${esc(doc.title)}</h2>
           <p class="small faint">${esc(doc.subtitle || `${doc.lines.length} sentences`)}</p></div>
         <div class="row" style="gap:6px">
-          <button class="btn btn-sm" id="toggleFuri" aria-pressed="${showFuri}" lang="ja">ふり</button>
+          <button class="btn btn-sm" id="toggleFuri" aria-pressed="${showFuri}" aria-label="${esc(L.marks.title)}" ${L.attr}>${L.marks.button}</button>
           <button class="btn btn-sm" id="toggleEn" aria-pressed="${showEn}">${showEn ? 'Hide EN' : 'Show EN'}</button>
         </div>
       </div>
@@ -80,7 +81,7 @@ export async function reader({ params, view, setChrome }) {
       <div class="stack" id="lines" style="margin-top:6px">
         ${doc.lines.map((l, n) => `
           <div class="card" data-n="${n}">
-            <div class="jp-md" lang="ja">${tappable(l.ja, { furigana: showFuri, knownMap: known })}</div>
+            <div class="jp-md" ${L.attr}>${tappable(l.ja, { furigana: showFuri, knownMap: known })}</div>
             <div class="ex-en" data-en style="${showEn ? '' : 'display:none'}">${esc(l.en || '')}</div>
             <div class="row" style="margin-top:8px;gap:6px">
               ${canSpeak() ? `<button class="btn btn-sm" data-say="${esc(l.ja)}">🔊</button>` : ''}
@@ -107,12 +108,12 @@ export async function reader({ params, view, setChrome }) {
 }
 
 /**
- * Paste anything Japanese and read it with the same tap-to-look-up machinery:
+ * Paste anything and read it with the same tap-to-look-up machinery:
  * a subtitle file, a news article, a message from a colleague, song lyrics.
  * Works offline and covers every case the bundled content does not.
  */
 async function paste({ view, setChrome }) {
-  setChrome({ title: 'Paste Japanese', back: true });
+  setChrome({ title: L.paste.title, back: true });
   const [last, known] = await Promise.all([
     store.get('progress', 'pasted').then((r) => r?.text || ''),
     knownWords(),
@@ -122,15 +123,15 @@ async function paste({ view, setChrome }) {
     // Split on sentence enders but keep them, then fall back to line breaks.
     const lines = text
       .split(/\n+/)
-      .flatMap((para) => para.split(/(?<=[。！？!?])/))
+      .flatMap((para) => para.split(L.sentenceSplit))
       .map((s) => s.trim())
       .filter(Boolean);
 
     view.innerHTML = `
-      <label class="small faint" for="src">Paste Japanese text — subtitles, an article, a message</label>
-      <textarea id="src" class="search" rows="4" lang="ja"
+      <label class="small faint" for="src">Paste ${L.name} text — subtitles, an article, a message</label>
+      <textarea id="src" class="search" rows="4" ${L.attr}
         style="min-height:96px;padding:12px;margin-top:6px;line-height:1.6;font-family:var(--jp)"
-        placeholder="ここに日本語を貼り付けてください。">${esc(text)}</textarea>
+        placeholder="${L.paste.placeholder}">${esc(text)}</textarea>
       <div class="row" style="margin-top:8px;gap:8px">
         <button class="btn btn-block btn-primary" id="go">Read it</button>
         ${text ? '<button class="btn btn-sm" id="clear">Clear</button>' : ''}
@@ -139,7 +140,7 @@ async function paste({ view, setChrome }) {
         <p class="small faint" style="margin:14px 2px">${lines.length} sentences · tap any word</p>
         <div class="stack" id="lines">
           ${lines.map((l, n) => `<div class="card" data-n="${n}">
-            <div class="jp-md" lang="ja">${tappable(l, { knownMap: known })}</div>
+            <div class="jp-md" ${L.attr}>${tappable(l, { knownMap: known })}</div>
             ${canSpeak() ? `<div class="row" style="margin-top:8px"><button class="btn btn-sm" data-say="${esc(l)}">🔊</button></div>` : ''}
           </div>`).join('')}
         </div>` : ''}

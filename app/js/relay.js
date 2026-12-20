@@ -42,6 +42,9 @@ export async function state() {
 async function save(patch) {
   const next = { ...(await state()), ...patch, key: KEY };
   await store.put('progress', next);
+  // The phone has one address, whatever language is open: every language's
+  // database is told, so none of them starts delivering the same reminders again.
+  for (const p of await store.peers().catch(() => [])) await p.put('progress', next);
   return next;
 }
 
@@ -145,4 +148,5 @@ export async function forget() {
   const sub = await subscription().catch(() => null);
   await sub?.unsubscribe().catch(() => {});
   await store.del('progress', KEY);
+  for (const p of await store.peers().catch(() => [])) await p.del('progress', KEY);
 }

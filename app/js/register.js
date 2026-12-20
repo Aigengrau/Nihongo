@@ -12,19 +12,14 @@
 import * as store from './store.js';
 import * as dict from './dict.js';
 import { resetTokenizerCache } from './tokenize.js';
+import { L } from './lang/index.js';
 
-export const LABELS = {
-  casual: { name: 'Casual', hint: 'Plain / spoken form — friends, not clients.', misc: 'col' },
-  kansai: { name: 'Kansai', hint: 'Kansai dialect 関西弁 — Osaka, Kyoto, Kobe.', misc: 'ksb' },
-  tohoku: { name: 'Tohoku', hint: 'Tohoku dialect 東北弁.', misc: 'thb' },
-  hokkaido: { name: 'Hokkaido', hint: 'Hokkaido dialect.', misc: 'hob' },
-  hakata: { name: 'Hakata', hint: 'Hakata / Kyushu dialect 博多弁.', misc: 'kyu' },
-  nagoya: { name: 'Nagoya', hint: 'Nagoya dialect 名古屋弁.', misc: 'dialect' },
-  hiroshima: { name: 'Hiroshima', hint: 'Hiroshima dialect 広島弁.', misc: 'dialect' },
-  okinawa: { name: 'Okinawa', hint: 'Okinawan / うちなーぐち.', misc: 'rkb' },
-};
+/** The spelling a form is filed under: Arabic leaves its vowels out. */
+const keyOf = L.register.key || ((s) => s);
 
-export const DIALECTS = ['kansai', 'tohoku', 'hokkaido', 'hakata', 'nagoya', 'hiroshima', 'okinawa'];
+export const LABELS = L.register.labels;
+/** Every tag that can be switched on, in the order Settings lists them. */
+export const TAGS = L.register.tags;
 
 let index = null;
 let enabled = null;
@@ -32,13 +27,11 @@ let enabled = null;
 async function loadIndex() {
   if (index) return index;
   try {
-    index = await fetch('./data/register.json').then((r) => r.json());
+    index = await fetch(`${L.data}/register.json`).then((r) => r.json());
   } catch { index = {}; }
   teachDictionary(index);
   return index;
 }
-
-const GODAN = { う: 'v5u', く: 'v5k', ぐ: 'v5g', す: 'v5s', つ: 'v5t', ぬ: 'v5n', ぶ: 'v5b', む: 'v5m', る: 'v5r' };
 
 /**
  * Most dialect words are not in the everyday dictionary the app carries —
@@ -49,14 +42,14 @@ const GODAN = { う: 'v5u', く: 'v5k', ぐ: 'v5g', す: 'v5s', つ: 'v5t', ぬ:
  */
 function teachDictionary(idx) {
   const extra = [];
-  for (const [form, row] of Object.entries(idx || {})) {
+  for (const [k, row] of Object.entries(idx || {})) {
     if (!row?.en) continue;
-    const verb = /^to /.test(row.en) && GODAN[form.slice(-1)];
-    const adj = !verb && /い$/.test(form) && !/^to /.test(row.en);
+    const form = row.form || k;
     extra.push({
       form,
       gloss: row.en,
-      pos: [verb || (adj ? 'adj-i' : 'exp')],
+      reading: row.r || '',
+      pos: L.register.pos(form, row.en),
       misc: [...new Set(row.t.map((t) => LABELS[t]?.misc).filter(Boolean))],
     });
   }
@@ -64,11 +57,11 @@ function teachDictionary(idx) {
   resetTokenizerCache();
 }
 
-/** Which tags the learner has asked to see. Defaults to casual + Kansai. */
+/** Which tags the learner has asked to see. Japanese starts with casual + Kansai. */
 export async function enabledTags() {
   if (enabled) return enabled;
   const saved = await store.setting('registerTags', null);
-  enabled = new Set(saved ?? ['casual', 'kansai']);
+  enabled = new Set(saved ?? L.register.on);
   return enabled;
 }
 
@@ -91,7 +84,7 @@ export async function ready() {
 export function markOf(surface, base) {
   if (!index || !enabled?.size) return null;
   for (const key of [surface, base]) {
-    const row = key && index[key];
+    const row = key && index[keyOf(key)];
     if (!row) continue;
     const tag = row.t.find((t) => enabled.has(t));
     if (tag) return { tag, en: row.en, note: row.note, src: row.src };
@@ -104,7 +97,7 @@ export function all() {
   if (!index) return [];
   return Object.entries(index)
     .map(([form, r]) => ({ form, ...r }))
-    .sort((a, b) => a.t[0].localeCompare(b.t[0]) || a.form.localeCompare(b.form, 'ja'));
+    .sort((a, b) => a.t[0].localeCompare(b.t[0]) || a.form.localeCompare(b.form, L.id));
 }
 
 /**

@@ -10,15 +10,17 @@
 //   node build/bake-videos.mjs            # bake everything missing
 //   node build/bake-videos.mjs --limit 20 # bake the next 20 only
 //   node build/bake-videos.mjs --level N5
+//   node build/bake-videos.mjs --lang ar  # the Arabic ones (build/ar/videos.mjs lists them)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchSubs } from './lib/yt.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const CATALOG = path.join(ROOT, 'build', 'research', 'videos-verified.json');
-const OUTDIR = path.join(ROOT, 'build', 'content', 'videos');
-const FAILLOG = path.join(ROOT, 'build', 'content', 'videos-failed.json');
+const LANG = process.argv.includes('--lang') ? process.argv[process.argv.indexOf('--lang') + 1] : 'ja';
+const [CATALOG, OUTDIR, FAILLOG] = (LANG === 'ja'
+  ? ['research/videos-verified.json', 'content/videos', 'content/videos-failed.json']
+  : [`${LANG}/content/videos.json`, `${LANG}/content/videos`, `cache/${LANG}/videos-failed.json`]).map((p) => path.join(ROOT, 'build', p));
 
 const arg = (name, def = null) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -43,7 +45,7 @@ let ok = 0, bad = 0;
 for (const [n, v] of todo.entries()) {
   const label = `[${n + 1}/${todo.length}] ${v.level} ${v.id} ${(v.title || '').slice(0, 44)}`;
   try {
-    const r = await fetchSubs(v.id);
+    const r = await fetchSubs(v.id, LANG);
     if (!r.ok || !r.cues?.length) {
       bad++;
       failed[v.id] = { reason: r.reason || 'no cues', at: new Date().toISOString() };

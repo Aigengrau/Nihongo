@@ -1,0 +1,16 @@
+# id: jU4xhZLUu-Q
+# lv: B2
+# title: The killer disease
+# topic: history
+
+{1:تَخَيَّلُوا} {2:أَنَّكُمْ} {3:تَعِيشُونَ} {4:فِي الْقَرْنِ} {5:الثَّامِنَ عَشَرَ}
+{1:Imagine} {2:that you're} {3:living} {4:in the} {5:eighteenth} {4:century},
+
+{1:فِي مَدِينَةٍ} {2:صَغِيرَةٍ} {3:يَغْزُوهَا} {4:وَبَاءُ} {5:الْجُدَرِيِّ} {6:الْقَاتِل}.
+{1:in a} {2:small} {1:town} {3:invaded by} {4:an epidemic of} {6:deadly} {5:smallpox}.
+
+{1:الْأَطْفَالُ} {2:يُصَابُونَ} {3:بِالْبُثُورِ} {4:الْحَمْرَاءِ} {5:الْمُؤْلِمَةِ}
+{1:Children} {2:break out} {3:in} {5:painful} {4:red} {3:blisters},
+
+{1:وَيَمُوتُ} {2:الْآلَافُ} {3:فِي كُلِّ} {4:مَوْجَةِ} {5:تَفَشٍّ} {6:جَدِيدَة}.
+and {2:thousands} {1:die} {3:in every} {6:new} {4:wave of} {5:the outbreak}.

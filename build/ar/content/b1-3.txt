@@ -1,0 +1,171 @@
+## Describing
+أَسَاسِيّ|basic; essential|adj
+رَئِيسِيّ|main|adj
+حَقِيقِيّ|real; true|adj
+عَادِيّ|ordinary; normal|adj
+طَبِيعِيّ|natural; normal|adj
+مَحَلِّيّ|local|adj
+عَالَمِيّ|global; world-|adj
+دُوَلِيّ|international|adj
+رَسْمِيّ|official; formal|adj
+حَدِيث|modern; recent|adj
+حَالِيّ|current; present|adj
+سَابِق|previous; former|adj
+تَالٍ|next; following|adj
+نِهَائِيّ|final|adj
+تَقْلِيدِيّ|traditional|adj
+شَعْبِيّ|popular; folk|adj
+دِينِيّ|religious|adj
+سِيَاسِيّ|political; a politician|adj
+اِجْتِمَاعِيّ|social; sociable|adj
+اِقْتِصَادِيّ|economic|adj
+طِبِّيّ|medical|adj
+صِحِّيّ|healthy; health-|adj
+رِيَاضِيّ|sporting; athletic; athlete|adj
+عَسْكَرِيّ|military|adj
+مُسْلِم|Muslim|adj
+مَسِيحِيّ|Christian|adj
+مِصْرِيّ|Egyptian|adj
+لُبْنَانِيّ|Lebanese|adj
+سُورِيّ|Syrian|adj
+يَابَانِيّ|Japanese|adj
+أَمْرِيكِيّ|American|adj
+إِنْجْلِيزِيّ|English|adj
+فَرَنْسِيّ|French|adj
+رُوسِيّ|Russian|adj
+شَرِيف|noble; honourable|adj
+صَادِق|honest; truthful|adj
+كَاذِب|lying; false; a liar|adj
+مُخْلِص|loyal; sincere|adj
+أَمِين|trustworthy; honest|adj
+مُهَذَّب|polite|adj
+وَقِح|rude|adj
+خَجُول|shy|adj
+جَرِيء|bold|adj
+مَغْرُور|arrogant|adj
+مُتَوَاضِع|modest|adj
+عَنِيد|stubborn|adj
+صَبُور|patient|adj
+جَادّ|serious|adj
+مُضْحِك|funny|adj
+غَبِيّ|stupid|adj
+حَكِيم|wise|adj
+مَاهِر|skilful|adj
+خَبِير|expert|adj
+مَوْهُوب|talented|adj
+نَشِيط|active; energetic|adj
+مُتْعِب|tiring|adj
+مُرِيح|comfortable|adj
+مُزْعِج|annoying|adj
+مُخِيف|frightening|adj
+مُدْهِش|amazing|adj
+جَذَّاب|attractive|adj
+قَبِيح|ugly|adj
+أَنِيق|elegant|adj
+مُلَوَّن|coloured; colourful|adj
+مُعَقَّد|complicated|adj
+مُبَاشِر|direct; live|adj
+مُؤَقَّت|temporary|adj
+دَائِم|permanent; lasting|adj
+نَادِر|rare|adj
+كَافٍ|enough; sufficient|adj
+زَائِد|extra; excessive|adj
+نَاقِص|incomplete; lacking|adj
+شَدِيد|intense; severe|adj
+حَادّ|sharp; acute|adj
+نَاعِم|soft; smooth|adj
+خَشِن|rough|adj
+صُلْب|hard; solid|adj
+رَقِيق|thin; delicate|adj
+سَمِيك|thick|adj
+مُسْتَقِيم|straight|adj
+مُسْتَدِير|round|adj
+مَكْسُور|broken|adj
+مَفْقُود|missing; lost|adj
+ضَائِع|lost|adj
+مَسْمُوح|allowed|adj
+مَمْنُوع|forbidden|adj
+مَسْؤُول|responsible; an official|adj
+مُسْتَعِدّ|ready; prepared|adj
+مُحْتَاج|in need|adj
+فَخُور|proud|adj
+مُحْرَج|embarrassed|adj
+مُتَحَمِّس|excited; enthusiastic|adj
+غَيُور|jealous|adj
+مَحْظُوظ|lucky|adj
+عَارٍ|naked; bare|adj
+أَعْمَى|blind|adj
+أَصَمّ|deaf|adj
+أَصْلَع|bald|adj
+أَشْقَر|blond|adj
+أَسْمَر|brown-skinned; tanned|adj
+أَيْمَن|right (side)|adj
+أَيْسَر|left (side)|adj
+شَمَالِيّ|northern|adj
+جَنُوبِيّ|southern|adj
+شَرْقِيّ|eastern|adj
+غَرْبِيّ|western|adj
+دَاخِلِيّ|internal; domestic|adj
+خَارِجِيّ|external; foreign|adj
+سَلْبِيّ|negative; passive|adj
+إِيجَابِيّ|positive|adj
+مُتَوَسِّط|average; medium|adj
+مُتَوَفِّر|available|adj
+سَادِس|sixth|adj
+سَابِع|seventh|adj
+ثَامِن|eighth|adj
+تَاسِع|ninth|adj
+عَاشِر|tenth|adj
+ثُلُث|a third|n
+نِسْبَة|percentage; proportion|n
+مِسَاحَة|area; space|n
+مَسَافَة|distance|n
+اِرْتِفَاع|height; rise|n
+طُول|length; height|n
+عَرْض|width; offer; show|n
+وَزْن|weight|n
+حَجْم|size; volume|n
+شَكْل|shape; form|n
+كَمِّيَّة|quantity|n
+زِيَادَة|increase|n
+نَقْص|lack; shortage|n
+حَدّ|limit; edge|n
+مُسْتَوًى|level|n
+مَرْحَلَة|stage; phase|n
+خُطْوَة|step|n
+حَالَة|state; condition; case|n
+وَضْع|situation; position|n
+أَمْر|matter; order|n
+شَأْن|matter; affair|n
+نُقْطَة|point; dot|n
+حَلّ|solution|n
+سَبِيل|way; path|n
+وَسِيلَة|means; medium|n
+فَائِدَة|benefit; use|n
+ضَرَر|harm; damage|n
+خَطَر|danger|n
+أَمَان|safety|n
+حَاجَة|need|n
+أَهَمِّيَّة|importance|n
+تَأْثِير|influence; effect|n
+تَغْيِير|change|n
+تَطَوُّر|development|n
+مُسْتَقْبَل|future|n
+حَاضِر|present; (as a reply) certainly|adj
+فَتْرَة|period|n
+مُدَّة|duration; period|n
+دَوْر|role; turn|n
+حَدَث|event|n
+حَرَكَة|movement|n
+مُشَاهَدَة|watching; viewing|n
+لِقَاء|meeting; encounter|n
+مَعْرِفَة|knowledge|n
+دُخُول|entry; entering|n
+خُرُوج|exit; going out|n
+وُصُول|arrival|n
+رُجُوع|return|n
+بَيْع|sale; selling|n
+شِرَاء|buying; purchase|n
+طَلَب|request; order|n
+رَدّ|reply; response|n
+اِتِّصَال|call; contact; connection|n

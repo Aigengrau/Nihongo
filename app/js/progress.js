@@ -1,6 +1,7 @@
 // Daily counters, streak, and the card inventory that drives Today.
 import * as store from './store.js';
 import { STATE, buildQueue, burySiblings, newCard } from './srs.js';
+import { L } from './lang/index.js';
 
 const DAY = 86400000;
 export const dayKey = (t = Date.now()) => {
@@ -191,7 +192,7 @@ export async function enrollKanji(level, kanjiList, limit = Infinity) {
     // means even when its level's data is not on the phone.
     add.push(newCard(key, `kanji:${level}`, {
       word: k.c, kanji: k.c, kanjiId: k.id, lv: level, ord: k.id,
-      reading: [...(k.on || []), ...(k.kun || [])].slice(0, 3).join('・'),
+      reading: L.char.cardReading(k),
       meaning: (k.m || []).slice(0, 3).join(', '),
     }));
   }

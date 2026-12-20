@@ -6,11 +6,12 @@
 // wrong here just offers to add it to your real deck.
 import * as data from '../data.js';
 import * as store from '../store.js';
-import { esc, ruby, toast, buzz, speak, canSpeak, openWordSheet, cycleSpeechRate, rateLabel } from '../ui.js';
+import { esc, wordHTML, wordPlain, toast, buzz, speak, canSpeak, openWordSheet, cycleSpeechRate, rateLabel } from '../ui.js';
 import { newCard } from '../srs.js';
 import { swipeable, swipeHint } from '../swipe.js';
 import { Picker, STRIKES, strikesHTML, rightFx, wrongFx, gameOverFx, best, recordRun } from '../quizgame.js';
-import { openKanjiSheet, onyomi, kunyomi, sayable, meaning as kanjiMeaning } from '../kanji.js';
+import { openKanjiSheet, sayable, meaning as kanjiMeaning } from '../kanji.js';
+import { L } from '../lang/index.js';
 
 export const MODES = [
   { id: 'list', label: 'List' },
@@ -29,18 +30,20 @@ function asCard(x, kind) {
     return {
       key: `kanji:${x.c}`,
       front: x.c,
-      frontRuby: null,
-      reading: [...onyomi(x, 2), ...kunyomi(x, 2)].join('・'),
+      plain: esc(x.c),        // as a question: no reading aid
+      full: esc(x.c),         // as an answer
+      reading: L.char.short(x),
       speak: sayable(x),
       meaning: kanjiMeaning(x),
-      sub: `${x.s ? `${x.s} strokes` : ''}`,
+      sub: L.char.sub(x),
       raw: x,
     };
   }
   return {
     key: `vocab:${x.id}`,
     front: x.w,
-    frontRuby: x.f,
+    plain: wordPlain(x),
+    full: wordHTML(x),
     reading: x.r,
     speak: { w: x.w, r: x.r || x.w },
     meaning: (x.m || []).slice(0, 3).join(', '),
@@ -85,9 +88,9 @@ function flashcards({ bar, cards, view, signal, openDetail, kind, lv }) {
         <button class="btn btn-sm" id="reshuffle">Shuffle</button>
       </div>
       <button class="review-card" id="face" style="width:100%;margin-top:10px">
-        <div class="jp-lg" lang="ja">${c.frontRuby && shown ? ruby(c.frontRuby, c.front) : esc(c.front)}</div>
+        <div class="jp-lg" ${L.attr}>${shown ? c.full : c.plain}</div>
         ${shown ? `
-          <div class="jp-md muted" lang="ja">${esc(c.reading)}</div>
+          <div class="jp-md muted" ${kind === 'kanji' ? L.attr : L.readingAttr}>${esc(c.reading)}</div>
           <div style="font-size:18px;font-weight:650">${esc(c.meaning)}</div>
           ${c.sub ? `<div class="small faint">${esc(c.sub)}</div>` : ''}
         ` : '<div class="small faint">tap to flip</div>'}
@@ -133,9 +136,8 @@ function flashcards({ bar, cards, view, signal, openDetail, kind, lv }) {
 function quiz({ bar, cards, view, signal, openDetail, kind, lv }) {
   const usable = cards.filter((c) => c.front && c.meaning);
   if (usable.length < 4) { view.innerHTML = `${bar}<div class="empty"><p>Not enough items to quiz.</p></div>`; return; }
-  const noun = kind === 'kanji' ? 'kanji' : 'words';
-  const id = `${noun}:${lv}`;
-  const label = `${lv} ${noun}`;
+  const id = `${kind === 'kanji' ? 'kanji' : 'words'}:${lv}`;
+  const label = `${lv} ${kind === 'kanji' ? L.char.many : 'words'}`;
   let picker, score, strikes, asked, missed, top, timer, over, cont;
   const disarm = () => { clearTimeout(timer); cont?.abort(); cont = null; };
 
@@ -180,15 +182,15 @@ function quiz({ bar, cards, view, signal, openDetail, kind, lv }) {
       </div>
       <div class="qz-stage">
         <div class="review-card qz-card" id="card">
-          <div class="qz-prompt">${toJa ? 'Which one means this?' : (kind === 'kanji' ? 'What does this kanji mean?' : 'What does this mean?')}</div>
+          <div class="qz-prompt">${toJa ? 'Which one means this?' : (kind === 'kanji' ? L.char.quizAsk : 'What does this mean?')}</div>
           ${toJa
             ? `<div style="font-size:21px;font-weight:650">${esc(c.meaning)}</div>`
-            : `<div class="${kind === 'kanji' ? 'qz-glyph' : 'jp-lg'}" lang="ja">${esc(c.front)}</div>`}
+            : `<div class="${kind === 'kanji' ? 'qz-glyph' : 'jp-lg'}" ${L.attr}>${c.plain}</div>`}
           <div class="qz-reveal" id="reveal" hidden></div>
         </div>
       </div>
       <div class="qz-options ${toJa ? '' : 'qz-one-col'}" id="opts">
-        ${opts.map((o) => `<button class="btn qz-opt ${toJa ? 'jp' : ''}" ${toJa ? 'lang="ja"' : ''}
+        ${opts.map((o) => `<button class="btn qz-opt ${toJa ? 'jp' : ''}" ${toJa ? L.attr : ''}
           data-k="${esc(o.key)}">${toJa ? esc(o.front) : esc(o.meaning)}</button>`).join('')}
       </div>`;
 
@@ -218,7 +220,7 @@ function quiz({ bar, cards, view, signal, openDetail, kind, lv }) {
       });
       const reveal = view.querySelector('#reveal');
       reveal.hidden = false;
-      reveal.innerHTML = `<b lang="ja">${esc(c.front)}</b>${c.reading && c.reading !== c.front ? ` <span lang="ja">${esc(c.reading)}</span>` : ''} — ${esc(c.meaning)}`;
+      reveal.innerHTML = `<b ${L.attr}>${esc(c.front)}</b>${c.reading && c.reading !== c.front ? ` <span ${kind === 'kanji' ? L.attr : L.readingAttr}>${esc(c.reading)}</span>` : ''} — ${esc(c.meaning)}`;
       if (strikes >= STRIKES) { timer = setTimeout(gameOver, 1500); return; }
       view.insertAdjacentHTML('beforeend', '<p class="qz-tapon">tap anywhere to continue</p>');
       timer = setTimeout(ask, 2300);
@@ -245,7 +247,7 @@ function quiz({ bar, cards, view, signal, openDetail, kind, lv }) {
         <div class="small muted">${r.isNew ? '<span class="qz-new">NEW BEST</span>' : `best ${r.best}`} · ${esc(label)}</div>
         ${missed.length ? `<div class="small faint" style="margin-top:16px">Missed — tap for details</div>
           <div class="qz-missed">${missed.map((c) => `<button class="btn" data-k="${esc(c.key)}">
-            <span lang="ja">${esc(c.front)}</span>&nbsp;<span class="small muted">${esc(c.meaning.split(',')[0])}</span></button>`).join('')}</div>` : ''}
+            <span ${L.attr}>${esc(c.front)}</span>&nbsp;<span class="small muted">${esc(c.meaning.split(',')[0])}</span></button>`).join('')}</div>` : ''}
       </div>
       ${missed.length ? `<button class="btn btn-block" id="addMissed" style="margin-top:12px">
         Add the ${missed.length} I missed to my reviews</button>` : ''}
@@ -292,7 +294,7 @@ function match({ bar, cards, view, signal, kind }) {
       <p class="small faint" style="margin:12px 2px">Tap a word, then its meaning. ${solved} pairs matched.</p>
       <div class="match-grid">
         <div class="stack">
-          ${left.map((c) => `<button class="btn match-cell jp-sm" lang="ja" data-side="l" data-k="${esc(c.key)}"
+          ${left.map((c) => `<button class="btn match-cell jp-sm" ${L.attr} data-side="l" data-k="${esc(c.key)}"
             ${done.has(c.key) ? 'data-done="1"' : ''}>${esc(c.front)}</button>`).join('')}
         </div>
         <div class="stack">
@@ -333,10 +335,9 @@ function match({ bar, cards, view, signal, kind }) {
 // ---------------------------------------------------------------- listen
 function listenDrill({ bar, cards, view, signal, openDetail, kind }) {
   if (!canSpeak()) {
-    view.innerHTML = `${bar}<div class="empty"><div class="empty-mark">聴</div>
-      <p><b>No Japanese voice on this device.</b></p>
-      <p class="small" style="margin-top:8px">On Android install <b>Google Text-to-speech</b> and add
-      Japanese under Settings → System → Languages → Text-to-speech. iPhones have one built in.</p></div>`;
+    view.innerHTML = `${bar}<div class="empty"><div class="empty-mark">${L.icon.listen}</div>
+      <p><b>No ${L.name} voice on this device.</b></p>
+      <p class="small" style="margin-top:8px">${L.ttsHelp}</p></div>`;
     return;
   }
   let asked = 0, right = 0;
@@ -356,7 +357,7 @@ function listenDrill({ bar, cards, view, signal, openDetail, kind }) {
         </button>
       </div>
       <div class="stack" style="margin-top:12px" id="opts">
-        ${opts.map((o) => `<button class="btn btn-block jp-sm" lang="ja" data-k="${esc(o.key)}"
+        ${opts.map((o) => `<button class="btn btn-block jp-sm" ${L.attr} data-k="${esc(o.key)}"
           style="min-height:54px">${esc(o.front)}<span class="small faint" style="display:block;font-family:var(--ui)">${esc(o.meaning.split(',')[0])}</span></button>`).join('')}
       </div>`;
     speak(c.speak);

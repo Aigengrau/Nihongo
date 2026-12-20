@@ -161,7 +161,7 @@ export function align(ja, en) {
   });
 }
 
-export async function probe(videoId) {
+export async function probe(videoId, lang = 'ja') {
   const p = await player(videoId);
   if (p.error) return { id: videoId, ok: false, reason: p.error };
   const d = p.j.videoDetails || {};
@@ -169,7 +169,7 @@ export async function probe(videoId) {
     p.tracks.find((t) => t.languageCode === lang && t.kind !== 'asr') ||
     p.tracks.find((t) => t.languageCode?.startsWith(lang) && t.kind !== 'asr') ||
     p.tracks.find((t) => t.languageCode?.startsWith(lang));
-  const jt = pick('ja'), et = pick('en');
+  const jt = pick(lang), et = pick('en');
   return {
     id: videoId, ok: !!jt, via: p.via,
     title: d.title, channel: d.author, durationSec: +d.lengthSeconds || 0,
@@ -180,11 +180,11 @@ export async function probe(videoId) {
   };
 }
 
-export async function fetchSubs(videoId) {
-  const p = await probe(videoId);
+export async function fetchSubs(videoId, lang = 'ja') {
+  const p = await probe(videoId, lang);
   if (!p.ok) return p;
   let ja = await cues(p.jaUrl);
-  if (!ja) return { ...p, ok: false, reason: 'ja caption fetch failed' };
+  if (!ja) return { ...p, ok: false, reason: `${lang} caption fetch failed` };
   if (p.jaTrack === 'asr') ja = coalesce(ja);
   const en = p.enUrl ? await cues(p.enUrl) : null;
   return { ...p, cues: align(ja, en), jaUrl: undefined, enUrl: undefined };

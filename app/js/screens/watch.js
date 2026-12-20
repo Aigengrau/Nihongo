@@ -1,4 +1,4 @@
-// Video with big dual-language subtitles, every Japanese word tappable.
+// Video with big dual-language subtitles, every word tappable.
 //
 // The subtitle panel sits BELOW the player, never over it: YouTube's Required
 // Minimum Functionality terms forbid overlaying anything in front of an
@@ -8,18 +8,19 @@ import * as data from '../data.js';
 import * as store from '../store.js';
 import { esc, tappable, bindWordTaps, toast, knownWords, loadFurigana } from '../ui.js';
 import * as dict from '../dict.js';
+import { L } from '../lang/index.js';
 
 const CHEV = `<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 const mmss = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
 // ---------------------------------------------------------------- list
 export async function list({ params, view, setChrome }) {
-  const lv = params[0] || (await store.setting('level', 'N5'));
+  const lv = params[0] || (await store.setting('level', L.levels[0]));
   setChrome({ title: 'Watch', back: true });
 
   const all = await data.videoIndex();
   if (!all.length) {
-    view.innerHTML = `<div class="empty"><div class="empty-mark">見</div>
+    view.innerHTML = `<div class="empty"><div class="empty-mark">${L.icon.watch}</div>
       <p><b>The video catalogue is missing.</b></p>
       <p class="small" style="margin-top:8px">Run <code>npm run build</code> to regenerate it.</p></div>`;
     return;
@@ -50,22 +51,22 @@ export async function list({ params, view, setChrome }) {
       <div class="card" style="margin-top:12px;border-color:var(--amber)">
         <div style="font-weight:700">Tappable subtitles are not downloaded yet</div>
         <p class="small muted" style="margin-top:6px">
-          These ${all.length} videos were each checked and do have a human-written Japanese
+          These ${all.length} videos were each checked and do have a human-written ${L.name}
           caption track, but the tracks have to be downloaded on a computer before the app
           can make each word tappable — YouTube will not let a phone fetch them directly.
         </p>
         <p class="small muted" style="margin-top:6px">
-          On the computer running this app: <code>npm run bake:videos</code>, then
-          <code>npm run build</code>. YouTube rate-limits it, so it may need a few runs.
+          On the computer running this app: <code>${L.bake[0]}</code>, then
+          <code>${L.bake[1]}</code>. YouTube rate-limits it, so it may need a few runs.
         </p>
         <p class="small muted" style="margin-top:6px">
           Until then you can still watch these with YouTube's own captions, and
-          <a href="#/read/s/paste" style="color:var(--accent);text-decoration:underline">paste any Japanese text</a>
+          <a href="#/read/s/paste" style="color:var(--accent);text-decoration:underline">paste any ${L.name} text</a>
           to get the tappable reader.
         </p>
       </div>` : `
       <p class="small muted" style="margin:12px 2px">
-        Tap any Japanese word in the subtitles to see what it means and save it.
+        Tap any ${L.name} word in the subtitles to see what it means and save it.
         ${navigator.onLine ? '' : '<b>Offline — the video will not play, but the script still works.</b>'}
       </p>`}
 
@@ -148,13 +149,13 @@ export async function player({ params, view, setChrome }) {
         <div style="font-weight:700">Tappable subtitles not downloaded for this one</div>
         <p class="small muted" style="margin-top:6px">
           YouTube's own captions are switched on in the player above. To get the big
-          tappable version, run <code>npm run bake:videos</code> on your computer.
+          tappable version, run <code>${L.bake[0]}</code> on your computer.
         </p>
-        <a class="btn btn-block" style="margin-top:10px" href="#/read/s/paste">Paste Japanese text instead</a>
+        <a class="btn btn-block" style="margin-top:10px" href="#/read/s/paste">${esc(L.paste.tile)} instead</a>
       </div>`;
   } else subs.innerHTML = cues.map((c, n) => `
     <button class="subline" data-n="${n}" data-t="${c.t}">
-      <span class="ja" lang="ja">${tappable(c.x, { knownMap: known })}</span>
+      <span class="ja" ${L.attr}>${tappable(c.x, { knownMap: known })}</span>
       ${c.en ? `<span class="en">${esc(c.en)}</span>` : ''}
     </button>`).join('');
 
@@ -212,7 +213,7 @@ export async function player({ params, view, setChrome }) {
         // Our own captions render below the player; when they are not baked
         // yet, fall back to YouTube's own so the screen is still useful.
         cc_load_policy: cues.length ? 0 : 1,
-        cc_lang_pref: 'ja',
+        cc_lang_pref: L.id,
         rel: 0, modestbranding: 1, iv_load_policy: 3,
       },
       events: {

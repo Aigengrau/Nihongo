@@ -102,7 +102,8 @@ await page.goto(`${BASE}/#/today`, { waitUntil: 'load' });
 await page.waitForTimeout(2000);
 await page.evaluate(async () => {
   const r = await import('./js/relay.js');
-  const at = Date.now() + 3600e3;
+  // Today, whatever the hour: an hour from 23:25 is tomorrow, which studying today does not cover.
+  const at = Math.min(Date.now() + 3600e3, new Date().setHours(23, 58, 0, 0));
   await r.sync([
     { key: 'notif:e2e-nag', at, kind: 'streak', title: '火 nag', body: '', url: '#/today', tag: 'nihongo-e2e-nag', skipIfStudied: true },
     { key: 'notif:e2e-word', at: at + 60e3, kind: 'word', title: '語 word', body: '', url: '#/today', tag: 'nihongo-e2e-word' },

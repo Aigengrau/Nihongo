@@ -1,0 +1,105 @@
+@@ media | News, books and signs | إعلام | Standard Arabic is above all a written language, and the news is where it is alive every day. Headlines, articles and academic prose each have their own habits, and they are regular enough to learn as patterns. Signs come first, because they are the Arabic you cannot avoid.
+STAGE s1 | Signs and notices | A1 | One or two words, no vowels, and they matter.
+STAGE s2 | Headlines and news | B1 | The verbs of reporting and the phrases that return every day.
+STAGE s3 | Essays and argument | B2 | The connectors that hold a long Arabic sentence together.
+STAGE s4 | Classical echoes | C1 | Turns of phrase from older Arabic that educated writers still use.
+@ signs | s1 | phrases | Signs | The words on doors, walls and roads.
+- مَفْتُوح | Open
+- مُغْلَق | Closed
+- دُخُول | Entrance
+- خُرُوج | Exit | Emergency exit: مخرج الطوارئ.
+- اِدْفَعْ | Push | It also means “pay”. Context decides.
+- اِسْحَبْ | Pull
+- مَمْنُوعُ التَّدْخِين | No smoking | ممنوع starts every prohibition.
+- مَمْنُوعُ الدُّخُول | No entry
+- مَمْنُوعُ التَّصْوِير | No photography
+- رِجَال | Men
+- نِسَاء | Women | Also سيّدات, “ladies”.
+- دَوْرَةُ الْمِيَاه | Toilets | Spoken: الحمّام.
+- خَطَر | Danger
+- قِفْ | Stop
+- لِلْبَيْع | For sale
+- لِلْإِيجَار | To let
+- مَاءٌ صَالِحٌ لِلشُّرْب | Drinking water
+- اِنْتَبِهْ | Caution
+@ buttons | s1 | phrases | On the phone and at the machine | Set your phone to Arabic for a week: these will stick by themselves.
+- حِفْظ | Save
+- إِلْغَاء | Cancel
+- حَذْف | Delete
+- إِرْسَال | Send
+- بَحْث | Search
+- الْإِعْدَادَات | Settings
+- تَسْجِيلُ الدُّخُول | Log in
+- كَلِمَةُ الْمُرُور | Password
+- مُشَارَكَة | Share
+- التَّالِي | Next
+- مُوَافِق | OK; I agree
+- سَحْبُ النُّقُود | Cash withdrawal
+- أَدْخِلِ الْبِطَاقَة | Insert your card
+@ headlines | s2 | transform | Reading a headline | Headlines put the subject first, use the present for what has just happened, and love nouns made from verbs.
+COLS headline:Headline | plain:In a full sentence
+- الرَّئِيسُ يَصِلُ إِلَى بَارِيس | وَصَلَ الرَّئِيسُ إِلَى بَارِيسَ أَمْس. | The president arrives in Paris | Present tense, past event.
+- مَقْتَلُ خَمْسَةٍ فِي حَادِث | قُتِلَ خَمْسَةُ أَشْخَاصٍ فِي حَادِث. | Five killed in an accident | A noun does the work of the passive.
+- اِرْتِفَاعُ أَسْعَارِ النِّفْط | اِرْتَفَعَتْ أَسْعَارُ النِّفْط. | Oil prices rise
+- اِنْطِلَاقُ الْمُؤْتَمَرِ غَدًا | يَبْدَأُ الْمُؤْتَمَرُ غَدًا. | Conference opens tomorrow
+- تَوَقُّعَاتٌ بِأَمْطَارٍ غَزِيرَة | يُتَوَقَّعُ أَنْ تَسْقُطَ أَمْطَارٌ غَزِيرَة. | Heavy rain expected
+- اِسْتِقَالَةُ وَزِيرِ الصِّحَّة | اِسْتَقَالَ وَزِيرُ الصِّحَّة. | Health minister resigns
+@ reporting | s2 | phrases | Who said it | An article is a chain of these.
+- قَالَ مُتَحَدِّثٌ بِاسْمِ الْوِزَارَة | a spokesman for the ministry said
+- وَأَضَافَ أَنَّ … | and he added that …
+- أَكَّدَ أَنَّ … | he stressed that …
+- أَعْلَنَتِ الْحُكُومَةُ أَنَّ … | the government announced that …
+- بِحَسَبِ التَّقْرِير | according to the report
+- وَفْقًا لِمَصَادِرَ رَسْمِيَّة | according to official sources
+- مِنْ جِهَتِهِ، قَالَ … | for his part, he said … | Now we are hearing the other side.
+- يُذْكَرُ أَنَّ … | it is worth noting that … | The background paragraph begins here.
+- عَلَى صَعِيدٍ آخَر | in other news
+- رَفَضَ التَّعْلِيق | he declined to comment
+@ news-words | s2 | phrases | Phrases of every bulletin | Two or three words that always travel together.
+- الشَّرْقُ الْأَوْسَط | the Middle East
+- الْأُمَمُ الْمُتَّحِدَة | the United Nations
+- وَزِيرُ الْخَارِجِيَّة | the foreign minister
+- مَجْلِسُ الْأَمْن | the Security Council
+- وَقْفُ إِطْلَاقِ النَّار | ceasefire
+- حُقُوقُ الْإِنْسَان | human rights
+- الِانْتِخَابَاتُ الرِّئَاسِيَّة | the presidential elections
+- عَلَى الْمُسْتَوَى الدُّوَلِيّ | at the international level
+- فِي الْآوِنَةِ الْأَخِيرَة | recently
+- أَسْفَرَ عَنْ … | it resulted in …
+- لَقِيَ مَصْرَعَه | he was killed | Literally “he met the place of his fall”.
+- دَرَجَاتُ الْحَرَارَة | temperatures
+@ connectors | s3 | phrases | Holding an argument together | Arabic prose loves long sentences. These are the joints.
+- أَوَّلًا … ثَانِيًا … وَأَخِيرًا … | first … second … and finally …
+- مِنْ نَاحِيَةٍ … وَمِنْ نَاحِيَةٍ أُخْرَى … | on the one hand … on the other hand …
+- عَلَى الرَّغْمِ مِنْ … | in spite of …
+- بِالْإِضَافَةِ إِلَى ذٰلِكَ | in addition to that
+- عِلَاوَةً عَلَى ذٰلِكَ | moreover
+- نَتِيجَةً لِذٰلِكَ | as a result
+- وَبِالتَّالِي | and consequently
+- فِي الْمُقَابِل | by contrast; in return
+- بِعِبَارَةٍ أُخْرَى | in other words
+- لَا سِيَّمَا | especially
+- عَلَى سَبِيلِ الْمِثَال | for example
+- وَمِنَ الْجَدِيرِ بِالذِّكْرِ أَنَّ … | it is worth mentioning that …
+- خُلَاصَةُ الْقَوْل | to sum up
+@ essay-frame | s3 | template | The short essay | Four moves. Examiners look for them, and so do readers.
+SLOT تُعَدُّ مَسْأَلَةُ … مِنْ أَهَمِّ … | The question of … is one of the most important … | Opening. || لَا شَكَّ فِي أَنَّ … || يَتَنَاوَلُ هٰذَا الْمَقَالُ …
+SLOT يَرَى الْبَعْضُ أَنَّ … | Some hold that … | The view you will discuss. || يَعْتَقِدُ كَثِيرُونَ أَنَّ … || مِنَ الشَّائِعِ أَنَّ …
+SLOT غَيْرَ أَنَّ … | However, … | The turn. || إِلَّا أَنَّ … || وَلٰكِنْ لَا بُدَّ مِنَ الْإِشَارَةِ إِلَى أَنَّ …
+SLOT وَخِتَامًا، يُمْكِنُ الْقَوْلُ إِنَّ … | In conclusion, one can say that … | Closing. || وَفِي الْخِتَام، … || وَهٰكَذَا يَتَّضِحُ أَنَّ …
+CUSHION إِلَى حَدٍّ مَا | to some extent
+CUSHION فِي رَأْيِي | in my opinion
+CUSHION بِشَكْلٍ عَامّ | in general
+CUSHION مِنَ الْمُحْتَمَلِ أَنْ | it is likely that
+@ classical | s4 | phrases | Turns from older Arabic | You will meet these in good newspapers as easily as in old books.
+- أَمَّا بَعْد | and now, to proceed | Opens sermons and speeches after the greeting.
+- يَا لَيْتَنِي … | if only I …
+- هَيْهَات! | how far from it!
+- بَيْنَ لَيْلَةٍ وَضُحَاهَا | overnight | “Between a night and its morning.”
+- ضَرَبَ بِهِ عُرْضَ الْحَائِط | he disregarded it completely | “He struck the wall with it.”
+- حَدِّثْ وَلَا حَرَج | and don't get me started on … | “Speak, and no blame.”
+- قَابَ قَوْسَيْنِ أَوْ أَدْنَى | within a hair's breadth | “Two bow-lengths away, or nearer”: from the Qur'an, 53:9.
+- سَبَقَ السَّيْفُ الْعَذَل | it is too late for reproach | “The sword came before the blame.”
+- عَلَى قَدَمٍ وَسَاق | in full swing | “On foot and leg.” Usually of preparations.
+- لَا نَاقَةَ لِي فِيهَا وَلَا جَمَل | it is none of my business | “I have neither she-camel nor he-camel in it.”
+- غَيْضٌ مِنْ فَيْض | just a sample; a drop in the ocean | “A little out of a flood.”

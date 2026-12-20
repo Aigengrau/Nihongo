@@ -1,0 +1,145 @@
+@ ma-hijaziyya | مَا … بِـ | an emphatic “is not”
+مَا can stand where لَيْسَ would, often with بِـ in front of the second half for weight: مَا أَنَا بِكَاتِب “I am no writer”. لَيْسَ takes the same بِـ.
+F: مَا / لَيْسَ + subject + بِـ + noun or adjective
+R: laysa
+X: لَيْسَ الْأَمْرُ بِسَهْل. | The matter is by no means easy. | بِسَهْل
+X: مَا أَنَا بِشَاعِر. | I am no poet. | بِشَاعِر
+X: لَيْسَ ذٰلِكَ بِغَرِيب. | There is nothing strange in that. | بِغَرِيب
+@ exclaim | مَا أَفْعَلَ · يَا لَـ | how beautiful! what a …!
+مَا followed by the shape أَفْعَلَ and a noun in the accusative: مَا أَجْمَلَ السَّمَاءَ “how beautiful the sky is”.
+F: مَا + أَفْعَلَ + noun-a · يَا لَهُ مِنْ + noun
+R: comparative
+X: مَا أَجْمَلَ هٰذَا الْمَكَان! | How beautiful this place is! | أَجْمَلَ
+X: يَا لَهُ مِنْ يَوْمٍ طَوِيل! | What a long day! | لَهُ
+X: مَا أَسْرَعَ مَا تَمُرُّ الْأَيَّام! | How quickly the days go by! | أَسْرَعَ
+@ nima-bisa | نِعْمَ · بِئْسَ | what an excellent … · what a wretched …
+Two frozen verbs of praise and blame.
+F: نِعْمَ / بِئْسَ + الـnoun + the one meant
+R: exclaim
+X: نِعْمَ الصَّدِيقُ أَنْتَ. | What an excellent friend you are. | نِعْمَ
+X: بِئْسَ الْقَرَارُ هٰذَا. | What a wretched decision this is. | بِئْسَ
+@ lawla | لَوْلَا … لَـ | were it not for
+A noun or pronoun follows directly, with nothing after it: لَوْلَا الْمَطَر “if it weren't for the rain”.
+F: لَوْلَا + noun, لَـ + past
+R: if-law
+X: لَوْلَا مُسَاعَدَتُكَ لَفَشِلْت. | Were it not for your help, I would have failed. | لَوْلَا
+X: لَوْلَا الْمَطَرُ لَخَرَجْنَا. | If it weren't for the rain we would have gone out. | لَوْلَا
+@ fronting | تَقْدِيم: الْكِتَابَ قَرَأْتُهُ | putting the topic first
+Arabic moves what matters to the front and leaves a pronoun in its place. It is neutral in speech and emphatic in writing.
+F: noun + sentence with a pronoun for it
+R: which-of-it, as-for
+X: هٰذَا الْكِتَابُ قَرَأْتُهُ مَرَّتَيْن. | This book I have read twice. | قَرَأْتُهُ
+X: الْمَدِينَةُ شَوَارِعُهَا ضَيِّقَة. | The city has narrow streets. (literally: the city, its streets are narrow) | شَوَارِعُهَا
+@ verb-first | فَعَلَ الرِّجَالُ | verb first, and in the singular
+In written Arabic the verb often comes first, and then it stays singular however many do it: وَصَلَ الرِّجَالُ, but الرِّجَالُ وَصَلُوا.
+F: singular verb + plural subject · plural subject + plural verb
+R: past, things-are-she
+X: وَصَلَ الضُّيُوفُ قَبْلَ الْمَوْعِد. | The guests arrived before the appointed time. | وَصَلَ
+X: الضُّيُوفُ وَصَلُوا قَبْلَ الْمَوْعِد. | The guests arrived before the appointed time. | وَصَلُوا
+X: قَالَتِ النِّسَاءُ كَلِمَتَهُنَّ. | The women had their say. | قَالَتِ
+@ inna-ma-separation | هُوَ: ضَمِير الْفَصْل | the pronoun that divides
+When both halves have الـ a pronoun between them keeps the sentence from being read as a phrase, and adds “precisely”.
+F: الـnoun + هُوَ / هِيَ / هُمْ + الـnoun
+R: no-is
+X: الْعِلْمُ هُوَ الْحَلّ. | Knowledge is the solution. | هُوَ
+X: الْمُشْكِلَةُ هِيَ الْوَقْت. | The problem is time. | هِيَ
+X: هٰؤُلَاءِ هُمُ الْفَائِزُونَ. | These are the winners. | هُمُ
+@ masdar-chains | بَعْدَ قِيَامِ الشَّرِكَةِ بِـ | chains of verbal nouns
+Official Arabic stacks nouns where English uses clauses: “after the company's carrying out of …”. قَامَ بِـ + verbal noun is simply “did”.
+F: قَامَ بِـ + verbal noun · after a preposition: verbal noun + doer + object
+R: masdar, tamma-doing
+X: قَامَتِ الْحُكُومَةُ بِبِنَاءِ مَدَارِسَ جَدِيدَة. | The government built new schools. | بِبِنَاءِ
+X: غَادَرُوا بَعْدَ انْتِهَاءِ الِاجْتِمَاع. | They left after the meeting ended. | انْتِهَاءِ
+X: يَهْدِفُ الْمَشْرُوعُ إِلَى تَحْسِينِ التَّعْلِيم. | The project aims at improving education. | تَحْسِينِ
+@ min-shaan | مِنْ شَأْنِهِ أَنْ | is likely to, is such as to
+Literally “it is of its nature to”. A favourite of editorials.
+F: مِنْ شَأْنِ + noun / pronoun + أَنْ + present-a
+R: better-to
+X: هٰذَا الْقَرَارُ مِنْ شَأْنِهِ أَنْ يُغَيِّرَ كُلَّ شَيْء. | This decision is likely to change everything. | شَأْنِهِ
+X: مِنْ شَأْنِ الْحِوَارِ أَنْ يُقَرِّبَ النَّاس. | Dialogue tends to bring people closer. | شَأْنِ
+@ despite-fa | عَلَى الرَّغْمِ مِنْ … إِلَّا أَنَّ | in spite of … nevertheless
+The full literary frame: both halves are marked.
+F: عَلَى الرَّغْمِ مِنْ + noun / أَنَّ + … إِلَّا أَنَّ / فَإِنَّ + …
+R: although, but
+X: عَلَى الرَّغْمِ مِنَ الصُّعُوبَاتِ إِلَّا أَنَّهُ نَجَح. | In spite of the difficulties he nevertheless succeeded. | الرَّغْمِ
+X: عَلَى الرَّغْمِ مِنْ فَقْرِهِ فَإِنَّهُ كَرِيم. | Despite his poverty he is generous. | فَإِنَّهُ
+@ haythu | حَيْثُ · بِحَيْثُ · إِذْ | where; so that; since
+حَيْثُ is “where”, and in newspapers a loose “with”: حَيْثُ قَالَ “saying that”. بِحَيْثُ gives a result. إِذْ is “for, since”.
+F: حَيْثُ + sentence · بِحَيْثُ + sentence · إِذْ + sentence
+R: which-led
+X: عَادَ إِلَى الْقَرْيَةِ حَيْثُ وُلِد. | He returned to the village where he was born. | حَيْثُ
+X: كَانَ الظَّلَامُ شَدِيدًا بِحَيْثُ لَمْ أَرَ شَيْئًا. | The darkness was so thick that I saw nothing. | بِحَيْثُ
+X: لَمْ يُجِبْ إِذْ كَانَ نَائِمًا. | He did not answer, for he was asleep. | إِذْ
+@ so-much-that | إِلَى دَرَجَةِ أَنَّ · لِدَرَجَةِ | so … that
+F: adjective / verb + إِلَى دَرَجَةِ أَنَّ + sentence
+The plain way to say how far something went.
+R: haythu
+X: كَانَ مُتْعَبًا إِلَى دَرَجَةِ أَنَّهُ نَامَ وَاقِفًا. | He was so tired that he fell asleep standing. | دَرَجَةِ
+X: أُحِبُّ هٰذَا الْكِتَابَ لِدَرَجَةِ أَنِّي حَفِظْتُهُ. | I love this book so much that I know it by heart. | لِدَرَجَةِ
+@ as-long-as | مَا دَامَ · طَالَمَا · رَيْثَمَا | as long as; until such time as
+مَا دَامَ is a sister of كَانَ. طَالَمَا is “as long as” in the press and “how often” in literature.
+F: مَا دَامَ + noun + adjective-an · رَيْثَمَا + verb
+R: became
+X: لَنْ أَخَافَ مَا دُمْتَ مَعِي. | I will not be afraid as long as you are with me. | دُمْتَ
+X: اِنْتَظِرْ هُنَا رَيْثَمَا أَعُود. | Wait here until I come back. | رَيْثَمَا
+X: طَالَمَا حَلَمْتُ بِهٰذَا الْيَوْم. | How often I have dreamt of this day. | طَالَمَا
+@ no-matter | سَوَاءٌ … أَمْ · بِغَضِّ النَّظَرِ عَنْ | whether … or; regardless of
+سَوَاءٌ, “it is all one”, lays two possibilities side by side with أَمْ between them. بِغَضِّ النَّظَرِ عَنْ is literally “with the gaze lowered away from”.
+F: سَوَاءٌ (أَ)كَانَ A أَمْ B · بِغَضِّ النَّظَرِ عَنْ + noun
+R: either-or, if-in
+X: سَأَذْهَبُ سَوَاءٌ وَافَقَ أَمْ رَفَض. | I will go whether he agrees or refuses. | سَوَاءٌ
+X: الْجَمِيعُ مُتَسَاوُونَ بِغَضِّ النَّظَرِ عَنْ لَوْنِهِمْ. | Everyone is equal regardless of their colour. | النَّظَرِ
+@ la-budda | لَا بُدَّ مِنْ · لَا بُدَّ أَنَّ | there is no escaping; it must be
+لَا بُدَّ مِنْ + noun or أَنْ + verb is a duty; لَا بُدَّ أَنَّ + noun is a conclusion.
+F: لَا بُدَّ مِنْ / أَنْ · لَا بُدَّ أَنَّ
+R: must, lam-negation
+X: لَا بُدَّ مِنَ الصَّبْر. | Patience is unavoidable. | بُدَّ
+X: لَا بُدَّ أَنَّهُ نَسِي. | He must have forgotten. | أَنَّهُ
+X: لَا بُدَّ أَنْ نَتَكَلَّم. | We really must talk. | أَنْ
+@ jussive-let | لِـ + مَجْزُوم | let him, let us
+لِـ with a short verb is an invitation or an order to someone who is not “you”. After وَ or فَـ it loses its vowel: فَلْنَذْهَبْ “so let's go”.
+F: (فَـ)لْـ + short present
+R: command
+X: فَلْنَبْدَأ. | Let us begin. | فَلْنَبْدَأ
+X: لِيَجْلِسْ كُلُّ وَاحِدٍ فِي مَكَانِهِ. | Let everyone sit in his place. | لِيَجْلِسْ
+@ optative | رَحِمَهُ اللّٰه · دُمْتَ بِخَيْر | may he … : wishes in the past tense
+A past verb can be a wish or a blessing. Conversation is full of them.
+F: past verb + subject
+R: past, wish
+X: رَحِمَهُ اللّٰه. | May God have mercy on him. (said of the dead) | رَحِمَهُ
+X: بَارَكَ اللّٰهُ فِيكَ. | May God bless you. | بَارَكَ
+X: شَفَاكَ اللّٰه. | May God heal you. | شَفَاكَ
+@ badal | عُمَرُ صَدِيقِي | saying it again: apposition
+A second noun that renames the first copies its case, with nothing between them.
+F: noun + noun in the same case
+R: cases
+X: قَابَلْتُ صَدِيقِي عُمَرَ فِي السُّوق. | I met my friend Omar at the market. | عُمَرَ
+X: زُرْنَا الْعَاصِمَةَ الْقَاهِرَة. | We visited the capital, Cairo. | الْقَاهِرَة
+@ exception-ghayr | غَيْر · سِوَى · مَا عَدَا | other than, except, un-
+غَيْر before an adjective is “un-, not”: غَيْرُ مُمْكِن “impossible”. Before a noun it is “other than”, as is سِوَى. مَا عَدَا is “apart from”.
+F: غَيْرُ + adjective / noun · لَيْسَ … سِوَى “nothing but”
+R: only-except
+X: هٰذَا غَيْرُ مَقْبُول. | This is unacceptable. | غَيْرُ
+X: لَا أَمْلِكُ سِوَى هٰذَا الْكِتَاب. | I own nothing but this book. | سِوَى
+X: حَضَرَ الْجَمِيعُ مَا عَدَا الْمُدِير. | Everyone attended apart from the manager. | عَدَا
+@ connectors | غَيْرَ أَنَّ · بَيْدَ أَنَّ · وَمِنْ ثَمَّ | however, hence: joining paragraphs
+Written Arabic begins almost every sentence with a link. These are the heavier ones.
+F: غَيْرَ أَنَّ / بَيْدَ أَنَّ however · وَمِنْ ثَمَّ hence · عِلْمًا بِأَنَّ bearing in mind that · فَضْلًا عَنْ not to mention
+R: but, although
+X: كَانَ غَنِيًّا غَيْرَ أَنَّهُ لَمْ يَكُنْ سَعِيدًا. | He was rich; however, he was not happy. | غَيْرَ
+X: هُوَ شَاعِرٌ فَضْلًا عَنْ أَنَّهُ رَسَّام. | He is a poet, not to mention a painter. | فَضْلًا
+X: الْبَيْتُ قَدِيمٌ بَيْدَ أَنَّهُ جَمِيل. | The house is old, and yet it is beautiful. | بَيْدَ
+@ doubled-weak | قَالَ · رَمَى · وَصَلَ · مَدَّ | weak and doubled verbs, all at once
+When و or ي sits in the root it melts. First: وَصَلَ → يَصِلُ. Middle: قَالَ → قُلْتُ, يَقُولُ. Last: رَمَى → رَمَيْتُ, يَرْمِي. Doubled roots open before a consonant: مَرَّ → مَرَرْتُ.
+F: first-weak drops its و · middle-weak shortens before a consonant · last-weak ends in a long vowel
+R: verb-forms, negative-past
+X: مَرَرْتُ بِبَيْتِكَ أَمْس. | I passed by your house yesterday. | مَرَرْتُ
+X: قُلْتُ لَكَ الْحَقِيقَة. | I told you the truth. | قُلْتُ
+X: يَصِلُ الْقِطَارُ فِي الثَّامِنَة. | The train arrives at eight. | يَصِلُ
+@ proverbs | أَمْثَال | how proverbs are built
+Two balanced halves, no verb if it can be helped, and rhyme where possible. Quoting one settles an argument.
+F: short half + short half
+R: if-in, oath-emphasis
+X: الصَّبْرُ مِفْتَاحُ الْفَرَج. | Patience is the key to relief. | مِفْتَاحُ
+X: مَنْ جَدَّ وَجَد. | Who strives finds. | وَجَد
+X: الْوَقْتُ كَالسَّيْف. | Time is like a sword. (if you do not cut it, it cuts you) | كَالسَّيْف

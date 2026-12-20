@@ -1,0 +1,16 @@
+# id: kzcBF_GH2Rs
+# lv: A2
+# title: A young man called Henry Ford
+# topic: history
+
+{1:كَانَ هُنَاكَ} {2:شَابٌّ} {3:اِسْمُهُ} {4:هِنْرِي فُورْد}.
+{1:There was} {2:a young man} {3:called} {4:Henry Ford}.
+
+{1:كَانَ يَعِيشُ} {2:فِي} {3:مَدِينَةٍ} {4:اِسْمُهَا} {5:دِيتْرُويْت} {6:فِي أَمْرِيكَا}.
+{1:He lived} {2:in} {3:a city} {4:called} {5:Detroit}, {6:in America}.
+
+{1:كَانَ يُحِبُّ} {2:أَنْ يُفَكِّكَ} {3:الْمُحَرِّكَاتِ} {4:وَيُعِيدَ تَرْكِيبَهَا}.
+{1:He loved} {2:to take} {3:engines} {2:apart} {4:and put them back together}.
+
+{1:كَانَ يَعْمَلُ} {2:بِيَدَيْهِ} {3:طَوَالَ الْيَوْم}.
+{1:He worked} {2:with his hands} {3:all day long}.

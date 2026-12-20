@@ -11,11 +11,10 @@
 // Both are derived here. No DOM, no storage, so it can be tested in node:
 //   node build/test/grammar.mjs
 
-const JA_RUN = /[ぁ-ゟ゠-ヿ々-〇一-鿿]+/g;
+import { L } from './lang/index.js';
 
-// A one-character answer is only fair when the character is a particle: that is
-// the classic "which particle goes here" question. 毎 or な on their own are not.
-const SINGLE_OK = new Set(['は', 'が', 'を', 'に', 'で', 'と', 'へ', 'も', 'や', 'の', 'か', 'ね', 'よ']);
+const RUN = L.blankRun;        // a run of the language's own script
+const SINGLE_OK = L.blankSingle;
 
 /** Strip everything that is a placeholder rather than Japanese the learner types. */
 const strip = (pattern) => String(pattern || '')
@@ -27,7 +26,7 @@ const strip = (pattern) => String(pattern || '')
  * supply. "Verb-て + ください" gives ['ください', 'て'].
  */
 export function coreForms(pattern) {
-  const runs = strip(pattern).match(JA_RUN) || [];
+  const runs = strip(pattern).match(RUN) || [];
   return [...new Set(runs)].sort((a, b) => b.length - a.length);
 }
 
@@ -35,10 +34,10 @@ export function coreForms(pattern) {
  * The pattern's Japanese reduced to one string, so the same point written two
  * ways collapses: "Verb-て + ください" and "〜てください" both give てください.
  */
-export const signature = (pattern) => (strip(pattern).match(JA_RUN) || []).join('');
+export const signature = (pattern) => (strip(pattern).match(RUN) || []).join('');
 
 /** Forms that make an honest cloze answer. */
-const answerable = (pattern) => coreForms(pattern).filter((f) => f.length >= 2 || SINGLE_OK.has(f));
+const answerable = (pattern) => coreForms(pattern).filter((f) => f.length >= L.blankMin || SINGLE_OK.has(f));
 
 /**
  * One level's points in teaching order.
@@ -69,7 +68,7 @@ export function syllabus(list) {
 }
 
 /** Across levels the order is simply N5 → N1: that is what "harder" means here. */
-export const LEVEL_ORDER = ['N5', 'N4', 'N3', 'N2', 'N1'];
+export const LEVEL_ORDER = L.levels;
 
 // ---------------------------------------------------------------- questions
 
@@ -94,7 +93,10 @@ function formPool(pool, self) {
   const out = new Set();
   for (const p of pool) {
     if (p.gid === self.gid) continue;
-    for (const f of answerable(p.pattern)) out.add(f);
+    // An example may name its own blank (its third field). Arabic needs that:
+    // the taught form is often a prefix or an ending, not a word in the pattern.
+    const named = (p.x || []).map((x) => x[2]).filter(Boolean);
+    for (const f of named.length ? named : answerable(p.pattern)) out.add(f);
   }
   return [...out];
 }
@@ -142,10 +144,10 @@ export function questions(g, pool = [], rnd = Math.random) {
   const examples = (g.x || []).filter(([ja]) => ja);
   const forms = formPool(pool, g);
 
-  for (const [ja, en] of examples) {
+  for (const [ja, en, blank] of examples) {
     if (out.length >= 2) break;
     // Exactly once, or blanking the first one leaves the answer in plain sight.
-    const target = cores.find((f) => occurrences(ja, f) === 1);
+    const target = blank ? (occurrences(ja, blank) === 1 ? blank : null) : cores.find((f) => occurrences(ja, f) === 1);
     if (!target) continue;
     const wrong = distractors(target, ja, forms, 3, rnd);
     if (wrong.length < 3) continue;

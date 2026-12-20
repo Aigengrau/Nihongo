@@ -1,0 +1,19 @@
+# id: xZuXnROTrJE
+# lv: A2
+# title: The man who loved fried chicken
+# topic: history
+
+{1:فِي مَطْبَخٍ} {2:صَغِير}، {3:وَفِي بَيْتٍ} {4:عَادِيّ}،
+{1:In a} {2:small} {1:kitchen}, {3:in an} {4:ordinary} {3:house},
+
+{1:كَانَ هُنَاكَ} {2:رَجُلٌ} {3:كَبِيرٌ فِي الْعُمْر}.
+{1:there was} {3:an elderly} {2:man}.
+
+{1:أَحَبَّ} {2:أَنْ يَطْبُخَ} {3:الدَّجَاجَ} {4:الْمَقْلِيّ}.
+{1:He loved} {2:to cook} {4:fried} {3:chicken}.
+
+{1:كَتَبَ} {2:طَرِيقَةَ} {3:وَصْفَةِ التَّحْضِيرِ} {4:عَلَى وَرَقَة}،
+{1:He wrote} {3:the recipe} and {2:the method} {4:on a piece of paper},
+
+{1:وَقَرَّرَ} {2:أَنَّهُ} {3:فِي يَوْمٍ مَا} {4:سَوْفَ يُشَارِكُهَا} {5:مَعَ النَّاس}.
+{1:and decided} {2:that} {3:one day} {4:he would share it} {5:with people}.

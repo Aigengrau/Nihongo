@@ -1,0 +1,19 @@
+# id: lOUHVIUAf3w
+# lv: B1
+# title: Who made the first car?
+# topic: history
+
+{1:نَرَى} {2:الْيَوْمَ} {3:السَّيَّارَاتِ} {4:فِي كُلِّ مَكَان}،
+{2:Today} {1:we see} {3:cars} {4:everywhere},
+
+{1:لٰكِنَّهَا} {2:لَمْ تَكُنْ} {3:دَائِمًا} {4:كَمَا نَعْرِفُهَا}.
+{1:but they} {2:weren't} {3:always} {4:the way we know them}.
+
+{1:فَهَلْ تَعْلَمُونَ} {2:أَنَّ} {3:أَوَّلَ} {4:سَيَّارَةٍ} {5:لَمْ تَكُنْ تَعْمَلُ} {6:بِالْبِنْزِين}؟
+{1:Did you know} {2:that} {3:the first} {4:car} {5:didn't run} {6:on petrol}?
+
+{1:وَلِمَاذَا} {2:احْتَاجَ} {3:الْبَشَرُ} {4:يَا تُرَى} {5:لِهٰذَا} {6:الِاخْتِرَاع}؟
+{1:And why}, {4:I wonder}, {2:did} {3:people} {2:need} {5:this} {6:invention}?
+
+{1:وَمَنْ كَانَ} {2:أَوَّلَ} {3:مَنْ صَنَعَ} {4:سَيَّارَةً} {5:فِي التَّارِيخ}؟
+{1:And who was} {2:the first} {3:to build} {4:a car} {5:in history}?

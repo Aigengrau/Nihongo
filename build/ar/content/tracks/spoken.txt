@@ -1,0 +1,97 @@
+@@ spoken | How people really talk | كلام | The grammar points teach the Arabic of books and news. This track is about the space between the page and the street: what educated speakers drop, the small words that hold a conversation together, and the courtesies that have a fixed answer. Most of it works in every country, in the simple shared Arabic that people from different countries use with each other.
+STAGE s1 | Dropping the endings | A1 | The case endings in the textbook are silent in speech. Start here: it makes everything easier.
+STAGE s2 | Keeping a conversation alive | A2 | Fillers, reactions, agreeing and disagreeing.
+STAGE s3 | Fixed courtesies | A2 | Arabic is full of phrases with one correct answer. Learn them in pairs.
+STAGE s4 | Feelings and proverbs | B1 | How people are warm, angry, or wise.
+@ endings | s1 | transform | From the page to the mouth | What happens to a written sentence when an educated speaker says it.
+NOTE Reading aloud with all endings is for the news, the Qur'an and speeches. In a conversation it sounds like a theatre play.
+COLS page:Fully voiced | mouth:As spoken
+- كِتَابٌ جَدِيدٌ | كِتَاب جَدِيد | a new book | The endings ـٌ ـٍ are simply not said.
+- أَنَا مِنْ مِصْرَ. | أَنَا مِن مَصْر. | I'm from Egypt.
+- ذَهَبْتُ إِلَى السُّوقِ. | رُحْت السُّوق. | I went to the market. | Speech prefers راح to ذهب, and often drops إلى.
+- مَاذَا تُرِيدُ أَنْ تَأْكُلَ؟ | شُو بِدَّك تَاكُل؟ | What do you want to eat? | Levantine. In Cairo: عايز تاكل إيه؟
+- لَا أَسْتَطِيعُ أَنْ آتِيَ الْيَوْمَ. | مَا بَقْدَر آجِي الْيَوْم. | I can't come today. | Levantine. أَنْ disappears from speech nearly everywhere.
+- سَوْفَ أَتَّصِلُ بِكَ غَدًا. | رَح اتَّصِل فِيك بُكْرَة. | I'll call you tomorrow. | Levantine. بكرة is “tomorrow” from Cairo to Baghdad.
+- هَلْ أَنْتَ جَائِعٌ؟ | جُوعَان؟ | Are you hungry? | A rising voice replaces هل.
+- لَمْ أَفْهَمْ. | مَا فْهِمْت. | I didn't understand. | No dialect uses لم.
+@ reactions | s2 | phrases | Showing that you are listening | Silence sounds like disagreement. Fill it.
+- آه | Yeah | The spoken yes in Egypt and the Levant. نعم is for officials, and for “Yes, sir?”
+- أَيْوَه | Yes | Egypt and beyond.
+- صَحّ | Right; true | As a question, صحّ؟ is “right?”
+- طَبْعًا | Of course
+- أَكِيد | Definitely
+- بِالضَّبْط | Exactly
+- مَعْقُول؟ | Is that possible?! | Surprise, good or bad.
+- وَاللّٰه؟ | Really? | Add a rising voice to the oath and it becomes a question.
+- يَا سَلَام! | Wow! | Sarcastic if you stretch it.
+- فِعْلًا | Indeed; really
+- مُمْتَاز | Excellent
+- لِلْأَسَف | Unfortunately
+- مُش مُشْكِلَة | No problem | Standard: لا مشكلة.
+@ fillers | s2 | phrases | Buying time | The words that make you sound at home while you look for the next one.
+- يَعْنِي … | I mean …; like …
+- طَيِّب … | OK, so …
+- شُو اسْمُه … | What's it called … | Levantine. Egyptian: اسمه إيه.
+- بِصَرَاحَة … | Honestly …
+- عَلَى كُلِّ حَال … | Anyway …
+- الْمُهِمّ … | The point is … | Brings a wandering story back home.
+- بِالْمُنَاسَبَة … | By the way …
+- خَلِّينِي أَفَكِّر. | Let me think. | Standard: دعني أفكر.
+- مَثَلًا … | For example …
+- وَكَذَا | and so on; and stuff | Closes a list nobody wants to finish.
+@ opinions | s2 | phrases | Agreeing and disagreeing | A direct “no” is rare. This is what takes its place.
+- أَنَا مَعَكَ. | I agree with you. (I'm with you)
+- عِنْدَكَ حَقّ. | You're right. | Literally “you have right”. In the Levant: معك حقّ.
+- أَعْتَقِدُ أَنَّ … | I think that …
+- بِرَأْيِي … | In my opinion …
+- مُمْكِن، بَسّ … | Maybe, but … | The gentlest way to say no.
+- لَسْتُ مُتَأَكِّدًا. | I'm not sure. | A woman says متأكدة.
+- سَنَرَى. | We'll see. | Very often it means no.
+- كَمَا تُرِيد. | As you like.
+- مَا عِنْدِي مَانِع. | I don't mind. | “I have no objection.”
+@ courtesy-pairs | s3 | transform | Say this, answer that | Each greeting has an answer that is a little more generous. Getting the answer right is worth more than any grammar.
+COLS say:Someone says | reply:You answer
+- السَّلَامُ عَلَيْكُمْ | وَعَلَيْكُمُ السَّلَام | Peace be upon you / and upon you peace
+- صَبَاحُ الْخَيْر | صَبَاحُ النُّور | Good morning / morning of light | Among friends also صباح الورد, morning of roses.
+- مَسَاءُ الْخَيْر | مَسَاءُ النُّور | Good evening / evening of light
+- أَهْلًا وَسَهْلًا | أَهْلًا بِكَ | Welcome / welcome to you
+- تِصْبَح عَلَى خَيْر | وَأَنْتَ مِنْ أَهْلِهِ | Good night / and you among its people
+- مَبْرُوك | اللّٰهُ يُبَارِكُ فِيك | Congratulations / God bless you
+- كُلّ سَنَة وَأَنْتَ طَيِّب | وَأَنْتَ طَيِّب | Many happy returns / and to you | For birthdays, New Year and feasts.
+- الْحَمْدُ لِلّٰهِ عَلَى السَّلَامَة | اللّٰهُ يُسَلِّمَك | Thank God you arrived safely / God keep you | To anyone back from a journey or an illness.
+- يَرْحَمُكَ اللّٰه | يَهْدِيكُمُ اللّٰه | Bless you / God guide you | The one who sneezed says الحمد لله first.
+- سَلَامْتَك | اللّٰهُ يُسَلِّمَك | Get well soon / God keep you
+- يِعْطِيك الْعَافِيَة | اللّٰهُ يُعَافِيك | May God give you strength / and you health | To anyone who is working: a cashier, a driver, a colleague.
+- نَعِيمًا | اللّٰهُ يُنْعِم عَلَيْك | (after a haircut or a shower) / God bless you | There is no English for this one.
+- تَفَضَّل | شُكْرًا | Please: come in, take it, sit, go ahead / Thank you | One word for every offer.
+@ visiting | s3 | phrases | At somebody's home | Hospitality has a script. These are the lines, theirs and yours.
+- تَفَضَّلُوا! | Come in, all of you!
+- الْبَيْتُ بَيْتُكَ. | My house is your house.
+- مَاذَا تَشْرَب؟ | What will you drink? | Not whether: what. Accepting something small is polite.
+- لَا تُتْعِبْ نَفْسَكَ. | Don't trouble yourself. | Say it once. They will trouble themselves.
+- كُلْ، كُلْ! لَمْ تَأْكُلْ شَيْئًا. | Eat, eat! You haven't eaten a thing. | You have eaten for three.
+- سُفْرَة دَايْمَة. | May your table always be full. | After the meal, to the hosts.
+- لَازِم أَمْشِي. | I have to go. | The first announcement; leaving takes another half hour.
+- لِسَّه بَدْرِي! | It's still early! | HEAR it in Egypt as soon as you stand up. In the Levant: بكّير.
+- سَلِّم عَلَى أَهْلَك. | Give my regards to your family.
+@ feelings | s4 | phrases | Warmth and irritation | Arabic says with eyes, heads and livers what English says with “sure” and “please”.
+- اِشْتَقْتُ إِلَيْكَ. | I've missed you. | Spoken: وحشتني in Egypt, اشتقتلّك in the Levant.
+- عَلَى رَاسِي. | Gladly, for you. (on my head)
+- مِنْ عُيُونِي. | Gladly. (from my eyes) | The warmest way to accept a request.
+- أَنَا زَعْلَان مِنَّك. | I'm upset with you. | Hurt more than angry, said so that you make it up.
+- حَرَام عَلَيْك! | Shame on you! Have a heart! | حَرَام alone, softly: “poor thing”.
+- خَلِّيهَا عَلَى اللّٰه. | Leave it to God. | Let it go.
+- مَا عَلَيْك. | Don't worry about it.
+- كَفَى! | Enough! | Spoken: بسّ! or خلاص!
+- أَعْصَابِي تِعْبَت. | My nerves are worn out.
+@ proverbs | s4 | phrases | Proverbs people still use | Quoted at the right moment, one of these is worth ten minutes of grammar.
+- الصَّبْرُ مِفْتَاحُ الْفَرَج. | Patience is the key to relief. | Said to anyone who is waiting.
+- الْجَارُ قَبْلَ الدَّار. | Choose the neighbour before the house.
+- مَنْ جَدَّ وَجَدَ. | Whoever works hard finds. | Every schoolchild has copied it out.
+- فِي التَّأَنِّي السَّلَامَة، وَفِي الْعَجَلَةِ النَّدَامَة. | In slowness is safety, in haste regret.
+- رُبَّ أَخٍ لَكَ لَمْ تَلِدْهُ أُمُّك. | You may have a brother your mother did not bear.
+- الْعَقْلُ السَّلِيمُ فِي الْجِسْمِ السَّلِيم. | A sound mind in a sound body.
+- كُلُّ تَأْخِيرَةٍ وَفِيهَا خِيرَة. | Every delay has some good in it. | For a missed train.
+- عُصْفُورٌ فِي الْيَدِ خَيْرٌ مِنْ عَشَرَةٍ عَلَى الشَّجَرَة. | A bird in the hand is better than ten in the tree.
+- الطُّيُورُ عَلَى أَشْكَالِهَا تَقَع. | Birds of a feather flock together. | “Birds land among their own kind.”
+- مَا كُلُّ مَا يَلْمَعُ ذَهَبًا. | Not everything that glitters is gold.

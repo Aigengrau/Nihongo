@@ -1,4 +1,4 @@
-// Production practice: English in, Japanese out.
+// Production practice: English in, the language out.
 //
 // Everything else in the app is recognition — you see 食べる and decide whether
 // you know it. That builds a learner who can read and cannot speak. Production
@@ -9,12 +9,12 @@
 // (stability past ~21 days), so this never front-loads the hard direction.
 import * as data from '../data.js';
 import * as store from '../store.js';
-import { esc, ruby, toast, buzz, speak, canSpeak, openWordSheet } from '../ui.js';
+import { esc, wordHTML, toast, buzz, speak, canSpeak, openWordSheet } from '../ui.js';
 import { review as schedule, RATING, STATE, newCard } from '../srs.js';
 import { bumpToday, touchStreak } from '../progress.js';
+import { L } from '../lang/index.js';
 
 const PROD_UNLOCK_STABILITY = 21;   // days
-const isKana = (s) => /^[぀-ゟ゠-ヿー]+$/.test(s);
 
 /**
  * How many words are ready to produce, from the cards alone. The Today screen
@@ -50,7 +50,7 @@ export async function produce({ view, setChrome, signal }) {
 
   const [pool, cards] = await Promise.all([eligible(), store.all('cards')]);
   if (!pool.length) {
-    view.innerHTML = `<div class="empty"><div class="empty-mark">話</div>
+    view.innerHTML = `<div class="empty"><div class="empty-mark">${L.icon.say}</div>
       <p><b>Nothing ready to produce yet.</b></p>
       <p class="small" style="margin-top:8px">Production practice unlocks a word once you can
       reliably recognise it — about three weeks of successful reviews. Keep going and these
@@ -99,12 +99,13 @@ export async function produce({ view, setChrome, signal }) {
     const w = byId.get(card.vocabId);
     if (!w) { i++; return draw(); }
 
-    const answer = w.r;                       // build the reading, in kana
-    const target = [...answer];
+    // What gets built: the reading in kana, or the word letter by letter.
+    const answer = L.produce.answer(w);
+    const target = L.produce.target(w);
     // Distractor tiles from other words' kana, so the answer is not the only
     // thing on screen.
     const noise = new Set();
-    const alphabet = 'あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをんがぎぐげござじずぜぞだでどばびぶべぼぱぴぷぺぽっゃゅょー';
+    const alphabet = L.produce.alphabet;
     while (noise.size < Math.min(6, Math.max(3, Math.round(target.length * 0.7)))) {
       const ch = alphabet[Math.floor(Math.random() * alphabet.length)];
       if (!target.includes(ch)) noise.add(ch);
@@ -124,23 +125,23 @@ export async function produce({ view, setChrome, signal }) {
         </div>
 
         <div class="card" style="margin-top:12px;text-align:center;padding:22px 16px">
-          <div class="small faint">Say this in Japanese</div>
+          <div class="small faint">Say this in ${L.name}</div>
           <div style="font-size:19px;font-weight:650;margin-top:8px">${esc(w.m.slice(0, 2).join(', '))}</div>
           ${ex ? `<div class="small muted" style="margin-top:10px;border-top:1px solid var(--line);padding-top:10px">
             ${esc(prompt)}</div>` : ''}
         </div>
 
         <div class="card" style="margin-top:10px;min-height:66px;display:grid;place-items:center">
-          <div class="jp-lg" lang="ja" id="built">${built.length
+          <div class="jp-lg" ${L.attr} id="built">${built.length
             // `built` holds tile positions (two tiles can carry the same kana);
             // what goes on screen is the kana on them, not the positions.
             ? esc(built.map((n) => tiles[n]).join(''))
-            : '<span class="faint" style="font-size:16px">tap the kana in order</span>'}</div>
+            : `<span class="faint" style="font-size:16px;font-family:var(--ui)" dir="ltr">${L.produce.hint}</span>`}</div>
         </div>
 
-        <div class="kana-grid" id="tiles" style="grid-template-columns:repeat(6,minmax(0,1fr));margin-top:10px">
+        <div class="kana-grid" id="tiles" ${L.rtl ? 'dir="rtl"' : ''} style="grid-template-columns:repeat(6,minmax(0,1fr));margin-top:10px">
           ${tiles.map((t, n) => `<button class="kana-cell" data-t="${n}" ${built.includes(n) ? 'disabled style="opacity:.3"' : ''}>
-            <span class="k" lang="ja">${esc(t)}</span></button>`).join('')}
+            <span class="k" ${L.attr}>${esc(t)}</span></button>`).join('')}
         </div>
 
         <div class="row" style="margin-top:12px;gap:8px">
@@ -165,18 +166,18 @@ export async function produce({ view, setChrome, signal }) {
       const ok = attempt === answer;
       if (ok) right++;
       buzz(ok ? 10 : 24);
-      if (canSpeak()) speak(answer);
+      if (canSpeak()) speak({ w: w.w, r: w.r });
 
       view.innerHTML = `
         <div class="review-card" style="margin-top:14px">
           <div class="small faint">${ok ? 'Correct' : attempt === null ? 'The answer' : 'Not quite'}</div>
-          <div class="jp-lg" lang="ja" style="color:${ok ? 'var(--green)' : 'var(--accent)'}">
-            ${w.f ? ruby(w.f, w.w) : esc(w.w)}</div>
-          <div class="jp-md muted" lang="ja">${esc(answer)}</div>
-          ${attempt && !ok ? `<div class="small muted">you built <b lang="ja">${esc(attempt)}</b></div>` : ''}
+          <div class="jp-lg" ${L.attr} style="color:${ok ? 'var(--green)' : 'var(--accent)'}">
+            ${wordHTML(w)}</div>
+          <div class="jp-md muted" ${L.readingAttr}>${esc(w.r)}</div>
+          ${attempt && !ok ? `<div class="small muted">you built <b ${L.attr}>${esc(attempt)}</b></div>` : ''}
           <div style="font-size:17px;font-weight:600;margin-top:8px">${esc(w.m.slice(0, 3).join(', '))}</div>
           ${ex ? `<div style="margin-top:10px;border-top:1px solid var(--line);padding-top:10px">
-            <div class="jp-sm" lang="ja">${esc(ex[0])}</div><div class="ex-en">${esc(ex[1])}</div></div>` : ''}
+            <div class="jp-sm" ${L.attr}>${esc(ex[0])}</div><div class="ex-en">${esc(ex[1])}</div></div>` : ''}
         </div>
         <button class="btn btn-block btn-ghost" style="margin-top:10px" id="detail">Full details</button>
         <button class="btn btn-block btn-primary" style="margin-top:8px" id="next">Next</button>`;

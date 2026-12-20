@@ -1,0 +1,119 @@
+# word | meaning | part of speech | sentence | English
+## Greetings
+مَرْحَبًا | hello; hi | int | مَرْحَبًا، اِسْمِي سَارَة. | Hello, my name is Sara.
+أَهْلًا | hi; welcome | int | أَهْلًا يَا أَحْمَد، كَيْفَ حَالُكَ؟ | Hi Ahmad, how are you?
+السَّلَامُ عَلَيْكُمْ | peace be upon you (the universal greeting) | phr | السَّلَامُ عَلَيْكُمْ يَا أَصْدِقَاء. | Peace be upon you, friends.
+وَعَلَيْكُمُ السَّلَام | and upon you peace (the reply) | phr | قَالَ الْمُدَرِّسُ: وَعَلَيْكُمُ السَّلَام. | The teacher said: and upon you peace.
+صَبَاحُ الْخَيْر | good morning | phr | صَبَاحُ الْخَيْر، هَلْ تُرِيدُ قَهْوَة؟ | Good morning, do you want coffee?
+مَسَاءُ الْخَيْر | good evening | phr | مَسَاءُ الْخَيْر يَا أُمِّي. | Good evening, mum.
+مَعَ السَّلَامَة | goodbye | phr | مَعَ السَّلَامَة، أَرَاكَ غَدًا. | Goodbye, see you tomorrow.
+إِلَى اللِّقَاء | see you; until we meet | phr | إِلَى اللِّقَاء يَا صَدِيقِي. | See you, my friend.
+شُكْرًا | thank you | int | شُكْرًا عَلَى الْهَدِيَّة. | Thank you for the gift.
+عَفْوًا | you're welcome; excuse me | int | عَفْوًا، أَيْنَ الْمَحَطَّة؟ | Excuse me, where is the station?
+مِنْ فَضْلِكَ | please (to a man) | phr | قَهْوَةً بِدُونِ سُكَّرٍ مِنْ فَضْلِكَ. | A coffee without sugar, please.
+نَعَمْ | yes | part | نَعَمْ، أَنَا مِنْ مِصْر. | Yes, I am from Egypt.
+لَا | no; not | part | لَا، لَا أُرِيدُ شَايًا. | No, I don't want tea.
+آسِف | sorry | adj | أَنَا آسِفٌ، لَا أَفْهَم. | I'm sorry, I don't understand.
+إِنْ شَاءَ اللّٰه | God willing; hopefully | phr | سَأُسَافِرُ غَدًا إِنْ شَاءَ اللّٰه. | I will travel tomorrow, God willing.
+الْحَمْدُ لِلّٰه | thank God; praise be to God | phr | أَنَا بِخَيْرٍ، الْحَمْدُ لِلّٰه. | I am fine, thank God.
+## Who is who
+أَنَا | I | pron | أَنَا طَالِبٌ جَدِيد. | I am a new student.
+أَنْتَ | you (to a man) | pron | هَلْ أَنْتَ مُهَنْدِس؟ | Are you an engineer?
+أَنْتِ | you (to a woman) | pron | مِنْ أَيْنَ أَنْتِ؟ | Where are you from?
+هُوَ | he; it | pron | هُوَ طَبِيبٌ فِي هٰذَا الْمُسْتَشْفَى. | He is a doctor in this hospital.
+هِيَ | she; it | pron | هِيَ أُخْتِي الْكَبِيرَة. | She is my older sister.
+نَحْنُ | we | pron | نَحْنُ نَدْرُسُ الْعَرَبِيَّة. | We are studying Arabic.
+أَنْتُمْ | you (to a group) | pron | هَلْ أَنْتُمْ جَاهِزُونَ؟ | Are you all ready?
+هُمْ | they | pron | هُمْ أَصْدِقَائِي. | They are my friends.
+هٰذَا | this (masculine) | pron | هٰذَا كِتَابِي. | This is my book.
+هٰذِهِ | this (feminine) | pron | هٰذِهِ سَيَّارَةٌ جَدِيدَة. | This is a new car.
+ذٰلِكَ | that (masculine) | pron | ذٰلِكَ الْبَيْتُ قَدِيم. | That house is old.
+تِلْكَ | that (feminine) | pron | مَنْ تِلْكَ الْبِنْت؟ | Who is that girl?
+## Question words
+مَا | what (before a noun) | pron | مَا اسْمُكَ؟ | What is your name?
+مَاذَا | what (before a verb) | pron | مَاذَا تَفْعَلُ الْآن؟ | What are you doing now?
+مَنْ | who | pron | مَنْ هٰذَا الرَّجُل؟ | Who is this man?
+أَيْنَ | where | adv | أَيْنَ تَسْكُن؟ | Where do you live?
+مَتَى | when | adv | مَتَى يَبْدَأُ الدَّرْس؟ | When does the lesson start?
+كَيْفَ | how | adv | كَيْفَ أَذْهَبُ إِلَى الْمَطَار؟ | How do I get to the airport?
+لِمَاذَا | why | adv | لِمَاذَا تَدْرُسُ الْعَرَبِيَّة؟ | Why do you study Arabic?
+كَمْ | how many; how much | pron | كَمْ كِتَابًا قَرَأْتَ؟ | How many books have you read?
+هَلْ | (turns a sentence into a yes/no question) | part | هَلْ تَتَكَلَّمُ الْعَرَبِيَّة؟ | Do you speak Arabic?
+أَيّ | which; any | pron | أَيَّ لَوْنٍ تُحِبّ؟ | Which colour do you like?
+## Numbers
+صِفْر | zero | num | رَقَمُ الْغُرْفَةِ يَبْدَأُ بِصِفْر. | The room number starts with a zero.
+وَاحِد | one | num | عِنْدِي أَخٌ وَاحِد. | I have one brother.
+اِثْنَان | two | num | وَاحِدٌ وَوَاحِدٌ يُسَاوِي اثْنَان. | One and one equals two.
+ثَلَاثَة | three | num | عِنْدِي ثَلَاثَةُ أَوْلَاد. | I have three children.
+أَرْبَعَة | four | num | فِي الْبَيْتِ أَرْبَعَةُ أَبْوَاب. | There are four doors in the house.
+خَمْسَة | five | num | اِشْتَرَيْتُ خَمْسَةَ كُتُب. | I bought five books.
+سِتَّة | six | num | يَعْمَلُ سِتَّةَ أَيَّامٍ فِي الْأُسْبُوع. | He works six days a week.
+سَبْعَة | seven | num | فِي الْأُسْبُوعِ سَبْعَةُ أَيَّام. | There are seven days in a week.
+ثَمَانِيَة | eight | num | عُمْرُ الْوَلَدِ ثَمَانِيَةُ أَعْوَام. | The boy is eight years old.
+تِسْعَة | nine | num | وَصَلَ تِسْعَةُ طُلَّاب. | Nine students arrived.
+عَشَرَة | ten | num | بَقِيَتْ عَشَرَةُ أَيَّام. | Ten days are left.
+عِشْرُونَ | twenty | num | فِي الصَّفِّ عِشْرُونَ طَالِبًا. | There are twenty students in the class.
+مِئَة | hundred | num | ثَمَنُ الْقَمِيصِ مِئَةُ جُنَيْه. | The shirt costs a hundred pounds.
+أَلْف | thousand | num | فِي الْمَكْتَبَةِ أَلْفُ كِتَاب. | There are a thousand books in the library.
+نِصْف | half | n | سَأَعُودُ بَعْدَ نِصْفِ سَاعَة. | I will be back in half an hour.
+رَقْم | number | n | مَا رَقْمُ هَاتِفِكَ؟ | What is your phone number?
+أَوَّل | first | adj | هٰذَا أَوَّلُ يَوْمٍ فِي الْمَدْرَسَة. | This is the first day at school.
+ثَانٍ | second | adj | أَسْكُنُ فِي الطَّابَقِ الثَّانِي. | I live on the second floor.
+## People
+رَجُل | man | n | جَلَسَ الرَّجُلُ أَمَامَ الْبَاب. | The man sat in front of the door.
+اِمْرَأَة | woman | n | هٰذِهِ امْرَأَةٌ ذَكِيَّة. | This is a clever woman.
+وَلَد | boy; child | n | يَلْعَبُ الْوَلَدُ فِي الْحَدِيقَة. | The boy is playing in the park.
+بِنْت | girl; daughter | n | تَقْرَأُ الْبِنْتُ قِصَّةً قَصِيرَة. | The girl is reading a short story.
+طِفْل | child; baby | n | الطِّفْلُ يَنَامُ الْآن. | The baby is sleeping now.
+شَخْص | person | n | فِي الْغُرْفَةِ شَخْصٌ وَاحِد. | There is one person in the room.
+نَاس | people | n | يُحِبُّ النَّاسُ هٰذِهِ الْمَدِينَة. | People love this city.
+صَدِيق | friend | n | أَحْمَدُ صَدِيقٌ قَدِيم. | Ahmad is an old friend.
+اِسْم | name | n | اِسْمُ ابْنِي يُوسُف. | My son's name is Yusuf.
+عُمْر | age; life | n | كَمْ عُمْرُكَ؟ | How old are you?
+## Family
+عَائِلَة | family | n | عَائِلَتِي كَبِيرَة. | My family is big.
+أَب | father | n | يَعْمَلُ أَبِي فِي بَنْك. | My father works in a bank.
+أُمّ | mother | n | أُمِّي تَطْبُخُ الْعَشَاء. | My mother is cooking dinner.
+أَخ | brother | n | أَخِي أَكْبَرُ مِنِّي. | My brother is older than me.
+أُخْت | sister | n | أُخْتِي تَدْرُسُ الطِّبّ. | My sister studies medicine.
+اِبْن | son | n | اِبْنُهُ فِي الْجَامِعَة. | His son is at university.
+زَوْج | husband | n | زَوْجُهَا طَبِيبُ أَسْنَان. | Her husband is a dentist.
+زَوْجَة | wife | n | زَوْجَتِي مِنَ الْيَابَان. | My wife is from Japan.
+جَدّ | grandfather | n | جَدِّي يُحِبُّ الشَّاي. | My grandfather loves tea.
+جَدَّة | grandmother | n | جَدَّتِي تَعِيشُ فِي قَرْيَة. | My grandmother lives in a village.
+عَمّ | uncle (father's brother) | n | يَزُورُنَا عَمِّي كُلَّ جُمْعَة. | My uncle visits us every Friday.
+خَال | uncle (mother's brother) | n | خَالِي يَسْكُنُ فِي لُبْنَان. | My uncle lives in Lebanon.
+## Places and languages
+بَلَد | country | n | مِصْرُ بَلَدٌ جَمِيل. | Egypt is a beautiful country.
+مَدِينَة | city | n | الْقَاهِرَةُ مَدِينَةٌ كَبِيرَة. | Cairo is a big city.
+قَرْيَة | village | n | فِي الْقَرْيَةِ مَسْجِدٌ قَدِيم. | There is an old mosque in the village.
+مِصْر | Egypt | name | زُرْتُ مِصْرَ فِي الشِّتَاء. | I visited Egypt in the winter.
+لُبْنَان | Lebanon | name | الطَّعَامُ فِي لُبْنَانَ لَذِيذ. | The food in Lebanon is delicious.
+الْيَابَان | Japan | name | أَعِيشُ فِي الْيَابَان. | I live in Japan.
+عَرَبِيّ | Arab; Arabic | adj | أُحِبُّ الْقَهْوَةَ الْعَرَبِيَّة. | I like Arabic coffee.
+لُغَة | language | n | كَمْ لُغَةً تَتَكَلَّم؟ | How many languages do you speak?
+الْعَرَبِيَّة | Arabic (the language) | name | الْعَرَبِيَّةُ لُغَةٌ جَمِيلَة. | Arabic is a beautiful language.
+الْإِنْجْلِيزِيَّة | English (the language) | name | هَلْ تَتَكَلَّمُ الْإِنْجْلِيزِيَّة؟ | Do you speak English?
+كَلِمَة | word | n | مَا مَعْنَى هٰذِهِ الْكَلِمَة؟ | What does this word mean?
+مَعْنًى | meaning | n | لَا أَفْهَمُ مَعْنَى الْجُمْلَة. | I don't understand the meaning of the sentence.
+## Home
+بَيْت | house; home | n | بَيْتُنَا قَرِيبٌ مِنَ الْبَحْر. | Our house is near the sea.
+شَقَّة | flat; apartment | n | أَسْكُنُ فِي شَقَّةٍ صَغِيرَة. | I live in a small flat.
+غُرْفَة | room | n | فِي الشَّقَّةِ ثَلَاثُ غُرَف. | There are three rooms in the flat.
+بَاب | door | n | أَغْلِقِ الْبَابَ مِنْ فَضْلِكَ. | Close the door, please.
+نَافِذَة | window | n | اِفْتَحِ النَّافِذَة، الْجَوُّ حَارّ. | Open the window, it's hot.
+مَطْبَخ | kitchen | n | أُمِّي فِي الْمَطْبَخ. | My mother is in the kitchen.
+حَمَّام | bathroom | n | أَيْنَ الْحَمَّام؟ | Where is the bathroom?
+سَرِير | bed | n | الْكِتَابُ عَلَى السَّرِير. | The book is on the bed.
+كُرْسِيّ | chair | n | اِجْلِسْ عَلَى هٰذَا الْكُرْسِيّ. | Sit on this chair.
+طَاوِلَة | table | n | وَضَعْتُ الْمِفْتَاحَ عَلَى الطَّاوِلَة. | I put the key on the table.
+مِفْتَاح | key | n | أَيْنَ مِفْتَاحُ السَّيَّارَة؟ | Where is the car key?
+هَاتِف | telephone | n | هَاتِفِي جَدِيد. | My phone is new.
+حَاسُوب | computer | n | أَعْمَلُ عَلَى الْحَاسُوبِ كُلَّ يَوْم. | I work on the computer every day.
+حَدِيقَة | garden; park | n | نَجْلِسُ فِي الْحَدِيقَةِ مَسَاءً. | We sit in the garden in the evening.
+جَار | neighbour | n | جَارُنَا رَجُلٌ لَطِيف. | Our neighbour is a kind man.
+ضَوْء | light | n | ضَوْءُ الشَّمْسِ قَوِيٌّ الْيَوْم. | The sunlight is strong today.
+حَقِيبَة | bag; suitcase | n | حَقِيبَتِي ثَقِيلَة. | My bag is heavy.
+سَاعَة | hour; clock; watch | n | السَّاعَةُ الْآنَ الْخَامِسَة. | It is five o'clock now.
+صُورَة | picture; photo | n | هٰذِهِ صُورَةُ عَائِلَتِي. | This is a photo of my family.
+شَيْء | thing; something | n | هَلْ تُرِيدُ أَيَّ شَيْء؟ | Do you want anything?

@@ -1,0 +1,143 @@
+@@ numbers | Numbers, dates and prices | أرقام | Counting is the hardest corner of standard Arabic: from three to ten the number takes the opposite gender of the thing counted, and the noun changes its form with the size of the number. Speakers simplify nearly all of it. Learn to read and hear numbers first, then the one pattern that everyone does keep: two has its own ending, three to ten take the plural, and from eleven on the noun is singular again.
+STAGE s1 | One to a hundred | A1 | The digits, the names, and the order of the words: “five and twenty”.
+STAGE s2 | Counting things | A2 | The pattern that matters: one, two, three to ten, eleven and up.
+STAGE s3 | Time, dates, money | A2 | Where you will meet numbers every day.
+STAGE s4 | Large numbers and maths | B1 | Years, percentages, fractions.
+@ digits | s1 | transform | The digits | In Egypt and everywhere east of it the numerals look like this. The Maghreb writes 1 2 3.
+NOTE Numbers are written left to right, even in the middle of Arabic text. ٢٥ is twenty-five.
+COLS digit:Digit | word:Standard | speech:In speech
+- ٠ | صِفْر | صِفْر | zero | A dot. English “cipher” and “zero” both come from this word.
+- ١ | وَاحِد | وَاحِد | one
+- ٢ | اِثْنَان | تْنَيْن · اِثْنَيْن | two
+- ٣ | ثَلَاثَة | تَلَاتَة | three | One bump is two, two bumps are three.
+- ٤ | أَرْبَعَة | أَرْبَعَة | four
+- ٥ | خَمْسَة | خَمْسَة | five | A circle: do not read it as zero.
+- ٦ | سِتَّة | سِتَّة | six | It looks like a 7. It isn't.
+- ٧ | سَبْعَة | سَبْعَة | seven | An open V.
+- ٨ | ثَمَانِيَة | تَمَانْيَة | eight | The same V upside down.
+- ٩ | تِسْعَة | تِسْعَة | nine
+- ١٠ | عَشَرَة | عَشَرَة | ten
+@ teens | s1 | transform | Eleven to nineteen | In speech the two halves melt together.
+NOTE The spoken column has the Egyptian form first, then the Levantine one.
+COLS digit:Digit | word:Standard | speech:In speech
+- ١١ | أَحَدَ عَشَرَ | حِدَاشَر · إِحْدَعْش | eleven
+- ١٢ | اِثْنَا عَشَرَ | اِتْنَاشَر · اِطْنَعْش | twelve
+- ١٣ | ثَلَاثَةَ عَشَرَ | تَلَتَّاشَر · تْلَتَّعْش | thirteen
+- ١٤ | أَرْبَعَةَ عَشَرَ | أَرْبَعْتَاشَر · أَرْبَعْتَعْش | fourteen
+- ١٥ | خَمْسَةَ عَشَرَ | خَمَسْتَاشَر · خَمِسْتَعْش | fifteen
+- ١٦ | سِتَّةَ عَشَرَ | سِتَّاشَر · سِتَّعْش | sixteen
+- ١٧ | سَبْعَةَ عَشَرَ | سَبَعْتَاشَر · سَبِعْتَعْش | seventeen
+- ١٨ | ثَمَانِيَةَ عَشَرَ | تَمَنْتَاشَر · تْمَنْتَعْش | eighteen
+- ١٩ | تِسْعَةَ عَشَرَ | تِسَعْتَاشَر · تِسِعْتَعْش | nineteen
+@ tens | s1 | transform | The tens, and “five and twenty” | Units first, then وَ, then the ten. German speakers feel at home.
+NOTE In speech the tens always end in ـين. The ending ـون belongs to formal Arabic.
+COLS digit:Digit | word:Standard | speech:In speech
+- ٢٠ | عِشْرُونَ | عِشْرِين | twenty
+- ٢١ | وَاحِدٌ وَعِشْرُونَ | وَاحِد وْعِشْرِين | twenty-one
+- ٢٥ | خَمْسَةٌ وَعِشْرُونَ | خَمْسَة وْعِشْرِين | twenty-five
+- ٣٠ | ثَلَاثُونَ | تَلَاتِين | thirty
+- ٤٠ | أَرْبَعُونَ | أَرْبَعِين | forty
+- ٥٠ | خَمْسُونَ | خَمْسِين | fifty
+- ٦٠ | سِتُّونَ | سِتِّين | sixty
+- ٧٠ | سَبْعُونَ | سَبْعِين | seventy
+- ٨٠ | ثَمَانُونَ | تَمَانِين | eighty
+- ٩٠ | تِسْعُونَ | تِسْعِين | ninety
+- ٩٩ | تِسْعَةٌ وَتِسْعُونَ | تِسْعَة وْتِسْعِين | ninety-nine
+- ١٠٠ | مِئَة | مِيَّة | a hundred | Often spelled مائة, with an ا that is never said.
+@ counting-things | s2 | transform | One book, two books, three books | The noun changes its shape twice. This is the pattern to learn by heart.
+NOTE From 3 to 10 the number does the opposite of the noun: a masculine noun takes the number with ـة, a feminine noun the one without. Speech ignores this and uses the short form for both.
+COLS n:How many | masc:كِتَاب (m.) | fem:سَيَّارَة (f.)
+- 1 | كِتَابٌ وَاحِد | سَيَّارَةٌ وَاحِدَة | one | “One” follows the noun, like an adjective.
+- 2 | كِتَابَان | سَيَّارَتَان | two | No number at all: the ending says it. In speech ـين.
+- 3 | ثَلَاثَةُ كُتُب | ثَلَاثُ سَيَّارَات | three | Plural, and the genders cross.
+- 5 | خَمْسَةُ كُتُب | خَمْسُ سَيَّارَات | five
+- 10 | عَشَرَةُ كُتُب | عَشْرُ سَيَّارَات | ten
+- 11 | أَحَدَ عَشَرَ كِتَابًا | إِحْدَى عَشْرَةَ سَيَّارَة | eleven | Singular from here on.
+- 20 | عِشْرُونَ كِتَابًا | عِشْرُونَ سَيَّارَة | twenty
+- 100 | مِئَةُ كِتَاب | مِئَةُ سَيَّارَة | a hundred
+- 200 | مِئَتَا كِتَاب | مِئَتَا سَيَّارَة | two hundred
+- 1000 | أَلْفُ كِتَاب | أَلْفُ سَيَّارَة | a thousand
+@ people-and-things | s2 | phrases | Useful amounts | Ready-made, so that you need not calculate.
+- يَوْمَان | two days
+- أُسْبُوعَان | two weeks
+- ثَلَاثَةُ أَيَّام | three days
+- خَمْسُ دَقَائِق | five minutes | You will hear it a lot. It is rarely five.
+- أَرْبَعَةُ أَشْخَاص | four people
+- مَرَّتَان | twice
+- ثَلَاثَ مَرَّات | three times
+- عَشْرُ سَنَوَات | ten years
+- عِشْرُونَ سَنَة | twenty years
+- نِصْفُ سَاعَة | half an hour
+- كِيلُو وَنِصْف | a kilo and a half
+- عَشَرَاتُ النَّاس | dozens of people | Literally “tens of people”.
+@ clock | s3 | phrases | What time is it? | The hour is an ordinal, “the third hour”. Speech uses the plain number instead: السَّاعَة تَلَاتَة.
+- كَمِ السَّاعَة؟ | What time is it?
+- السَّاعَةُ الْوَاحِدَة. | It's one o'clock.
+- السَّاعَةُ الثَّالِثَة. | It's three o'clock.
+- السَّاعَةُ الثَّالِثَةُ وَالنِّصْف. | It's half past three.
+- السَّاعَةُ الثَّالِثَةُ وَالرُّبْع. | It's a quarter past three.
+- السَّاعَةُ الرَّابِعَةُ إِلَّا رُبْعًا. | It's a quarter to four. | “The fourth except a quarter.”
+- السَّاعَةُ الْخَامِسَةُ وَعَشْرُ دَقَائِق. | It's ten past five.
+- السَّاعَةُ السَّادِسَةُ إِلَّا خَمْسَ دَقَائِق. | It's five to six.
+- السَّابِعَةُ صَبَاحًا | seven in the morning
+- التَّاسِعَةُ مَسَاءً | nine in the evening
+- مُنْتَصَفُ اللَّيْل | midnight
+@ days | s3 | transform | The days of the week | Five of the seven are numbers: Sunday is day one.
+COLS word:Arabic | from:Where it comes from
+- الْأَحَد | وَاحِد | Sunday | one. A working day in much of the Arab world.
+- الِاثْنَيْن | اِثْنَان | Monday | two
+- الثُّلَاثَاء | ثَلَاثَة | Tuesday | three
+- الْأَرْبِعَاء | أَرْبَعَة | Wednesday | four
+- الْخَمِيس | خَمْسَة | Thursday | five
+- الْجُمْعَة | جَمَعَ | Friday | to gather: the day of the prayer at the mosque.
+- السَّبْت | سَبْت | Saturday | the Sabbath
+@ months | s3 | transform | The months | Two sets are in use: Egypt and the Gulf follow the European names, the Levant and Iraq the old Syrian ones.
+NOTE On documents you will also find the Islamic lunar months. The one to know is رَمَضَان, the month of fasting, which comes about eleven days earlier each year.
+COLS egypt:Egypt and the Gulf | levant:Levant and Iraq
+- يَنَايِر | كَانُونُ الثَّانِي | January
+- فِبْرَايِر | شُبَاط | February
+- مَارِس | آذَار | March
+- أَبْرِيل | نَيْسَان | April
+- مَايُو | أَيَّار | May
+- يُونْيُو | حَزِيرَان | June
+- يُولْيُو | تَمُّوز | July
+- أَغُسْطُس | آب | August
+- سِبْتَمْبِر | أَيْلُول | September
+- أُكْتُوبَر | تِشْرِينُ الْأَوَّل | October
+- نُوفَمْبِر | تِشْرِينُ الثَّانِي | November
+- دِيسَمْبِر | كَانُونُ الْأَوَّل | December
+@ money | s3 | phrases | Prices | The coins change at every border; the sentences do not.
+- جُنَيْه | pound (Egypt, Sudan)
+- دِرْهَم | dirham (Emirates, Morocco)
+- رِيَال | riyal (Saudi Arabia, Qatar, Oman, Yemen)
+- دِينَار | dinar (Jordan, Kuwait, Iraq, Tunisia, Algeria …)
+- لِيرَة | lira (Syria, Lebanon)
+- خَمْسَةٌ وَسَبْعُونَ جُنَيْهًا | seventy-five pounds
+- عَشَرَةُ دَنَانِير | ten dinars
+- هَلْ عِنْدَكَ فَكَّة؟ | Do you have change? | Egypt. In the Levant فْرَاطَة.
+- كَمِ الْمَجْمُوع؟ | How much is it altogether?
+- خَصْمُ عِشْرِينَ بِالْمِئَة | a discount of twenty per cent | Seen in every shop window: خصم ٢٠٪.
+@ large | s4 | transform | Years and large numbers | Read from the left: thousands, hundreds, then units before tens.
+COLS digit:Digit | word:Standard
+- ٣٠٠ | ثَلَاثُ مِئَة | three hundred | Also written as one word: ثلاثمئة.
+- ١٬٠٠٠ | أَلْف | a thousand
+- ٢٬٠٠٠ | أَلْفَان | two thousand
+- ٥٬٠٠٠ | خَمْسَةُ آلَاف | five thousand
+- ١٠٠٬٠٠٠ | مِئَةُ أَلْف | a hundred thousand
+- ١٬٠٠٠٬٠٠٠ | مِلْيُون | a million
+- ١٬٠٠٠٬٠٠٠٬٠٠٠ | مِلْيَار | a billion
+- ١٩٨٤ | أَلْفٌ وَتِسْعُ مِئَةٍ وَأَرْبَعَةٌ وَثَمَانُون | 1984
+- ٢٠٢٦ | أَلْفَانِ وَسِتَّةٌ وَعِشْرُون | 2026
+@ maths | s4 | phrases | Fractions, percentages, sums | Fractions share one mould: thulth, rubʿ, khums.
+- نِصْف | a half
+- ثُلْث | a third
+- رُبْع | a quarter
+- خُمْس | a fifth
+- ثَلَاثَةُ أَرْبَاع | three quarters
+- عَشَرَةٌ بِالْمِئَة | ten per cent
+- خَمْسَة زَائِد ثَلَاثَة يُسَاوِي ثَمَانِيَة. | Five plus three equals eight.
+- عَشَرَة نَاقِص أَرْبَعَة يُسَاوِي سِتَّة. | Ten minus four equals six.
+- ضِعْف | double
+- حَوَالَيْ مِئَةِ شَخْص | about a hundred people
+- أَكْثَرُ مِنْ أَلْف | more than a thousand
+- عَلَى الْأَقَلّ | at least

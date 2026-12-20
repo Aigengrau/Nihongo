@@ -1,6 +1,13 @@
 # Nihongo
 
-An offline Japanese-learning app for your phone. Kana → JLPT N5–N1 → business keigo.
+An offline language-learning app for your phone, with two languages in it:
+
+- **Japanese** — kana → JLPT N5–N1 → business keigo
+- **Arabic** — the alphabet → A1–C1 Standard Arabic → the spoken dialects
+
+Both use the same screens, the same scheduler and the same games. Switch under
+Settings → Language, or with the button at the top of Today. Each language keeps
+its own words, reviews, streak, reminders and settings; switching loses nothing.
 
 Install it to your home screen and it behaves like a native app: no account, no
 server, no network needed. Everything you save lives on your phone.
@@ -69,6 +76,8 @@ Open the `https://….trycloudflare.com` URL it prints, on your phone.
 
 ## What is in it
 
+### Japanese
+
 **Per level, N5 through N1**
 
 | | |
@@ -80,7 +89,7 @@ Open the `https://….trycloudflare.com` URL it prints, on your phone.
 | **Reading** | 15 original graded short stories (3 per level, 418 sentences) written to each level's exact kanji and grammar list and independently checked, plus i+1 sentence practice from Tatoeba and a paste-anything reader. |
 | **Listen** | Japanese audio with big Japanese + English subtitles, at every level. Tap any word and it pauses while you read. Works offline. |
 | **Watch** | 131 verified YouTube videos with big Japanese + English subtitles below the player. Tap any word. (Subtitle tracks need one build step — see below.) |
-| **Shorts** | A swipe-up feed of 32 Japanese YouTube Shorts, N5 to N2, for comprehensible input in small doses. Every line has hand-checked Japanese and English subtitles below the video, colour-matched so each English word shares a colour with the Japanese it translates. Tap a Japanese word and the video pauses on its meaning; tap an English word to see where it came from. |
+| **Shorts** | A swipe-up feed of 32 Japanese YouTube Shorts, N5 to N2, for comprehensible input in small doses. Every line has hand-corrected Japanese and English subtitles below the video (how far they were checked: [Shorts subtitles](#shorts-subtitles)), colour-matched so each English word shares a colour with the Japanese it translates. Tap a Japanese word and the video pauses on its meaning; tap an English word to see where it came from. |
 | **Conjugation drill** | 1,848 verbs and adjectives, drilled only in forms you have reached at your level. |
 | **Five ways through a list** | Both the word list and the kanji list have a mode bar: **List**, **Flashcards** (shuffled, tap to flip), **Quiz** (four-choice, both directions, three strikes and you are out — see below), **Match** (pair five at a time), **Listen** (hear it, pick it). None of these touch your review schedule. |
 | **Quizzes you can lose** | Kana, kanji and words all play by the same rules: nothing comes up twice in a row, a miss comes back a few questions later rather than straight away, a wrong answer buzzes, shakes and shows you the answer before moving on, and three strikes ends the run. Your best run per quiz is kept and shown on Stats. Missed words and kanji can be sent to your real reviews in one tap. |
@@ -117,7 +126,40 @@ ordinary standard Japanese (や the particle, ええ "yes", 取る) are never ma
 and the dialect words are taught to the tap-a-word dictionary, so めっちゃ is one
 tappable word rather than three fragments.
 
-**Everywhere** — tap any Japanese word, anywhere in the app, and a sheet tells
+### Arabic
+
+The same structure, level by level, A1 through C1:
+
+| | |
+|---|---|
+| **Alphabet** | The letters with their four shapes, then the vowel marks, each with a quiz that mixes up the ones learners mix up. |
+| **Words** | 2,469 words, each with its vowels, its sound in Latin letters, its meaning, its root, plural or present tense, and an example sentence. 1,059 of them play a person's recording; the rest use the phone's Arabic voice. |
+| **Roots** | 521 three-letter roots, in the place kanji have in Japanese: learn ك ت ب once and كِتَاب, كَاتِب, مَكْتَبَة and مَكْتُوب stop being four separate words. |
+| **Grammar** | 117 points, taught and practised the same way. |
+| **Reading and Listen** | 15 graded stories written for the app, plus sentence practice. |
+| **Watch** | 30 videos with a human-written Arabic caption track, 14 of them with English too. |
+| **Shorts** | 20 YouTube Shorts with corrected, colour-linked Arabic and English subtitles: 17 in Standard Arabic, two Egyptian, one Gulf. |
+| **Conjugation drill** | Verbs by person, past, present and command; nouns and adjectives by plural and gender. |
+| **Beyond the levels** | Six tracks: travel, dialects (Egyptian, Levantine, Gulf, Maghrebi), everyday spoken Arabic, numbers, business, and news and media. |
+
+Vowel marks can be shown always, only after you answer, or never. Words that are
+dialect and not Standard Arabic are drawn in their own colour, as Osaka's are in
+Japanese.
+
+**How far the Arabic was checked.** The word lists, grammar, stories, tracks and
+about 1,140 example sentences were written for this app and run through its own
+dictionary, which finds misspellings and wrong vowels but is no native speaker.
+For 19 of the 20 Shorts, the subtitles were compared with the captions shown in
+the video itself, at one or more points in most lines, and corrected where they
+differed. The petrol-station one shows no captions, so its text rests on the
+speech track alone. The vowels in all of them were added for the app. The other
+example sentences come from Tatoeba; a model added their vowels, and a word keeps
+them only where the dictionary or the English agrees. Nobody who speaks Arabic
+has read it all through yet.
+
+### In both
+
+**Everywhere** — tap any word, anywhere in the app, and a sheet tells
 you what it means, what its dictionary form is, *how it was conjugated to get
 there*, its politeness register, and lets you save it. Saved words join your
 reviews automatically.
@@ -134,6 +176,14 @@ no 17 MB morphological analyser:
 - a deinflection engine that unwinds stacked conjugations —
   `食べさせられなかった` → `食べる`, `見せてもらえますか` → `見せる`
 - longest-match tokenisation over the result, about 4 ms per sentence
+
+Arabic puts spaces between words but glues the small ones on: وَلِكِتَابِهِمْ is
+*and + for + book + their*, and most text leaves the vowels out. Its lookup
+(`app/js/lang/ar/dict.js`) takes a word apart against a 26,000-entry index, 1.5 MB
+gzipped, and ranks the readings by how common each word is and by whichever
+vowels are written.
+
+About the Japanese side:
 
 It handles keigo correctly, including the honorific prefixes (`お忙しい`,
 `ご確認`) that trip up the standard IPADIC tokenisers.
@@ -254,7 +304,36 @@ if you lose the phone without a backup, the words are gone.
 
 ---
 
+## Adding a language
+
+The app is an engine plus one *pack* per language. The engine never asks which
+language it is showing; it asks the pack (`app/js/lang/<id>/pack.js`) how the
+language is written, cut into words, looked up, spoken and levelled, where its
+data is, and what its screens are called.
+
+1. Copy `app/js/lang/ar/pack.js` and fill in every field.
+2. Write its `dict.js` (look a word up) and `tokenize.js` (cut a line into words).
+3. Build `app/data/<id>/` in the shape of `app/data/ar/`.
+4. Add it to `LANGS` in `app/js/lang/index.js`, and its files to `app/sw.js`.
+
+Give it a database name of its own (`db` in the pack). Japanese keeps `nihongo`,
+so nobody's existing progress moves.
+
+---
+
 ## Rebuilding the data
+
+**Arabic.** Everything written by hand is in `build/ar/content/`.
+
+```bash
+npm run build:ar          # dictionary, then app/data/ar/  (needs build/cache/, see build/ar/fetch/)
+npm run build:videos:ar   # content/videos.txt → the Watch list
+npm run fetch:shorts:ar   # timing tracks for build/ar/shorts/catalog.json
+npm run build:shorts:ar   # build/ar/shorts/scripts/ → the Shorts feed
+npm run test:ar           # is it whole?
+```
+
+**Japanese.**
 
 Only needed if you want fresher upstream data. `app/data/` is already built.
 After editing a track in `build/content/tracks/`, `npm run build:tracks`
@@ -328,8 +407,11 @@ with English as well.
 
 No Japanese Short has a human-written caption track, and auto-captions are too
 rough to learn from. So each Short has a script in `build/shorts/scripts/`,
-written by correcting the speech-recognition track against context and against
-the captions burned into the video itself, then translated with colour groups:
+written by correcting the speech-recognition track, then translated with colour
+groups. The correcting was done by reading, not by ear. The 8 YUYU scripts were
+compared with the captions burned into the video, in frames covering most of
+each one; of the 24 *with Shun* scripts, only doubtful lines in 7 were, and the
+rest were corrected from context. A wrong word can still be in there.
 
 ```
 {1:今日}は{2:曇り}ですから、{3:暑くない}ですね。
@@ -364,9 +446,9 @@ app/                 the app — this is the whole deployable
   css/app.css        one stylesheet
   js/                ES modules, no bundler
     srs.js           FSRS-5 scheduler
-    deinflect.js     conjugation → dictionary form
-    tokenize.js      longest-match segmentation
-    dict.js          JMdict lookup
+    lang/index.js    which language is live
+    lang/ja/, lang/ar/  one pack each: pack.js, dict.js, tokenize.js and what they need
+    dict.js, tokenize.js  hand the engine the live language's own
     store.js         IndexedDB + backup/restore
     grammar.js       grammar syllabus + question generation (no DOM)
     swipe.js         the one swipe gesture, used by every card screen
@@ -389,6 +471,7 @@ build/               build-time only, never shipped
   bake-word-audio.mjs  word → native recording id → app/data/audio.json
   build-shorts.mjs   Shorts scripts → app/data/shorts.json
   shorts/            Shorts catalogue, hand-written scripts, caption fetcher
+  ar/                everything that builds app/data/ar (content/ is written by hand)
   lib/               shared build helpers
   test/              SRS tests and a Playwright pass over every screen
 serve.mjs            zero-dependency local server
@@ -398,7 +481,8 @@ serve.mjs            zero-dependency local server
 
 ```bash
 npm test            # scheduler, deinflection, tokenizer, grammar syllabus, reminder schedule,
-                    # dialect marking on real text, Web Push crypto vs RFC 8291, the relay's per-phone logic
+                    # dialect marking on real text, Web Push crypto vs RFC 8291, the relay's per-phone logic,
+                    # and the Arabic data and word lookup
 npm run test:e2e    # every screen in a headless phone browser
 node build/test/layout.mjs        # no screen wider than the phone, at 412/360/320px, before and after a swipe
 node build/test/quiz.mjs          # kana/kanji quiz: no repeats, strikes, best runs; kanji in review; dialect colour
@@ -410,6 +494,7 @@ node build/test/produce.mjs       # production practice
 node build/test/grammar-ui.mjs    # explain -> practise -> scheduled -> reviewed
 node build/test/swipe.mjs         # buttons reachable without scrolling, swipe + undo
 node build/test/update.mjs        # install v1, deploy v2, update in place, keep your data
+node build/test/arabic.mjs        # every Arabic screen, and that the two languages never mix
 node build/test/upgrade.mjs      # upgrade from the real previous commit, mixed-build safety
 node build/test/notify-ui.mjs     # reminders: settings, scheduling, delivery, the worker's own path
 ```
@@ -426,6 +511,10 @@ Jonathan Waller's JLPT lists, Tatoeba, JmdictFurigana, Kanjium, KanjiVG,
 OpenJLPT and jkindrix/japanese-language-data. Derived data is redistributed
 under **CC BY-SA 4.0**, as those licences require. Full attribution is in the
 app under Settings → Credits.
+
+The Arabic side is built on Wiktionary (through Wiktextract), wordfreq by Robyn
+Speer and Tatoeba; recordings come from Wikimedia Commons and Lingua Libre
+volunteers; the vowels on Tatoeba's sentences were added with Abjad AI's CATT.
 
 Videos are embedded from YouTube and belong to their creators; subtitles come
 from each video's own caption track, and the Shorts subtitles are hand-corrected

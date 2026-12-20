@@ -1,0 +1,109 @@
+@@ travel | Travel Arabic | سفر | Everything here is simple standard Arabic with the stiffness taken out, so that it is understood from Casablanca to Muscat. Nobody expects a visitor to know the dialect, and an attempt at Arabic opens doors that English does not. The harder half is what they say back, so many lines are marked as things you will hear.
+STAGE s1 | Landing | A1 | Read these on the plane: the airport, the hotel, the taxi.
+STAGE s2 | Eating and buying | A1 | Cafés, restaurants and the market, where the talking is half the fun.
+STAGE s3 | Getting around | A1 | Asking the way and understanding the answer.
+STAGE s4 | When something goes wrong | A2 | You will probably not need it. Save the three lines you would panic without.
+@ airport | s1 | phrases | Airport and border | Four questions, and one-word answers are fine.
+- سِيَاحَة. | Tourism. | HEAR first: مَا سَبَبُ الزِّيَارَة؟ One word is a complete answer; for work say عَمَل.
+- أُسْبُوعٌ وَاحِد. | One week. | HEAR: كَمْ يَوْمًا سَتَبْقَى؟
+- هٰذَا جَوَازُ سَفَرِي. | Here is my passport.
+- أَيْنَ الْحَقَائِب؟ | Where is the luggage?
+- حَقِيبَتِي لَمْ تَصِل. | My suitcase has not arrived.
+- لَيْسَ عِنْدِي شَيْء. | I have nothing (to declare).
+- أَيْنَ أَجِدُ سَيَّارَةَ أُجْرَة؟ | Where can I find a taxi? | Most people simply say تاكسي.
+- أُرِيدُ شَرِيحَةَ هَاتِف. | I want a SIM card.
+@ taxi | s1 | phrases | The taxi | Agree on the price, or on the meter, before you sit down.
+- إِلَى الْمَطَارِ مِنْ فَضْلِكَ. | To the airport, please.
+- بِكَمْ إِلَى وَسَطِ الْمَدِينَة؟ | How much to the city centre?
+- هٰذَا كَثِير. | That's a lot. | The opening move of any bargaining. Say it with a smile.
+- شَغِّلِ الْعَدَّادَ مِنْ فَضْلِكَ. | Please switch on the meter.
+- هُنَا مِنْ فَضْلِكَ. | Here, please. | To stop. In the dialects: هون, هنا.
+- عَلَى الْيَمِين. | On the right.
+- عَلَى الْيَسَار. | On the left. | You will also hear شمال for “left”.
+- عَلَى طُول. | Straight on. | HEAR it constantly; nobody says the textbook إلى الأمام.
+- اِحْتَفِظْ بِالْبَاقِي. | Keep the change.
+@ hotel | s1 | phrases | The hotel | From the front desk to the broken shower.
+- عِنْدِي حَجْزٌ بِاسْمِ … | I have a booking in the name of …
+- هَلْ عِنْدَكُمْ غُرْفَةٌ لِشَخْصَيْن؟ | Do you have a room for two?
+- كَمْ سِعْرُ اللَّيْلَة؟ | How much is it per night?
+- هَلِ الْفَطُورُ مَعَ الْغُرْفَة؟ | Is breakfast included?
+- مَا كَلِمَةُ السِّرِّ لِلْوَايْ فَاي؟ | What is the Wi-Fi password?
+- الْمُكَيِّفُ لَا يَعْمَل. | The air conditioning does not work.
+- لَا يُوجَدُ مَاءٌ سَاخِن. | There is no hot water.
+- أُرِيدُ أَنْ أَتْرُكَ حَقِيبَتِي هُنَا. | I'd like to leave my bag here.
+- مَتَى يَجِبُ أَنْ أُغَادِرَ الْغُرْفَة؟ | When do I have to check out?
+@ asking-for | s2 | transform | Asking for things | Three ways, from a question to a request. Learn the frame and change the noun.
+NOTE مُمْكِن on its own, with a rising voice, is the politest short form there is.
+COLS thing:the thing | exists:do you have …? | want:I'd like … | may:could I have …?
+- مَاء | هَلْ عِنْدَكُمْ مَاء؟ | أُرِيدُ مَاءً. | مُمْكِن مَاء؟ | water
+- قَهْوَة | هَلْ عِنْدَكُمْ قَهْوَة؟ | أُرِيدُ قَهْوَةً. | مُمْكِن قَهْوَة؟ | coffee
+- شَاي | هَلْ عِنْدَكُمْ شَاي؟ | أُرِيدُ شَايًا. | مُمْكِن شَاي؟ | tea
+- الْحِسَاب | — | أُرِيدُ الْحِسَاب. | مُمْكِن الْحِسَاب؟ | the bill
+- قَائِمَة | هَلْ عِنْدَكُمْ قَائِمَةٌ بِالْإِنْجْلِيزِيَّة؟ | أُرِيدُ الْقَائِمَة. | مُمْكِن الْقَائِمَة؟ | the menu
+- خَرِيطَة | هَلْ عِنْدَكُمْ خَرِيطَة؟ | أُرِيدُ خَرِيطَة. | مُمْكِن خَرِيطَة؟ | a map
+- كِيس | هَلْ عِنْدَكُمْ كِيس؟ | أُرِيدُ كِيسًا. | مُمْكِن كِيس؟ | a bag
+@ restaurant | s2 | phrases | In the restaurant | Ordering is easy; stopping the food from coming is the hard part.
+- طَاوِلَةٌ لِشَخْصَيْنِ مِنْ فَضْلِكَ. | A table for two, please.
+- مَاذَا تَنْصَحُنِي؟ | What do you recommend?
+- أَنَا نَبَاتِيّ. | I am a vegetarian. (a woman: نَبَاتِيَّة) | Add لَا آكُلُ اللَّحْمَ وَلَا الدَّجَاج, because “no meat” often does not cover chicken.
+- بِدُونِ سُكَّر. | Without sugar. | Coffee is ordered by sugar: سَادَة none, وَسَط medium, حُلْوَة sweet.
+- عِنْدِي حَسَاسِيَّةٌ مِنَ الْمُكَسَّرَات. | I am allergic to nuts.
+- الطَّعَامُ لَذِيذٌ جِدًّا. | The food is delicious.
+- شَبِعْتُ، الْحَمْدُ لِلّٰه. | I'm full, thank God. | Your host will not believe you the first time. Nor the second.
+- صَحْتَيْن! | Enjoy your meal! | HEAR it in the Levant; the answer is على قلبك.
+- الْحِسَابُ مِنْ فَضْلِكَ. | The bill, please.
+- سَلِمَتْ يَدَاكِ. | Bless your hands. (to the woman who cooked) | The right thing to say to anyone who has cooked for you.
+@ market | s2 | phrases | In the market | Bargaining is a conversation, not a fight. Walk away only if you mean it.
+- بِكَمْ هٰذَا؟ | How much is this?
+- هٰذَا غَالٍ جِدًّا. | That is very expensive.
+- مَا آخِرُ سِعْر؟ | What's your final price? | The key sentence. Say it once, near the end.
+- أُعْطِيكَ خَمْسِينَ. | I'll give you fifty.
+- هَلْ عِنْدَكَ لَوْنٌ آخَر؟ | Do you have another colour?
+- هَلْ عِنْدَكَ قِيَاسٌ أَكْبَر؟ | Do you have a bigger size?
+- سَأُفَكِّرُ فِي الْأَمْر. | I'll think about it. | A polite way out.
+- أَنَا أَنْظُرُ فَقَط. | I'm just looking.
+- هَلْ يُمْكِنُ الدَّفْعُ بِالْبِطَاقَة؟ | Can I pay by card?
+- سَآخُذُهُ. | I'll take it.
+- مَبْرُوك! | Congratulations! (on your purchase) | HEAR it after you pay. The answer: الله يبارك فيك.
+@ directions | s3 | phrases | Asking the way | Start with عَفْوًا. You may well be walked there in person.
+- عَفْوًا، أَيْنَ الْمَحَطَّة؟ | Excuse me, where is the station?
+- كَيْفَ أَصِلُ إِلَى الْمَتْحَف؟ | How do I get to the museum?
+- هَلْ هُوَ بَعِيدٌ مِنْ هُنَا؟ | Is it far from here?
+- هَلْ يُمْكِنُ أَنْ أَمْشِي؟ | Can I walk?
+- اِنْعَطِفْ يَمِينًا عِنْدَ الْإِشَارَة. | Turn right at the traffic light. | HEAR it, or the spoken لِفّ يمين.
+- بِجَانِبِ الْبَنْك. | Next to the bank.
+- مُقَابِلَ الْمَسْجِد. | Opposite the mosque.
+- بَعْدَ الْجِسْرِ مُبَاشَرَة. | Right after the bridge.
+- لَقَدْ ضِعْتُ. | I'm lost.
+- هَلْ يُمْكِنُكَ أَنْ تُرِيَنِي عَلَى الْخَرِيطَة؟ | Can you show me on the map?
+@ transport | s3 | phrases | Bus, train, boat | Say the place and how many, and you have a ticket.
+- تَذْكِرَةٌ إِلَى الْإِسْكَنْدَرِيَّةِ مِنْ فَضْلِكَ. | A ticket to Alexandria, please.
+- ذَهَابٌ فَقَط. | One way.
+- ذَهَابٌ وَإِيَاب. | Return.
+- مَتَى يُغَادِرُ الْقِطَار؟ | When does the train leave?
+- مِنْ أَيِّ رَصِيف؟ | From which platform?
+- هَلْ هٰذِهِ الْحَافِلَةُ تَذْهَبُ إِلَى الْمَرْكَز؟ | Does this bus go to the centre?
+- هَلْ هٰذَا الْمَكَانُ فَارِغ؟ | Is this seat free?
+- أَيْنَ أَنْزِل؟ | Where do I get off?
+- الْقِطَارُ مُتَأَخِّر. | The train is late. | HEAR it.
+@ i-dont-understand | s4 | phrases | Keeping a conversation alive | Better than switching to English at the first bump.
+- لَا أَفْهَم. | I don't understand.
+- أَتَكَلَّمُ الْعَرَبِيَّةَ قَلِيلًا. | I speak a little Arabic. | Say it early; people slow down.
+- مُمْكِن تَتَكَلَّم بِبُطْء؟ | Could you speak slowly?
+- مَرَّةً أُخْرَى مِنْ فَضْلِكَ. | Once more, please.
+- مَاذَا تَعْنِي هٰذِهِ الْكَلِمَة؟ | What does this word mean?
+- كَيْفَ أَقُولُ هٰذَا بِالْعَرَبِيَّة؟ | How do I say this in Arabic?
+- هَلْ تَتَكَلَّمُ الْإِنْجْلِيزِيَّة؟ | Do you speak English?
+- اُكْتُبْهَا لِي مِنْ فَضْلِكَ. | Write it down for me, please.
+@ emergency | s4 | phrases | Doctor, police, help | Short sentences, said loudly.
+- سَاعِدُونِي! | Help me! | Shouted to everyone around.
+- اِتَّصِلُوا بِالْإِسْعَاف! | Call an ambulance!
+- أَحْتَاجُ إِلَى طَبِيب. | I need a doctor.
+- يُؤْلِمُنِي هُنَا. | It hurts here. | Point. It is all the grammar you need.
+- عِنْدِي حُمَّى. | I have a fever.
+- أَنَا حَامِل. | I am pregnant.
+- سُرِقَتْ مِحْفَظَتِي. | My wallet has been stolen.
+- فَقَدْتُ جَوَازَ سَفَرِي. | I have lost my passport.
+- أَيْنَ أَقْرَبُ صَيْدَلِيَّة؟ | Where is the nearest pharmacy?
+- أَيْنَ السِّفَارَة؟ | Where is the embassy?
+- اُتْرُكْنِي! | Leave me alone!

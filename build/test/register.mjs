@@ -20,7 +20,7 @@ const { tokenize } = await import('../../app/js/tokenize.js');
 const register = await import('../../app/js/register.js');
 await dict.load();
 await register.ready();
-await register.setEnabledTags(['casual', ...register.DIALECTS]);
+await register.setEnabledTags(register.TAGS);
 console.warn = warn;
 
 let fails = 0;

@@ -1,0 +1,188 @@
+@ negative-past | لَمْ + مُضَارِع مَجْزُوم | did not
+The past is made negative with لَمْ and a present-looking verb, cut short: لَمْ أَكْتُبْ “I did not write”.
+F: لَمْ + present verb without its final vowel · ـُونَ → ـُوا · ـِينَ → ـِي
+N: A long vowel in the middle shortens: يَقُولُ → لَمْ يَقُلْ, يَنَامُ → لَمْ يَنَمْ.
+N: In speech and simple writing مَا + the past does the same: مَا كَتَبْتُ.
+R: past, will-not, not-yet
+X: لَمْ أَفْهَمِ السُّؤَال. | I did not understand the question. | لَمْ
+X: لَمْ يَأْكُلْ شَيْئًا الْيَوْم. | He has not eaten anything today. | لَمْ
+X: لِمَاذَا لَمْ تَتَّصِلْ بِي؟ | Why didn't you call me? | لَمْ
+@ will-not | لَنْ + مُضَارِع مَنْصُوب | will not
+The negative of سَـ. After it the verb ends in -a.
+F: لَنْ + present verb with -a
+N: Never لَا سَـ. لَنْ already means the future.
+R: future, negative-past
+X: لَنْ أَنْسَاكَ. | I will not forget you. | لَنْ
+X: لَنْ نَتَأَخَّرَ. | We will not be late. | لَنْ
+X: لَنْ تُمْطِرَ غَدًا. | It will not rain tomorrow. | لَنْ
+@ command | اُكْتُبْ · اِفْتَحْ | telling someone to do something
+Take the “you” form of the present, drop the تَـ and the final vowel, and put an alif in front if two consonants are left together.
+F: to a man اُكْتُبْ · to a woman اُكْتُبِي · to a group اُكْتُبُوا
+N: The alif is u- when the verb has u inside (يَكْتُبُ → اُكْتُبْ), otherwise i- (يَفْتَحُ → اِفْتَحْ).
+N: Three very common ones are short: كُلْ eat, خُذْ take, قُلْ say.
+R: do-not, jussive-let
+X: اِفْتَحِ الْبَابَ مِنْ فَضْلِكَ. | Open the door, please. | اِفْتَحِ
+X: اُكْتُبْ اسْمَكَ هُنَا. | Write your name here. | اُكْتُبْ
+X: خُذْ هٰذَا الْمِفْتَاح. | Take this key. | خُذْ
+@ do-not | لَا + مُضَارِع مَجْزُوم | don't do that
+لَا again, but this time the verb is cut short as after لَمْ. That is the only difference from “you don't”.
+F: لَا + تَـ verb without its final vowel
+R: command, negative-present
+X: لَا تَنْسَ مَوْعِدَنَا. | Don't forget our appointment. | تَنْسَ
+X: لَا تَفْتَحِ النَّافِذَة. | Don't open the window. | تَفْتَحِ
+X: لَا تَخَفْ! | Don't be afraid! | تَخَفْ
+@ must | يَجِبُ أَنْ + فِعْل | must, have to
+يَجِبُ stays as it is for everybody; the verb after أَنْ says who.
+F: يَجِبُ أَنْ + present verb with -a
+N: To be gentler use مِنَ الْأَفْضَلِ أَنْ “it would be better to”.
+N: Negative: يَجِبُ أَلَّا “must not” (أَنْ + لَا), لَا يَجِبُ أَنْ “need not” or “should not”.
+R: want-to, can, better-to
+X: يَجِبُ أَنْ أَذْهَبَ الْآن. | I have to go now. | يَجِبُ
+X: يَجِبُ أَنْ تَنَامَ مُبَكِّرًا. | You must go to bed early. | يَجِبُ
+X: يَجِبُ أَنْ نَشْتَرِيَ خُبْزًا. | We have to buy bread. | يَجِبُ
+@ can | يَسْتَطِيعُ أَنْ · يُمْكِنُ أَنْ | can, be able to
+أَسْتَطِيعُ is about what you are able to do. يُمْكِنُكَ, literally “it is possible for you”, is the usual way to ask or allow.
+F: أَسْتَطِيعُ أَنْ + verb · يُمْكِنُ + person + أَنْ + verb
+R: must, want-to
+X: أَسْتَطِيعُ أَنْ أَسْبَح. | I can swim. | أَسْتَطِيعُ
+X: هَلْ يُمْكِنُكَ أَنْ تُسَاعِدَنِي؟ | Can you help me? | يُمْكِنُكَ
+X: لَا أَسْتَطِيعُ أَنْ أَنَام. | I can't sleep. | أَسْتَطِيعُ
+@ object-endings | ـنِي · ـكَ · ـهُ · ـهَا | me, you, him, her after a verb
+The same endings as “my, your, his”, except that “me” is ـنِي.
+F: verb + ـنِي me · ـكَ / ـكِ you · ـهُ him · ـهَا her · ـنَا us · ـكُمْ you (pl.) · ـهُمْ them
+N: Before an ending the silent alif of ـُوا goes: كَتَبُوا → كَتَبُوهُ.
+R: my-your, present
+X: أُحِبُّكَ. | I love you. (to a man) | أُحِبُّكَ
+X: هَلْ تَسْمَعُنِي؟ | Can you hear me? | تَسْمَعُنِي
+X: رَأَيْتُهُ فِي السُّوق. | I saw him at the market. | رَأَيْتُهُ
+@ sound-plural | ـُونَ · ـِينَ · ـَات | regular plurals
+Words for people often add ـُونَ (after a verb or preposition ـِينَ). Feminine words in ة, and many loans, change to ـَات.
+F: مُدَرِّس → مُدَرِّسُونَ · سَيَّارَة → سَيَّارَات
+N: Before another noun the ن goes: مُدَرِّسُو الْمَدْرَسَة.
+R: broken-plural, dual
+X: الْمُهَنْدِسُونَ فِي الْمَكْتَب. | The engineers are in the office. | الْمُهَنْدِسُونَ
+X: هُنَاكَ سَيَّارَاتٌ كَثِيرَة. | There are many cars. | سَيَّارَاتٌ
+X: تَكَلَّمْتُ مَعَ الْمُدَرِّسِينَ. | I spoke with the teachers. | الْمُدَرِّسِينَ
+@ broken-plural | كِتَاب → كُتُب | plurals that change inside
+Most everyday nouns do not add anything: they change their vowels. Learn the plural together with the word; the app shows it on every noun.
+F: common shapes: كُتُب · أَوْلَاد · بُيُوت · رِجَال · مَدَارِس
+N: Once you know a dozen, the shapes repeat: مَكْتَب → مَكَاتِب, مَطْعَم → مَطَاعِم, مَلْعَب → مَلَاعِب.
+R: sound-plural, things-are-she
+X: قَرَأْتُ كُتُبًا كَثِيرَة. | I have read many books. | كُتُبًا
+X: فِي هٰذَا الشَّارِعِ مَطَاعِمُ جَيِّدَة. | There are good restaurants on this street. | مَطَاعِمُ
+X: أَوْلَادُهَا فِي الْمَدْرَسَة. | Her children are at school. | أَوْلَادُهَا
+@ things-are-she | جَمْع + مُؤَنَّث مُفْرَد | plural things count as “she”
+Books, houses, days — any plural that is not people — behave like one feminine thing: the adjective, the verb and the pronoun are all feminine singular.
+F: plural of things + feminine singular
+N: People keep a true plural: أَوْلَادٌ صِغَار, مُهَنْدِسُونَ جُدُد.
+R: broken-plural, feminine
+X: الْبُيُوتُ قَدِيمَة. | The houses are old. | قَدِيمَة
+X: هٰذِهِ الْكُتُبُ جَدِيدَة. | These books are new. | هٰذِهِ
+X: أَيْنَ الْمَفَاتِيح؟ هِيَ عَلَى الطَّاوِلَة. | Where are the keys? They are on the table. | هِيَ
+@ comparative | أَفْعَل مِنْ | bigger than
+Take the three root letters and pour them into the shape أَفْعَل: كَبِير → أَكْبَر, صَغِير → أَصْغَر. One form for both genders.
+F: أَفْعَل + مِنْ
+N: When the last two root letters are the same they merge: جَدِيد → أَجَدّ, قَلِيل → أَقَلّ.
+N: Good and bad are irregular: أَحْسَن or أَفْضَل better, أَسْوَأ worse.
+R: superlative
+X: أَخِي أَكْبَرُ مِنِّي. | My brother is older than me. | أَكْبَرُ
+X: الْقِطَارُ أَسْرَعُ مِنَ الْحَافِلَة. | The train is faster than the bus. | أَسْرَعُ
+X: هٰذَا الْمَطْعَمُ أَفْضَلُ مِنْ ذٰلِكَ. | This restaurant is better than that one. | أَفْضَلُ
+@ superlative | أَفْعَل + اِسْم | the biggest
+The same form, straight in front of a noun without الـ: أَكْبَرُ مَدِينَة “the biggest city”.
+F: أَفْعَل + singular noun · أَفْعَل + الـplural “the biggest of the …”
+R: comparative
+X: الْقَاهِرَةُ أَكْبَرُ مَدِينَةٍ فِي مِصْر. | Cairo is the biggest city in Egypt. | أَكْبَرُ
+X: هٰذَا أَجْمَلُ يَوْمٍ فِي حَيَاتِي. | This is the most beautiful day of my life. | أَجْمَلُ
+X: مَنْ أَفْضَلُ لَاعِبٍ فِي الْفَرِيق؟ | Who is the best player in the team? | أَفْضَلُ
+@ who-which | الَّذِي · الَّتِي · الَّذِينَ | who, which, that
+الَّذِي for a man or a masculine thing, الَّتِي for a woman, a feminine thing and plural things, الَّذِينَ for people. Only after a noun with الـ.
+F: الـnoun + الَّذِي + sentence
+N: After “a …” nothing is said at all: أَعْرِفُ رَجُلًا يَسْكُنُ هُنَا “I know a man [who] lives here”.
+N: If the noun is the object, a pronoun fills its place: الْكِتَابُ الَّذِي قَرَأْتُهُ “the book that I read [it]”.
+R: things-are-she, object-endings
+X: الرَّجُلُ الَّذِي يَسْكُنُ هُنَا طَبِيب. | The man who lives here is a doctor. | الَّذِي
+X: أَيْنَ السَّيَّارَةُ الَّتِي اشْتَرَيْتَهَا؟ | Where is the car you bought? | الَّتِي
+X: شُكْرًا لِلنَّاسِ الَّذِينَ سَاعَدُونِي. | Thanks to the people who helped me. | الَّذِينَ
+@ because | لِأَنَّ + اِسْم | because
+لِأَنَّ must be followed by a noun or an attached pronoun, never directly by a verb.
+F: لِأَنَّ + noun · لِأَنِّي · لِأَنَّكَ · لِأَنَّهُ · لِأَنَّهَا
+N: بِسَبَبِ is “because of”, before a noun alone.
+R: anna-that, purpose
+X: لَمْ أَخْرُجْ لِأَنِّي مَرِيض. | I did not go out because I am ill. | لِأَنِّي
+X: هِيَ سَعِيدَةٌ لِأَنَّهَا نَجَحَتْ. | She is happy because she passed. | لِأَنَّهَا
+X: تَأَخَّرْنَا بِسَبَبِ الْمَطَر. | We were late because of the rain. | بِسَبَبِ
+@ anna-that | أَنَّ + اِسْم | (I think) that …
+أَنَّ reports a fact and is followed by a noun or pronoun; أَنْ, its short twin, is followed by a verb. After قَالَ the form is إِنَّ.
+F: verb + أَنَّ + noun / pronoun ending
+R: because, want-to, inna
+X: أَظُنُّ أَنَّهُ فِي الْبَيْت. | I think that he is at home. | أَنَّهُ
+X: أَعْرِفُ أَنَّكَ مَشْغُول. | I know that you are busy. | أَنَّكَ
+X: قَالَتْ إِنَّهَا تَعْبَانَة. | She said that she was tired. | إِنَّهَا
+@ purpose | لِـ · كَيْ · لِكَيْ · حَتَّى | in order to
+All of them mean “so that”, and the verb after them ends in -a. لِـ is the everyday one, glued on.
+F: لِـ + present verb with -a
+N: A verbal noun works too: ذَهَبْتُ لِشِرَاءِ الْخُبْز.
+R: because, want-to
+X: ذَهَبْتُ إِلَى السُّوقِ لِأَشْتَرِيَ خُبْزًا. | I went to the market to buy bread. | لِأَشْتَرِيَ
+X: أَدْرُسُ كَيْ أَنْجَح. | I study in order to pass. | كَيْ
+X: تَكَلَّمْ بِبُطْءٍ حَتَّى أَفْهَمَكَ. | Speak slowly so that I understand you. | حَتَّى
+@ when | عِنْدَمَا · لَمَّا | when
+عِنْدَمَا joins two events. لَمَّا is the same for the past, and the one you hear in speech.
+F: عِنْدَمَا + verb, main clause
+N: مَتَى is only for questions.
+R: before-after, if-idha
+X: عِنْدَمَا كُنْتُ صَغِيرًا سَكَنْتُ فِي الْقَرْيَة. | When I was little I lived in the village. | عِنْدَمَا
+X: اِتَّصِلْ بِي عِنْدَمَا تَصِل. | Call me when you arrive. | عِنْدَمَا
+X: لَمَّا رَآنِي ابْتَسَم. | When he saw me he smiled. | لَمَّا
+@ before-after | قَبْلَ أَنْ · بَعْدَ أَنْ | before doing, after doing
+Before a noun they stand alone; before a verb they need أَنْ. بَعْدَ أَنْ usually takes the past, قَبْلَ أَنْ the present.
+F: قَبْلَ أَنْ + present · بَعْدَ أَنْ + past
+R: when
+X: أَغْسِلُ يَدَيَّ قَبْلَ أَنْ آكُل. | I wash my hands before I eat. | قَبْلَ
+X: خَرَجْنَا بَعْدَ أَنْ أَكَلْنَا. | We went out after we had eaten. | بَعْدَ
+X: سَأَعُودُ قَبْلَ الْمَسَاء. | I will be back before evening. | قَبْلَ
+@ used-to | كَانَ + مُضَارِع | used to, was doing
+كَانَ and a present verb, both conjugated: كُنْتُ أَلْعَبُ is “I used to play” or “I was playing”.
+F: كَانَ + present verb, same person
+R: kana-past, had-done
+X: كُنْتُ أَلْعَبُ هُنَا كُلَّ يَوْم. | I used to play here every day. | كُنْتُ
+X: كَانَ يَعْمَلُ فِي بَنْك. | He used to work in a bank. | كَانَ
+X: مَاذَا كُنْتَ تَفْعَلُ عِنْدَمَا اتَّصَلْتُ؟ | What were you doing when I called? | كُنْتَ
+@ qad | قَدْ · لَقَدْ | already; might
+Before the past قَدْ makes it done: قَدْ وَصَلَ “he has arrived”. Before the present it means “maybe”: قَدْ يَصِلُ “he may arrive”.
+F: (لَـ)قَدْ + past · قَدْ + present
+R: past, had-done
+X: لَقَدْ نَسِيتُ اسْمَهُ. | I have forgotten his name. | لَقَدْ
+X: قَدْ تُمْطِرُ الْيَوْم. | It might rain today. | قَدْ
+X: قَدْ وَصَلَ الْقِطَار. | The train has arrived. | قَدْ
+@ if-idha | إِذَا + فِعْل مَاضٍ | if, when
+For things that may well happen. The verb after it is in the past, whatever the time meant.
+F: إِذَا + past, (فَـ) + main clause
+N: For the impossible — “if I were you” — there is لَوْ, in B1.
+R: if-law, when
+X: إِذَا كَانَ عِنْدَكَ وَقْتٌ فَاتَّصِلْ بِي. | If you have time, call me. | إِذَا
+X: سَنَخْرُجُ إِذَا تَوَقَّفَ الْمَطَر. | We will go out if the rain stops. | إِذَا
+X: إِذَا أَرَدْتَ سَأُسَاعِدُكَ. | If you want, I will help you. | إِذَا
+@ all-some | كُلّ · بَعْض · أَيّ | all, every, some, any
+كُلّ before a singular noun is “every”, before الـ and a plural “all”. بَعْض is “some (of)”.
+F: كُلُّ يَوْم every day · كُلُّ الْأَيَّام all the days · بَعْضُ النَّاس some people
+R: idafa
+X: كُلُّ النَّاسِ هُنَا. | Everybody is here. | كُلُّ
+X: بَعْضُ الطُّلَّابِ غَائِبُونَ. | Some of the students are absent. | بَعْضُ
+X: أَشْرَبُ الْقَهْوَةَ كُلَّ صَبَاح. | I drink coffee every morning. | كُلَّ
+@ start-doing | بَدَأَ · صَارَ · مَا زَالَ + مُضَارِع | start to, still
+Some verbs lean straight on a present verb, with no أَنْ between them.
+F: بَدَأَ + present “began to” · مَا زَالَ + present “is still …ing”
+N: مَا زَالَ works without a verb too: مَا زَالَ صَغِيرًا “he is still little”.
+R: used-to, want-to
+X: بَدَأَ الطِّفْلُ يَبْكِي. | The child began to cry. | بَدَأَ
+X: مَا زِلْتُ أَتَعَلَّم. | I am still learning. | زِلْتُ
+X: مَا زَالَ نَائِمًا. | He is still asleep. | زَالَ
+@ teens | أَحَدَ عَشَرَ … تِسْعَةٌ وَتِسْعُونَ | eleven to ninety-nine of something
+From eleven up the noun goes back to the singular, with the ending -an. Units come before tens: خَمْسَةٌ وَعِشْرُونَ is “five and twenty”.
+F: number + singular noun with -an · hundred and thousand + singular with -in
+R: numbers, how-many
+X: عُمْرِي خَمْسَةٌ وَعِشْرُونَ عَامًا. | I am twenty-five years old. | وَعِشْرُونَ
+X: فِي الْفَصْلِ ثَلَاثُونَ طَالِبًا. | There are thirty students in the class. | ثَلَاثُونَ
+X: عِنْدِي مِئَةُ كِتَاب. | I have a hundred books. | مِئَةُ

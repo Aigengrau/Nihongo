@@ -1,8 +1,8 @@
-// Shared UI: escaping, ruby rendering, tappable Japanese, the word sheet, toasts.
+// Shared UI: escaping, ruby rendering, tappable text, the word sheet, toasts.
 import * as store from './store.js';
 import * as dict from './dict.js';
 import { tokenize } from './tokenize.js';
-import { furigana as furiganaSegs } from './furigana.js';
+import { L } from './lang/index.js';
 import * as register from './register.js';
 import * as data from './data.js';
 
@@ -23,6 +23,26 @@ export function ruby(segs, fallback = '') {
   ).join('');
 }
 
+// The reading aid over text — furigana, or the vowel marks. Some languages show
+// it in running text unless the learner says never (Arabic without its vowels
+// cannot be read aloud by a beginner); Japanese shows it only where asked.
+let aid = L.marks.start;
+store.setting('furigana', L.marks.start).then((v) => { aid = v || L.marks.start; });
+export const aidInText = () => !!L.marks.inText && aid !== 'never';
+export const setAid = (v) => { aid = v; };
+
+/**
+ * A vocabulary word as markup, with or without its reading aid. Two words that
+ * look the same without it (`amb`: كَتَبَ and كُتُب are both كتب) always keep it.
+ */
+export function wordHTML(w, marks = true) {
+  if (w.f) return ruby(w.f, w.w);
+  return esc(marks || w.amb ? w.w : L.strip(w.w));
+}
+
+/** A word as a question: without its reading aid, unless the learner always wants it. */
+export const wordPlain = (w) => esc(w.amb || aid === 'always' ? w.w : L.strip(w.w));
+
 // ---------- toast ----------
 let toastTimer;
 export function toast(msg, ms = 2000) {
@@ -38,27 +58,27 @@ export function toast(msg, ms = 2000) {
 export const buzz = (ms = 8) => { try { navigator.vibrate?.(ms); } catch { /* ignore */ } };
 
 // ---------- audio ----------
-// Words are spoken by a real Japanese speaker wherever a recording exists
-// (data/audio.json, baked by build/bake-word-audio.mjs from JapanesePod101's
-// dictionary audio). Text-to-speech is the fallback: sentences, words with no
+// Words are spoken by a real native speaker wherever a recording exists
+// (the language's audio.json: JapanesePod101's dictionary audio for Japanese,
+// Wikimedia Commons recordings for Arabic). Text-to-speech is the fallback: sentences, words with no
 // recording, and anything while offline — the recordings stream from their CDN
 // and are not cached (cross-origin audio would cost ~7MB of quota a file).
 let voices = null;
 let voicePref = '';   // voiceURI the learner picked in Settings; '' = automatic
 store.setting('voiceURI', '').then((v) => { voicePref = v || ''; });
 
-/** Every Japanese voice this device offers, best first. */
-export function jaVoices() {
+/** Every voice this device offers for the language, best first. */
+export function langVoices() {
   if (voices === null) voices = speechSynthesis?.getVoices?.() || [];
-  const ja = voices.filter((v) => v.lang?.toLowerCase().replace('_', '-').startsWith('ja'));
+  const mine = voices.filter((v) => v.lang?.toLowerCase().replace('_', '-').startsWith(L.voice));
   // Network and "enhanced"/"premium" voices are the natural-sounding ones;
   // the compact offline voices are what made words sound synthetic.
   const score = (v) => (/natural|neural|premium|enhanced|online|wavenet/i.test(v.name) ? 4 : 0)
     + (/google/i.test(v.name) ? 2 : 0) + (v.localService === false ? 1 : 0) - (/compact/i.test(v.name) ? 3 : 0);
-  return ja.sort((a, b) => score(b) - score(a));
+  return mine.sort((a, b) => score(b) - score(a));
 }
-export function jaVoice() {
-  const list = jaVoices();
+export function langVoice() {
+  const list = langVoices();
   return (voicePref && list.find((v) => v.voiceURI === voicePref)) || list[0] || null;
 }
 export const getVoicePref = () => voicePref;
@@ -72,9 +92,8 @@ if (typeof speechSynthesis !== 'undefined') {
   if (!voices.length) voices = null;
 }
 
-export const AUDIO_CDN = 'https://cdn.innovativelanguage.com/japanesepod101/learningcenter/audio/assets/';
 let rec = null;   // { pair: Map('word|reading' -> id), surface: Map, reading: Map }
-const recP = fetch('./data/audio.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((obj) => {
+const recP = fetch(`${L.data}/audio.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((obj) => {
   const pair = new Map(Object.entries(obj));
   const surface = new Map();
   const reading = new Map();
@@ -138,9 +157,9 @@ export const rateLabel = (r = speechRate) => `${String(r).replace(/\.0$/, '')}×
 function tts(text, rate) {
   try {
     if (!window.speechSynthesis || !text) return false;
-    const v = jaVoice();
+    const v = langVoice();
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'ja-JP';
+    u.lang = L.tts;
     if (v) u.voice = v;
     u.rate = rate ?? speechRate;
     speechSynthesis.cancel();
@@ -150,16 +169,16 @@ function tts(text, rate) {
 }
 
 /**
- * Speak Japanese. Must be called inside the tap handler or iOS ignores it.
+ * Speak the language. Must be called inside the tap handler or iOS ignores it.
  * A word with a native recording plays the recording; anything else is read
- * by the device's Japanese voice.
+ * by the device's voice for the language.
  * @param {string|{w:string,r:string}} what  text, or a word with its reading
  * @param {number} [rate] override the global rate for this utterance
  */
 export function speak(what, rate) {
   const word = typeof what === 'object' && what ? what.w : what;
   const reading = typeof what === 'object' && what ? what.r : '';
-  const fallback = reading || word;
+  const fallback = L.sayText(word, reading);
   const id = navigator.onLine === false ? 0 : recordingId(word, reading);
   stopAll();
   if (!id) return tts(fallback, rate);
@@ -167,7 +186,7 @@ export function speak(what, rate) {
   const mine = playToken;
   try {
     player = player || new Audio();
-    player.src = `${AUDIO_CDN}${id}.mp3`;
+    player.src = L.audioUrl(id);
     // Recordings are natural speed; only the slow settings slow them down.
     const r = rate ?? speechRate;
     player.playbackRate = r < 0.8 ? r : 1;
@@ -189,9 +208,9 @@ export function speak(what, rate) {
 }
 export const canSpeak = () => typeof speechSynthesis !== 'undefined';
 
-// ---------- tappable Japanese text ----------
+// ---------- tappable text ----------
 /**
- * Turn a Japanese string into tappable word chips.
+ * Turn a sentence into tappable word chips.
  * Tokens can be supplied (baked at build time) or computed here — the runtime
  * tokenizer costs about 4ms a sentence, which is fine for a subtitle line.
  */
@@ -223,22 +242,21 @@ export async function knownWords() {
       // Stable for more than two weeks counts as known; anything in the deck
       // but not yet stable is "learning".
       const state = c.state === 2 && c.S > 14 ? 'known' : c.state === 0 ? 'new' : 'learning';
-      m.set(w.w, state);
-      if (w.r) m.set(w.r, state);
+      for (const k of L.vocabKeys(w)) if (k) m.set(k, state);
     }
     for (const s of await store.all('saved')) if (!m.has(s.word)) m.set(s.word, 'learning');
     return m;
   } catch { return new Map(); }
 }
 
-export function tappable(text, { tokens = null, knownMap = null, furigana = false } = {}) {
+export function tappable(text, { tokens = null, knownMap = null, furigana = aidInText() } = {}) {
   const toks = tokens || (dict.isLoaded() ? tokenize(text, dict.lookup) : null);
-  if (!toks) return `<span class="wtext">${esc(text)}</span>`;
+  if (!toks) return `<span class="wtext">${esc(furigana ? text : L.strip(text))}</span>`;
 
   const chip = (t) => {
     const state = knownMap?.get(t.base || t.s) || 'new';
-    let inner = esc(t.s);
-    if (furigana && HAS_KANJI.test(t.s)) {
+    let inner = esc(furigana ? t.s : L.strip(t.s));
+    if (furigana && L.hasReadingAid(t.s)) {
       // Prefer the JLPT entry's segmentation: those readings are verified and
       // come pre-aligned from JmdictFurigana. Falling back to "first kana form
       // in the dictionary" guesses badly on names — 中山 is なかやま, not ちゅうやま —
@@ -246,7 +264,7 @@ export function tappable(text, { tokens = null, knownMap = null, furigana = fals
       const known = furiVocab?.get(t.s);
       if (known?.f) inner = ruby(known.f, t.s);
       else if (!t.chain?.length && t.entry?.common && t.entry.kana?.length === 1 && t.entry.kanji?.includes(t.s)) {
-        inner = ruby(furiganaSegs(t.s, t.entry.kana[0]), t.s);
+        inner = ruby(L.furigana(t.s, t.entry.kana[0]), t.s);
       }
     }
     // A marked form is drawn in its register's colour — no badge after it.
@@ -255,7 +273,7 @@ export function tappable(text, { tokens = null, knownMap = null, furigana = fals
       mark ? ` data-reg="${mark.tag}" title="${esc(register.LABELS[mark.tag]?.name || mark.tag)}"` : ''}>${inner}</button>`;
   };
 
-  // Japanese must not start a line with 。、」 and friends. Each token is its own
+  // A line must not start with closing punctuation (。、」 or ،). Each token is its own
   // inline element, which hands the browser a break opportunity right before
   // them, so bind trailing punctuation to the word it follows.
   const out = [];
@@ -263,7 +281,7 @@ export function tappable(text, { tokens = null, knownMap = null, furigana = fals
     const t = toks[i];
     if (t.kind === 'punct') { out.push(`<span class="wpunct">${esc(t.s)}</span>`); continue; }
     let html = chip(t);
-    while (i + 1 < toks.length && toks[i + 1].kind === 'punct' && NO_LINE_START.test(toks[i + 1].s)) {
+    while (i + 1 < toks.length && toks[i + 1].kind === 'punct' && L.noLineStart.test(toks[i + 1].s)) {
       html += `<span class="wpunct">${esc(toks[i + 1].s)}</span>`;
       i++;
     }
@@ -271,10 +289,6 @@ export function tappable(text, { tokens = null, knownMap = null, furigana = fals
   }
   return `<span class="wtext">${out.join('')}</span>`;
 }
-
-const HAS_KANJI = /[一-鿿㐀-䶿]/;
-// Characters Japanese typography forbids at the start of a line (行頭禁則).
-const NO_LINE_START = /^[。、，．,.！？!?」』）)\]｝}・…ー〜:;]+$/;
 
 /** Delegate taps on .wchip inside a container to the word sheet. */
 export function bindWordTaps(container, onOpen, sheetOpts) {
@@ -326,7 +340,7 @@ document.addEventListener('click', (e) => {
 });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeSheet(); });
 
-const KEIGO = { hon: 'honorific 尊敬語', hum: 'humble 謙譲語', pol: 'polite 丁寧語' };
+const MISC = L.sheet.misc;   // misc codes worth a tag of their own: keigo, dialects
 
 /**
  * The word detail sheet. Reachable from everywhere — subtitles, stories,
@@ -338,13 +352,15 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
   const body = openSheet(`<div class="center muted" style="padding:32px">…</div>`, onClose);
   const hereRow = here ? `<p class="sheet-here"><span class="sheet-here-k">In this line</span> ${esc(here)}</p>` : '';
 
-  const info = dict.explain(base || surface) || dict.explain(surface);
+  // Where things are glued onto a word, the sheet takes apart the one tapped;
+  // otherwise the dictionary form is all there is to explain.
+  const info = (base && L.sheet.takesApart && dict.explain(surface, base)) || dict.explain(base || surface) || dict.explain(surface);
   const { byWord } = await data.allVocab().catch(() => ({ byWord: new Map() }));
   const known = byWord.get(info?.base || base || surface) || byWord.get(surface) || null;
 
   if (!info && !known) {
     body.innerHTML = `
-      <h2 class="jp-lg" lang="ja">${esc(surface)}</h2>
+      <h2 class="jp-lg" ${L.attr}>${esc(surface)}</h2>
       ${hereRow}
       <p class="muted" style="margin-top:12px">${here ? 'Not in the dictionary as a single word.' : 'No dictionary entry found for this.'}</p>
       <button class="btn btn-block" style="margin-top:16px" data-close>Close</button>`;
@@ -353,7 +369,7 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
 
   const entry = info?.entries?.[0];
 
-  // The JLPT row and the JMdict entry are looked up separately, and for a kana
+  // The level row and the dictionary entry are looked up separately, and for a kana
   // surface with kanji homophones they disagree: は would show the headword 歯
   // ("tooth") above the gloss "indicates sentence topic". Only trust the JLPT
   // row when it actually names the same word as the entry we are about to show.
@@ -370,11 +386,11 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
 
   let isSaved = !!(await store.get('saved', headword));
   const inflected = info?.inflection?.length
-    ? `<p class="small muted" style="margin-top:6px">${esc(surface)} → <b lang="ja">${esc(info.base)}</b> · ${info.inflection.map(esc).join(' ← ')}</p>`
+    ? `<p class="small muted" style="margin-top:6px">${L.sheet.inflection(surface, info, esc)}</p>`
     : '';
 
   const senses = (entry?.senses || (vocab ? vocab.senses.map((s) => ({
-    gloss: s.g, posLabels: s.p, miscLabels: (s.x || []).map((m) => KEIGO[m]).filter(Boolean),
+    gloss: s.g, posLabels: s.p, miscLabels: (s.x || []).map((m) => MISC[m]).filter(Boolean),
   })) : [])).slice(0, 5);
 
   const tags = [];
@@ -382,7 +398,7 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
   if (vocab?.cls) tags.push(`<span class="pos-tag">${esc(vocab.cls)}</span>`);
   if (vocab?.fq) tags.push(`<span class="pos-tag">#${vocab.fq} common</span>`);
   for (const m of new Set((vocab?.misc || entry?.senses?.flatMap((s) => s.misc) || []))) {
-    if (KEIGO[m]) tags.push(`<span class="pos-tag keigo">${KEIGO[m]}</span>`);
+    if (MISC[m]) tags.push(`<span class="pos-tag keigo">${MISC[m]}</span>`);
   }
 
   const examples = (vocab?.x || []).slice(0, 2);
@@ -391,8 +407,8 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
   body.innerHTML = `
     <div class="spread" style="align-items:flex-start">
       <div style="min-width:0">
-        <h2 class="jp-lg" lang="ja">${segs ? ruby(segs, headword) : esc(headword)}</h2>
-        ${reading && !segs ? `<p class="muted jp-sm" lang="ja">${esc(reading)}</p>` : ''}
+        <h2 class="jp-lg" ${L.attr}>${segs ? ruby(segs, headword) : esc(headword)}</h2>
+        ${reading && !segs ? `<p class="muted jp-sm" ${L.readingAttr}>${esc(reading)}</p>` : ''}
         ${inflected}
         ${hereRow}
       </div>
@@ -402,6 +418,7 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
     </div>
 
     <div style="margin:10px 0 2px">${tags.join('')}</div>
+    ${L.sheet.extra({ vocab, entry }, esc)}
 
     ${mark ? `<div class="card reg-card reg-${mark.tag}" style="margin-top:8px">
       <div class="row" style="gap:8px">${register.badge(mark.tag)}
@@ -426,12 +443,12 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
 
     ${examples.length ? `<h3 class="section-title">Examples</h3>
       ${examples.map(([ja, en]) => `<div class="ex">
-        <div class="jp-sm" lang="ja">${esc(ja)}</div>
+        <div class="jp-sm" ${L.attr}>${esc(ja)}</div>
         <div class="ex-en">${esc(en)}</div>
       </div>`).join('')}` : ''}
 
-    ${vocab?.cls && ['godan', 'ichidan', 'suru', 'kuru', 'i-adj', 'na-adj'].includes(vocab.cls)
-      ? `<button class="btn btn-block btn-ghost" style="margin-top:12px" id="sheetConj">Conjugations</button>` : ''}
+    ${L.conj.has(vocab)
+      ? `<button class="btn btn-block btn-ghost" style="margin-top:12px" id="sheetConj">${L.conj.button || 'Conjugations'}</button>` : ''}
 
     <div class="row" style="margin-top:16px;gap:8px">
       <button class="btn btn-block ${isSaved ? '' : 'btn-primary'}" id="sheetSave">
@@ -442,6 +459,11 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
   `;
 
   body.querySelector('#sheetSpeak')?.addEventListener('click', () => speak({ w: headword, r: reading }));
+  // A root (or a kanji) named in the sheet opens its own card.
+  body.querySelector('[data-char]')?.addEventListener('click', async (e) => {
+    const { openChar } = await import('./kanji.js');
+    openChar(e.currentTarget.dataset.char);
+  });
 
   body.querySelector('#sheetSave')?.addEventListener('click', async (ev) => {
     const btn = ev.currentTarget;
@@ -493,21 +515,14 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
     const table = await data.conjugations();
     const rows = table[vocab.id];
     if (!rows) return toast('No conjugation table for this word');
-    const labels = {
-      dictionary: 'Dictionary', polite_nonpast: 'Polite', polite_past: 'Polite past',
-      polite_negative: 'Polite neg.', polite_past_negative: 'Polite past neg.',
-      te_form: 'て-form', ta_form: 'Past', nai_form: 'Negative', nakatta_form: 'Past negative',
-      potential: 'Potential', passive: 'Passive', causative: 'Causative',
-      imperative: 'Imperative', volitional: 'Volitional',
-      conditional_ba: 'Conditional ば', conditional_tara: 'Conditional たら', attributive: 'Attributive',
-    };
+    const labels = L.conj.labels;
     openSheet(`
-      <h2 style="margin-bottom:4px">${esc(headword)} <span class="muted small">${esc(rows.cls)}</span></h2>
+      <h2 style="margin-bottom:4px"><span ${L.attr}>${esc(headword)}</span> <span class="muted small">${esc(rows.cls)}</span></h2>
       <div style="margin-top:10px">
         ${Object.entries(rows.forms).map(([k, v]) => `
           <div class="spread" style="padding:9px 0;border-top:1px solid var(--line)">
             <span class="small muted">${esc(labels[k] || k)}</span>
-            <span class="jp-sm" lang="ja">${esc(v)}</span>
+            <span class="jp-sm" ${L.attr}>${esc(v)}</span>
           </div>`).join('')}
       </div>
       <button class="btn btn-block btn-ghost" style="margin-top:14px" data-close>Close</button>`);

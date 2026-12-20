@@ -1,0 +1,179 @@
+# word | meaning | part of speech  (sentences come from Tatoeba, or a2-sentences.txt)
+## Function words
+لَمْ|did not (before a verb)|part
+لَنْ|will not (before a verb)|part
+سَوْفَ|will; going to|part
+قَدْ|has already (past); might (present)|part
+يَا|O…; hey (when calling someone)|part
+حَتَّى|until; even|conj
+عِنْدَمَا|when; while|conj
+ثُمَّ|then; after that|conj
+بَيْنَمَا|while; whereas|conj
+لِذٰلِكَ|therefore; so|adv
+إِنَّ|indeed (stresses a sentence); that (after “say”)|part
+أَنَّ|that (before a noun)|conj
+لَوْ|if (only)|conj
+إِلَّا|except; but|conj
+مِثْلَ|like; such as|prep
+حَوْلَ|around; about|prep
+خِلَالَ|during; through|prep
+بِسَبَبِ|because of|prep
+ضِدَّ|against|prep
+دُونَ|without|prep
+لَدَى|with; (with a pronoun) to have|prep
+قُرْبَ|near; close to|prep
+دَاخِلَ|inside|prep
+خَارِجَ|outside|prep
+نَحْوَ|towards; about (with numbers)|prep
+أَثْنَاءَ|during|prep
+تَمَامًا|exactly; completely|adv
+تَقْرِيبًا|almost; about|adv
+مَعًا|together|adv
+فَوْرًا|immediately; at once|adv
+عَادَةً|usually|adv
+أَبَدًا|never; ever|adv
+فَجْأَةً|suddenly|adv
+طَبْعًا|of course|adv
+أَخِيرًا|finally; at last|adv
+أَوَّلًا|first; firstly|adv
+مُبَكِّرًا|early|adv
+هٰكَذَا|like this; thus|adv
+كَذٰلِكَ|likewise; also|adv
+نَفْس|self; the same|n
+غَيْر|not; un-; other than|n
+جَمِيع|all (of); everyone|n
+أَحَد|someone; anyone; one (of)|n
+عِدَّة|several|n
+## People and relationships
+شَابّ|young man; youth|n
+فَتَاة|girl; young woman|n
+سَيِّد|Mr; gentleman; master|n
+سَيِّدَة|Mrs; lady|n
+وَالِد|father (formal)|n
+وَالِدَة|mother (formal)|n
+عَمَّة|aunt (father's sister)|n
+خَالَة|aunt (mother's sister)|n
+ضَيْف|guest|n
+زَمِيل|colleague; classmate|n
+جِيرَان|neighbours|n
+زَوَاج|marriage|n
+عَرُوس|bride|n
+عَزِيز|dear|adj
+حَبِيب|darling; loved one|n
+جَمَاعَة|group of people|n
+شَعْب|people; nation|n
+مُوَظَّف|employee; clerk|n
+عَامِل|worker|n
+سَائِق|driver|n
+شُرْطِيّ|police officer|n
+شُرْطَة|police|n
+مُحَامٍ|lawyer|n
+مُمَرِّضَة|nurse|n
+مُمَثِّل|actor; representative|n
+كَاتِب|writer|n
+لَاعِب|player|n
+تَاجِر|merchant; trader|n
+رَئِيس|president; head; boss|n
+مَلِك|king|n
+أَجْنَبِيّ|foreign; foreigner|adj
+سَائِح|tourist|n
+## Verbs
+وَجَدَ|to find|v
+أَخْبَرَ|to tell; to inform|v
+ظَنَّ|to think; to suppose|v
+اِعْتَقَدَ|to believe; to think|v
+فَكَّرَ|to think (about)|v
+شَعَرَ|to feel|v
+حَاوَلَ|to try|v
+اِسْتَعْمَلَ|to use|v
+اِسْتَخْدَمَ|to use|v
+تَرَكَ|to leave; to let|v
+غَادَرَ|to leave; to depart|v
+بَقِيَ|to stay; to remain|v
+أَصْبَحَ|to become|v
+صَارَ|to become|v
+حَدَثَ|to happen|v
+مَاتَ|to die|v
+وُلِدَ|to be born|v
+كَبُرَ|to grow up; to grow|v
+تَزَوَّجَ|to get married; to marry|v
+قَابَلَ|to meet|v
+اِلْتَقَى|to meet up|v
+تَحَدَّثَ|to talk; to speak|v
+نَادَى|to call; to call out to|v
+أَجَابَ|to answer|v
+شَرَحَ|to explain|v
+عَلَّمَ|to teach|v
+حَفِظَ|to memorise; to keep|v
+نَجَحَ|to succeed; to pass (an exam)|v
+فَشِلَ|to fail|v
+أَعَدَّ|to prepare|v
+طَلَبَ|to ask for; to order|v
+أَرْسَلَ|to send|v
+اِسْتَلَمَ|to receive|v
+أَحْضَرَ|to bring|v
+حَمَلَ|to carry|v
+رَفَعَ|to raise; to lift|v
+نَزَلَ|to go down; to get off|v
+صَعِدَ|to go up; to climb|v
+رَكَضَ|to run|v
+جَرَى|to run; to flow; to happen|v
+قَامَ|to get up; (with بِ) to carry out|v
+سَبَحَ|to swim|v
+رَقَصَ|to dance|v
+غَنَّى|to sing|v
+رَسَمَ|to draw; to paint|v
+ضَحِكَ|to laugh|v
+اِبْتَسَمَ|to smile|v
+بَكَى|to cry|v
+خَافَ|to be afraid|v
+كَرِهَ|to hate|v
+فَضَّلَ|to prefer|v
+أَعْجَبَ|to please (أَعْجَبَنِي: I liked it)|v
+اِخْتَارَ|to choose|v
+قَرَّرَ|to decide|v
+اِتَّفَقَ|to agree|v
+وَافَقَ|to agree to; to approve|v
+رَفَضَ|to refuse; to reject|v
+حَجَزَ|to book; to reserve|v
+وَعَدَ|to promise|v
+شَكَرَ|to thank|v
+اِعْتَذَرَ|to apologise|v
+بَحَثَ|to look for; to search|v
+فَقَدَ|to lose|v
+كَسَرَ|to break|v
+أَصْلَحَ|to repair; to fix|v
+قَطَعَ|to cut|v
+بَنَى|to build|v
+نَظَّفَ|to clean|v
+سَقَطَ|to fall|v
+وَقَعَ|to fall; to be located|v
+ضَرَبَ|to hit; to strike|v
+سَرَقَ|to steal|v
+لَمَسَ|to touch|v
+سَمَحَ|to allow|v
+مَنَعَ|to forbid; to prevent|v
+تَوَقَّفَ|to stop|v
+اِسْتَمَرَّ|to continue|v
+تَأَخَّرَ|to be late|v
+أَسْرَعَ|to hurry|v
+قَادَ|to drive; to lead|v
+زَادَ|to increase|v
+تَعِبَ|to get tired|v
+اِسْتَرَاحَ|to rest|v
+تَنَاوَلَ|to have (a meal); to take (medicine)|v
+مَرَّ|to pass; to go by|v
+عَادَ|to return; to go back|v
+اِبْتَعَدَ|to move away|v
+حَلَّ|to solve|v
+حَلَمَ|to dream|v
+لَاحَظَ|to notice|v
+أَشَارَ|to point; to indicate|v
+تَغَيَّرَ|to change (by itself)|v
+غَيَّرَ|to change (something)|v
+كَلَّفَ|to cost|v
+أَكْمَلَ|to finish; to complete|v
+أَمْكَنَ|to be possible (يُمْكِنُ: it is possible)|v
+وَجَبَ|to be necessary (يَجِبُ: must)|v
+شَاءَ|to want; to will|v
+عَنَى|to mean (يَعْنِي: it means)|v

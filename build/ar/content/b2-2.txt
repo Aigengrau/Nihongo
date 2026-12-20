@@ -1,0 +1,321 @@
+## News and society
+صِحَافَة|the press; journalism|n
+إِعْلَام|media|n
+إِذَاعَة|radio; broadcasting|n
+قَنَاة|channel; canal|n
+مَصْدَر|source|n
+تَصْرِيح|statement; permit|n
+مُؤْتَمَر|conference|n
+حِزْب|party (political)|n
+بَرْلَمَان|parliament|n
+مَجْلِس|council|n
+وِزَارَة|ministry|n
+سُلْطَة|authority; power|n
+نِظَام|system; regime; order|n
+دُسْتُور|constitution|n
+مُعَارَضَة|opposition|n
+مُظَاهَرَة|demonstration|n
+ثَوْرَة|revolution|n
+اِسْتِقْلَال|independence|n
+دِيمُقْرَاطِيَّة|democracy|n
+جُمْهُورِيَّة|republic|n
+مَمْلَكَة|kingdom|n
+إِمْبَرَاطُورِيَّة|empire|n
+سَفِير|ambassador|n
+أَزْمَة|crisis|n
+صِرَاع|conflict|n
+مَعْرَكَة|battle|n
+هُجُوم|attack|n
+دِفَاع|defence|n
+اِحْتِلَال|occupation|n
+قُنْبُلَة|bomb|n
+رَصَاصَة|bullet|n
+صَارُوخ|rocket; missile|n
+إِرْهَاب|terrorism|n
+حِصَار|siege; blockade|n
+لَاجِئ|refugee|n
+هِجْرَة|emigration; migration|n
+مُهَاجِر|immigrant; emigrant|n
+اِتِّفَاق|agreement|n
+مُعَاهَدَة|treaty|n
+مُفَاوَضَات|negotiations|n
+حِوَار|dialogue|n
+تَعَاوُن|cooperation|n
+دَعْم|support|n
+مُسَاوَاة|equality|n
+تَمْيِيز|discrimination; distinction|n
+عُنْصُرِيَّة|racism|n
+فَقْر|poverty|n
+بَطَالَة|unemployment|n
+فَسَاد|corruption|n
+عُنْف|violence|n
+مُخَدِّرَات|drugs|n
+قَضِيَّة|case; issue; cause|n
+تُهْمَة|accusation|n
+مُجْرِم|criminal|n
+تَحْقِيق|investigation; achievement|n
+دَلِيل|evidence; guide|n
+عُقُوبَة|punishment; penalty|n
+بَرَاءَة|innocence|n
+حُكْم|judgement; rule|n
+حُقُوقُ الْإِنْسَان|human rights|phr
+إِنْسَان|human being|n
+إِنْسَانِيَّة|humanity|n
+مَسْؤُولِيَّة|responsibility|n
+وَعْي|awareness; consciousness|n
+مُنَظَّمَة|organisation|n
+مُؤَسَّسَة|institution; foundation|n
+هَيْئَة|body; authority; shape|n
+لَجْنَة|committee|n
+نِقَابَة|trade union|n
+مُبَادَرَة|initiative|n
+حَمْلَة|campaign|n
+إِضْرَاب|strike (of workers)|n
+قَبِيلَة|tribe|n
+طَبَقَة|class; layer|n
+أَقَلِّيَّة|minority|n
+أَغْلَبِيَّة|majority|n
+مِنْطَقَة|region; area; zone|n
+مُحَافَظَة|governorate; province|n
+إِقْلِيم|region; territory|n
+وِلَايَة|state; province|n
+وَطَن|homeland|n
+عَلَم|flag|n
+## Economy, work, science
+اِسْتِثْمَار|investment|n
+تَضَخُّم|inflation; swelling|n
+سُوقُ الْعَمَل|labour market|phr
+بُورْصَة|stock exchange|n
+سَهْم|share (of stock); arrow|n
+عُمْلَة|currency|n
+تَمْوِيل|funding|n
+إِنْتَاج|production|n
+اِسْتِهْلَاك|consumption|n
+مُسْتَهْلِك|consumer|n
+صَادِرَات|exports|n
+وَارِدَات|imports|n
+دَخْل|income|n
+ثَرْوَة|wealth|n
+تَكْلِفَة|cost|n
+تَخْفِيض|discount; reduction|n
+صَفْقَة|deal|n
+مُنَافَسَة|competition|n
+شَرِيك|partner|n
+إِدَارَة|administration; management|n
+قِسْم|department; section|n
+مَنْصِب|post; position|n
+تَرْقِيَة|promotion|n
+تَقَاعُد|retirement|n
+مَعَاش|pension|n
+تَأْمِين|insurance|n
+ضَمَان|guarantee|n
+شَرْط|condition; term|n
+بَنْد|clause; item|n
+تَنْمِيَة|development (economic)|n
+نُمُوّ|growth|n
+مَوَارِد|resources|n
+ثَقَافِيّ|cultural|adj
+تِكْنُولُوجِيَا|technology|n
+اِخْتِرَاع|invention|n
+اِكْتِشَاف|discovery|n
+نَظَرِيَّة|theory|n
+فِيزِيَاء|physics|n
+كِيمِيَاء|chemistry|n
+أَحْيَاء|biology; living things|n
+طِبّ|medicine (the science)|n
+هَنْدَسَة|engineering; geometry|n
+فَلْسَفَة|philosophy|n
+نَفْسِيّ|psychological|adj
+عُنْصُر|element|n
+خَلِيَّة|cell|n
+جِين|gene|n
+ذَرَّة|atom; corn|n
+نَوَوِيّ|nuclear|adj
+إِشْعَاع|radiation|n
+قَمَر صِنَاعِيّ|satellite|phr
+مُنَاخ|climate|n
+تَلَوُّث|pollution|n
+نُفَايَات|waste; refuse|n
+كَارِثَة|disaster|n
+وَبَاء|epidemic|n
+فَيْرُوس|virus|n
+عَدْوَى|infection|n
+لِقَاح|vaccine|n
+عِلَاج|treatment; cure|n
+جِرَاحَة|surgery|n
+سَرَطَان|cancer; crab|n
+إِصَابَة|injury; infection|n
+جُرْح|wound|n
+إِسْعَاف|ambulance; first aid|n
+طَوَارِئ|emergency|n
+مُعْجِزَة|miracle|n
+دِمَاغ|brain|n
+عَظْم|bone|n
+عَضَلَة|muscle|n
+رِئَة|lung|n
+كَبِد|liver|n
+كُلْيَة|kidney|n
+شِرْيَان|artery|n
+عَصَب|nerve|n
+تَنَفُّس|breathing|n
+نَبْض|pulse|n
+## Thought and culture
+فَهْم|understanding|n
+تَفْكِير|thinking|n
+مَفْهُوم|concept; understood|n
+مَبْدَأ|principle|n
+قِيمَة|value|n
+أَخْلَاق|morals; ethics|n
+إِيمَان|faith; belief|n
+عِبَادَة|worship|n
+صَلَاة|prayer|n
+صَوْم|fasting|n
+حَجّ|pilgrimage|n
+زَكَاة|alms tax|n
+قُرْآن|Quran|n
+إِنْجِيل|Gospel|n
+نَبِيّ|prophet|n
+مَلَاك|angel|n
+شَيْطَان|devil|n
+جَنَّة|paradise|n
+جَحِيم|hell|n
+قَدَر|fate; extent|n
+حِكْمَة|wisdom|n
+مَثَل|proverb; example|n
+حِكَايَة|tale|n
+أُسْطُورَة|legend; myth|n
+مَسْرَحِيَّة|play (theatre)|n
+مُسَلْسَل|series (TV)|n
+مَشْهَد|scene; view|n
+لَحْن|melody|n
+إِيقَاع|rhythm|n
+مَعْرِض|exhibition|n
+تِمْثَال|statue|n
+آثَار|antiquities; ruins; traces|n
+حَضَارَة|civilisation|n
+تُرَاث|heritage|n
+مَخْطُوطَة|manuscript|n
+خَطّ|line; handwriting|n
+أُسْلُوب|style; manner|n
+مُحْتَوًى|content|n
+مُقَدِّمَة|introduction|n
+خَاتِمَة|conclusion; ending|n
+مُلَخَّص|summary|n
+تَفْصِيل|detail|n
+نَقْد|criticism; cash|n
+سُخْرِيَّة|sarcasm; irony|n
+نُكْتَة|joke|n
+مُغَامَرَة|adventure|n
+كَنْز|treasure|n
+لُغْز|riddle; puzzle|n
+سِحْر|magic|n
+شَبَح|ghost|n
+وَحْش|monster; beast|n
+مُؤَامَرَة|conspiracy|n
+خُدْعَة|trick|n
+كَرَامَة|dignity|n
+شَرَف|honour|n
+فَخْر|pride|n
+غَيْرَة|jealousy|n
+كَرَاهِيَة|hatred|n
+طَمَع|greed|n
+يَأْس|despair|n
+نَدَم|regret|n
+ذَنْب|guilt; fault|n
+عَار|shame; disgrace|n
+رَحْمَة|mercy|n
+تَسَامُح|tolerance|n
+تَضْحِيَة|sacrifice|n
+إِرَادَة|will; willpower|n
+طُمُوح|ambition|n
+تَحَدٍّ|challenge|n
+إِنْجَاز|achievement|n
+ضَمِير|conscience; pronoun|n
+غَرِيزَة|instinct|n
+اِنْطِبَاع|impression|n
+سُلُوك|behaviour|n
+هُوِيَّة|identity|n
+عَاطِفَة|emotion; affection|n
+## Describing
+مُحْتَمَل|probable; potential|adj
+مُؤَكَّد|certain; confirmed|adj
+مَعْقُول|reasonable|adj
+مَنْطِقِيّ|logical|adj
+غَامِض|mysterious; vague|adj
+مَجْهُول|unknown|adj
+مُتَنَوِّع|varied; diverse|adj
+مُشْتَرَك|common; shared|adj
+مُتَشَابِه|similar|adj
+مُتَسَاوٍ|equal|adj
+مُسْتَقِلّ|independent|adj
+مُسْتَمِرّ|continuous|adj
+مُتَكَرِّر|repeated; frequent|adj
+مُتَقَدِّم|advanced|adj
+مُتَطَوِّر|developed; sophisticated|adj
+مُتَخَلِّف|backward; underdeveloped|adj
+حَاسِم|decisive|adj
+فَعَّال|effective|adj
+قَانُونِيّ|legal|adj
+شَرْعِيّ|legitimate; lawful|adj
+سِرِّيّ|secret|adj
+عَلَنِيّ|public; open|adj
+رَقْمِيّ|digital|adj
+إِلِكْتْرُونِيّ|electronic|adj
+صِنَاعِيّ|industrial; artificial|adj
+زِرَاعِيّ|agricultural|adj
+تِجَارِيّ|commercial|adj
+مَالِيّ|financial|adj
+عِلْمِيّ|scientific|adj
+أَدَبِيّ|literary|adj
+فَنِّيّ|artistic; technical|adj
+تَارِيخِيّ|historical|adj
+أَثَرِيّ|archaeological; ancient|adj
+مُعَاصِر|contemporary|adj
+وَطَنِيّ|national; patriotic|adj
+شَخْصِيّ|personal|adj
+جَمَاعِيّ|collective|adj
+فَرْدِيّ|individual|adj
+إِنْسَانِيّ|human; humanitarian|adj
+عَاطِفِيّ|emotional|adj
+جَسَدِيّ|physical; bodily|adj
+عَقْلِيّ|mental|adj
+مُصَاب|injured; infected|adj
+مُعَاق|disabled|adj
+بَرِيء|innocent|adj
+مُذْنِب|guilty|adj
+عَنِيف|violent|adj
+قَاسٍ|harsh; cruel|adj
+رَحِيم|merciful|adj
+عَادِل|fair; just|adj
+ظَالِم|unjust; oppressor|adj
+مُحَايِد|neutral|adj
+مُتَفَائِل|optimistic|adj
+مُتَشَائِم|pessimistic|adj
+وَاثِق|confident|adj
+مُحْبَط|frustrated|adj
+مُرْهَق|exhausted|adj
+مُتَوَتِّر|tense|adj
+ضَخْم|huge|adj
+هَائِل|enormous; tremendous|adj
+ضَئِيل|tiny; slight|adj
+كَثِيف|dense; thick|adj
+مُرْتَفِع|high; elevated|adj
+مُغَطًّى|covered|adj
+مُسَلَّح|armed|adj
+مُحَاصَر|besieged|adj
+مُهَدَّد|threatened|adj
+مَحْدُود|limited|adj
+لَا نِهَائِيّ|infinite|phr
+إِضَافِيّ|additional|adj
+ثَانَوِيّ|secondary|adj
+اِبْتِدَائِيّ|primary; elementary|adj
+مُخْتَصّ|specialised; specialist|adj
+مُؤَهَّل|qualified|adj
+مُلْتَزِم|committed|adj
+مُثِير|exciting; provoking|adj
+مُقْنِع|convincing|adj
+مُؤَثِّر|moving; influential|adj
+مُلْفِت|striking; eye-catching|adj
+بَارِز|prominent|adj
+جَذْرِيّ|radical|adj
+شَامِل|comprehensive|adj

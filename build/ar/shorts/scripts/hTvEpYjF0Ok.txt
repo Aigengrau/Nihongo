@@ -1,0 +1,22 @@
+# id: hTvEpYjF0Ok
+# lv: B1
+# title: A life without soap
+# topic: history
+
+{1:هَلْ يُمْكِنُكُمْ} {2:أَنْ تَتَخَيَّلُوا} {3:حَيَاتَكُمْ} {4:بِدُونِ} {5:صَابُون}؟
+{1:Can you} {2:imagine} {3:your life} {4:without} {5:soap}?
+
+{1:هَلْ يُمْكِنُكُمْ} {2:أَنْ تَعِيشُوا} {3:يَوْمًا وَاحِدًا}
+{1:Could you} {2:live} {3:a single day}
+
+{1:دُونَ} {2:غَسْلِ} {3:أَيْدِيكُمْ} {4:أَوْ} {5:وُجُوهِكُمْ}؟
+{1:without} {2:washing} {3:your hands} {4:or} {5:your faces}?
+
+{1:قَدْ} {2:يَبْدُو} {3:الْأَمْرُ} {4:بَسِيطًا}،
+{3:It} {1:may} {2:seem} {4:simple},
+
+{1:لٰكِنَّ} {2:الْحَقِيقَةَ هِيَ} {3:أَنَّ} {4:الصَّابُونَ}
+{1:but} {2:the truth is} {3:that} {4:soap}
+
+{1:كَانَ} {2:أَعْظَمَ} {3:الِاكْتِشَافَاتِ} {4:الَّتِي غَيَّرَتْ} {5:تَارِيخَ} {6:الْبَشَرِيَّة}.
+{1:was} {2:the greatest} of {3:the discoveries} {4:that changed} {5:the history of} {6:humanity}.

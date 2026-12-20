@@ -15,6 +15,7 @@ import { syllabus, questions, cardKey, deckOf } from '../grammar.js';
 import { review as schedule, RATING, STATE, newCard } from '../srs.js';
 import { bumpToday, touchStreak, remainingNew, stage } from '../progress.js';
 import { swipeable, swipeHint } from '../swipe.js';
+import { L } from '../lang/index.js';
 
 const CHEV = `<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
@@ -58,19 +59,19 @@ export async function hub({ params, view, setChrome }) {
 
     <div class="tiles" style="margin-top:10px">
       ${rem.left > 0 && next.length ? `<a class="tile" href="#/learn/${lv}/grammar">
-        <span class="tile-ico">文</span>
+        <span class="tile-ico">${L.icon.grammar}</span>
         <span class="tile-main"><span class="tile-title">Learn ${Math.min(rem.left, next.length)} new point${Math.min(rem.left, next.length) === 1 ? '' : 's'}</span>
           <span class="tile-sub">Next up: ${esc(next[0].pattern)}</span></span>
         <span class="tile-end">${CHEV}</span></a>`
       : `<div class="tile" style="opacity:.6">
-        <span class="tile-ico">文</span>
+        <span class="tile-ico">${L.icon.grammar}</span>
         <span class="tile-main"><span class="tile-title">${next.length ? `Today's grammar done ✓` : 'Every point met'}</span>
           <span class="tile-sub">${next.length
             ? `${rem.doneToday} of ${rem.cap} today · <a href="#/learn/${lv}/grammar">carry on anyway</a>`
             : `All ${syl.length} ${lv} points are in your reviews`}</span></span></div>`}
 
       <a class="tile" href="#/grammar/${lv}/all">
-        <span class="tile-ico">覧</span>
+        <span class="tile-ico">${L.icon.every}</span>
         <span class="tile-main"><span class="tile-title">Browse all ${list.length}</span>
           <span class="tile-sub">Look anything up, in teaching order</span></span>
         <span class="tile-end">${CHEV}</span></a>
@@ -79,7 +80,7 @@ export async function hub({ params, view, setChrome }) {
     ${next.length ? `<h2 class="section-title">Coming next</h2>
       <div class="list">
         ${next.map((g) => `<a class="wrow" href="#/grammar/${lv}/${g.id}">
-          <span class="wrow-main"><span class="wrow-jp" lang="ja" style="font-size:16px">${esc(g.pattern)}</span>
+          <span class="wrow-main"><span class="wrow-jp" ${L.attr} style="font-size:16px">${esc(g.pattern)}</span>
           <span class="wrow-en">${esc(g.meaning)}</span></span>
           <span class="tile-end">${CHEV}</span></a>`).join('')}
       </div>` : ''}
@@ -87,7 +88,7 @@ export async function hub({ params, view, setChrome }) {
     ${met.length ? `<h2 class="section-title">Learned</h2>
       <div class="list">
         ${met.slice(-8).reverse().map((g) => `<a class="wrow" href="#/grammar/${lv}/${g.id}">
-          <span class="wrow-main"><span class="wrow-jp" lang="ja" style="font-size:16px">${esc(g.pattern)}</span>
+          <span class="wrow-main"><span class="wrow-jp" ${L.attr} style="font-size:16px">${esc(g.pattern)}</span>
           <span class="wrow-en">${esc(g.meaning)}</span></span>
           <span class="tile-end small"><span class="pos-tag">${stage(g.card)}</span></span></a>`).join('')}
       </div>` : ''}`;
@@ -107,7 +108,7 @@ export async function all({ params, view, setChrome }) {
         const s = scheduled.get(g.gid);
         return `<a class="wrow" href="#/grammar/${lv}/${g.id}">
           <span class="wrow-main">
-            <span class="wrow-jp" lang="ja" style="font-size:17px">${esc(g.pattern)}</span>
+            <span class="wrow-jp" ${L.attr} style="font-size:17px">${esc(g.pattern)}</span>
             <span class="wrow-en">${esc(g.meaning)}</span>
           </span>
           <span class="tile-end small">${s?.card ? `<span class="pos-tag">${stage(s.card)}</span>` : ''}${CHEV}</span>
@@ -120,7 +121,7 @@ export async function all({ params, view, setChrome }) {
 /** The explanation, as markup, shared by the learn screen and the review sheet. */
 export function explain(g, { heading = true } = {}) {
   return `
-    ${heading ? `<h2 class="jp-md" lang="ja" style="font-weight:700">${esc(g.pattern)}</h2>
+    ${heading ? `<h2 class="jp-md" ${L.attr} style="font-weight:700">${esc(g.pattern)}</h2>
       <p style="font-size:17px;margin-top:4px">${esc(g.meaning)}</p>
       <div style="margin-top:10px">
         <span class="lv-chip lv-${g.lv}">${g.lv}</span>
@@ -128,7 +129,7 @@ export function explain(g, { heading = true } = {}) {
       </div>` : ''}
 
     ${g.formation ? `<h3 class="section-title">How to build it</h3>
-      <div class="card jp-sm" lang="ja">${esc(g.formation)}</div>` : ''}
+      <div class="card jp-sm" ${L.mixedAttr || L.attr}>${esc(g.formation)}</div>` : ''}
 
     ${g.detail ? `<h3 class="section-title">What it means</h3><p class="muted">${esc(g.detail)}</p>` : ''}
 
@@ -140,7 +141,7 @@ export function explain(g, { heading = true } = {}) {
     ${g.x?.length ? `<h3 class="section-title">Examples</h3>
       <div class="stack" id="gx">
         ${g.x.map(([ja, en]) => `<div class="card">
-          <div class="jp-md" lang="ja">${tappable(ja)}</div>
+          <div class="jp-md" ${L.attr}>${tappable(ja)}</div>
           <div class="ex-en">${esc(en)}</div>
           ${canSpeak() ? `<button class="btn btn-sm" data-say="${esc(ja)}" style="margin-top:8px">🔊</button>` : ''}
         </div>`).join('')}
@@ -180,7 +181,7 @@ export async function point({ params, view, setChrome, signal }) {
 
     ${related.length ? `<h3 class="section-title">Compare with</h3>
       <div class="list">${related.map((r) => `<a class="wrow" href="#/grammar/${r.lv}/${r.id}">
-        <span class="wrow-main"><span class="wrow-jp" lang="ja" style="font-size:16px">${esc(r.pattern)}</span>
+        <span class="wrow-main"><span class="wrow-jp" ${L.attr} style="font-size:16px">${esc(r.pattern)}</span>
         <span class="wrow-en">${esc(r.meaning)}</span></span><span class="tile-end">${CHEV}</span></a>`).join('')}</div>` : ''}
 
     <button class="btn btn-primary btn-block" id="practise" style="margin-top:18px">Practise this point</button>
@@ -228,7 +229,7 @@ export async function learn({ params, query, view, setChrome, signal }) {
   const fresh = syl.filter((g) => !g.card);
 
   if (!fresh.length) {
-    view.innerHTML = `<div class="empty"><div class="empty-mark">完</div>
+    view.innerHTML = `<div class="empty"><div class="empty-mark">${L.icon.done}</div>
       <p><b>You have met every ${lv} grammar point.</b></p>
       <a class="btn btn-primary" style="margin-top:16px" href="#/review/${deckOf(lv)}">Review them</a>
       <a class="btn btn-block btn-ghost" style="margin-top:8px" href="#/grammar/${lv}/all">Browse all</a></div>`;
@@ -237,7 +238,7 @@ export async function learn({ params, query, view, setChrome, signal }) {
 
   if (allowance <= 0) {
     const backlog = rem.reason === 'backlog';
-    view.innerHTML = `<div class="empty"><div class="empty-mark">${backlog ? '休' : '✓'}</div>
+    view.innerHTML = `<div class="empty"><div class="empty-mark">${backlog ? L.icon.rest : '✓'}</div>
       <p><b>${backlog ? 'New grammar is paused.' : `That is today's grammar done — ${rem.doneToday} of ${rem.cap}.`}</b></p>
       <p class="small" style="margin-top:6px">${backlog
         ? `You have ${rem.due} review${rem.due === 1 ? '' : 's'} waiting. Grammar sticks far better once those are clear.`
@@ -288,10 +289,10 @@ export async function learn({ params, query, view, setChrome, signal }) {
       </div>
 
       <div class="card" id="face" style="margin-top:12px">
-        <div class="jp-md" lang="ja" style="font-weight:700">${esc(g.pattern)}</div>
+        <div class="jp-md" ${L.attr} style="font-weight:700">${esc(g.pattern)}</div>
         <p style="font-size:17px;margin-top:6px">${esc(g.meaning)}</p>
         ${g.formality ? `<div style="margin-top:8px"><span class="pos-tag">${esc(g.formality)}</span></div>` : ''}
-        ${g.formation ? `<div class="card jp-sm" lang="ja" style="margin-top:10px;background:var(--bg-soft)">${esc(g.formation)}</div>` : ''}
+        ${g.formation ? `<div class="card jp-sm" ${L.mixedAttr || L.attr} style="margin-top:10px;background:var(--bg-soft)">${esc(g.formation)}</div>` : ''}
       </div>
 
       <div class="act-bar">
@@ -307,7 +308,7 @@ export async function learn({ params, query, view, setChrome, signal }) {
       ${g.x?.length ? `<h3 class="section-title">Examples</h3>
         <div class="stack" id="gx">
           ${g.x.map(([ja, en]) => `<div class="card">
-            <div class="jp-md" lang="ja">${tappable(ja)}</div>
+            <div class="jp-md" ${L.attr}>${tappable(ja)}</div>
             <div class="ex-en">${esc(en)}</div>
             ${canSpeak() ? `<button class="btn btn-sm" data-say="${esc(ja)}" style="margin-top:8px">🔊</button>` : ''}
           </div>`).join('')}
@@ -382,10 +383,10 @@ function runQuestions(root, g, qs, { signal, onDone, onBack, progress = '' } = {
 
     let face = `<div style="font-size:18px;font-weight:650">${esc(q.en)}</div>`;
     if (q.kind === 'cloze') {
-      face = `<div class="jp-md" lang="ja">${esc(q.before)}${BLANK}${esc(q.after)}</div>
+      face = `<div class="jp-md" ${L.attr}>${esc(q.before)}${BLANK}${esc(q.after)}</div>
         <div class="ex-en">${esc(q.en)}</div>`;
     } else if (q.kind === 'meaning') {
-      face = `<div class="jp-md" lang="ja">${esc(q.pattern)}</div>`;
+      face = `<div class="jp-md" ${L.attr}>${esc(q.pattern)}</div>`;
     }
 
     const ja = q.kind !== 'meaning';
@@ -394,7 +395,7 @@ function runQuestions(root, g, qs, { signal, onDone, onBack, progress = '' } = {
       <div class="review-top">
         <span>${progress ? `${esc(progress)} · ` : ''}q${qi + 1}/${qs.length}</span>
         <span class="bar" style="flex:1"><i style="width:${(qi / qs.length) * 100}%"></i></span>
-        <span class="jp-sm" lang="ja" style="font-size:13px">${esc(g.pattern.slice(0, 18))}</span>
+        <span class="jp-sm" ${L.attr} style="font-size:13px">${esc(g.pattern.slice(0, 18))}</span>
       </div>
 
       <div class="review-card" style="margin-top:10px;min-height:auto;padding:22px 16px">
@@ -403,7 +404,7 @@ function runQuestions(root, g, qs, { signal, onDone, onBack, progress = '' } = {
       </div>
 
       <div class="stack" style="margin-top:12px" id="opts">
-        ${q.options.map((o) => `<button class="btn btn-block${ja ? ' jp-sm' : ''}" ${ja ? 'lang="ja"' : ''}
+        ${q.options.map((o) => `<button class="btn btn-block${ja ? ' jp-sm' : ''}" ${ja ? L.attr : ''}
           data-o="${esc(o)}" style="min-height:54px;white-space:normal;line-height:1.35">${esc(o)}</button>`).join('')}
       </div>
       <p class="small center" id="fb" style="margin-top:12px;min-height:22px"></p>
@@ -421,9 +422,9 @@ function runQuestions(root, g, qs, { signal, onDone, onBack, progress = '' } = {
         if (right) right.style.borderColor = 'var(--green)';
       }
       root.querySelector('#fb').innerHTML = ok
-        ? `<span style="color:var(--green)">Right.</span> ${q.full ? `<span lang="ja">${esc(q.full)}</span>` : ''}`
+        ? `<span style="color:var(--green)">Right.</span> ${q.full ? `<span ${L.attr}>${esc(q.full)}</span>` : ''}`
         : `<span style="color:var(--accent)">Not that one.</span> ${q.kind === 'cloze'
-            ? `<span lang="ja">${esc(q.full)}</span>`
+            ? `<span ${L.attr}>${esc(q.full)}</span>`
             : `<b>${esc(q.answer)}</b>`}`;
       buzz(ok ? 8 : 20);
       if (q.full) speak(q.full);

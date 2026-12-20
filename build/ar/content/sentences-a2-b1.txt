@@ -1,0 +1,161 @@
+# word | Arabic | English — for words no open sentence shows in the sense taught
+قَامَ|قَامَ مِنَ الْكُرْسِيِّ وَفَتَحَ الْبَاب.|He got up from the chair and opened the door.
+وَجَبَ|يَجِبُ أَنْ أَذْهَبَ الْآن.|I must go now.
+مَرْكَز|الْمَتْحَفُ فِي مَرْكَزِ الْمَدِينَة.|The museum is in the city centre.
+دَم|هُنَاكَ دَمٌ عَلَى قَمِيصِكَ.|There is blood on your shirt.
+مَيِّت|الشَّجَرَةُ أَمَامَ الْبَيْتِ مَيِّتَة.|The tree in front of the house is dead.
+شَرْق|تَطْلُعُ الشَّمْسُ مِنَ الشَّرْق.|The sun rises in the east.
+مَسْرَح|ذَهَبْنَا إِلَى الْمَسْرَحِ مَسَاءَ الْخَمِيس.|We went to the theatre on Thursday evening.
+سَحَاب|السَّحَابُ أَبْيَضُ وَالسَّمَاءُ زَرْقَاء.|The clouds are white and the sky is blue.
+مَيْدَان|يَجْتَمِعُ النَّاسُ فِي الْمَيْدَانِ كُلَّ مَسَاء.|People gather in the square every evening.
+فِلَسْطِين|وُلِدَ جَدِّي فِي فِلَسْطِين.|My grandfather was born in Palestine.
+خِزَانَة|الْمَلَابِسُ النَّظِيفَةُ فِي الْخِزَانَة.|The clean clothes are in the cupboard.
+الْإِمَارَات|يَعْمَلُ أَخِي فِي الْإِمَارَات.|My brother works in the Emirates.
+رُبْع|السَّاعَةُ الْآنَ السَّادِسَةُ وَالرُّبْع.|It is now a quarter past six.
+قُمَامَة|أَخْرِجِ الْقُمَامَةَ مِنْ فَضْلِكَ.|Take out the rubbish, please.
+رَقَبَة|عِنْدِي أَلَمٌ فِي رَقَبَتِي.|I have a pain in my neck.
+رَصِيف|اِمْشِ عَلَى الرَّصِيفِ لَا فِي الشَّارِع.|Walk on the pavement, not in the street.
+بَطَاطِس|أُرِيدُ سَمَكًا مَعَ الْبَطَاطِس.|I would like fish with potatoes.
+دَرَج|صَعِدْتُ الدَّرَجَ لِأَنَّ الْمِصْعَدَ لَا يَعْمَل.|I went up the stairs because the lift does not work.
+بِنْطَال|هٰذَا الْبِنْطَالُ طَوِيلٌ عَلَيَّ.|These trousers are too long for me.
+حُمَّى|اِبْنَتِي عِنْدَهَا حُمَّى مُنْذُ أَمْس.|My daughter has had a fever since yesterday.
+كَسُول|قِطَّتِي كَسُولَةٌ وَتَنَامُ طَوَالَ الْيَوْم.|My cat is lazy and sleeps all day.
+وَسِخ|اِغْسِلْ يَدَيْكَ، إِنَّهُمَا وَسِخَتَان.|Wash your hands, they are dirty.
+تَعَب|نِمْتُ عَلَى الْكُرْسِيِّ مِنَ التَّعَب.|I fell asleep on the chair from tiredness.
+مُرّ|الْقَهْوَةُ بِدُونِ سُكَّرٍ مُرَّة.|Coffee without sugar is bitter.
+فَوْرًا|اِتَّصِلْ بِالطَّبِيبِ فَوْرًا.|Call the doctor immediately.
+زَيْتُون|نَأْكُلُ الزَّيْتُونَ وَالْجُبْنَ فِي الْفَطُور.|We eat olives and cheese for breakfast.
+ظُهْر|نَلْتَقِي عِنْدَ الظُّهْر.|We'll meet at noon.
+سُوبَرْمَارْكِت|السُّوبَرْمَارْكِت مَفْتُوحٌ حَتَّى مُنْتَصَفِ اللَّيْل.|The supermarket is open until midnight.
+سَيِّدَة|صَبَاحُ الْخَيْرِ يَا سَيِّدَة فَاطِمَة.|Good morning, Mrs Fatima.
+سُورِيَا|دِمَشْقُ عَاصِمَةُ سُورِيَا.|Damascus is the capital of Syria.
+طَبْعًا|هَلْ تُحِبُّ الْقَهْوَة؟ طَبْعًا!|Do you like coffee? Of course!
+خَالَة|خَالَتِي تَسْكُنُ قَرِيبًا مِنَّا.|My aunt (my mother's sister) lives near us.
+رِيَاضِيَّات|أُحِبُّ الرِّيَاضِيَّاتِ أَكْثَرَ مِنَ التَّارِيخ.|I like mathematics more than history.
+عَادَةً|أَسْتَيْقِظُ عَادَةً فِي السَّابِعَة.|I usually wake up at seven.
+جِيرَان|جِيرَانُنَا طَيِّبُونَ وَهَادِئُون.|Our neighbours are kind and quiet.
+لِذٰلِكَ|كَانَ الْجَوُّ بَارِدًا، لِذٰلِكَ بَقِينَا فِي الْبَيْت.|It was cold, so we stayed at home.
+أَخِيرًا|أَخِيرًا وَصَلَ الْقِطَار!|Finally the train has arrived!
+أَوَّلًا|أَوَّلًا نَأْكُل، ثُمَّ نَدْرُس.|First we eat, then we study.
+حُدُود|تَوَقَّفَتِ الْحَافِلَةُ عِنْدَ الْحُدُود.|The bus stopped at the border.
+وَالِدَة|كَيْفَ حَالُ وَالِدَتِكَ؟|How is your mother?
+عَمَّة|عَمَّتِي تَطْبُخُ أَفْضَلَ مِنْ أُمِّي.|My aunt (my father's sister) cooks better than my mother.
+وُلِدَ|وُلِدْتُ فِي مَدِينَةٍ صَغِيرَة.|I was born in a small town.
+لَقَدْ|لَقَدْ نَسِيتُ اسْمَكَ، آسِف.|I have forgotten your name, sorry.
+قَتَلَ|قَتَلَ الْبَرْدُ كُلَّ الْأَزْهَار.|The cold killed all the flowers.
+حَسَبَ|اُحْسُبْ كَمْ سَنَدْفَع.|Calculate how much we will pay.
+فَتْرَة|عِشْتُ فِي الْقَاهِرَةِ فَتْرَةً قَصِيرَة.|I lived in Cairo for a short period.
+حَدَّدَ|لَمْ نُحَدِّدِ الْمَوْعِدَ بَعْد.|We haven't set the date yet.
+مُدَّة|مَا مُدَّةُ الرِّحْلَة؟|What is the duration of the trip?
+بِوَاسِطَةِ|أَرْسَلْتُ الْكِتَابَ بِوَاسِطَةِ الْبَرِيد.|I sent the book by post.
+سُورِيّ|هٰذَا مَطْعَمٌ سُورِيٌّ مَشْهُور.|This is a famous Syrian restaurant.
+شَدِيد|كَانَ الْبَرْدُ شَدِيدًا هٰذَا الشِّتَاء.|The cold was intense this winter.
+مُسْلِم|يَصُومُ الْمُسْلِمُونَ فِي رَمَضَان.|Muslims fast in Ramadan.
+مَنَحَ|مَنَحَتْهُ الْجَامِعَةُ جَائِزَة.|The university granted him a prize.
+ضِمْنَ|هٰذَا ضِمْنَ عَمَلِي.|This is within my job.
+غَبِيّ|كَانَ سُؤَالًا غَبِيًّا، آسِف.|It was a stupid question, sorry.
+أَزَالَ|أَزَالَ الْمَاءُ كُلَّ الْأَلْوَان.|The water removed all the colours.
+صُحُفِيّ|يَكْتُبُ الصُّحُفِيُّ عَنِ الْحَرْب.|The journalist writes about the war.
+شَمَالِيّ|الْمُدُنُ الشَّمَالِيَّةُ أَبْرَدُ فِي الشِّتَاء.|The northern cities are colder in winter.
+قَصْر|عَاشَ الْمَلِكُ فِي هٰذَا الْقَصْر.|The king lived in this palace.
+شَرِيف|هُوَ رَجُلٌ شَرِيفٌ لَا يَكْذِب.|He is an honourable man who does not lie.
+عَارٍ|يَمْشِي الْأَطْفَالُ عَلَى الرَّمْلِ بِأَقْدَامٍ عَارِيَة.|The children walk on the sand with bare feet.
+شَاهِد|رَأَى الشَّاهِدُ كُلَّ شَيْء.|The witness saw everything.
+دِينِيّ|الْعِيدُ مُنَاسَبَةٌ دِينِيَّةٌ وَعَائِلِيَّة.|The feast is a religious and family occasion.
+كَمِّيَّة|نَحْتَاجُ إِلَى كَمِّيَّةٍ كَبِيرَةٍ مِنَ الْمَاء.|We need a large quantity of water.
+تَاسِع|مَكْتَبِي فِي الطَّابَقِ التَّاسِع.|My office is on the ninth floor.
+تَوْقِيع|نَحْتَاجُ إِلَى تَوْقِيعِكَ هُنَا.|We need your signature here.
+مُحَادَثَة|كَانَتْ مُحَادَثَةً طَوِيلَةً وَمُفِيدَة.|It was a long and useful conversation.
+تَعْبِير|لَا أَفْهَمُ هٰذَا التَّعْبِير.|I don't understand this expression.
+شُفِيَ|شُفِيَ الْمَرِيضُ بَعْدَ أُسْبُوعَيْن.|The patient was cured after two weeks.
+نَهَار|يَعْمَلُ فِي النَّهَارِ وَيَدْرُسُ فِي اللَّيْل.|He works by day and studies at night.
+مَسِيحِيّ|يَحْتَفِلُ الْمَسِيحِيُّونَ بِعِيدِ الْمِيلَاد.|Christians celebrate Christmas.
+جُهْد|نَجَحْتِ بِفَضْلِ جُهْدِكِ.|You succeeded thanks to your effort.
+نَظَّمَ|نَظَّمَتِ الْمَدْرَسَةُ رِحْلَةً إِلَى الْمَتْحَف.|The school organised a trip to the museum.
+قَائِد|كَانَ قَائِدُ الْفَرِيقِ أَصْغَرَهُمْ سِنًّا.|The leader of the team was the youngest of them.
+دَقِيق|نَحْتَاجُ إِلَى الدَّقِيقِ لِنَصْنَعَ الْخُبْز.|We need flour to make bread.
+سَاحِل|تَقَعُ الْمَدِينَةُ عَلَى السَّاحِل.|The city lies on the coast.
+قَبَضَ|قَبَضَتِ الشُّرْطَةُ عَلَى اللِّصّ.|The police arrested the thief.
+سُور|حَوْلَ الْمَدِينَةِ الْقَدِيمَةِ سُورٌ عَالٍ.|Around the old city there is a high wall.
+مُخْتَبَر|تَعْمَلُ الْعَالِمَةُ فِي الْمُخْتَبَر.|The scientist works in the laboratory.
+مُخِيف|كَانَ صَوْتُ الرِّيحِ مُخِيفًا.|The sound of the wind was frightening.
+مَوْضُوع|لَا أُرِيدُ أَنْ أَتَكَلَّمَ عَنْ هٰذَا الْمَوْضُوع.|I don't want to talk about this topic.
+تَطَوُّر|تَطَوُّرُ الْمَدِينَةِ كَانَ سَرِيعًا.|The development of the city was fast.
+مُدْهِش|الْمَنْظَرُ مِنْ هُنَا مُدْهِش.|The view from here is amazing.
+طَبَعَ|اِطْبَعْ لِي ثَلَاثَ نُسَخ.|Print three copies for me.
+جَرِيء|كَانَ قَرَارًا جَرِيئًا.|It was a bold decision.
+مُؤَلِّف|مَنْ مُؤَلِّفُ هٰذَا الْكِتَاب؟|Who is the author of this book?
+اِتِّصَال|وَصَلَنِي اتِّصَالٌ مِنَ الْمُسْتَشْفَى.|I received a call from the hospital.
+مَعْدِن|الذَّهَبُ مَعْدِنٌ ثَمِين.|Gold is a precious metal.
+رِيف|الْحَيَاةُ فِي الرِّيفِ هَادِئَة.|Life in the countryside is quiet.
+رُخْصَة|حَصَلَتْ عَلَى رُخْصَةِ الْقِيَادَة.|She got her driving licence.
+مُتَحَمِّس|الْأَطْفَالُ مُتَحَمِّسُونَ لِلرِّحْلَة.|The children are excited about the trip.
+تَجَوَّلَ|تَجَوَّلْنَا فِي السُّوقِ سَاعَتَيْن.|We wandered around the market for two hours.
+رَاكِب|نَزَلَ كُلُّ الرُّكَّابِ مِنَ الْحَافِلَة.|All the passengers got off the bus.
+مَاهِر|هِيَ طَبَّاخَةٌ مَاهِرَة.|She is a skilful cook.
+خَيْط|أَحْتَاجُ إِلَى إِبْرَةٍ وَخَيْط.|I need a needle and thread.
+مُخْلِص|الْكَلْبُ صَدِيقٌ مُخْلِص.|A dog is a loyal friend.
+هَرَم|زُرْنَا الْأَهْرَامَ فِي الصَّبَاحِ الْبَاكِر.|We visited the pyramids early in the morning.
+أَشْقَر|أَخُوهَا أَشْقَرُ الشَّعْر.|Her brother is blond.
+حَمَّلَ|حَمَّلْتُ التَّطْبِيقَ عَلَى هَاتِفِي.|I downloaded the app onto my phone.
+أَسْمَر|هُوَ طَوِيلٌ وَأَسْمَر.|He is tall and brown-skinned.
+أَمَان|نَشْعُرُ بِالْأَمَانِ فِي هٰذَا الْحَيّ.|We feel safe in this neighbourhood.
+مِنْحَة|دَرَسَتْ فِي فَرَنْسَا بِمِنْحَة.|She studied in France on a scholarship.
+مَفْقُود|مَا زَالَتْ حَقِيبَتِي مَفْقُودَة.|My suitcase is still missing.
+مَلَل|أَشْعُرُ بِالْمَلَلِ عِنْدَمَا أَكُونُ وَحْدِي.|I feel bored when I am alone.
+قَوَاعِد|قَوَاعِدُ اللُّغَةِ الْعَرَبِيَّةِ لَيْسَتْ سَهْلَة.|Arabic grammar is not easy.
+مُتَوَاضِع|هُوَ غَنِيٌّ لٰكِنَّهُ مُتَوَاضِع.|He is rich but modest.
+مُلَوَّن|اِشْتَرَيْتُ أَقْلَامًا مُلَوَّنَة.|I bought coloured pencils.
+تَعَاوَنَ|تَعَاوَنَ الْجِيرَانُ عَلَى تَنْظِيفِ الشَّارِع.|The neighbours cooperated in cleaning the street.
+سِيَاحَة|يَعِيشُ كَثِيرٌ مِنَ النَّاسِ هُنَا مِنَ السِّيَاحَة.|Many people here live from tourism.
+ثُلُث|أَكَلْنَا ثُلُثَ الْكَعْكَة.|We ate a third of the cake.
+مُجَوْهَرَات|سَرَقُوا كُلَّ مُجَوْهَرَاتِهَا.|They stole all her jewellery.
+تُجَاهَ|لَهُ مَسْؤُولِيَّةٌ تُجَاهَ أَوْلَادِهِ.|He has a responsibility towards his children.
+هَمَسَ|هَمَسَتْ بِشَيْءٍ فِي أُذُنِي.|She whispered something in my ear.
+عَنِيد|اِبْنِي عَنِيدٌ مِثْلُ أَبِيهِ.|My son is stubborn like his father.
+أَمِين|اُتْرُكِ الْمَالَ مَعَهُ، فَهُوَ أَمِين.|Leave the money with him, he is trustworthy.
+إِبْرَة|لَا أَخَافُ مِنَ الْإِبْرَة.|I'm not afraid of the needle.
+ضَاحِيَة|يَسْكُنُونَ فِي ضَاحِيَةٍ هَادِئَة.|They live in a quiet suburb.
+حَلَّاق|شَعْرِي طَوِيل، يَجِبُ أَنْ أَذْهَبَ إِلَى الْحَلَّاق.|My hair is long, I must go to the barber.
+فَلَّاح|يَسْتَيْقِظُ الْفَلَّاحُ قَبْلَ الشَّمْس.|The farmer wakes up before the sun.
+نَاقِص|الْعَدَدُ نَاقِص، أَيْنَ الْكِتَابُ الثَّالِث؟|The number is incomplete, where is the third book?
+شَلَّال|سَمِعْنَا صَوْتَ الشَّلَّالِ مِنْ بَعِيد.|We heard the sound of the waterfall from afar.
+سِتَارَة|أَغْلِقِ السِّتَارَة، الشَّمْسُ قَوِيَّة.|Close the curtain, the sun is strong.
+قُطْن|هٰذَا الْقَمِيصُ مِنَ الْقُطْن.|This shirt is made of cotton.
+تَعَوَّدَ|تَعَوَّدْتُ عَلَى الِاسْتِيقَاظِ بَاكِرًا.|I have got used to waking up early.
+اِقْتِرَاح|عِنْدِي اقْتِرَاحٌ آخَر.|I have another suggestion.
+مَغْرُور|لَا أَحَدَ يُحِبُّ شَخْصًا مَغْرُورًا.|Nobody likes an arrogant person.
+تَعْلِيم|التَّعْلِيمُ أَهَمُّ مِنَ الْمَال.|Education is more important than money.
+مُسْتَدِير|جَلَسْنَا حَوْلَ طَاوِلَةٍ مُسْتَدِيرَة.|We sat around a round table.
+فَرِحَ|فَرِحَتْ أُمِّي بِالْهَدِيَّة.|My mother was glad about the present.
+مُحْتَاج|نُسَاعِدُ الْأُسَرَ الْمُحْتَاجَة.|We help families in need.
+تَنَاقَشَ|تَنَاقَشَا فِي السِّيَاسَةِ حَتَّى الْفَجْر.|The two of them debated politics until dawn.
+مُكَسَّرَات|لَا آكُلُ الْمُكَسَّرَات، عِنْدِي حَسَاسِيَّة.|I don't eat nuts, I have an allergy.
+سَمِيك|قَرَأَ كِتَابًا سَمِيكًا فِي يَوْمَيْن.|He read a thick book in two days.
+مِقْلَاة|ضَعِ الْبَيْضَ فِي الْمِقْلَاة.|Put the eggs in the frying pan.
+مَمْنُوع|التَّدْخِينُ مَمْنُوعٌ هُنَا.|Smoking is forbidden here.
+وَصَّلَ|سَأُوَصِّلُكَ إِلَى الْمَطَار.|I'll drive you to the airport.
+حَزِنَ|حَزِنَ كَثِيرًا عِنْدَمَا سَمِعَ الْخَبَر.|He was very sad when he heard the news.
+طَلَّقَ|طَلَّقَ زَوْجَتَهُ قَبْلَ سَنَة.|He divorced his wife a year ago.
+بَهَارَات|رَائِحَةُ الْبَهَارَاتِ تَمْلَأُ السُّوق.|The smell of spices fills the market.
+طَلَب|عِنْدِي طَلَبٌ صَغِير.|I have a small request.
+لَوْحَة|هٰذِهِ اللَّوْحَةُ أَجْمَلُ مَا فِي الْمَتْحَف.|This painting is the most beautiful thing in the museum.
+شَبَاب|سَافَرَ كَثِيرًا فِي شَبَابِهِ.|He travelled a lot in his youth.
+فَشَل|الْفَشَلُ أَوَّلُ خُطْوَةٍ نَحْوَ النَّجَاح.|Failure is the first step towards success.
+خُرُوج|بَابُ الْخُرُوجِ عَلَى الْيَمِين.|The exit door is on the right.
+دُخُول|الدُّخُولُ مَجَّانِيٌّ يَوْمَ الْجُمْعَة.|Entry is free on Fridays.
+كَذِب|أَكْرَهُ الْكَذِبَ أَكْثَرَ مِنْ أَيِّ شَيْء.|I hate lying more than anything.
+زَائِد|عِنْدِي تَذْكِرَةٌ زَائِدَة، هَلْ تُرِيدُهَا؟|I have an extra ticket, do you want it?
+شُعُور|أَعْرِفُ هٰذَا الشُّعُورَ جَيِّدًا.|I know this feeling well.
+اِسْتَعَدَّ|نَسْتَعِدُّ لِلسَّفَر.|We are getting ready to travel.
+وَصْفَة|أَعْطَتْنِي جَدَّتِي وَصْفَةَ الْكَعْك.|My grandmother gave me the recipe for the cake.
+حَالِيًّا|أَسْكُنُ حَالِيًّا مَعَ أَخِي.|I am currently living with my brother.
+شَجَاعَة|أَنْقَذَ الطِّفْلَ بِشَجَاعَة.|He saved the child with courage.
+مُبَاشَرَةً|اِذْهَبْ إِلَى الْبَيْتِ مُبَاشَرَةً.|Go straight home.
+قَلَق|لَمْ أَنَمْ مِنَ الْقَلَق.|I did not sleep from worry.
+نَادِرًا|نَادِرًا مَا يَنْزِلُ الثَّلْجُ هُنَا.|It rarely snows here.
+رُجُوع|سَأَتَّصِلُ بِكَ بَعْدَ رُجُوعِي.|I'll call you after my return.
+خَاصَّةً|أُحِبُّ الْفَاكِهَة، خَاصَّةً التُّفَّاح.|I love fruit, especially apples.
+بِالنِّسْبَةِ إِلَى|بِالنِّسْبَةِ إِلَيَّ، الْعَائِلَةُ أَوَّلًا.|As for me, the family comes first.
+مِنْ أَجْل|فَعَلَ ذٰلِكَ مِنْ أَجْلِ أَوْلَادِهِ.|He did that for the sake of his children.
+اِضْطُرَّ|اُضْطُرِرْتُ إِلَى الْمَشْيِ لِأَنَّ الْحَافِلَةَ لَمْ تَأْتِ.|I was forced to walk because the bus did not come.

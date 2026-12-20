@@ -29,16 +29,22 @@
 // subsequence), so a corrected word still inherits the right time from its
 // neighbours. Each cue gets its start and end, and each character its own
 // offset, which the app uses to light up the word being said.
+//
+// Arabic works the same way from build/ar/shorts/ (--lang ar). Its scripts carry
+// the vowels and the speech track does not, so marks count as silent.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { asrWords } from './shorts/asr.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SCRIPTS = path.join(ROOT, 'build/shorts/scripts');
-const CATALOG = path.join(ROOT, 'build/shorts/catalog.json');
-const ASR = path.join(ROOT, 'build/cache/shorts-asr');
-const OUT = path.join(ROOT, 'app/data/shorts.json');
+const LANG = process.argv.includes('--lang') ? process.argv[process.argv.indexOf('--lang') + 1] : 'ja';
+globalThis.NIHONGO_LANG = LANG;
+const DATA = LANG === 'ja' ? 'app/data' : `app/data/${LANG}`;
+const [SCRIPTS, CATALOG, ASR] = (LANG === 'ja'
+  ? ['build/shorts/scripts', 'build/shorts/catalog.json', 'build/cache/shorts-asr']
+  : [`build/${LANG}/shorts/scripts`, `build/${LANG}/shorts/catalog.json`, `build/cache/${LANG}/shorts-asr`]).map((p) => path.join(ROOT, p));
+const OUT = path.join(ROOT, DATA, 'shorts.json');
 
 const catalog = new Map(JSON.parse(fs.readFileSync(CATALOG, 'utf8')).map((v) => [v.id, v]));
 
@@ -75,12 +81,14 @@ function parseMarked(line, where) {
 }
 
 // Characters that carry no sound are skipped when matching against speech.
-const SILENT = /[\s、。，．,.!?！？「」『』（）()…・〜~ー—\-:：;；"'“”‘’]/;
+const SILENT = /[\u064B-\u0652\u0670ـ،؛؟\s、。，．,.!?！？「」『』（）()…・〜~ー—\-:：;；"'“”‘’]/;
 const kataToHira = (c) => {
   const n = c.charCodeAt(0);
   return n >= 0x30a1 && n <= 0x30f6 ? String.fromCharCode(n - 0x60) : c;
 };
-const norm = (c) => kataToHira(c.normalize('NFKC').toLowerCase());
+// The Arabic speech track is careless with hamzas and final letters.
+const SAME = { أ: 'ا', إ: 'ا', آ: 'ا', ٱ: 'ا', ى: 'ي', ئ: 'ي', ة: 'ه', ؤ: 'و' };
+const norm = (c) => { const n = kataToHira(c.normalize('NFKC').toLowerCase()); return SAME[n] || n; };
 
 /** Longest common subsequence: for each index of a, the matched index of b or -1. */
 function lcsMatch(a, b) {
@@ -192,13 +200,13 @@ function timeScript(id, cues, cut) {
 // The app's own splitter, run here exactly as the phone will run it.
 const SHOW_TOKENS = process.argv.includes('--tokens');
 globalThis.fetch = async () => ({ ok: true, status: 200,
-  json: async () => JSON.parse(fs.readFileSync(path.join(ROOT, 'app/data/dict/common.json'), 'utf8')) });
+  json: async () => JSON.parse(fs.readFileSync(path.join(ROOT, DATA, 'dict/common.json'), 'utf8')) });
 const dict = await import('../app/js/dict.js');
 const { tokenize, splitAt } = await import('../app/js/tokenize.js');
 await dict.load();
 // The app teaches the dictionary every casual and dialect form at startup
 // (app/js/register.js), so めっちゃ and ほんま are words there; do the same.
-{
+if (LANG === 'ja') {
   const GODAN = { う: 'v5u', く: 'v5k', ぐ: 'v5g', す: 'v5s', つ: 'v5t', ぬ: 'v5n', ぶ: 'v5b', む: 'v5m', る: 'v5r' };
   const idx = JSON.parse(fs.readFileSync(path.join(ROOT, 'app/data/register.json'), 'utf8'));
   dict.extend(Object.entries(idx).filter(([, row]) => row?.en).map(([form, row]) => {
@@ -206,6 +214,11 @@ await dict.load();
     const adj = !verb && /い$/.test(form) && !/^to /.test(row.en);
     return { form, gloss: row.en, pos: [verb || (adj ? 'adj-i' : 'exp')], misc: [] };
   }));
+} else {
+  const { L } = await import('../app/js/lang/index.js');
+  const idx = JSON.parse(fs.readFileSync(path.join(ROOT, DATA, 'register.json'), 'utf8'));
+  dict.extend(Object.entries(idx).filter(([, row]) => row?.en)
+    .map(([k, row]) => ({ form: row.form || k, gloss: row.en, reading: row.r || '', pos: L.register.pos(row.form || k, row.en), misc: [] })));
 }
 
 const files = fs.existsSync(SCRIPTS) ? fs.readdirSync(SCRIPTS).filter((f) => f.endsWith('.txt')).sort() : [];
@@ -260,7 +273,7 @@ for (const f of files) {
   });
   items.push({
     id,
-    lv: meta.lv || cat.lv || 'N5',
+    lv: meta.lv || cat.lv || (LANG === 'ja' ? 'N5' : 'A1'),
     title: meta.title || cat.title || id,
     channel: meta.channel || cat.channel || '',
     topic: meta.topic || cat.topic || '',
@@ -270,5 +283,5 @@ for (const f of files) {
 }
 
 fs.writeFileSync(OUT, JSON.stringify({ v: 1, built: new Date().toISOString().slice(0, 10), items }));
-console.log(`\n${items.length} Shorts, ${items.reduce((n, v) => n + v.cues.length, 0)} subtitle lines -> app/data/shorts.json`);
+console.log(`\n${items.length} Shorts, ${items.reduce((n, v) => n + v.cues.length, 0)} subtitle lines -> ${DATA}/shorts.json`);
 if (problems) { console.log(`${problems} with low speech coverage — see above.`); process.exitCode = 1; }

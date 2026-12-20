@@ -1,0 +1,22 @@
+# id: 6MgR2OSj2dM
+# lv: A2
+# title: The wrong button
+# topic: everyday
+
+{1:الطَّابِقُ} {2:السَّابِع}، {3:مِنْ فَضْلِك}.
+{2:Seventh} {1:floor}, {3:please}.
+
+{1:عَفْوًا}، {2:ضَغَطْتُ} {3:الزِّرَّ} {4:الْخَطَأ}. {5:السَّادِس}؟
+{1:Sorry}, {2:I pressed} {4:the wrong} {3:button}. {5:The sixth}?
+
+{1:لَحْظَة}. {2:هٰذَا} {3:أَفْضَل}.
+{1:One moment}. {2:This is} {3:better}.
+
+{1:أَلَسْتِ} {2:فِي} {3:الطَّابِقِ} {4:السَّابِع}؟
+{1:Aren't you} {2:on} {4:the seventh} {3:floor}?
+
+{1:بَلَى}، {2:لٰكِنَّ} {3:هٰذَا الْخُبْزَ} {4:لِجَارَتِي} {5:فِي السَّادِس}.
+{1:I am}, {2:but} {3:this bread} is {4:for my neighbour} {5:on the sixth}.
+
+{1:إِذًا} {2:وَصَلَ} {3:الْخُبْزُ} {4:قَبْلِك}.
+{1:So} {3:the bread} {2:got there} {4:before you}.

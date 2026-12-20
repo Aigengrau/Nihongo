@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Nihongo — Japanese N5 to Business",
+  "name": "Nihongo — Japanese and Arabic",
   "short_name": "Nihongo",
-  "description": "Learn Japanese from kana to business keigo. Vocabulary, kanji, grammar, graded reading and video with tappable Japanese subtitles. Works offline.",
+  "description": "Learn Japanese and Arabic from the first letters to business and news. Vocabulary, kanji and roots, grammar, graded reading and video with tappable subtitles. Works offline.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -71,7 +71,7 @@
       "name": "Watch with subtitles",
       "short_name": "Watch",
       "url": "./index.html#/watch",
-      "description": "Video with tappable Japanese subtitles"
+      "description": "Video with tappable subtitles"
     }
   ]
 }

@@ -1,0 +1,32 @@
+# Arabic videos for Watch: id | level | topic | note
+# Each was checked: it may be embedded, and it has a human-written Arabic caption track.
+twosgsNEYLg | A1 | a first story | Standard Arabic for complete beginners, very slow, with drawings.
+q5h1NqZJ9CM | A1 | things in a room | “Under my bed”: one small set of words, repeated.
+mEf1xdpEKzc | A1 | a story about Sarah | Standard Arabic for complete beginners.
+-npIl3YLvs4 | A1 | the rabbit | Standard Arabic from zero, with English captions too.
+u3NHT23f7G0 | A1 | where is my ball? | Standard Arabic for complete beginners.
+f47iF_Ykd-8 | A1 | a beginner story | Slow Standard Arabic with pictures.
+IUN5dB_9M4c | A1 | a beginner story | Slow Standard Arabic with pictures.
+Rw4pScXrIZo | A1 | where is my cat? | Places in the house, in Standard Arabic.
+m32x3K2SlMI | A1 | an easy story | Standard Arabic for beginners.
+sndfEBwF__U | A1 | an easy story | Standard Arabic for beginners.
+dinQIb4ZFXY | A1 | a first conversation | A short dialogue with Arabic and English captions.
+HgbITBs3KHE | A2 | first day at school | A longer story in Standard Arabic, told with questions.
+8LcXkm_E7fY | A2 | a story | Listening practice in Standard Arabic.
+BmelFb0Uwe0 | A2 | a job interview | Fifteen phrases for an interview, with English captions.
+nNPOLj6d2N0 | A2 | about Arabic | Easy Arabic, episode 1, with English captions.
+dGw38RPAwvQ | A2 | shopping at the mall | Shopping words in a real mall.
+61tle0Y0ymo | A2 | it is a ghost (Saudi) | The same style of story, in Saudi Arabic.
+50eifRcwvW8 | A2 | a story (Saudi) | A beginner story in Saudi Arabic.
+uDGw-nDmA8M | A2 | first day at school (Saudi) | Compare it with the Standard Arabic version of the same story.
+DVBELpQ_0BI | A2 | daily routine (Egyptian) | An ordinary day in Egyptian Arabic, with English captions.
+Mk_3R4KwfVM | A2 | learning Egyptian | Slow Egyptian Arabic, with English captions.
+X56n13ITuJ8 | B1 | at the doctor’s | Easy spoken Standard Arabic, with English captions.
+0VB9imjBz-o | B1 | series I didn’t watch | Easy spoken Standard Arabic, with English captions.
+1e6_x4Up2qw | B1 | a missed exam | A true story in Standard Arabic, with English captions.
+asofKtqEa8I | B1 | the free 200 dollars | A true story in Standard Arabic.
+BIjWf1anHIU | B1 | a podcast for learners | Twenty minutes of clear speech, with English captions.
+O5VDPK4scbc | B1 | coffee talk (Jordan, Palestine) | Two people chatting in Levantine Arabic, with English captions.
+D87snLpibpg | B2 | the job interview | A podcast for intermediate learners, with English captions.
+_Gy90MKRvV8 | B2 | weddings in the Arab world | A podcast for intermediate learners, with English captions.
+k3zd7VO_wJk | B2 | dialect or Standard? | An interview on the Nile about Egyptian and Standard Arabic, with English captions.

@@ -1,0 +1,125 @@
+## Food and drink
+طَعَام | food | n | الطَّعَامُ جَاهِز. | The food is ready.
+مَاء | water | n | أَشْرَبُ الْمَاءَ كُلَّ صَبَاح. | I drink water every morning.
+خُبْز | bread | n | اِشْتَرَيْتُ خُبْزًا مِنَ السُّوق. | I bought bread from the market.
+قَهْوَة | coffee | n | أَشْرَبُ الْقَهْوَةَ مَعَ الْحَلِيب. | I drink coffee with milk.
+شَاي | tea | n | الشَّايُ سَاخِنٌ جِدًّا. | The tea is very hot.
+حَلِيب | milk | n | يَشْرَبُ الطِّفْلُ الْحَلِيب. | The child drinks milk.
+عَصِير | juice | n | أُرِيدُ عَصِيرَ بُرْتُقَال. | I want orange juice.
+سُكَّر | sugar | n | الشَّايُ بِدُونِ سُكَّر. | The tea is without sugar.
+مِلْح | salt | n | الطَّعَامُ يَحْتَاجُ إِلَى مِلْح. | The food needs salt.
+لَحْم | meat | n | لَا آكُلُ اللَّحْم. | I don't eat meat.
+دَجَاج | chicken | n | طَبَخَتْ أُمِّي الدَّجَاج. | My mother cooked the chicken.
+سَمَك | fish | n | السَّمَكُ فِي هٰذَا الْمَطْعَمِ لَذِيذ. | The fish in this restaurant is delicious.
+أَرُزّ | rice | n | نَأْكُلُ الْأَرُزَّ كُلَّ يَوْم. | We eat rice every day.
+بَيْضَة | egg | n | آكُلُ بَيْضَةً فِي الْفَطُور. | I eat an egg at breakfast.
+جُبْن | cheese | n | أُحِبُّ الْخُبْزَ مَعَ الْجُبْن. | I like bread with cheese.
+فَاكِهَة | fruit | n | الْفَاكِهَةُ مُفِيدَةٌ لِلصِّحَّة. | Fruit is good for health.
+تُفَّاحَة | apple | n | أَكَلْتُ تُفَّاحَةً حَمْرَاء. | I ate a red apple.
+بُرْتُقَال | oranges | n | الْبُرْتُقَالُ رَخِيصٌ الْيَوْم. | Oranges are cheap today.
+مَوْز | bananas | n | اِشْتَرِ الْمَوْزَ مِنَ السُّوق. | Buy bananas from the market.
+تَمْر | dates (the fruit) | n | يُقَدِّمُونَ التَّمْرَ مَعَ الْقَهْوَة. | They serve dates with coffee.
+خُضَار | vegetables | n | الْخُضَارُ طَازَجَةٌ فِي هٰذَا السُّوق. | The vegetables are fresh in this market.
+سَلَطَة | salad | n | أُرِيدُ سَلَطَةً وَخُبْزًا. | I want a salad and bread.
+فَطُور | breakfast | n | أَتَنَاوَلُ الْفَطُورَ السَّاعَةَ السَّابِعَة. | I have breakfast at seven o'clock.
+غَدَاء | lunch | n | مَتَى وَقْتُ الْغَدَاء؟ | When is lunch time?
+عَشَاء | dinner | n | الْعَشَاءُ فِي بَيْتِ جَدَّتِي. | Dinner is at my grandmother's house.
+مَطْعَم | restaurant | n | هٰذَا الْمَطْعَمُ مَشْهُور. | This restaurant is famous.
+كُوب | cup; glass | n | أَعْطِنِي كُوبَ مَاءٍ مِنْ فَضْلِكَ. | Give me a glass of water, please.
+لَذِيذ | delicious | adj | هٰذَا الطَّعَامُ لَذِيذٌ جِدًّا. | This food is very delicious.
+جَائِع | hungry | adj | أَنَا جَائِعٌ، مَاذَا نَأْكُل؟ | I'm hungry, what shall we eat?
+## Out in the city
+شَارِع | street | n | هٰذَا الشَّارِعُ طَوِيل. | This street is long.
+طَرِيق | road; way | n | الطَّرِيقُ إِلَى الْمَدِينَةِ مُزْدَحِم. | The road to the city is crowded.
+سُوق | market | n | نَذْهَبُ إِلَى السُّوقِ يَوْمَ السَّبْت. | We go to the market on Saturday.
+مَتْجَر | shop; store | n | الْمَتْجَرُ مُغْلَقٌ الْيَوْم. | The shop is closed today.
+بَنْك | bank | n | الْبَنْكُ بِجَانِبِ الْفُنْدُق. | The bank is next to the hotel.
+فُنْدُق | hotel | n | حَجَزْتُ غُرْفَةً فِي الْفُنْدُق. | I booked a room in the hotel.
+مُسْتَشْفًى | hospital | n | الْمُسْتَشْفَى بَعِيدٌ مِنْ هُنَا. | The hospital is far from here.
+صَيْدَلِيَّة | pharmacy | n | هَلْ تُوجَدُ صَيْدَلِيَّةٌ قَرِيبَة؟ | Is there a pharmacy nearby?
+مَسْجِد | mosque | n | الْمَسْجِدُ فِي وَسَطِ الْمَدِينَة. | The mosque is in the middle of the city.
+مَكْتَبَة | library; bookshop | n | أَدْرُسُ فِي الْمَكْتَبَةِ بَعْدَ الْعَمَل. | I study in the library after work.
+مَطَار | airport | n | وَصَلْنَا إِلَى الْمَطَارِ مُبَكِّرًا. | We arrived at the airport early.
+مَحَطَّة | station; stop | n | يَقِفُ الْقِطَارُ فِي كُلِّ مَحَطَّة. | The train stops at every station.
+سَيَّارَة | car | n | سَيَّارَتُهُ سَرِيعَة. | His car is fast.
+حَافِلَة | bus | n | أَذْهَبُ إِلَى الْعَمَلِ بِالْحَافِلَة. | I go to work by bus.
+قِطَار | train | n | يَصِلُ الْقِطَارُ بَعْدَ سَاعَة. | The train arrives in an hour.
+طَائِرَة | aeroplane | n | طَائِرَتِي فِي الثَّامِنَةِ صَبَاحًا. | My plane is at eight in the morning.
+دَرَّاجَة | bicycle | n | يَرْكَبُ الْوَلَدُ دَرَّاجَةً زَرْقَاء. | The boy rides a blue bicycle.
+سَفِينَة | ship | n | رَأَيْنَا سَفِينَةً فِي الْبَحْر. | We saw a ship at sea.
+تَذْكِرَة | ticket | n | كَمْ ثَمَنُ التَّذْكِرَة؟ | How much is the ticket?
+جَوَازُ سَفَر | passport | phr | نَسِيتُ جَوَازَ سَفَرِي فِي الْبَيْت. | I forgot my passport at home.
+سَفَر | travel | n | أُحِبُّ السَّفَرَ بِالْقِطَار. | I love travelling by train.
+مَكَان | place | n | هٰذَا مَكَانٌ هَادِئ. | This is a quiet place.
+يَمِين | right (side) | n | الْفُنْدُقُ عَلَى الْيَمِين. | The hotel is on the right.
+يَسَار | left (side) | n | اِذْهَبْ إِلَى الْيَسَارِ بَعْدَ الْبَنْك. | Go left after the bank.
+## Money and shopping
+مَال | money | n | لَيْسَ عِنْدِي مَالٌ كَثِير. | I don't have much money.
+ثَمَن | price | n | ثَمَنُ هٰذَا الْكِتَابِ رَخِيص. | The price of this book is low.
+رَخِيص | cheap | adj | هٰذَا الْقَمِيصُ رَخِيص. | This shirt is cheap.
+غَالٍ | expensive | adj | هٰذَا الْفُنْدُقُ غَالٍ جِدًّا. | This hotel is very expensive.
+قَمِيص | shirt | n | لَبِسَ قَمِيصًا أَبْيَض. | He wore a white shirt.
+حِذَاء | shoes; a pair of shoes | n | أُرِيدُ حِذَاءً أَكْبَر. | I want bigger shoes.
+مَلَابِس | clothes | n | تَشْتَرِي مَلَابِسَ جَدِيدَةً كُلَّ شَهْر. | She buys new clothes every month.
+فُسْتَان | dress | n | فُسْتَانُهَا الْأَزْرَقُ جَمِيل. | Her blue dress is beautiful.
+هَدِيَّة | gift; present | n | هٰذِهِ هَدِيَّةٌ لِأُمِّي. | This is a gift for my mother.
+## Time
+وَقْت | time | n | لَيْسَ عِنْدِي وَقْتٌ الْيَوْم. | I don't have time today.
+يَوْم | day | n | كَانَ يَوْمًا طَوِيلًا. | It was a long day.
+الْيَوْمَ | today | adv | الْيَوْمَ عِنْدِي اِمْتِحَان. | Today I have an exam.
+أَمْسِ | yesterday | adv | أَمْسِ ذَهَبْنَا إِلَى الْبَحْر. | Yesterday we went to the sea.
+غَدًا | tomorrow | adv | غَدًا يَبْدَأُ الشَّهْرُ الْجَدِيد. | Tomorrow the new month begins.
+الْآنَ | now | adv | أَنَا مَشْغُولٌ الْآن. | I am busy now.
+صَبَاح | morning | n | أَسْتَيْقِظُ فِي الصَّبَاحِ الْبَاكِر. | I wake up early in the morning.
+مَسَاء | evening | n | نَشْرَبُ الشَّايَ فِي الْمَسَاء. | We drink tea in the evening.
+لَيْل | night; night-time | n | اللَّيْلُ هَادِئٌ فِي الْقَرْيَة. | The night is quiet in the village.
+لَيْلَة | (one) night | n | نِمْتُ خَمْسَ سَاعَاتٍ هٰذِهِ اللَّيْلَة. | I slept five hours tonight.
+دَقِيقَة | minute | n | اِنْتَظِرْ دَقِيقَةً وَاحِدَة. | Wait one minute.
+أُسْبُوع | week | n | سَأَبْقَى هُنَا أُسْبُوعًا. | I will stay here for a week.
+شَهْر | month | n | وُلِدَ اِبْنِي هٰذَا الشَّهْر. | My son was born this month.
+سَنَة | year | n | أَدْرُسُ الْعَرَبِيَّةَ مُنْذُ سَنَة. | I have been studying Arabic for a year.
+السَّبْت | Saturday | name | السَّبْتُ يَوْمُ عُطْلَة. | Saturday is a day off.
+الْأَحَد | Sunday | name | يَبْدَأُ الْأُسْبُوعُ يَوْمَ الْأَحَد. | The week begins on Sunday.
+الِاثْنَيْن | Monday | name | عِنْدِي دَرْسٌ يَوْمَ الِاثْنَيْن. | I have a lesson on Monday.
+الثُّلَاثَاء | Tuesday | name | نَلْتَقِي يَوْمَ الثُّلَاثَاء. | We meet on Tuesday.
+الْأَرْبِعَاء | Wednesday | name | الِامْتِحَانُ يَوْمَ الْأَرْبِعَاء. | The exam is on Wednesday.
+الْخَمِيس | Thursday | name | يَسْهَرُ النَّاسُ لَيْلَةَ الْخَمِيس. | People stay up late on Thursday night.
+الْجُمْعَة | Friday | name | يَوْمُ الْجُمْعَةِ عُطْلَةٌ فِي بِلَادٍ كَثِيرَة. | Friday is a day off in many countries.
+صَيْف | summer | n | الصَّيْفُ حَارٌّ فِي مِصْر. | Summer is hot in Egypt.
+شِتَاء | winter | n | يَنْزِلُ الثَّلْجُ فِي الشِّتَاء. | Snow falls in the winter.
+رَبِيع | spring | n | أُحِبُّ الزُّهُورَ فِي الرَّبِيع. | I love the flowers in spring.
+خَرِيف | autumn | n | الْجَوُّ لَطِيفٌ فِي الْخَرِيف. | The weather is pleasant in autumn.
+عُطْلَة | holiday; day off | n | أَيْنَ تُسَافِرُ فِي الْعُطْلَة؟ | Where do you travel on holiday?
+## School and work
+مَدْرَسَة | school | n | تَبْدَأُ الْمَدْرَسَةُ فِي الثَّامِنَة. | School starts at eight.
+جَامِعَة | university | n | يَدْرُسُ أَخِي فِي جَامِعَةِ الْقَاهِرَة. | My brother studies at Cairo University.
+طَالِب | student | n | الطَّالِبُ يَسْأَلُ الْمُدَرِّس. | The student asks the teacher.
+مُدَرِّس | teacher | n | مُدَرِّسُنَا مِنْ سُورِيَا. | Our teacher is from Syria.
+دَرْس | lesson | n | كَانَ الدَّرْسُ سَهْلًا. | The lesson was easy.
+كِتَاب | book | n | قَرَأْتُ كِتَابًا جَدِيدًا أَمْس. | I read a new book yesterday.
+قَلَم | pen; pencil | n | أَكْتُبُ بِقَلَمٍ أَسْوَد. | I write with a black pen.
+دَفْتَر | notebook | n | كَتَبَتِ الْبِنْتُ اسْمَهَا عَلَى الدَّفْتَر. | The girl wrote her name on the notebook.
+وَرَقَة | sheet of paper; leaf | n | أَعْطِنِي وَرَقَةً وَقَلَمًا. | Give me a sheet of paper and a pen.
+سُؤَال | question | n | عِنْدِي سُؤَالٌ يَا أُسْتَاذ. | I have a question, sir.
+جَوَاب | answer | n | لَا أَعْرِفُ الْجَوَاب. | I don't know the answer.
+اِمْتِحَان | exam; test | n | كَانَ الِامْتِحَانُ صَعْبًا. | The exam was hard.
+صَفّ | class; row | n | فِي صَفِّنَا طُلَّابٌ مِنْ بِلَادٍ كَثِيرَة. | In our class there are students from many countries.
+عَمَل | work; job | n | يَذْهَبُ إِلَى الْعَمَلِ بِالسَّيَّارَة. | He goes to work by car.
+مَكْتَب | office; desk | n | الْمُدِيرُ فِي مَكْتَبِهِ. | The manager is in his office.
+شَرِكَة | company | n | تَعْمَلُ أُخْتِي فِي شَرِكَةٍ كَبِيرَة. | My sister works in a big company.
+مُدِير | manager; director | n | الْمُدِيرُ مَشْغُولٌ الْآن. | The manager is busy now.
+مُهَنْدِس | engineer | n | عَمِّي مُهَنْدِسٌ مَعْرُوف. | My uncle is a well-known engineer.
+طَبِيب | doctor | n | ذَهَبْتُ إِلَى الطَّبِيبِ أَمْس. | I went to the doctor yesterday.
+مُشْكِلَة | problem | n | لَيْسَ هُنَاكَ مُشْكِلَة. | There is no problem.
+## Body and health
+رَأْس | head | n | رَأْسِي يُؤْلِمُنِي. | My head hurts.
+عَيْن | eye | n | عَيْنَاهَا زَرْقَاوَان. | Her eyes are blue.
+يَد | hand | n | اِغْسِلْ يَدَيْكَ قَبْلَ الطَّعَام. | Wash your hands before eating.
+وَجْه | face | n | وَجْهُهُ مَعْرُوفٌ عِنْدِي. | His face is familiar to me.
+أُذُن | ear | n | لِلْأَرْنَبِ أُذُنٌ طَوِيلَة. | A rabbit has long ears.
+فَم | mouth | n | فَتَحَ الطِّفْلُ فَمَهُ. | The child opened his mouth.
+قَلْب | heart | n | قَلْبُهُ طَيِّب. | He has a good heart.
+رِجْل | leg; foot | n | رِجْلِي تُؤْلِمُنِي بَعْدَ الْمَشْي. | My leg hurts after the walk.
+شَعْر | hair | n | شَعْرُهَا طَوِيلٌ وَأَسْوَد. | Her hair is long and black.
+مَرِيض | ill; a patient | adj | أَخِي مَرِيضٌ الْيَوْم. | My brother is ill today.
+دَوَاء | medicine | n | خُذْ هٰذَا الدَّوَاءَ بَعْدَ الْأَكْل. | Take this medicine after eating.

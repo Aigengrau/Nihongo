@@ -14,7 +14,7 @@
  *  - Range requests are answered with a real 206, or Safari's <audio> silently
  *    refuses to play.
  */
-const BUILD = 'v1.5.0';
+const BUILD = 'v1.6.0';
 const SHELL = `shell-${BUILD}`;
 // Versioned with the build: a fixed name meant shipped data corrections
 // could never reach anyone who had already installed.
@@ -33,9 +33,19 @@ const SHELL_FILES = [
   './js/dict.js',
   './js/srs.js',
   './js/progress.js',
-  './js/deinflect.js',
   './js/tokenize.js',
-  './js/furigana.js',
+  './js/lang/index.js',
+  './js/lang/ja/pack.js',
+  './js/lang/ja/dict.js',
+  './js/lang/ja/tokenize.js',
+  './js/lang/ja/deinflect.js',
+  './js/lang/ja/furigana.js',
+  './js/lang/ar/pack.js',
+  './js/lang/ar/dict.js',
+  './js/lang/ar/tokenize.js',
+  './js/lang/ar/text.js',
+  './js/lang/ar/conj.js',
+  './js/lang/ar/letters.js',
   './js/screens/home.js',
   './js/screens/browse.js',
   './js/screens/review.js',
@@ -64,26 +74,53 @@ const SHELL_FILES = [
 
 // Fetched right after the shell so the app is genuinely usable offline on
 // first run. Total is a couple of MB — small enough not to need a prompt.
-const CORE_DATA = [
-  './data/index.json',
-  './data/kana.json',
-  './data/dict/common.json',          // the tap-any-word dictionary, 2.8 MB
-  './data/register.json',
-  './data/tracks/index.json',
-  './data/i1.json',
-  './data/sentence-words.json',
-  './data/stories/index.json',
-  './data/videos/index.json',
-  './data/audio.json',
-  './data/levels/n5/vocab.json',
-  './data/levels/n5/kanji.json',
-  './data/levels/n5/grammar.json',
-];
+//
+// One list per language, and only for the languages this phone has opened: a
+// learner of Japanese has no use for the Arabic dictionary. Adding a language
+// means adding its list here (and its files above).
+const CORE = {
+  ja: [
+    './data/index.json',
+    './data/kana.json',
+    './data/dict/common.json',          // the tap-any-word dictionary, 2.8 MB
+    './data/register.json',
+    './data/tracks/index.json',
+    './data/i1.json',
+    './data/sentence-words.json',
+    './data/stories/index.json',
+    './data/videos/index.json',
+    './data/audio.json',
+    './data/levels/n5/vocab.json',
+    './data/levels/n5/kanji.json',
+    './data/levels/n5/grammar.json',
+  ],
+  ar: [
+    './data/ar/index.json',
+    './data/ar/alphabet.json',
+    './data/ar/dict/common.json',
+    './data/ar/register.json',
+    './data/ar/tracks/index.json',
+    './data/ar/i1.json',
+    './data/ar/sentence-words.json',
+    './data/ar/stories/index.json',
+    './data/ar/videos/index.json',
+    './data/ar/audio.json',
+    './data/ar/levels/a1/vocab.json',
+    './data/ar/levels/a1/roots.json',
+    './data/ar/levels/a1/grammar.json',
+  ],
+};
+// Its first file is how a language is recognised as being in use here.
+async function languagesInUse(cache) {
+  const used = [];
+  for (const [id, files] of Object.entries(CORE)) if (await cache.match(files[0])) used.push(id);
+  return used.length ? used : ['ja'];
+}
 
 // The remaining levels, the sentence corpus and the conjugation tables are
 // several megabytes; they cache when visited, or all at once from the
 // "Download for offline" button on a level screen.
-const HEAVY = ['./data/sentences.json', './data/conjugations.json'];
+const heavy = (base) => [`${base}/sentences.json`, `${base}/conjugations.json`];
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
@@ -111,13 +148,18 @@ self.addEventListener('activate', (e) => {
     // everyone. Failures are not fatal — an update applied on the train still
     // leaves a working app.
     const cache = await caches.open(DATA);
-    for (const url of CORE_DATA) {
-      // add(), not put(): it refuses a 404 instead of caching the error page.
-      try { await cache.add(new Request(url, { cache: 'reload' })); }
-      catch { /* keep whatever was carried over */ }
-    }
+    for (const id of await languagesInUse(cache)) await fetchCore(id, cache);
   })());
 });
+
+async function fetchCore(id, cache, { missingOnly = false } = {}) {
+  for (const url of CORE[id] || []) {
+    if (missingOnly && (await cache.match(url))) continue;
+    // add(), not put(): it refuses a 404 instead of caching the error page.
+    try { await cache.add(new Request(url, { cache: 'reload' })); }
+    catch { /* keep whatever was carried over */ }
+  }
+}
 
 /**
  * Carry the previous build's downloaded data into this build's cache.
@@ -146,20 +188,24 @@ async function adoptPreviousData() {
 
 self.addEventListener('message', (e) => {
   if (e.data?.type === 'SKIP_WAITING') self.skipWaiting();
-  if (e.data?.type === 'CACHE_LEVEL') e.waitUntil(cacheLevel(e.data.level, e.source));
+  if (e.data?.type === 'CACHE_LEVEL') e.waitUntil(cacheLevel(e.data, e.source));
+  // The page is open in this language: make it work offline too.
+  if (e.data?.type === 'USE_LANG') e.waitUntil(caches.open(DATA).then((c) => fetchCore(e.data.lang, c, { missingOnly: true })));
   // So Settings can show which build is actually running.
   if (e.data?.type === 'VERSION') e.ports?.[0]?.postMessage({ version: BUILD });
   if (e.data?.type === 'RUN_REMINDERS') e.waitUntil(runReminders());
 });
 
-async function cacheLevel(level, client) {
+// `base` is the language's data folder and `char` its building-block file
+// (kanji, roots); a page from before there were languages sends neither.
+async function cacheLevel({ level, base = './data', char = 'kanji' }, client) {
   const lv = String(level).toLowerCase();
-  const stories = await listStories(lv);
+  const stories = await listStories(base, lv);
   const urls = [
-    `./data/levels/${lv}/vocab.json`,
-    `./data/levels/${lv}/kanji.json`,
-    `./data/levels/${lv}/grammar.json`,
-    ...HEAVY,
+    `${base}/levels/${lv}/vocab.json`,
+    `${base}/levels/${lv}/${char}.json`,
+    `${base}/levels/${lv}/grammar.json`,
+    ...heavy(base),
     ...stories,
   ];
   const cache = await caches.open(DATA);
@@ -171,12 +217,12 @@ async function cacheLevel(level, client) {
 }
 
 // Which story files belong to a level, so "download this level" gets them too.
-async function listStories(lv) {
+async function listStories(base, lv) {
   try {
-    const r = await fetch('./data/stories/index.json');
+    const r = await fetch(`${base}/stories/index.json`);
     if (!r.ok) return [];
     const idx = await r.json();
-    return idx.filter((s) => String(s.lv).toLowerCase() === lv).map((s) => `./data/stories/${s.id}.json`);
+    return idx.filter((s) => String(s.lv).toLowerCase() === lv).map((s) => `${base}/stories/${s.id}.json`);
   } catch { return []; }
 }
 
@@ -319,7 +365,7 @@ function stripRange(headers) {
  * tap — days in advance, into the `progress` store under a `notif:` prefix.
  * See js/notify.js, which is where all of the thinking lives.
  *
- * This end knows no Japanese and loads no data. It wakes up, shows whatever
+ * This end knows no language and loads no data. It wakes up, shows whatever
  * came due, and marks it consumed. That is deliberate: a worker that picked
  * its own word of the day would be a second copy of the app's content logic,
  * and the two would drift.
@@ -327,7 +373,11 @@ function stripRange(headers) {
 const NOTIF_TAG = 'nihongo-notify';
 const NOTIF_PREFIX = 'notif:';
 const NOTIF_GRACE = 2 * 60 * 60 * 1000;
-const NOTIF_DB = 'nihongo';
+// One database per language (pack.db in js/lang/*/pack.js).
+const NOTIF_DBS = { ja: 'nihongo', ar: 'nihongo-ar' };
+/** A reminder's link, naming its language so the app opens in the right one. */
+const inLang = (url, lang) => (/[?&]lang=/.test(url) ? url : `${url}${url.includes('?') ? '&' : '?'}lang=${lang}`);
+const langOf = (url) => /[?&]lang=([a-z]+)/.exec(url || '')?.[1] || 'ja';
 const RELAY_LIVE_FOR = 10 * 86400e3;
 const ICON = './icons/icon-192.png';
 
@@ -371,12 +421,15 @@ self.addEventListener('push', (e) => { e.waitUntil(onPush(e)); });
 async function onPush(e) {
   let m = null;
   try { m = e.data ? e.data.json() : null; } catch { m = null; }
-  const db = await notifDB();
+  // The link says whose reminder it is. One written before there were
+  // languages says nothing, and is Japanese.
+  const lang = langOf(m?.u);
+  const db = await notifDB(lang);
   try {
     if (await someoneIsLooking()) { await markShown(db, m?.k); return; }
     if (!m?.t) {
       // Never sent by the relay, but a push must show something.
-      await self.registration.showNotification('今 Time for today’s Japanese', {
+      await self.registration.showNotification('⏰ Time for today’s study', {
         body: 'Your reviews are waiting.', tag: 'nihongo-reminder', icon: ICON, badge: ICON,
         data: { url: '#/today', kind: 'reminder' },
       });
@@ -387,9 +440,9 @@ async function onPush(e) {
       // as the phone is online). A push must still show something, so make it
       // a quiet well-done rather than the nag — and rather than leave the
       // browser to show its own "updated in the background" note.
-      await self.registration.showNotification('✓ Today’s Japanese is done', {
+      await self.registration.showNotification('✓ Today’s study is done', {
         body: 'Nice work. See you tomorrow.', tag: 'nihongo-done', silent: true,
-        icon: ICON, badge: ICON, data: { url: '#/today', kind: 'done' },
+        icon: ICON, badge: ICON, data: { url: inLang('#/today', lang), kind: 'done' },
       });
       await markShown(db, m.k);
       return;
@@ -400,7 +453,7 @@ async function onPush(e) {
       renotify: true,
       icon: ICON,
       badge: ICON,
-      lang: 'ja',
+      lang,
       data: { url: m.u || '#/today', kind: m.kind },
     });
     await markShown(db, m.k);
@@ -417,10 +470,10 @@ async function onPush(e) {
  */
 self.addEventListener('pushsubscriptionchange', (e) => {
   e.waitUntil((async () => {
-    const db = await notifDB();
-    if (!db) return;
+    const books = await allNotifDBs();
     try {
-      const st = await idbGet(db, 'progress', 'relay');
+      let st = null;
+      for (const b of books) st ||= await idbGet(b.db, 'progress', 'relay');
       if (!st?.url) return;
       let sub = e.newSubscription || null;
       const key = e.oldSubscription?.options?.applicationServerKey;
@@ -428,19 +481,22 @@ self.addEventListener('pushsubscriptionchange', (e) => {
       if (!sub) return;
       const json = sub.toJSON();
       const now = Date.now();
-      const rows = (await idbAll(db, 'progress'))
+      const all = [];
+      for (const b of books) all.push(...(await idbAll(b.db, 'progress')).map((r) => ({ ...r, url: inLang(r.url || '#/today', b.lang) })));
+      const rows = all
         .filter((r) => typeof r?.key === 'string' && r.key.startsWith(NOTIF_PREFIX) && !r.shown && r.at > now)
+        .sort((a, b) => a.at - b.at)
         .map((r) => ({ k: r.key, at: r.at, kind: r.kind, t: r.title, b: r.body, u: r.url, g: r.tag, s: !!r.skipIfStudied }));
       const post = (path, body) => fetch(`${st.url}${path}`, {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
       });
       const r = await post('/v1/schedule', { sub: json, rows });
       if (st.endpoint && st.endpoint !== json.endpoint) await post('/v1/forget', { endpoint: st.endpoint }).catch(() => {});
-      await idbPutAll(db, 'progress', [{ ...st, endpoint: json.endpoint, ok: r.ok, synced: r.ok ? now : st.synced, hash: null }]);
+      for (const b of books) await idbPutAll(b.db, 'progress', [{ ...st, endpoint: json.endpoint, ok: r.ok, synced: r.ok ? now : st.synced, hash: null }]);
     } catch (err) {
       console.warn('[sw] could not move the push subscription', err);
     } finally {
-      db.close();
+      for (const b of books) b.db.close();
     }
   })());
 });
@@ -474,13 +530,14 @@ self.addEventListener('notificationclick', (e) => {
 });
 
 /**
- * Open the app's database WITHOUT a version, so this can never run an upgrade
+ * Open a language's database WITHOUT a version, so this can never run an upgrade
  * of its own and race the page's.
  */
-function notifDB() {
+function notifDB(lang = 'ja') {
+  const name = NOTIF_DBS[lang] || NOTIF_DBS.ja;
   return new Promise((resolve) => {
     let req;
-    try { req = indexedDB.open(NOTIF_DB); } catch { return resolve(null); }
+    try { req = indexedDB.open(name); } catch { return resolve(null); }
     req.onerror = () => resolve(null);
     req.onblocked = () => resolve(null);
     req.onsuccess = () => {
@@ -493,10 +550,20 @@ function notifDB() {
       // stores at all can only be this one, so it is safe to take back.
       const conjured = db.objectStoreNames.length === 0;
       db.close();
-      if (conjured) { try { indexedDB.deleteDatabase(NOTIF_DB); } catch { /* nothing to undo */ } }
+      if (conjured) { try { indexedDB.deleteDatabase(name); } catch { /* nothing to undo */ } }
       resolve(null);
     };
   });
+}
+
+/** Every language's database that exists on this phone. */
+async function allNotifDBs() {
+  const out = [];
+  for (const lang of Object.keys(NOTIF_DBS)) {
+    const db = await notifDB(lang);
+    if (db) out.push({ lang, db });
+  }
+  return out;
 }
 
 const idbGet = (db, name, key) => new Promise((resolve) => {
@@ -538,8 +605,10 @@ async function runReminders() {
   // Not every engine exposes Notification inside a worker. Only bail when it
   // is there AND says no — otherwise let showNotification have its go.
   if (self.Notification && self.Notification.permission !== 'granted') return;
-  const db = await notifDB();
-  if (!db) return;
+  for (const { lang, db } of await allNotifDBs()) await remindersOf(lang, db);
+}
+
+async function remindersOf(lang, db) {
   try {
     const settings = await idbGet(db, 'settings', 'notify');
     if (!settings?.value?.enabled) return;
@@ -566,8 +635,8 @@ async function runReminders() {
           renotify: true,
           icon: './icons/icon-192.png',
           badge: './icons/icon-192.png',
-          lang: 'ja',
-          data: { url: r.url || '#/today', kind: r.kind },
+          lang: r.lang || lang,
+          data: { url: inLang(r.url || '#/today', lang), kind: r.kind },
         });
       } catch (err) { console.warn('[sw] notification refused', err); }
     }

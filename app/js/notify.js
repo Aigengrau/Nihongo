@@ -23,11 +23,17 @@
 // the queue until the next launch. Settings says which one is running.
 //
 // Nothing here ever shows a notification to someone who is looking at the app.
+//
+// Each language keeps its own reminder settings and its own queue, in its own
+// database. The page writes only the queue of the language it is open in —
+// that is the only dictionary it has — but it delivers all of them, so leaving
+// the app in Arabic does not silence the Japanese word of the day.
 
 import * as store from './store.js';
 import * as data from './data.js';
 import { dayKey } from './progress.js';
 import * as relay from './relay.js';
+import { L } from './lang/index.js';
 
 const PREFIX = 'notif:';
 const STAMP = 'notifBaked';
@@ -42,17 +48,17 @@ export const SYNC_TAG = 'nihongo-notify';
  * are only the defaults — every one of them is the learner's to change.
  */
 export const KINDS = [
-  { id: 'reminder', mark: '今', name: 'Daily target',
+  { id: 'reminder', mark: L.notify.marks.reminder, name: 'Daily target',
     hint: 'Reviews and new words still waiting', time: '19:30', on: true },
-  { id: 'word', mark: '語', name: 'Word of the day',
+  { id: 'word', mark: L.notify.marks.word, name: 'Word of the day',
     hint: 'One word from your level, with its reading', time: '08:00', on: true },
-  { id: 'kanji', mark: '漢', name: 'Kanji of the day',
-    hint: 'One character and its readings', time: '12:30', on: true },
-  { id: 'grammar', mark: '文', name: 'Grammar of the day',
+  { id: 'kanji', mark: L.notify.marks.kanji, name: `${L.char.Title} of the day`,
+    hint: L.notify.kanjiHint, time: '12:30', on: true },
+  { id: 'grammar', mark: L.notify.marks.grammar, name: 'Grammar of the day',
     hint: 'One pattern, tap it for the explanation', time: '17:00', on: false },
-  { id: 'phrase', mark: '例', name: 'Phrase of the day',
+  { id: 'phrase', mark: L.notify.marks.phrase, name: 'Phrase of the day',
     hint: 'A real sentence, both languages', time: '07:30', on: false },
-  { id: 'streak', mark: '火', name: 'Streak rescue',
+  { id: 'streak', mark: L.notify.marks.streak, name: 'Streak rescue',
     hint: 'Only if you have not studied yet', time: '21:30', on: true },
 ];
 
@@ -206,7 +212,7 @@ export function cyclePick(list, day, salt) {
 
 // ---------------------------------------------------------------- content
 async function studyContext() {
-  const level = (await store.setting('level', 'N5')) || 'N5';
+  const level = (await store.setting('level', L.levels[0])) || L.levels[0];
   const [vocab, kanji, grammar] = await Promise.all([
     data.vocab(level).catch(() => []),
     data.kanji(level).catch(() => []),
@@ -224,10 +230,11 @@ const trim = (s, n) => (String(s ?? '').length > n ? `${String(s).slice(0, n - 1
  */
 export function compose(kind, day, ctx) {
   const level = ctx.level;
+  const mark = L.notify.marks[kind];
 
   if (kind === 'reminder') {
     return {
-      title: '今 Time for today’s Japanese',
+      title: `${mark} Time for today’s ${L.name}`,
       body: 'Your due reviews and today’s new words are waiting. Even five minutes counts.',
       url: '#/today',
       skipIfStudied: true,
@@ -236,7 +243,7 @@ export function compose(kind, day, ctx) {
 
   if (kind === 'streak') {
     return {
-      title: '火 Your streak is still open',
+      title: `${mark} Your streak is still open`,
       body: 'Nothing studied today yet — a handful of cards is enough to keep it.',
       url: '#/review',
       skipIfStudied: true,
@@ -248,7 +255,7 @@ export function compose(kind, day, ctx) {
     if (!w) return null;
     const reading = w.r && w.r !== w.w ? ` ・ ${w.r}` : '';
     return {
-      title: `語 ${w.w}${reading}`,
+      title: `${mark} ${w.w}${reading}`,
       body: trim((w.m || []).slice(0, 3).join(', ') || 'Word of the day', 120),
       url: `#/words/${level}?w=${encodeURIComponent(w.w)}`,
     };
@@ -257,12 +264,9 @@ export function compose(kind, day, ctx) {
   if (kind === 'kanji') {
     const k = cyclePick(ctx.kanji, day, `kanji:${level}`);
     if (!k) return null;
-    const readings = [
-      (k.on || []).length ? `音 ${k.on.slice(0, 3).join('・')}` : '',
-      (k.kun || []).length ? `訓 ${k.kun.slice(0, 3).join('・')}` : '',
-    ].filter(Boolean).join('   ');
+    const readings = L.char.notify(k);
     return {
-      title: `漢 ${k.c}`,
+      title: `${mark} ${k.c}`,
       body: trim([(k.m || []).slice(0, 3).join(', '), readings].filter(Boolean).join('\n'), 140),
       url: `#/kanji/${level}?k=${encodeURIComponent(k.c)}`,
     };
@@ -272,7 +276,7 @@ export function compose(kind, day, ctx) {
     const g = cyclePick(ctx.grammar, day, `grammar:${level}`);
     if (!g) return null;
     return {
-      title: `文 ${trim(g.pattern, 60)}`,
+      title: `${mark} ${trim(g.pattern, 60)}`,
       body: trim(g.meaning, 140),
       url: `#/grammar/${g.lv || level}/${g.id}`,
     };
@@ -286,7 +290,7 @@ export function compose(kind, day, ctx) {
     const ex = w?.x?.[((day % w.x.length) + w.x.length) % w.x.length];
     if (!ex) return null;
     return {
-      title: `例 ${trim(ex[0], 70)}`,
+      title: `${mark} ${trim(ex[0], 70)}`,
       body: trim(ex[1], 140),
       url: `#/words/${level}?w=${encodeURIComponent(w.w)}`,
     };
@@ -301,10 +305,32 @@ export function compose(kind, day, ctx) {
 // on the old version cannot follow; a key prefix costs nothing and rides along
 // in the backup file like everything else.
 const rowKey = (at, kind) => `${PREFIX}${at}:${kind}`;
+const tagOf = (kind) => (L.id === 'ja' ? `nihongo-${kind}` : `nihongo-${L.id}-${kind}`);
+/** The link a reminder opens, which has to name its language: the app may be in the other. */
+const inLang = (url, lang = L.id) => (/[?&]lang=/.test(url) ? url : `${url}${url.includes('?') ? '&' : '?'}lang=${lang}`);
 
+const isRow = (r) => typeof r?.key === 'string' && r.key.startsWith(PREFIX);
 async function queueRows() {
-  const rows = await store.all('progress');
-  return rows.filter((r) => typeof r?.key === 'string' && r.key.startsWith(PREFIX));
+  return (await store.all('progress')).filter(isRow);
+}
+
+// A queue and the database it lives in: this language's, and any other
+// language that has reminders switched on.
+const own = { id: L.id, all: store.all, get: store.get, put: store.put, del: store.del };
+async function books() {
+  const out = (await isOn()) ? [own] : [];
+  for (const p of await store.peers().catch(() => [])) {
+    if ((await p.get('settings', 'notify'))?.value?.enabled) out.push(p);
+  }
+  return out;
+}
+/** Every queued row of every language, each remembering where it came from. */
+async function allRows() {
+  const out = [];
+  for (const book of await books()) {
+    for (const r of await book.all('progress')) if (isRow(r)) out.push({ book, r });
+  }
+  return out;
 }
 
 async function clearQueue() {
@@ -328,9 +354,11 @@ export async function rebuild({ now = Date.now() } = {}) {
       key: rowKey(slot.at, slot.kind),
       at: slot.at,
       kind: slot.kind,
-      tag: `nihongo-${slot.kind}`,
+      tag: tagOf(slot.kind),
+      lang: L.id,
       shown: false,
       ...body,
+      url: inLang(body.url),
       // "Don't nag me if I already did it" is a setting; the streak rescue
       // ignores it, because a streak already kept has nothing left to say.
       skipIfStudied: !!body.skipIfStudied && (slot.kind === 'streak' || settings.quietWhenDone),
@@ -345,8 +373,8 @@ export async function rebuild({ now = Date.now() } = {}) {
   return rows.length;
 }
 
-async function studiedToday() {
-  const row = await store.get('progress', `day:${dayKey()}`);
+async function studiedToday(book = own) {
+  const row = await book.get('progress', `day:${dayKey()}`);
   if (!row) return false;
   return ((row.reviews || 0) + (row.new || 0) + (row.newKanji || 0) + (row.newGrammar || 0)) > 0;
 }
@@ -377,8 +405,11 @@ function syncRelay({ force = false } = {}) {
   syncing = (async () => {
     try {
       const now = Date.now();
-      const rows = (await queueRows()).filter((r) => !r.shown && r.at > now).sort((a, b) => a.at - b.at);
-      const studied = (await studiedToday()) ? todayRange(now) : null;
+      // One phone is one address to the relay, so it gets every language's
+      // reminders together. "Already studied" quiets the whole phone there, so
+      // it is only true once each of those languages has been studied.
+      const rows = (await allRows()).map((x) => x.r).filter((r) => !r.shown && r.at > now).sort((a, b) => a.at - b.at);
+      const studied = (await studiedEverywhere()) ? todayRange(now) : null;
       return await relay.sync(rows, { studied, force });
     } finally {
       syncing = null;
@@ -388,9 +419,15 @@ function syncRelay({ force = false } = {}) {
   return syncing;
 }
 
+async function studiedEverywhere() {
+  const all = await books();
+  for (const b of all) if (!(await studiedToday(b))) return false;
+  return all.length > 0;
+}
+
 /** Tell the relay once a day that today's study is done. */
 async function reportStudied() {
-  if (!relay.configured() || !(await studiedToday())) return;
+  if (!relay.configured() || !(await studiedEverywhere())) return;
   const { from, to } = todayRange();
   await relay.studied(dayKey(), from, to);
 }
@@ -411,11 +448,11 @@ async function show(row) {
   try {
     await reg.showNotification(row.title, {
       body: row.body,
-      tag: row.tag || `nihongo-${row.kind}`,
+      tag: row.tag || tagOf(row.kind),
       renotify: true,
       icon: './icons/icon-192.png',
       badge: './icons/icon-192.png',
-      lang: 'ja',
+      lang: row.lang || L.id,
       data: { url: row.url || '#/today', kind: row.kind },
     });
     return true;
@@ -430,14 +467,14 @@ async function show(row) {
  * not anything is displayed, so a row can never fire twice — once from a page
  * timer and again from the worker a minute later.
  */
-async function deliver(row) {
-  const fresh = await store.get('progress', row.key);
+async function deliver(row, book = own) {
+  const fresh = await book.get('progress', row.key);
   if (fresh?.shown) return false;
-  await store.put('progress', { ...(fresh || row), shown: true });
+  await book.put('progress', { ...(fresh || row), shown: true });
   if (document.visibilityState === 'visible') return false;   // they are already here
   if (Date.now() > row.at + GRACE) return false;
-  if (row.skipIfStudied && (await studiedToday())) return false;
-  return show(row);
+  if (row.skipIfStudied && (await studiedToday(book))) return false;
+  return show({ ...row, url: inLang(row.url || '#/today', book.id), lang: row.lang || book.id });
 }
 
 /**
@@ -450,21 +487,21 @@ async function deliver(row) {
  * old news. The learner would simply never have heard from it.
  */
 async function catchUp({ now = Date.now() } = {}) {
-  const due = (await queueRows())
-    .filter((r) => !r.shown && r.at <= now)
-    .sort((a, b) => a.at - b.at);
+  const due = (await allRows())
+    .filter(({ r }) => !r.shown && r.at <= now)
+    .sort((a, b) => a.r.at - b.r.at);
   if (!due.length) return 0;
 
   // The same rule the worker follows: show the most recent couple, and consume
   // the rest in silence. A phone that spent the day in a bag must not empty
   // its backlog onto the lock screen all at once.
-  const recent = due.filter((r) => r.at > now - GRACE).slice(-2);
-  for (const r of due) {
-    if (recent.includes(r)) continue;
-    await store.put('progress', { ...r, shown: true });
+  const recent = due.filter(({ r }) => r.at > now - GRACE).slice(-2);
+  for (const x of due) {
+    if (recent.includes(x)) continue;
+    await x.book.put('progress', { ...x.r, shown: true });
   }
   let n = 0;
-  for (const r of recent) if (await deliver(r)) n++;
+  for (const { r, book } of recent) if (await deliver(r, book)) n++;
   return n;
 }
 
@@ -473,15 +510,15 @@ let timers = [];
 async function arm({ now = Date.now() } = {}) {
   timers.forEach(clearTimeout);
   timers = [];
-  if (!(await isOn())) return 0;
+  if (permission() !== 'granted') return 0;
   // With the relay delivering, a page timer would be a second copy of the
   // same reminder a minute apart. One deliverer.
   if (await relay.live(now)) return 0;
-  const soon = (await queueRows())
-    .filter((r) => !r.shown && r.at > now && r.at < now + ARM_WINDOW)
-    .sort((a, b) => a.at - b.at)
+  const soon = (await allRows())
+    .filter(({ r }) => !r.shown && r.at > now && r.at < now + ARM_WINDOW)
+    .sort((a, b) => a.r.at - b.r.at)
     .slice(0, 12);
-  for (const r of soon) timers.push(setTimeout(() => { deliver(r).catch(() => {}); }, r.at - now));
+  for (const { r, book } of soon) timers.push(setTimeout(() => { deliver(r, book).catch(() => {}); }, r.at - now));
   return soon.length;
 }
 
@@ -496,19 +533,20 @@ async function arm({ now = Date.now() } = {}) {
  * reminder in the second it was about to fire.
  */
 async function sweep({ now = Date.now(), consume = true } = {}) {
-  for (const r of await queueRows()) {
-    if (r.at < now - KEEP_PAST) { await store.del('progress', r.key); continue; }
-    if (consume && r.at <= now && !r.shown) await store.put('progress', { ...r, shown: true });
+  for (const { r, book } of await allRows()) {
+    if (r.at < now - KEEP_PAST) { await book.del('progress', r.key); continue; }
+    if (consume && r.at <= now && !r.shown) await book.put('progress', { ...r, shown: true });
   }
 }
 
 /** Sweep, re-bake if the day has turned, re-arm. Safe to call often. */
 export async function refresh({ force = false, now = Date.now() } = {}) {
   if (!supported()) return;
-  if (!(await isOn())) {
+  const on = await isOn();
+  if (!on) await clearQueue();
+  if (!(await books()).length) {
     timers.forEach(clearTimeout);
     timers = [];
-    await clearQueue();
     return;
   }
   const here = document.visibilityState === 'visible';
@@ -517,9 +555,9 @@ export async function refresh({ force = false, now = Date.now() } = {}) {
   if (!here && !pushed) await catchUp({ now });
   const [stamp, level] = await Promise.all([
     store.get('progress', STAMP),
-    store.setting('level', 'N5'),
+    store.setting('level', L.levels[0]),
   ]);
-  const rebuilt = force || stamp?.day !== dayKey(now) || stamp?.level !== level;
+  const rebuilt = on && (force || stamp?.day !== dayKey(now) || stamp?.level !== level);
   if (rebuilt) await rebuild({ now });
   // Not awaited: on one bar of signal the hand-over can take a while, and the
   // page's own timers must not wait for it. A failure only means the page
@@ -556,8 +594,14 @@ export async function enable() {
 export async function disable() {
   await setSettings({ enabled: false });
   const reg = await registration();
+  const others = (await books()).length > 0;
+  const mine = new Set([...KINDS.map((k) => tagOf(k.id)), 'nihongo-test']);
+  try {
+    (await reg?.getNotifications?.())?.forEach((n) => { if (!others || mine.has(n.tag)) n.close(); });
+  } catch { /* none open */ }
+  // Another language may still have reminders on: the alarm stays set for those.
+  if (others) { await syncRelay({ force: true }).catch(() => {}); return; }
   try { await reg?.periodicSync?.unregister(SYNC_TAG); } catch { /* nothing registered */ }
-  try { (await reg?.getNotifications?.())?.forEach((n) => n.close()); } catch { /* none open */ }
   // Off means off: the relay would otherwise go on sending the fortnight it holds.
   await relay.forget().catch(() => {});
 }
@@ -577,14 +621,18 @@ export async function test(kind = 'word') {
   if (permission() !== 'granted') return false;
   const ctx = await studyContext();
   const body = compose(kind, dayNumber(), ctx) || compose('reminder', dayNumber(), ctx);
-  return show({ ...body, kind, tag: 'nihongo-test' });
+  return show({ ...body, url: inLang(body.url), lang: L.id, kind, tag: 'nihongo-test' });
 }
 
 // ---------------------------------------------------------------- lifecycle
 export async function start() {
   if (!supported()) return;
   const s = await getSettings();
-  if (!s.enabled) return;
+  if (!s.enabled) {
+    // Not this language, but maybe the other one.
+    if (permission() === 'granted' && (await books()).length) { await refresh(); attach(); }
+    return;
+  }
   // Permission can be revoked from the browser's own settings at any time, and
   // an app that still believed reminders were on would quietly never send one.
   if (permission() !== 'granted') {

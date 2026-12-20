@@ -1,0 +1,241 @@
+## Ideas and abstractions
+مَنْهَج|method; curriculum|n
+ظَاهِرَة|phenomenon|n
+مِعْيَار|standard; criterion|n
+نِطَاق|scope; range|n
+إِطَار|framework; frame|n
+سِيَاق|context|n
+مَغْزًى|moral; significance|n
+جَوْهَر|essence|n
+جَدَل|controversy; debate|n
+حُجَّة|argument; pretext|n
+بُرْهَان|proof|n
+فَرَضِيَّة|hypothesis|n
+اِسْتِنْتَاج|conclusion; inference|n
+تَنَاقُض|contradiction|n
+مُفَارَقَة|paradox; irony|n
+اِزْدِوَاجِيَّة|duality; double standard|n
+مَنْظُور|perspective|n
+رُؤْيَة|vision; view|n
+بَصِيرَة|insight|n
+إِدْرَاك|perception; awareness|n
+وَهْم|illusion|n
+يَقِين|certainty|n
+شَكّ|doubt|n
+اِحْتِمَال|probability; possibility|n
+مَصِير|destiny; fate|n
+عَوَاقِب|consequences|n
+تَدَاعِيَات|repercussions|n
+جُذُور|roots|n
+دَافِع|motive; payer|n
+حَافِز|incentive|n
+عَائِق|obstacle|n
+عَقَبَة|obstacle; hurdle|n
+مَأْزِق|predicament; impasse|n
+ثُغْرَة|gap; loophole|n
+فَجْوَة|gap|n
+هَاوِيَة|abyss|n
+ذُرْوَة|peak; climax|n
+مُنْعَطَف|turning point; bend|n
+نَهْضَة|renaissance; revival|n
+اِنْحِطَاط|decline; decadence|n
+حَدَاثَة|modernity|n
+عَوْلَمَة|globalisation|n
+اِسْتِعْمَار|colonialism|n
+عَلْمَانِيَّة|secularism|n
+رَأْسُمَالِيَّة|capitalism|n
+اِشْتِرَاكِيَّة|socialism|n
+قَوْمِيَّة|nationalism|n
+سِيَادَة|sovereignty|n
+شَرْعِيَّة|legitimacy|n
+حَصَانَة|immunity|n
+نُفُوذ|influence; clout|n
+هَيْمَنَة|hegemony; dominance|n
+اِنْقِلَاب|coup; overturning|n
+اِنْتِفَاضَة|uprising|n
+هُدْنَة|truce|n
+تَسْوِيَة|settlement; compromise|n
+وَسَاطَة|mediation|n
+عُقُوبَات|sanctions|n
+حَظْر|ban; embargo|n
+حِيَاد|neutrality|n
+اِسْتِقْرَار|stability|n
+اِنْتِهَاك|violation|n
+تَعْذِيب|torture|n
+اِضْطِهَاد|persecution|n
+اِغْتِيَال|assassination|n
+مَجْزَرَة|massacre|n
+رَهِينَة|hostage|n
+مِيلِيشِيَا|militia|n
+تَجْنِيد|recruitment; conscription|n
+شَفَّافِيَّة|transparency|n
+مُسَاءَلَة|accountability|n
+نَزَاهَة|integrity|n
+رِشْوَة|bribe|n
+اِخْتِلَاس|embezzlement|n
+تَزْوِير|forgery; rigging|n
+اِحْتِكَار|monopoly|n
+رُكُود|recession; stagnation|n
+عَجْز|deficit; inability|n
+فَائِض|surplus|n
+تَدَاوُل|circulation; trading|n
+اِكْتِفَاء ذَاتِيّ|self-sufficiency|phr
+بِنْيَة تَحْتِيَّة|infrastructure|phr
+خَصْخَصَة|privatisation|n
+مُنَاقَصَة|tender (for a contract)|n
+مَنْظُومَة|system; network|n
+آلِيَّة|mechanism|n
+ذَكَاء اصْطِنَاعِيّ|artificial intelligence|phr
+خَوَارِزْمِيَّة|algorithm|n
+اِحْتِبَاس حَرَارِيّ|global warming|phr
+تَنَوُّع|diversity|n
+تَصَحُّر|desertification|n
+اِنْبِعَاثَات|emissions|n
+وِرَاثَة|heredity; inheritance|n
+طَفْرَة|mutation; boom|n
+أَعْرَاض|symptoms|n
+مَنَاعَة|immunity (medical)|n
+ثَقَافَة عَامَّة|general knowledge|phr
+## Literature and language
+بَلَاغَة|eloquence; rhetoric|n
+فَصَاحَة|eloquence; purity of language|n
+اِسْتِعَارَة|metaphor; borrowing|n
+تَشْبِيه|simile; comparison|n
+كِنَايَة|metonymy; allusion|n
+مَجَاز|figurative language|n
+قَافِيَة|rhyme|n
+بَيْتُ شِعْر|line of verse|phr
+شِعْر|poetry|n
+نَثْر|prose|n
+سَرْد|narration|n
+رَاوٍ|narrator|n
+حَبْكَة|plot (of a story)|n
+سِيرَة ذَاتِيَّة|CV; autobiography|phr
+مَقَامَة|maqama (rhymed-prose tale)|n
+مُعَلَّقَة|Mu'allaqa (a hanging ode)|n
+مُصْطَلَح|term; technical term|n
+مُفْرَدَات|vocabulary|n
+اِشْتِقَاق|derivation; etymology|n
+مُرَادِف|synonym|n
+صِيغَة|form; formula|n
+إِعْرَاب|case inflection; expressing|n
+تَشْكِيل|vowelling; formation|n
+لَفْظ|pronunciation; word|n
+حَنِين|nostalgia; longing|n
+وِجْدَان|inner feeling; conscience|n
+شَجَن|melancholy|n
+لَوْعَة|anguish (of love)|n
+هَوًى|passion; whim|n
+عِشْق|passionate love|n
+شَوْق|yearning|n
+غُرْبَة|living away from home; estrangement|n
+وَحْشَة|loneliness; desolation|n
+سَكِينَة|tranquillity|n
+طُمَأْنِينَة|peace of mind|n
+نَشْوَة|ecstasy|n
+كِبْرِيَاء|pride; arrogance|n
+مُرُوءَة|chivalry; sense of honour|n
+نَخْوَة|gallantry|n
+وَفَاء|loyalty; faithfulness|n
+خِيَانَة|betrayal|n
+اِنْتِقَام|revenge|n
+حِقْد|grudge; malice|n
+حَسَد|envy|n
+مَهَانَة|humiliation|n
+صُمُود|steadfastness|n
+عَزِيمَة|determination|n
+إِلْهَام|inspiration|n
+إِبْدَاع|creativity|n
+أَطْلَال|ruins (of an abandoned camp)|n
+سَرَاب|mirage|n
+أُفُق|horizon|n
+نَسِيم|breeze|n
+غَسَق|dusk|n
+شَفَق|twilight|n
+غَيْث|abundant rain|n
+يَنْبُوع|spring (of water)|n
+وَاحَة|oasis|n
+كَثِيب|sand dune|n
+قَافِلَة|caravan|n
+رَحَّالَة|great traveller; explorer|n
+سُلْطَان|sultan; authority|n
+خَلِيفَة|caliph; successor|n
+جَارِيَة|slave girl; maid|n
+عَبْد|slave; servant (of God)|n
+فَارِس|knight; horseman|n
+سَيْف|sword|n
+دِرْع|shield; armour|n
+رُمْح|spear|n
+## Describing
+جَوْهَرِيّ|essential; fundamental|adj
+حَيَوِيّ|vital|adj
+حَتْمِيّ|inevitable|adj
+نِسْبِيّ|relative|adj
+مُطْلَق|absolute|adj
+ضِمْنِيّ|implicit|adj
+صَرِيح|explicit; frank|adj
+مُلْتَبِس|ambiguous|adj
+مُتَنَاقِض|contradictory|adj
+مُتَمَاسِك|coherent; cohesive|adj
+مُتَرَابِط|interconnected|adj
+مَوْضُوعِيّ|objective|adj
+ذَاتِيّ|subjective; self-|adj
+تَجْرِيدِيّ|abstract|adj
+مَلْمُوس|tangible; concrete|adj
+نَظَرِيّ|theoretical|adj
+عَمَلِيّ|practical|adj
+مَنْهَجِيّ|methodical|adj
+جَدَلِيّ|controversial|adj
+مَشْبُوه|suspicious|adj
+مُتَطَرِّف|extremist|adj
+مُعْتَدِل|moderate|adj
+مُحَافِظ|conservative; governor|adj
+مُتَسَلِّط|domineering|adj
+مُسْتَبِدّ|despotic|adj
+نَزِيه|honest; impartial|adj
+فَاسِد|corrupt; rotten|adj
+هَشّ|fragile|adj
+مَتِين|solid; sturdy|adj
+رَاسِخ|firmly established|adj
+وَشِيك|imminent|adj
+مُزْمِن|chronic|adj
+مُعْدٍ|contagious|adj
+فَتَّاك|deadly|adj
+وَخِيم|dire (of consequences)|adj
+فَادِح|grave; heavy (loss)|adj
+جَسِيم|grave; massive|adj
+طَفِيف|slight; minor|adj
+بَاهِظ|exorbitant|adj
+زَهِيد|paltry; very cheap|adj
+وَفِير|abundant|adj
+شَحِيح|scarce; stingy|adj
+خَصِب|fertile|adj
+قَاحِل|barren; arid|adj
+شَاسِع|vast|adj
+نَاءٍ|remote|adj
+مَهْجُور|abandoned|adj
+عَتِيق|ancient; antique|adj
+عَرِيق|deep-rooted; with a long history|adj
+خَالِد|immortal; eternal|adj
+زَائِل|fleeting; transient|adj
+سَاحِر|charming; magician|adj
+خَلَّاب|captivating|adj
+بَدِيع|exquisite|adj
+رَفِيع|refined; high-ranking|adj
+مُبْتَذَل|banal; vulgar|adj
+سَطْحِيّ|superficial|adj
+عَفْوِيّ|spontaneous|adj
+مُتَحَفِّظ|reserved; cautious|adj
+مُتَعَجْرِف|haughty|adj
+مَاكِر|cunning|adj
+سَاذَج|naive|adj
+فَطِن|astute|adj
+بَلِيغ|eloquent; profound|adj
+فَصِيح|eloquent; standard (Arabic)|adj
+ثَرْثَار|talkative|adj
+كَتُوم|discreet; tight-lipped|adj
+عَبُوس|frowning; gloomy|adj
+كَئِيب|depressed; gloomy|adj
+يَائِس|desperate|adj
+مَذْعُور|panic-stricken|adj
+مَذْهُول|stunned|adj

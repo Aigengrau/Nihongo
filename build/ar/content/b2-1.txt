@@ -1,0 +1,258 @@
+# word | meaning | part of speech
+## Linking ideas
+عَلَى الرَّغْمِ مِنْ|in spite of|phr
+بِالْإِضَافَةِ إِلَى|in addition to|phr
+عَلَى الْعَكْس|on the contrary|phr
+مِنْ نَاحِيَةٍ أُخْرَى|on the other hand|phr
+بِنَاءً عَلَى|based on|phr
+نَتِيجَةً لِـ|as a result of|phr
+بِشَكْلٍ عَامّ|in general|phr
+بِصَرَاحَة|frankly|phr
+عَلَى مَا يُرَام|fine; as it should be|phr
+فِي أَسْرَعِ وَقْت|as soon as possible|phr
+سَوَاءٌ|whether; alike|adv
+لَوْلَا|if it were not for|conj
+كُلَّمَا|whenever; the more…|conj
+طَالَمَا|as long as|conj
+رَيْثَمَا|until; while (waiting)|conj
+حَيْثُمَا|wherever|conj
+مَهْمَا|whatever; no matter how|conj
+إِمَّا|either|conj
+بَلْ|rather; but instead|conj
+إِذَنْ|so; in that case|adv
+إِنَّمَا|only; rather|part
+فَضْلًا عَنْ|not to mention; as well as|phr
+بِالتَّالِي|consequently|adv
+سِوَى|except; other than|prep
+عِوَضَ|instead of|prep
+وَفْقَ|according to; in line with|prep
+إِزَاءَ|with regard to; facing|prep
+عَقِبَ|right after|prep
+طَوَالَ|throughout; all through|prep
+نِسْبِيًّا|relatively|adv
+تَدْرِيجِيًّا|gradually|adv
+عُمُومًا|generally|adv
+مُؤَخَّرًا|recently; lately|adv
+سَابِقًا|previously|adv
+لَاحِقًا|later; subsequently|adv
+مُسْبَقًا|in advance|adv
+رَسْمِيًّا|officially|adv
+جَمِيعًا|all together|adv
+## Verbs
+أَثَارَ|to stir up; to raise (a question)|v
+أَثْبَتَ|to prove|v
+أَجْبَرَ|to force|v
+أَجْرَى|to carry out; to conduct|v
+أَحَاطَ|to surround|v
+أَحْرَزَ|to score; to achieve|v
+أَدَّى|to perform; (with إِلَى) to lead to|v
+أَدَانَ|to condemn|v
+أَسَّسَ|to found; to establish|v
+أَصَابَ|to hit; to strike; to afflict|v
+أَصْدَرَ|to issue; to publish|v
+أَصَرَّ|to insist|v
+أَظْهَرَ|to show; to reveal|v
+أَعْلَنَ|to announce|v
+أَلْغَى|to cancel|v
+أَلَّفَ|to compose; to write (a book)|v
+أَنْجَزَ|to accomplish|v
+أَنْشَأَ|to set up; to create|v
+أَوْقَفَ|to stop; to arrest|v
+أَوْضَحَ|to clarify|v
+أَهْمَلَ|to neglect|v
+أَهَانَ|to insult|v
+أَيَّدَ|to support (an idea)|v
+اِحْتَجَّ|to protest|v
+اِحْتَرَقَ|to burn|v
+اِحْتَفَظَ|to keep; to retain|v
+اِحْتَلَّ|to occupy|v
+اِحْتَوَى|to contain|v
+اِرْتَفَعَ|to rise; to go up|v
+اِنْخَفَضَ|to go down; to drop|v
+اِرْتَكَبَ|to commit (a crime)|v
+اِسْتَبْدَلَ|to replace|v
+اِسْتَثْمَرَ|to invest|v
+اِسْتَجَابَ|to respond; to comply|v
+اِسْتَعَادَ|to regain|v
+اِسْتَعَارَ|to borrow|v
+اِسْتَغَلَّ|to exploit; to make use of|v
+اِسْتَفَادَ|to benefit|v
+اِسْتَقَالَ|to resign|v
+اِسْتَقَرَّ|to settle; to become stable|v
+اِسْتَنْتَجَ|to conclude; to deduce|v
+اِشْتَرَكَ|to take part; to subscribe|v
+اِطَّلَعَ|to look into; to be informed|v
+اِعْتَدَى|to assault|v
+اِعْتَرَضَ|to object|v
+اِعْتَقَلَ|to arrest; to detain|v
+اِعْتَمَدَ|to depend on; to rely on|v
+اِفْتَتَحَ|to inaugurate; to open|v
+اِفْتَخَرَ|to be proud|v
+اِفْتَرَضَ|to suppose; to assume|v
+اِقْتَصَرَ|to be limited to|v
+اِكْتَسَبَ|to acquire|v
+اِكْتَفَى|to be content with|v
+اِلْتَحَقَ|to join; to enrol|v
+اِلْتَزَمَ|to commit to; to abide by|v
+اِمْتَلَكَ|to own|v
+اِمْتَنَعَ|to abstain; to refrain|v
+اِنْتَشَرَ|to spread|v
+اِنْتَصَرَ|to be victorious|v
+اِنْتَقَدَ|to criticise|v
+اِنْتَمَى|to belong to|v
+اِنْدَلَعَ|to break out (war, fire)|v
+اِنْضَمَّ|to join|v
+اِنْطَلَقَ|to set off; to be launched|v
+اِنْفَجَرَ|to explode|v
+اِنْفَصَلَ|to separate; to break away|v
+اِنْقَطَعَ|to be cut off|v
+اِنْهَارَ|to collapse|v
+بَالَغَ|to exaggerate|v
+بَرَّرَ|to justify|v
+تَبَادَلَ|to exchange|v
+تَبَيَّنَ|to become clear; to turn out|v
+تَجَاوَزَ|to exceed; to get past|v
+تَجَنَّبَ|to avoid|v
+تَحَكَّمَ|to control|v
+تَحَمَّلَ|to bear; to endure|v
+تَحَوَّلَ|to turn into; to change|v
+تَخَرَّجَ|to graduate|v
+تَخَصَّصَ|to specialise|v
+تَخَلَّصَ|to get rid of|v
+تَخَلَّى|to give up; to abandon|v
+تَدَخَّلَ|to interfere; to intervene|v
+تَرَاجَعَ|to retreat; to decline|v
+تَرَدَّدَ|to hesitate|v
+تَسَاءَلَ|to wonder|v
+تَسَبَّبَ|to cause|v
+تَشَاجَرَ|to quarrel|v
+تَصَرَّفَ|to behave; to act|v
+تَصَوَّرَ|to imagine; to conceive|v
+تَضَمَّنَ|to include|v
+تَظَاهَرَ|to pretend; to demonstrate|v
+تَعَرَّضَ|to be exposed to|v
+تَعَلَّقَ|to be related to; to be attached to|v
+تَغَلَّبَ|to overcome|v
+تَفَادَى|to avoid; to dodge|v
+تَفَاوَضَ|to negotiate|v
+تَقَدَّمَ|to advance; to progress|v
+تَكَوَّنَ|to consist of; to form|v
+تَلَا|to follow; to recite|v
+تَمَكَّنَ|to be able to; to manage to|v
+تَمَيَّزَ|to stand out; to be distinguished|v
+تَمَتَّعَ|to enjoy (health, a right)|v
+تَنَازَلَ|to give way; to waive|v
+تَنَافَسَ|to compete|v
+تَوَصَّلَ|to arrive at; to reach|v
+تَوَفَّرَ|to be available|v
+تَوَلَّى|to take charge of|v
+ثَبَتَ|to be proven; to be firm|v
+جَذَبَ|to attract|v
+جَرَّبَ|to try out; to test|v
+جَمَعَ|to collect; to gather|v
+حَافَظَ|to preserve; to maintain|v
+حَذَّرَ|to warn|v
+حَذَفَ|to delete|v
+حَرَّرَ|to liberate; to edit|v
+حَرَصَ|to take care to; to be keen on|v
+حَرَّكَ|to move; to stir|v
+حَرَمَ|to deprive|v
+حَطَّمَ|to smash|v
+حَفَرَ|to dig|v
+حَكَمَ|to rule; to judge|v
+حَكَى|to tell (a story)|v
+حَلَّلَ|to analyse|v
+حَوَّلَ|to convert; to transfer|v
+خَالَفَ|to break (a rule); to disagree|v
+خَدَعَ|to deceive|v
+خَدَمَ|to serve|v
+خَصَّصَ|to allocate; to devote|v
+خَضَعَ|to submit to; to undergo|v
+خَطَفَ|to kidnap; to snatch|v
+خَطَّطَ|to plan|v
+خَفَّضَ|to reduce|v
+دَرَّسَ|to teach|v
+دَعَمَ|to support|v
+دَفَنَ|to bury|v
+دَلَّ|to indicate; to show|v
+دَمَّرَ|to destroy|v
+رَاقَبَ|to watch; to monitor|v
+رَاهَنَ|to bet|v
+رَبَطَ|to tie; to link|v
+رَتَّبَ|to arrange; to tidy|v
+رَحَّبَ|to welcome|v
+رَحَلَ|to leave; to depart|v
+رَدَّ|to reply; to return (something)|v
+زَعَمَ|to claim; to allege|v
+زَوَّدَ|to supply; to equip|v
+سَاهَمَ|to contribute|v
+سَبَّبَ|to cause|v
+سَجَنَ|to imprison|v
+سَخِرَ|to mock|v
+سَعَى|to strive; to seek|v
+سَيْطَرَ|to control; to dominate|v
+شَجَبَ|to denounce|v
+شَكَّلَ|to form; to constitute|v
+شَمِلَ|to include; to cover|v
+صَدَرَ|to be issued; to come out|v
+صَلَّى|to pray|v
+صَمَّمَ|to design; to be determined|v
+صَوَّتَ|to vote|v
+صَوَّرَ|to photograph; to film|v
+ضَاعَ|to get lost|v
+ضَحَّى|to sacrifice|v
+ضَمِنَ|to guarantee|v
+طَارَدَ|to chase|v
+طَالَبَ|to demand|v
+طَبَّقَ|to apply; to implement|v
+طَرَحَ|to pose (a question); to put forward|v
+طَرَدَ|to expel; to fire|v
+عَاقَبَ|to punish|v
+عَامَلَ|to treat (people)|v
+عَبَّرَ|to express|v
+عَرَضَ|to offer; to show; to display|v
+عَطَسَ|to sneeze|v
+عَيَّنَ|to appoint|v
+غَامَرَ|to take a risk|v
+غَزَا|to invade|v
+غَطَّى|to cover|v
+فَاجَأَ|to surprise|v
+فَتَّشَ|to search; to inspect|v
+فَحَصَ|to examine|v
+فَرَضَ|to impose|v
+فَسَّرَ|to interpret; to explain|v
+فَصَلَ|to separate; to dismiss|v
+قَاطَعَ|to interrupt; to boycott|v
+قَاوَمَ|to resist|v
+قَدَّرَ|to estimate; to appreciate|v
+قَسَّمَ|to divide|v
+قَصَدَ|to intend; to mean|v
+قَضَى|to spend (time); to judge|v
+كَافَأَ|to reward|v
+كَافَحَ|to struggle; to fight against|v
+كَرَّرَ|to repeat|v
+كَشَفَ|to reveal; to uncover|v
+كَوَّنَ|to form; to build up|v
+لَامَ|to blame|v
+لَجَأَ|to resort to; to take refuge|v
+لَعَنَ|to curse|v
+مَثَّلَ|to represent; to act (a role)|v
+مَدَحَ|to praise|v
+مَلَأَ|to fill|v
+مَلَكَ|to own; to possess|v
+مَيَّزَ|to distinguish|v
+نَبَّهَ|to alert; to warn|v
+نَجَا|to survive; to escape|v
+نَدِمَ|to regret|v
+نَفَّذَ|to carry out; to implement|v
+نَفَى|to deny; to exile|v
+هَاجَرَ|to emigrate|v
+هَدَّدَ|to threaten|v
+هَدَفَ|to aim|v
+هَزَمَ|to defeat|v
+هَنَّأَ|to congratulate|v
+وَاعَدَ|to arrange to meet|v
+وَبَّخَ|to scold|v
+وَزَّعَ|to distribute|v
+وَضَّحَ|to clarify|v
+وَقَّعَ|to sign|v

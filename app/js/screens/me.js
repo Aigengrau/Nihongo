@@ -1,12 +1,13 @@
 // Saved words, stats, settings, credits.
 import * as data from '../data.js';
 import * as store from '../store.js';
-import { esc, ruby, toast, openWordSheet, canSpeak, speak, SPEECH_RATES, getSpeechRate, setSpeechRate, rateLabel,
-  jaVoices, getVoicePref, setVoicePref } from '../ui.js';
+import { esc, toast, openWordSheet, canSpeak, speak, SPEECH_RATES, getSpeechRate, setSpeechRate, rateLabel,
+  langVoices, getVoicePref, setVoicePref, setAid } from '../ui.js';
 import * as register from '../register.js';
 import { inventory, streak, history, stage, STAGES, today as todayCounts } from '../progress.js';
 import { humanInterval, STATE } from '../srs.js';
 import { allRuns } from '../quizgame.js';
+import { L, LANGS, switchLang } from '../lang/index.js';
 
 // ---------------------------------------------------------------- saved
 export async function saved({ view, setChrome, signal }) {
@@ -20,7 +21,7 @@ export async function saved({ view, setChrome, signal }) {
     if (!rows.length) {
       view.innerHTML = `<div class="empty"><div class="empty-mark">★</div>
         <p><b>No saved words yet.</b></p>
-        <p class="small" style="margin-top:8px">Tap any Japanese word while watching or reading —
+        <p class="small" style="margin-top:8px">Tap any ${L.name} word while watching or reading —
         in subtitles, stories, example sentences — and save it here. They join your reviews automatically.</p>
         <a class="btn btn-primary" style="margin-top:18px" href="#/watch">Watch something</a></div>`;
       return;
@@ -46,7 +47,7 @@ export async function saved({ view, setChrome, signal }) {
             : 'not studied';
           return `<div class="wrow">
             <button class="wrow-main" data-word="${esc(r.word)}" style="text-align:left">
-              <span class="wrow-jp" lang="ja">${esc(r.word)}</span>
+              <span class="wrow-jp" ${L.attr}>${esc(r.word)}</span>
               <span class="wrow-en">${esc(r.meaning || '')}</span>
             </button>
             <span class="tile-end small faint" style="flex-direction:column;align-items:flex-end;gap:2px">
@@ -171,7 +172,7 @@ export async function stats({ view, setChrome }) {
       </div>`).join('')}
       <p class="small faint" style="margin-top:8px">Three strikes and a run is over. The number is your longest run.</p>
     </div>`
-    : `<div class="card"><p class="small muted">No quizzes yet. The kana chart and every level's kanji
+    : `<div class="card"><p class="small muted">No quizzes yet. The ${L.script.title.toLowerCase()} chart and every level's ${L.char.one}
       list have a <b>Quiz me</b> at the top, and every word list a <b>Quiz</b> tab — three strikes and
       you are out, and your best run shows up here.</p></div>`}
   `;
@@ -181,7 +182,7 @@ export async function stats({ view, setChrome }) {
 export async function settings({ view, setChrome, signal }) {
   setChrome({ title: 'Settings', back: true });
   const [furi, newPerDay, theme, reviewCap] = await Promise.all([
-    store.setting('furigana', 'auto'), store.setting('newPerDay', 10),
+    store.setting('furigana', L.marks.start), store.setting('newPerDay', 10),
     store.setting('theme', 'system'), store.setting('reviewCap', 120),
   ]);
   await register.ready();
@@ -211,6 +212,15 @@ export async function settings({ view, setChrome, signal }) {
       ${!isIOS() ? `<button class="btn btn-primary btn-block" id="install" style="margin-top:10px">Install</button>` : ''}
     </div>` : ''}
 
+    <h2 class="section-title">Language</h2>
+    <div class="card">
+      <div class="seg" role="group" aria-label="Language you are studying">
+        ${Object.values(LANGS).map((x) => `<button data-lang="${x.id}" aria-pressed="${x.id === L.id}">${esc(x.name)}</button>`).join('')}
+      </div>
+      <p class="small faint" style="margin-top:10px">Each language has its own words, reviews, streak,
+      reminders and settings. Switching loses nothing.</p>
+    </div>
+
     <h2 class="section-title">Study</h2>
     <div class="card">
       <div class="switch">
@@ -222,7 +232,7 @@ export async function settings({ view, setChrome, signal }) {
         <select id="cap" class="btn btn-sm">${[60, 120, 200, 400].map((n) => `<option ${n === reviewCap ? 'selected' : ''}>${n}</option>`).join('')}</select>
       </div>
       <div class="switch" style="border-top:1px solid var(--line)">
-        <div><div>Furigana</div><div class="small faint">Reading hints above kanji</div></div>
+        <div><div>${esc(L.marks.title)}</div><div class="small faint">${esc(L.marks.hint)}</div></div>
         <select id="furi" class="btn btn-sm">
           <option value="always" ${furi === 'always' ? 'selected' : ''}>Always</option>
           <option value="auto" ${furi === 'auto' ? 'selected' : ''}>On reveal</option>
@@ -248,15 +258,14 @@ export async function settings({ view, setChrome, signal }) {
           <div class="small faint">For sentences. Words play a native speaker's recording when you are online.</div></div>
         <select id="voice" class="btn btn-sm" style="max-width:48%"></select>
       </div>
-      <button class="btn btn-block btn-ghost" id="tryRate" style="margin-top:8px" lang="ja">Try it — 日本語を勉強しています</button>` : ''}
+      <button class="btn btn-block btn-ghost" id="tryRate" aria-label="Try the voice" style="margin-top:8px" ${L.attr}>🔊 ${esc(L.sample)}</button>` : ''}
     </div>
 
-    <h2 class="section-title">Casual and dialect</h2>
+    <h2 class="section-title">${esc(L.register.title || 'Casual and dialect')}</h2>
     <div class="card">
-      <p class="small muted">Mark these forms wherever they appear, so you can tell at a glance
-      what not to say at work. Tap a marked word for the explanation.</p>
+      <p class="small muted">${esc(L.register.settings)}</p>
       <div style="margin-top:10px">
-        ${['casual', ...register.DIALECTS].map((t) => {
+        ${register.TAGS.map((t) => {
           const l = register.LABELS[t];
           return `<label class="switch" style="border-top:1px solid var(--line)">
             <div class="row" style="gap:8px">${register.badge(t)}
@@ -331,7 +340,7 @@ export async function settings({ view, setChrome, signal }) {
     const rs = await notify.relayStatus?.().catch(() => null) ?? null;
     if (!live) {
       box.innerHTML = `<div class="card">
-        <p class="small muted">A nudge when your reviews are due, plus a word, a kanji, a grammar
+        <p class="small muted">A nudge when your reviews are due, plus a word, a ${L.char.one}, a grammar
         point or a real phrase through the day. Every one of them is written by this phone${rs?.configured
           ? ` — to arrive on time with the app closed, the reminder texts and their times go to
              Nihongo's own small push relay. Nothing else about what you study leaves the phone.`
@@ -355,7 +364,7 @@ export async function settings({ view, setChrome, signal }) {
     box.innerHTML = `<div class="card">
       <div style="margin-bottom:4px">
         ${notify.KINDS.map((k) => `<div class="switch notif-row" style="border-top:1px solid var(--line)">
-          <span class="notif-mark" lang="ja" aria-hidden="true">${esc(k.mark)}</span>
+          <span class="notif-mark" ${L.attr} aria-hidden="true">${esc(k.mark)}</span>
           <div class="notif-main">
             <div>${esc(k.name)}</div>
             <div class="small faint">${esc(k.hint)}</div>
@@ -454,7 +463,7 @@ export async function settings({ view, setChrome, signal }) {
     // again, rather than let "on time" quietly become "when you open the app".
     const relayDown = rs?.configured && mode !== 'push' && rs.supported !== false;
     p.innerHTML = `${next
-      ? `Next up: <b lang="ja">${esc(next.title)}</b> — ${esc(new Date(next.at).toLocaleString([], { weekday: 'short', hour: '2-digit', minute: '2-digit' }))}.`
+      ? `Next up: <b ${L.attr}>${esc(next.title)}</b> — ${esc(new Date(next.at).toLocaleString([], { weekday: 'short', hour: '2-digit', minute: '2-digit' }))}.`
       : 'Nothing is scheduled — switch at least one on.'}<br>${esc(how)}${relayDown
       ? `<br><b>The reminder relay could not be reached${rs.error ? ` (${esc(rs.error)})` : ''}.</b>
          <button class="btn btn-sm" id="relayRetry" style="margin-top:6px">Try again</button>` : ''}`;
@@ -472,25 +481,25 @@ export async function settings({ view, setChrome, signal }) {
   });
   view.querySelector('#rate').addEventListener('change', async (e) => {
     await setSpeechRate(+e.target.value);
-    speak('日本語を勉強しています');
+    speak(L.sample);
   });
-  view.querySelector('#tryRate')?.addEventListener('click', () => speak('日本語を勉強しています'));
+  view.querySelector('#tryRate')?.addEventListener('click', () => speak(L.sample));
   // Voices arrive asynchronously on Android, so fill the list now and again
   // when the browser announces them.
   const voiceSel = view.querySelector('#voice');
   const fillVoices = () => {
     if (!voiceSel) return;
-    const list = jaVoices();
+    const list = langVoices();
     const pref = getVoicePref();
     voiceSel.innerHTML = `<option value="">Automatic</option>${list.map((v) =>
       `<option value="${esc(v.voiceURI)}" ${v.voiceURI === pref ? 'selected' : ''}>${esc(v.name)}</option>`).join('')}`;
-    if (!list.length) voiceSel.innerHTML = '<option value="">No Japanese voice found</option>';
+    if (!list.length) voiceSel.innerHTML = `<option value="">No ${L.name} voice found</option>`;
   };
   fillVoices();
   try { speechSynthesis.addEventListener('voiceschanged', fillVoices, { signal }); } catch { /* unsupported */ }
   voiceSel?.addEventListener('change', async (e) => {
     await setVoicePref(e.target.value);
-    speak('日本語を勉強しています');
+    speak(L.sample);
   });
   view.querySelectorAll('[data-reg]').forEach((cb) => cb.addEventListener('change', async () => {
     const tags = [...view.querySelectorAll('[data-reg]')].filter((x) => x.checked).map((x) => x.dataset.reg);
@@ -499,7 +508,11 @@ export async function settings({ view, setChrome, signal }) {
   }));
   view.querySelector('#npd').addEventListener('change', (e) => store.setSetting('newPerDay', +e.target.value));
   view.querySelector('#cap').addEventListener('change', (e) => store.setSetting('reviewCap', +e.target.value));
-  view.querySelector('#furi').addEventListener('change', (e) => store.setSetting('furigana', e.target.value));
+  view.querySelector('#furi').addEventListener('change', (e) => {
+    setAid(e.target.value);
+    store.setSetting('furigana', e.target.value);
+  });
+  view.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => switchLang(b.dataset.lang, '#/settings'), { signal }));
   view.querySelector('#theme').addEventListener('change', (e) => {
     const v = e.target.value;
     store.setSetting('theme', v);
@@ -551,7 +564,7 @@ export async function settings({ view, setChrome, signal }) {
 
 // ---------------------------------------------------------------- marked forms
 export async function marked({ view, setChrome, signal }) {
-  setChrome({ title: 'Casual & dialect', back: true });
+  setChrome({ title: L.register.title || 'Casual & dialect', back: true });
   await register.ready();
   const on = await register.enabledTags();
   const rows = register.all();
@@ -566,7 +579,7 @@ export async function marked({ view, setChrome, signal }) {
       <div class="list">
         ${list.map((r) => `<button class="wrow reg-${tag}" data-w="${esc(r.form)}">
           <span class="wrow-main">
-            <span class="wrow-jp reg-name" lang="ja">${esc(r.form)}</span>
+            <span class="wrow-jp reg-name" ${L.attr}>${esc(r.form)}</span>
             <span class="wrow-en">${esc(r.en || '')}</span>
           </span>
           ${canSpeak() ? '<span class="tile-end small">🔊</span>' : ''}
@@ -584,24 +597,11 @@ export async function marked({ view, setChrome, signal }) {
 // ---------------------------------------------------------------- credits
 export async function credits({ view, setChrome }) {
   setChrome({ title: 'Credits', back: true });
-  const sources = [
-    ['JMdict / JMnedict', 'Electronic Dictionary Research and Development Group', 'CC BY-SA 4.0', 'https://www.edrdg.org/jmdict/j_jmdict.html'],
-    ['KANJIDIC2', 'EDRDG', 'CC BY-SA 4.0', 'https://www.edrdg.org/wiki/index.php/KANJIDIC_Project'],
-    ['jmdict-simplified', 'scriptin', 'CC BY-SA 4.0', 'https://github.com/scriptin/jmdict-simplified'],
-    ['japanese-language-data', 'jkindrix — grammar, furigana, frequency, radicals, cross-references', 'CC BY-SA 4.0', 'https://github.com/jkindrix/japanese-language-data'],
-    ['OpenJLPT', 'evanclan — vocabulary and example pairs', 'CC BY-SA 4.0', 'https://github.com/evanclan/OpenJLPT'],
-    ['JLPT level lists', 'Jonathan Waller, tanos.co.uk', 'CC BY 4.0', 'https://www.tanos.co.uk/jlpt/'],
-    ['Tatoeba', 'Example sentences', 'CC BY 2.0 FR', 'https://tatoeba.org'],
-    ['JmdictFurigana', 'Doublevil — ruby segmentation', 'CC BY-SA 4.0', 'https://github.com/Doublevil/JmdictFurigana'],
-    ['Kanjium', 'Pitch accent data', 'CC BY-SA 4.0', 'https://github.com/mifunetoshiro/kanjium'],
-    ['KanjiVG', 'Stroke order', 'CC BY-SA 3.0', 'https://kanjivg.tagaini.net/'],
-    ['FSRS', 'Open Spaced Repetition — the scheduling algorithm', 'MIT', 'https://github.com/open-spaced-repetition'],
-  ];
   view.innerHTML = `
     <p class="muted small">Nihongo is built entirely on openly licensed data. Derived data is
     redistributed under CC BY-SA 4.0, as those licences require.</p>
     <div class="stack" style="margin-top:14px">
-      ${sources.map(([n, who, lic, url]) => `<a class="card" href="${url}" target="_blank" rel="noopener">
+      ${L.credits.map(([n, who, lic, url]) => `<a class="card" href="${url}" target="_blank" rel="noopener">
         <div style="font-weight:650">${esc(n)}</div>
         <div class="small muted">${esc(who)}</div>
         <div class="small faint" style="margin-top:3px">${esc(lic)}</div>

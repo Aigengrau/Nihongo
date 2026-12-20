@@ -4,6 +4,7 @@ import * as dict from './dict.js';
 import { toast, closeSheet } from './ui.js';
 import { inventory, forgetInventory } from './progress.js';
 import { start, checkForUpdate, appVersion } from './update.js';
+import { L, LANGS, switchLang } from './lang/index.js';
 
 // Re-exported so anything already importing these from main.js keeps working.
 export { checkForUpdate, appVersion };
@@ -16,27 +17,30 @@ const backBtn = document.getElementById('backBtn');
 const actions = document.getElementById('appbarActions');
 
 // ---------- routes ----------
+// A level is whatever the language being studied calls one: N5…N1, or A1…C1.
+const LV = `(${L.levels.join('|')})`;
+const at = (re) => new RegExp(`^${re.replace('LV', LV)}$`);
 const routes = [
   [/^\/today$/, () => import('./screens/home.js').then((m) => m.today)],
   [/^\/levels$/, () => import('./screens/home.js').then((m) => m.levels)],
-  [/^\/level\/(N[1-5])$/, () => import('./screens/home.js').then((m) => m.level)],
-  [/^\/words\/(N[1-5])(?:\/(list|cards|quiz|match|listen))?$/, () => import('./screens/browse.js').then((m) => m.words)],
-  [/^\/kanji\/(N[1-5])(?:\/(list|cards|quiz|match|listen))?$/, () => import('./screens/browse.js').then((m) => m.kanjiList)],
-  [/^\/grammar\/(N[1-5])$/, () => import('./screens/grammar.js').then((m) => m.hub)],
-  [/^\/grammar\/(N[1-5])\/all$/, () => import('./screens/grammar.js').then((m) => m.all)],
-  [/^\/grammar\/(N[1-5])\/(\d+)$/, () => import('./screens/grammar.js').then((m) => m.point)],
-  [/^\/learn\/(N[1-5])\/grammar$/, () => import('./screens/grammar.js').then((m) => m.learn)],
+  [at('/level/LV'), () => import('./screens/home.js').then((m) => m.level)],
+  [at('/words/LV(?:/(list|cards|quiz|match|listen))?'), () => import('./screens/browse.js').then((m) => m.words)],
+  [at('/kanji/LV(?:/(list|cards|quiz|match|listen))?'), () => import('./screens/browse.js').then((m) => m.kanjiList)],
+  [at('/grammar/LV'), () => import('./screens/grammar.js').then((m) => m.hub)],
+  [at('/grammar/LV/all'), () => import('./screens/grammar.js').then((m) => m.all)],
+  [at('/grammar/LV/(\\d+)'), () => import('./screens/grammar.js').then((m) => m.point)],
+  [at('/learn/LV/grammar'), () => import('./screens/grammar.js').then((m) => m.learn)],
   [/^\/kana$/, () => import('./screens/browse.js').then((m) => m.kana)],
   [/^\/kana\/quiz$/, () => import('./screens/browse.js').then((m) => m.kanaQuiz)],
-  [/^\/conjugate\/(N[1-5])$/, () => import('./screens/browse.js').then((m) => m.conjugate)],
+  [at('/conjugate/LV'), () => import('./screens/browse.js').then((m) => m.conjugate)],
   [/^\/review(?:\/(.+))?$/, () => import('./screens/review.js').then((m) => m.review)],
-  [/^\/learn\/(N[1-5])(?:\/(kanji))?$/, () => import('./screens/review.js').then((m) => m.learn)],
+  [at('/learn/LV(?:/(kanji))?'), () => import('./screens/review.js').then((m) => m.learn)],
   [/^\/produce$/, () => import('./screens/produce.js').then((m) => m.produce)],
   [/^\/shorts$/, () => import('./screens/shorts.js').then((m) => m.feed)],
-  [/^\/watch(?:\/(N[1-5]))?$/, () => import('./screens/watch.js').then((m) => m.list)],
+  [at('/watch(?:/LV)?'), () => import('./screens/watch.js').then((m) => m.list)],
   [/^\/watch\/v\/([\w-]+)$/, () => import('./screens/watch.js').then((m) => m.player)],
-  [/^\/read(?:\/(N[1-5]))?$/, () => import('./screens/read.js').then((m) => m.list)],
-  [/^\/listen(?:\/(N[1-5]))?$/, () => import('./screens/listen.js').then((m) => m.list)],
+  [at('/read(?:/LV)?'), () => import('./screens/read.js').then((m) => m.list)],
+  [at('/listen(?:/LV)?'), () => import('./screens/listen.js').then((m) => m.list)],
   [/^\/listen\/s\/([\w-]+)$/, () => import('./screens/listen.js').then((m) => m.player)],
   [/^\/read\/s\/([\w-]+)$/, () => import('./screens/read.js').then((m) => m.reader)],
   [/^\/saved$/, () => import('./screens/me.js').then((m) => m.saved)],
@@ -80,6 +84,9 @@ async function render() {
   const raw = (location.hash || '#/today').slice(1);
   // A route may carry a query string (#/learn/N5?more=1). Match on the path.
   const [path, query = ''] = raw.split('?');
+  // A reminder for the other language: change over, then come back here.
+  const asked = new URLSearchParams(query).get('lang');
+  if (asked && asked !== L.id && LANGS[asked] && switchLang(asked, location.hash)) return;
   const token = ++currentToken;
   currentAbort?.abort();
   const ac = new AbortController();
@@ -113,7 +120,7 @@ async function render() {
       // The screen may have been abandoned mid-await; do not paint over its successor.
       if (token !== currentToken) return;
       if (e?.name === 'OfflineDataError') {
-        const lv = /levels\/(n[1-5])\//.exec(e.path || '')?.[1]?.toUpperCase();
+        const lv = /levels\/([a-z]\d)\//.exec(e.path || '')?.[1]?.toUpperCase();
         view.innerHTML = `<div class="empty"><div class="empty-mark">⇣</div>
           <p><b>${lv ? `${lv} is not downloaded yet.` : 'This is not downloaded yet.'}</b></p>
           <p class="small" style="margin-top:8px">Connect once to fetch it, or open the level
@@ -218,6 +225,8 @@ start();
 
 // ---------- boot ----------
 async function boot() {
+  // Fonts, sizes and direction that depend on the language hang off this.
+  document.documentElement.dataset.lang = L.id;
   const theme = await store.setting('theme', 'system');
   if (theme !== 'system') document.documentElement.dataset.theme = theme;
 

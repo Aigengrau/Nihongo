@@ -1,0 +1,181 @@
+## Nature, weather, animals
+شَمْس | sun | n | الشَّمْسُ خَلْفَ الْجَبَل. | The sun is behind the mountain.
+قَمَر | moon | n | الْقَمَرُ جَمِيلٌ اللَّيْلَة. | The moon is beautiful tonight.
+سَمَاء | sky | n | السَّمَاءُ زَرْقَاءُ الْيَوْم. | The sky is blue today.
+أَرْض | earth; ground; land | n | جَلَسُوا عَلَى الْأَرْض. | They sat on the ground.
+بَحْر | sea | n | نَسْبَحُ فِي الْبَحْرِ صَيْفًا. | We swim in the sea in summer.
+نَهْر | river | n | النِّيلُ نَهْرٌ طَوِيل. | The Nile is a long river.
+جَبَل | mountain | n | الثَّلْجُ عَلَى الْجَبَل. | There is snow on the mountain.
+صَحْرَاء | desert | n | الصَّحْرَاءُ حَارَّةٌ نَهَارًا. | The desert is hot by day.
+شَجَرَة | tree | n | نَامَ الْقِطُّ تَحْتَ الشَّجَرَة. | The cat slept under the tree.
+زَهْرَة | flower | n | أَعْطَاهَا زَهْرَةً حَمْرَاء. | He gave her a red flower.
+مَطَر | rain | n | لَا أُحِبُّ الْمَطَر. | I don't like rain.
+ثَلْج | snow; ice | n | أُرِيدُ عَصِيرًا مَعَ الثَّلْج. | I want juice with ice.
+رِيح | wind | n | الرِّيحُ قَوِيَّةٌ الْيَوْم. | The wind is strong today.
+جَوّ | weather; atmosphere | n | الْجَوُّ جَمِيلٌ الْيَوْم. | The weather is lovely today.
+كَلْب | dog | n | يَخَافُ الْوَلَدُ مِنَ الْكَلْب. | The boy is afraid of the dog.
+قِطّ | cat | n | عِنْدِي قِطٌّ أَبْيَض. | I have a white cat.
+حِصَان | horse | n | يَجْرِي الْحِصَانُ بِسُرْعَة. | The horse runs fast.
+جَمَل | camel | n | يَعِيشُ الْجَمَلُ فِي الصَّحْرَاء. | The camel lives in the desert.
+طَائِر | bird | n | الطَّائِرُ عَلَى الشَّجَرَة. | The bird is on the tree.
+نَار | fire | n | النَّارُ سَاخِنَة. | Fire is hot.
+## Describing things
+كَبِير | big; old (of people) | adj | هٰذَا بَيْتٌ كَبِير. | This is a big house.
+صَغِير | small; young | adj | مَطْبَخُنَا صَغِير. | Our kitchen is small.
+جَدِيد | new | adj | اِشْتَرَى سَيَّارَةً جَدِيدَة. | He bought a new car.
+قَدِيم | old (of things) | adj | يَسْكُنُ فِي بَيْتٍ قَدِيم. | He lives in an old house.
+جَمِيل | beautiful | adj | الْبَحْرُ جَمِيلٌ فِي الْمَسَاء. | The sea is beautiful in the evening.
+جَيِّد | good | adj | هٰذِهِ فِكْرَةٌ جَيِّدَة. | This is a good idea.
+سَيِّئ | bad | adj | الْجَوُّ سَيِّئٌ الْيَوْم. | The weather is bad today.
+طَوِيل | long; tall | adj | أَخِي طَوِيل. | My brother is tall.
+قَصِير | short | adj | كَانَتْ رِحْلَةً قَصِيرَة. | It was a short trip.
+سَرِيع | fast | adj | هٰذَا الْقِطَارُ سَرِيعٌ جِدًّا. | This train is very fast.
+بَطِيء | slow | adj | الْإِنْتَرْنَتُ بَطِيءٌ هُنَا. | The internet is slow here.
+سَهْل | easy | adj | الدَّرْسُ الْأَوَّلُ سَهْل. | The first lesson is easy.
+صَعْب | hard; difficult | adj | هٰذَا السُّؤَالُ صَعْب. | This question is hard.
+حَارّ | hot (weather, food) | adj | الصَّيْفُ حَارٌّ هُنَا. | Summer is hot here.
+سَاخِن | hot (to the touch) | adj | الْمَاءُ سَاخِن. | The water is hot.
+بَارِد | cold | adj | أُرِيدُ مَاءً بَارِدًا. | I want cold water.
+قَرِيب | near | adj | الْمَحَطَّةُ قَرِيبَةٌ مِنْ بَيْتِي. | The station is near my house.
+بَعِيد | far | adj | الْمَطَارُ بَعِيدٌ مِنَ الْمَدِينَة. | The airport is far from the city.
+كَثِير | many; much; a lot | adj | عِنْدَهُ أَصْدِقَاءُ كَثِيرُونَ. | He has many friends.
+قَلِيل | few; little | adj | عِنْدِي وَقْتٌ قَلِيل. | I have little time.
+مُهِمّ | important | adj | هٰذَا الِاجْتِمَاعُ مُهِمّ. | This meeting is important.
+سَعِيد | happy | adj | أَنَا سَعِيدٌ بِهٰذَا الْخَبَر. | I am happy about this news.
+حَزِين | sad | adj | لِمَاذَا أَنْتَ حَزِين؟ | Why are you sad?
+تَعْبَان | tired | adj | أَنَا تَعْبَانُ بَعْدَ الْعَمَل. | I am tired after work.
+مَشْغُول | busy | adj | أَبِي مَشْغُولٌ دَائِمًا. | My father is always busy.
+نَظِيف | clean | adj | الْغُرْفَةُ نَظِيفَة. | The room is clean.
+ثَقِيل | heavy | adj | هٰذَا الْكُرْسِيُّ ثَقِيل. | This chair is heavy.
+خَفِيف | light (not heavy) | adj | أُرِيدُ حَقِيبَةً خَفِيفَة. | I want a light bag.
+قَوِيّ | strong | adj | هُوَ رَجُلٌ قَوِيّ. | He is a strong man.
+ضَعِيف | weak | adj | صَوْتُ الْهَاتِفِ ضَعِيف. | The sound of the phone is weak.
+ذَكِيّ | clever; smart | adj | أُخْتُكَ ذَكِيَّةٌ جِدًّا. | Your sister is very clever.
+لَطِيف | kind; nice; pleasant | adj | كَانَ النَّاسُ لُطَفَاءَ مَعَنَا. | The people were kind to us.
+صَحِيح | correct; true | adj | جَوَابُكَ صَحِيح. | Your answer is correct.
+خَطَأ | mistake; wrong | n | هٰذَا خَطَأٌ صَغِير. | This is a small mistake.
+مَفْتُوح | open | adj | هَلِ الْمَتْجَرُ مَفْتُوحٌ الْآن؟ | Is the shop open now?
+مُغْلَق | closed | adj | الْبَابُ مُغْلَق. | The door is closed.
+آخَر | other; another | adj | أُرِيدُ كِتَابًا آخَر. | I want another book.
+جَاهِز | ready | adj | هَلْ أَنْتَ جَاهِز؟ | Are you ready?
+أَفْضَل | better; best | adj | الْقِطَارُ أَفْضَلُ مِنَ الْحَافِلَة. | The train is better than the bus.
+## Colours
+لَوْن | colour | n | مَا لَوْنُ سَيَّارَتِكَ؟ | What colour is your car?
+أَبْيَض | white | adj | اِشْتَرَيْتُ قَمِيصًا أَبْيَض. | I bought a white shirt.
+أَسْوَد | black | adj | قِطُّنَا أَسْوَد. | Our cat is black.
+أَحْمَر | red | adj | أُحِبُّ اللَّوْنَ الْأَحْمَر. | I like the colour red.
+أَزْرَق | blue | adj | الْبَحْرُ أَزْرَق. | The sea is blue.
+أَخْضَر | green | adj | أَشْرَبُ الشَّايَ الْأَخْضَر. | I drink green tea.
+أَصْفَر | yellow | adj | فِي الْحَدِيقَةِ زَهْرَةٌ صَفْرَاء. | There is a yellow flower in the garden.
+## Doing things
+كَتَبَ | to write | v | يَكْتُبُ الطَّالِبُ رِسَالَة. | The student is writing a letter.
+قَرَأَ | to read | v | أَقْرَأُ الْأَخْبَارَ كُلَّ صَبَاح. | I read the news every morning.
+تَكَلَّمَ | to speak; to talk | v | هَلْ يُمْكِنُ أَنْ تَتَكَلَّمَ بِبُطْء؟ | Could you speak slowly?
+قَالَ | to say | v | مَاذَا قَالَ الْمُدِير؟ | What did the manager say?
+سَمِعَ | to hear | v | سَمِعْتُ صَوْتًا غَرِيبًا. | I heard a strange sound.
+فَهِمَ | to understand | v | لَا أَفْهَمُ هٰذَا الدَّرْس. | I don't understand this lesson.
+عَرَفَ | to know | v | هَلْ تَعْرِفُ هٰذَا الرَّجُل؟ | Do you know this man?
+سَأَلَ | to ask | v | سَأَلَنِي عَنِ اسْمِي. | He asked me my name.
+دَرَسَ | to study | v | يَدْرُسُونَ فِي الْمَكْتَبَة. | They are studying in the library.
+تَعَلَّمَ | to learn | v | أَتَعَلَّمُ كَلِمَاتٍ جَدِيدَةً كُلَّ يَوْم. | I learn new words every day.
+عَمِلَ | to work; to do | v | أَيْنَ تَعْمَل؟ | Where do you work?
+فَعَلَ | to do | v | مَاذَا فَعَلْتَ أَمْس؟ | What did you do yesterday?
+ذَهَبَ | to go | v | ذَهَبْنَا إِلَى السُّوق. | We went to the market.
+جَاءَ | to come | v | جَاءَ صَدِيقِي مِنْ لُبْنَان. | My friend came from Lebanon.
+رَجَعَ | to return; to come back | v | مَتَى تَرْجِعُ إِلَى الْبَيْت؟ | When do you come home?
+وَصَلَ | to arrive | v | وَصَلَ الْقِطَارُ الْآن. | The train has arrived now.
+دَخَلَ | to enter | v | دَخَلَ الْمُدَرِّسُ الصَّفّ. | The teacher entered the class.
+خَرَجَ | to go out; to leave | v | خَرَجَتْ مِنَ الْبَيْتِ مُبَكِّرًا. | She left the house early.
+سَافَرَ | to travel | v | يُسَافِرُ أَبِي كَثِيرًا. | My father travels a lot.
+سَكَنَ | to live (in a place) | v | أَسْكُنُ فِي الْقَاهِرَة. | I live in Cairo.
+أَكَلَ | to eat | v | أَكَلْنَا السَّمَكَ أَمْس. | We ate fish yesterday.
+شَرِبَ | to drink | v | يَشْرَبُونَ الشَّايَ كُلَّ مَسَاء. | They drink tea every evening.
+طَبَخَ | to cook | v | أَبِي يَطْبُخُ يَوْمَ الْجُمْعَة. | My father cooks on Friday.
+نَامَ | to sleep | v | أَنَامُ السَّاعَةَ الْعَاشِرَة. | I go to sleep at ten o'clock.
+اِسْتَيْقَظَ | to wake up | v | اِسْتَيْقَظْتُ السَّاعَةَ السَّادِسَة. | I woke up at six o'clock.
+جَلَسَ | to sit | v | جَلَسْنَا تَحْتَ الشَّجَرَة. | We sat under the tree.
+وَقَفَ | to stand; to stop | v | وَقَفَ الطَّالِبُ أَمَامَ الصَّفّ. | The student stood in front of the class.
+مَشَى | to walk | v | نَمْشِي فِي الْحَدِيقَةِ كُلَّ يَوْم. | We walk in the park every day.
+رَكِبَ | to ride; to get on | v | رَكِبْتُ الْحَافِلَةَ مِنْ هُنَا. | I got on the bus here.
+رَأَى | to see | v | رَأَيْتُكَ فِي الْمَطْعَمِ أَمْس. | I saw you in the restaurant yesterday.
+شَاهَدَ | to watch | v | نُشَاهِدُ فِيلْمًا جَدِيدًا. | We are watching a new film.
+نَظَرَ | to look | v | اُنْظُرْ إِلَى هٰذِهِ الصُّورَة. | Look at this picture.
+فَتَحَ | to open | v | فَتَحَتِ النَّافِذَة. | She opened the window.
+أَغْلَقَ | to close | v | أَغْلَقَ الْبَابَ وَخَرَج. | He closed the door and went out.
+أَخَذَ | to take | v | أَخَذْتُ الْحَقِيبَةَ مَعِي. | I took the bag with me.
+أَعْطَى | to give | v | أَعْطَانِي أَبِي كِتَابًا. | My father gave me a book.
+وَضَعَ | to put | v | وَضَعَتِ الْأُمُّ الطَّعَامَ عَلَى الطَّاوِلَة. | The mother put the food on the table.
+اِشْتَرَى | to buy | v | أُرِيدُ أَنْ أَشْتَرِيَ خُبْزًا. | I want to buy bread.
+بَاعَ | to sell | v | بَاعَ عَمِّي سَيَّارَتَهُ. | My uncle sold his car.
+دَفَعَ | to pay; to push | v | دَفَعْتُ مِئَةَ جُنَيْه. | I paid a hundred pounds.
+أَرَادَ | to want | v | مَاذَا تُرِيدُ أَنْ تَأْكُل؟ | What do you want to eat?
+أَحَبَّ | to love; to like | v | أُحِبُّ الْمُوسِيقَى كَثِيرًا. | I love music a lot.
+اِحْتَاجَ | to need | v | أَحْتَاجُ إِلَى مُسَاعَدَتِكَ. | I need your help.
+لَعِبَ | to play | v | يَلْعَبُ الْأَوْلَادُ كُرَةَ الْقَدَم. | The boys are playing football.
+سَاعَدَ | to help | v | سَاعَدَنِي جَارِي أَمْس. | My neighbour helped me yesterday.
+اِنْتَظَرَ | to wait | v | اِنْتَظَرْتُكَ سَاعَةً كَامِلَة. | I waited for you for a whole hour.
+بَدَأَ | to begin; to start | v | بَدَأَ الْفِيلْمُ مُنْذُ دَقِيقَة. | The film started a minute ago.
+لَبِسَ | to wear; to put on | v | تَلْبَسُ أُمِّي فُسْتَانًا أَخْضَر. | My mother is wearing a green dress.
+غَسَلَ | to wash | v | غَسَلْتُ مَلَابِسِي أَمْس. | I washed my clothes yesterday.
+نَسِيَ | to forget | v | نَسِيتُ مِفْتَاحِي فِي الْمَكْتَب. | I forgot my key at the office.
+تَذَكَّرَ | to remember | v | لَا أَتَذَكَّرُ اسْمَهُ. | I don't remember his name.
+عَاشَ | to live; to be alive | v | عَاشَ جَدِّي فِي قَرْيَةٍ صَغِيرَة. | My grandfather lived in a small village.
+كَانَ | to be (was, were) | v | كَانَ الْجَوُّ بَارِدًا. | The weather was cold.
+لَيْسَ | is not; am not; are not | v | لَيْسَ هٰذَا كِتَابِي. | This is not my book.
+اِسْتَطَاعَ | to be able to; can | v | لَا أَسْتَطِيعُ أَنْ أَنَام. | I can't sleep.
+اِتَّصَلَ | to call (on the phone); to contact | v | سَأَتَّصِلُ بِكَ غَدًا. | I will call you tomorrow.
+زَارَ | to visit | v | زُرْنَا جَدَّتِي يَوْمَ الْجُمْعَة. | We visited my grandmother on Friday.
+اِنْتَهَى | to end; to finish | v | اِنْتَهَى الدَّرْسُ فِي الثَّالِثَة. | The lesson ended at three.
+## Little words
+فِي | in; at; on | prep | أَبِي فِي الْمَكْتَب. | My father is in the office.
+مِنْ | from; of; than | prep | جَاءَتْ مِنَ الْمَدْرَسَة. | She came from school.
+إِلَى | to; towards | prep | نُسَافِرُ إِلَى لُبْنَان. | We are travelling to Lebanon.
+عَلَى | on; upon | prep | الْكُوبُ عَلَى الطَّاوِلَة. | The glass is on the table.
+عَنْ | about; from | prep | هٰذَا كِتَابٌ عَنِ الْبَحْر. | This is a book about the sea.
+مَعَ | with | prep | أَعِيشُ مَعَ عَائِلَتِي. | I live with my family.
+عِنْدَ | at; (with a pronoun) to have | prep | عِنْدَ أُخْتِي ثَلَاثَةُ أَوْلَاد. | My sister has three children.
+بِدُونِ | without | prep | لَا أَسْتَطِيعُ الْعَيْشَ بِدُونِ قَهْوَة. | I can't live without coffee.
+قَبْلَ | before | prep | أَقْرَأُ قَبْلَ النَّوْم. | I read before sleeping.
+بَعْدَ | after | prep | نَلْعَبُ بَعْدَ الْمَدْرَسَة. | We play after school.
+أَمَامَ | in front of | prep | السَّيَّارَةُ أَمَامَ الْبَيْت. | The car is in front of the house.
+خَلْفَ | behind | prep | الْحَدِيقَةُ خَلْفَ الْمَدْرَسَة. | The park is behind the school.
+فَوْقَ | above; over | prep | الصُّورَةُ فَوْقَ السَّرِير. | The picture is above the bed.
+تَحْتَ | under | prep | الْقِطُّ تَحْتَ الْكُرْسِيّ. | The cat is under the chair.
+بَيْنَ | between | prep | الْبَنْكُ بَيْنَ الْفُنْدُقِ وَالْمَطْعَم. | The bank is between the hotel and the restaurant.
+بِجَانِبِ | next to; beside | prep | اِجْلِسْ بِجَانِبِي. | Sit next to me.
+مُنْذُ | since; for; ago | prep | أَعْمَلُ هُنَا مُنْذُ سَنَة. | I have worked here for a year.
+وَ | and | conj | أُرِيدُ خُبْزًا وَجُبْنًا. | I want bread and cheese.
+أَوْ | or | conj | هَلْ تُرِيدُ شَايًا أَوْ قَهْوَة؟ | Do you want tea or coffee?
+لٰكِنْ | but | conj | الْبَيْتُ صَغِيرٌ لٰكِنَّهُ جَمِيل. | The house is small but it is beautiful.
+لِأَنَّ | because | conj | لَا أَخْرُجُ لِأَنَّ الْجَوَّ بَارِد. | I'm not going out because it is cold.
+أَنْ | to; that (before a verb) | conj | أُحِبُّ أَنْ أَقْرَأَ فِي اللَّيْل. | I like to read at night.
+إِذَا | if; when | conj | اِتَّصِلْ بِي إِذَا وَصَلْت. | Call me when you arrive.
+هُنَا | here | adv | هَلْ يُوجَدُ مَطْعَمٌ هُنَا؟ | Is there a restaurant here?
+هُنَاكَ | there; there is | adv | مَاذَا يُوجَدُ هُنَاكَ؟ | What is over there?
+جِدًّا | very | adv | أَنَا سَعِيدٌ جِدًّا. | I am very happy.
+أَيْضًا | also; too | adv | أَنَا أَيْضًا طَالِب. | I am a student too.
+فَقَطْ | only; just | adv | مَعِي عَشَرَةُ دُولَارَاتٍ فَقَطْ. | I have only ten dollars on me.
+دَائِمًا | always | adv | يَأْكُلُ دَائِمًا فِي الْمَطْعَم. | He always eats at the restaurant.
+أَحْيَانًا | sometimes | adv | أَحْيَانًا أَعْمَلُ مِنَ الْبَيْت. | Sometimes I work from home.
+كُلّ | all; every | n | أَكَلَ كُلَّ الطَّعَام. | He ate all the food.
+بَعْض | some | n | بَعْضُ النَّاسِ لَا يُحِبُّونَ الشَّاي. | Some people don't like tea.
+كَثِيرًا | a lot; often | adv | أَشْتَاقُ إِلَيْكَ كَثِيرًا. | I miss you a lot.
+قَلِيلًا | a little | adv | أَتَكَلَّمُ الْعَرَبِيَّةَ قَلِيلًا. | I speak a little Arabic.
+رُبَّمَا | maybe; perhaps | adv | رُبَّمَا أَذْهَبُ غَدًا. | Maybe I will go tomorrow.
+الَّذِي | who; which; that (masculine) | pron | أَيْنَ الْكِتَابُ الَّذِي اشْتَرَيْتَهُ؟ | Where is the book that you bought?
+الَّتِي | who; which; that (feminine) | pron | هٰذِهِ الْمَدْرَسَةُ الَّتِي دَرَسْتُ فِيهَا. | This is the school I studied in.
+## Free time
+مُوسِيقَى | music | n | أَسْمَعُ الْمُوسِيقَى فِي السَّيَّارَة. | I listen to music in the car.
+أُغْنِيَة | song | n | هٰذِهِ أُغْنِيَةٌ قَدِيمَة. | This is an old song.
+فِيلْم | film | n | كَانَ الْفِيلْمُ طَوِيلًا. | The film was long.
+كُرَة | ball | n | أَعْطِنِي الْكُرَة. | Give me the ball.
+رِيَاضَة | sport; exercise | n | أُمَارِسُ الرِّيَاضَةَ كُلَّ صَبَاح. | I exercise every morning.
+رِحْلَة | trip; journey | n | كَانَتْ رِحْلَةً جَمِيلَة. | It was a beautiful trip.
+حَفْلَة | party | n | عِنْدَنَا حَفْلَةٌ يَوْمَ الْخَمِيس. | We have a party on Thursday.
+قِصَّة | story | n | تَحْكِي جَدَّتِي قِصَصًا جَمِيلَة. | My grandmother tells beautiful stories.
+رِسَالَة | letter; message | n | وَصَلَتْنِي رِسَالَةٌ مِنْ صَدِيقِي. | I got a message from my friend.
+خَبَر | piece of news | n | هٰذَا خَبَرٌ جَيِّد. | This is good news.
+فِكْرَة | idea | n | عِنْدِي فِكْرَة. | I have an idea.
+صَوْت | voice; sound | n | صَوْتُهَا جَمِيل. | Her voice is beautiful.
+حَيَاة | life | n | الْحَيَاةُ فِي الْمَدِينَةِ سَرِيعَة. | Life in the city is fast.
+مُسَاعَدَة | help | n | شُكْرًا عَلَى مُسَاعَدَتِكَ. | Thank you for your help.

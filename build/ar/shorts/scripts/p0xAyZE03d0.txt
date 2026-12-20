@@ -1,0 +1,16 @@
+# id: p0xAyZE03d0
+# lv: B1
+# title: When will we fly like birds?
+# topic: history
+
+{1:فِي الْمَاضِي} {2:كَانَ} {3:الْبَشَرُ} {2:يَنْظُرُونَ} {4:إِلَى السَّمَاءِ} {5:وَيَتَسَاءَلُونَ}:
+{1:In the past}, {3:people} {2:would look} {4:at the sky} {5:and wonder}:
+
+{1:مَتَى} {2:سَنَتَمَكَّنُ} {3:مِنَ الطَّيَرَانِ} {4:مِثْلَ} {5:الطُّيُور}؟
+{1:when} {2:will we be able} {3:to fly} {4:like} {5:birds}?
+
+{1:كَانَتْ} {2:فِكْرَةُ} {3:التَّحْلِيقِ} {4:حُلْمًا} {5:بَعِيدَ الْمَنَال}.
+{2:The idea of} {3:flight} {1:was} {5:an out-of-reach} {4:dream}.
+
+{1:لَمْ تَكُنْ} {2:مُجَرَّدَ} {3:خَيَال}.
+{1:It wasn't} {2:just} {3:imagination}.

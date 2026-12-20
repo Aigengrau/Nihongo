@@ -1,0 +1,10 @@
+# id: u9THW87-MpE
+# lv: A1
+# title: At the vegetable market, part 1
+# topic: shopping
+
+{1:أَيُّ خِدْمَة}؟ {2:أَيُّ خِدْمَة}؟
+{1:Can I help you}? {2:Can I help you}?
+
+{1:أُرِيدُ} {2:كِيلُوغْرَامًا} {3:مِنَ} {4:الْخِيَار}، {5:لَوْ سَمَحْت}.
+{1:I'd like} {2:a kilogram} {3:of} {4:cucumbers}, {5:please}.

@@ -1,0 +1,240 @@
+# word | Arabic | English — for words no open sentence shows in the sense taught
+أَثَارَ|أَثَارَ كَلَامُهُ غَضَبَ الْجَمِيع.|His words stirred up everyone's anger.
+أَهَانَ|لَمْ أَقْصِدْ أَنْ أُهِينَكَ.|I did not mean to insult you.
+قَدَر|يُؤْمِنُ جَدِّي بِالْقَدَر.|My grandfather believes in fate.
+حُكْم|أَصْدَرَتِ الْمَحْكَمَةُ حُكْمَهَا أَمْس.|The court issued its judgement yesterday.
+عَيَّنَ|عَيَّنَتِ الشَّرِكَةُ مُدِيرًا جَدِيدًا.|The company appointed a new manager.
+إِدَارَة|إِدَارَةُ الْفُنْدُقِ فِي الطَّابَقِ الْأَوَّل.|The hotel administration is on the first floor.
+أَدَانَ|أَدَانَتِ الدَّوْلَتَانِ الْهُجُوم.|The two countries condemned the attack.
+دِفَاع|تَكَلَّمَ الْمُحَامِي دِفَاعًا عَنِ الْمُتَّهَم.|The lawyer spoke in defence of the accused.
+مُنَظَّمَة|تَعْمَلُ فِي مُنَظَّمَةٍ لِحِمَايَةِ الْأَطْفَال.|She works in an organisation for the protection of children.
+وِزَارَة|أَعْلَنَتْ وِزَارَةُ الصِّحَّةِ الْخَبَر.|The ministry of health announced the news.
+تَعَرَّضَ|تَعَرَّضَتِ السَّيَّارَةُ لِحَادِث.|The car was in an accident (was exposed to one).
+مَمْلَكَة|الْمَغْرِبُ مَمْلَكَةٌ مُنْذُ قُرُون.|Morocco has been a kingdom for centuries.
+هَيْئَة|قَرَّرَتْ هَيْئَةُ الْكَهْرَبَاءِ رَفْعَ السِّعْر.|The electricity authority decided to raise the price.
+جِين|اِكْتَشَفَ الْعُلَمَاءُ الْجِينَ الْمَسْؤُولَ عَنِ الْمَرَض.|Scientists discovered the gene responsible for the disease.
+جَحِيم|كَانَتِ الْحَرْبُ جَحِيمًا.|The war was hell.
+مُخَدِّرَات|فَقَدَ كُلَّ شَيْءٍ بِسَبَبِ الْمُخَدِّرَات.|He lost everything because of drugs.
+شَرِيك|أَبْحَثُ عَنْ شَرِيكٍ لِهٰذَا الْمَشْرُوع.|I am looking for a partner for this project.
+مُثِير|كَانَتِ الْمُبَارَاةُ مُثِيرَةً حَتَّى النِّهَايَة.|The match was exciting until the end.
+إِعْلَام|اِهْتَمَّ الْإِعْلَامُ بِالْقِصَّة.|The media took an interest in the story.
+مُحْتَمَل|مِنَ الْمُحْتَمَلِ أَنْ تُمْطِرَ غَدًا.|It is probable that it will rain tomorrow.
+شَرَف|كَانَ لِي شَرَفُ لِقَائِهِ.|I had the honour of meeting him.
+تَرَاجَعَ|تَرَاجَعَ عَنْ رَأْيِهِ بَعْدَ النِّقَاش.|He backed down from his opinion after the discussion.
+ثَانَوِيّ|دَرَسْتُ مَعَهُ فِي الْمَدْرَسَةِ الثَّانَوِيَّة.|I studied with him at secondary school.
+قُنْبُلَة|وَجَدُوا قُنْبُلَةً قَدِيمَةً تَحْتَ الشَّارِع.|They found an old bomb under the street.
+إِضَافِيّ|نَحْتَاجُ إِلَى وَقْتٍ إِضَافِيّ.|We need additional time.
+شَرْعِيّ|هُوَ الرَّئِيسُ الشَّرْعِيُّ لِلْبِلَاد.|He is the legitimate president of the country.
+مُسَلَّح|دَخَلَ رَجُلٌ مُسَلَّحٌ الْبَنْك.|An armed man entered the bank.
+فَرَضَ|فَرَضَتِ الْحُكُومَةُ ضَرِيبَةً جَدِيدَة.|The government imposed a new tax.
+طَالَبَ|طَالَبَ الْعُمَّالُ بِأُجُورٍ أَعْلَى.|The workers demanded higher wages.
+أَصْدَرَ|أَصْدَرَ الْكَاتِبُ رِوَايَةً جَدِيدَة.|The writer has published (issued) a new novel.
+مَنْصِب|تَرَكَ مَنْصِبَهُ قَبْلَ شَهْر.|He left his post a month ago.
+مُحَافَظَة|نَسْكُنُ فِي مُحَافَظَةٍ بَعِيدَةٍ عَنِ الْعَاصِمَة.|We live in a governorate far from the capital.
+تَعَاوُن|شُكْرًا لَكُمْ عَلَى تَعَاوُنِكُمْ.|Thank you for your cooperation.
+تَقَدَّمَ|تَقَدَّمَ الْجَيْشُ نَحْوَ الْمَدِينَة.|The army advanced towards the city.
+إِصَابَة|لَنْ يَلْعَبَ بِسَبَبِ إِصَابَةٍ فِي رُكْبَتِهِ.|He will not play because of an injury to his knee.
+رَتَّبَ|رَتَّبْتُ الْكُتُبَ حَسَبَ الْمَوْضُوع.|I arranged the books by subject.
+كَوَّنَ|كَوَّنَ صَدَاقَاتٍ كَثِيرَةً فِي الْجَامِعَة.|He formed many friendships at university.
+نَبِيّ|يُؤْمِنُ الْمُسْلِمُونَ بِأَنَّ مُحَمَّدًا آخِرُ نَبِيّ.|Muslims believe that Muhammad is the last prophet.
+إِرْهَاب|تَتَعَاوَنُ الدُّوَلُ ضِدَّ الْإِرْهَاب.|Countries cooperate against terrorism.
+خَلِيَّة|جِسْمُ الْإِنْسَانِ مُكَوَّنٌ مِنْ خَلَايَا.|The human body is made up of cells.
+حَطَّمَ|حَطَّمَتِ الْعَاصِفَةُ نَوَافِذَ الْمَدْرَسَة.|The storm smashed the school's windows.
+سَهْم|اِرْتَفَعَ سِعْرُ السَّهْمِ الْيَوْم.|The share price rose today.
+حَجّ|سَافَرَ وَالِدَايَ إِلَى مَكَّةَ لِلْحَجّ.|My parents travelled to Mecca for the pilgrimage.
+تُهْمَة|لَيْسَ هُنَاكَ دَلِيلٌ عَلَى هٰذِهِ التُّهْمَة.|There is no evidence for this accusation.
+فَنِّيّ|لَهَا ذَوْقٌ فَنِّيٌّ رَفِيع.|She has fine artistic taste.
+قُرْآن|يَحْفَظُ الْقُرْآنَ كُلَّهُ.|He knows the whole Quran by heart.
+وَضَّحَ|هَلْ يُمْكِنُكَ أَنْ تُوَضِّحَ مَا تَقْصِد؟|Can you clarify what you mean?
+تَوَلَّى|تَوَلَّتْ إِدَارَةَ الشَّرِكَةِ بَعْدَ أَبِيهَا.|She took charge of the company after her father.
+هَائِل|سَقَطَتْ كَمِّيَّةٌ هَائِلَةٌ مِنَ الثَّلْج.|An enormous amount of snow fell.
+قَبِيلَة|يَنْتَمِي إِلَى قَبِيلَةٍ كَبِيرَةٍ فِي الصَّحْرَاء.|He belongs to a large tribe in the desert.
+اِسْتَجَابَ|لَمْ يَسْتَجِبِ الْمَرِيضُ لِلْعِلَاج.|The patient did not respond to the treatment.
+ضَمَان|هَلْ عَلَى الْجِهَازِ ضَمَان؟|Is there a guarantee on the device?
+تَمَيَّزَ|تَتَمَيَّزُ هٰذِهِ الْمِنْطَقَةُ بِجِبَالِهَا.|This region stands out for its mountains.
+مُنَافَسَة|الْمُنَافَسَةُ بَيْنَ الشَّرِكَتَيْنِ شَدِيدَة.|The competition between the two companies is fierce.
+أَجْرَى|أَجْرَى الْأَطِبَّاءُ عَمَلِيَّةً نَاجِحَة.|The doctors carried out a successful operation.
+تَأْمِين|التَّأْمِينُ يَدْفَعُ ثَمَنَ الدَّوَاء.|The insurance pays for the medicine.
+تَمْوِيل|تَوَقَّفَ الْمَشْرُوعُ لِعَدَمِ وُجُودِ تَمْوِيل.|The project stopped for lack of funding.
+وَعْي|يَزْدَادُ وَعْيُ النَّاسِ بِأَهَمِّيَّةِ الْبِيئَة.|People's awareness of the importance of the environment is growing.
+حَافَظَ|حَافِظُوا عَلَى نَظَافَةِ الشَّاطِئ.|Keep (preserve the cleanliness of) the beach clean.
+مَعْقُول|هٰذَا سِعْرٌ مَعْقُول.|This is a reasonable price.
+جَسَدِيّ|التَّعَبُ النَّفْسِيُّ أَصْعَبُ مِنَ التَّعَبِ الْجَسَدِيّ.|Mental tiredness is harder than physical tiredness.
+سُلُوك|تَغَيَّرَ سُلُوكُهُ بَعْدَ السَّفَر.|His behaviour changed after the journey.
+كَارِثَة|كَانَ الزِّلْزَالُ كَارِثَةً عَلَى الْبِلَاد.|The earthquake was a disaster for the country.
+مُعَارَضَة|رَفَضَتِ الْمُعَارَضَةُ الْقَانُون.|The opposition rejected the law.
+اِسْتَفَادَ|اِسْتَفَدْتُ كَثِيرًا مِنْ نَصَائِحِكَ.|I benefited a lot from your advice.
+فَسَاد|تَعِدُ الْحُكُومَةُ بِمُحَارَبَةِ الْفَسَاد.|The government promises to fight corruption.
+إِنْجِيل|قَرَأَتْ آيَةً مِنَ الْإِنْجِيل.|She read a verse from the Gospel.
+هِجْرَة|الْهِجْرَةُ قَرَارٌ صَعْب.|Emigration is a difficult decision.
+أَثْبَتَ|أَثْبَتَتِ التَّجْرِبَةُ أَنَّهُ عَلَى حَقّ.|The experiment proved that he was right.
+اِحْتِلَال|اِنْتَهَى الِاحْتِلَالُ بَعْدَ سِتِّينَ عَامًا.|The occupation ended after sixty years.
+تَنْمِيَة|تَحْتَاجُ الْقُرَى إِلَى مَشَارِيعِ تَنْمِيَة.|The villages need development projects.
+خَفَّضَ|خَفَّضَ الْمَتْجَرُ أَسْعَارَهُ.|The shop reduced its prices.
+طَارَدَ|طَارَدَ الْكَلْبُ الْقِطَّةَ فِي الْحَدِيقَة.|The dog chased the cat in the garden.
+أَيَّدَ|أَيَّدَ مُعْظَمُ النَّاسِ الْفِكْرَة.|Most people supported the idea.
+أَحَاطَ|تُحِيطُ الْجِبَالُ بِالْقَرْيَة.|Mountains surround the village.
+حَرَّرَ|حَرَّرَ الْجَيْشُ الْمَدِينَة.|The army liberated the city.
+بَارِز|هِيَ مِنْ أَبْرَزِ الشَّخْصِيَّاتِ الْبَارِزَةِ فِي الْمُجْتَمَع.|She is one of the prominent figures in society.
+فَصَلَ|يَفْصِلُ النَّهْرُ بَيْنَ الْبَلَدَيْن.|The river separates the two countries.
+حَرَصَ|أَحْرِصُ عَلَى الْوُصُولِ فِي الْمَوْعِد.|I take care to arrive on time.
+مُصَاب|نُقِلَ الْمُصَابُونَ إِلَى الْمُسْتَشْفَى.|The injured were taken to hospital.
+اِسْتِثْمَار|شِرَاءُ الْبَيْتِ اسْتِثْمَارٌ جَيِّد.|Buying the house is a good investment.
+حَضَارَة|قَامَتْ حَضَارَةٌ عَظِيمَةٌ عَلَى النِّيل.|A great civilisation arose on the Nile.
+تَضْحِيَة|نَجَحَ بِفَضْلِ تَضْحِيَاتِ أُمِّهِ.|He succeeded thanks to his mother's sacrifices.
+رَقْمِيّ|نَعِيشُ فِي عَصْرٍ رَقْمِيّ.|We live in a digital age.
+سُخْرِيَّة|لَمْ تُعْجِبْنِي السُّخْرِيَّةُ فِي صَوْتِهِ.|I did not like the sarcasm in his voice.
+خَدَعَ|خَدَعَهُ أَقْرَبُ أَصْدِقَائِهِ.|His closest friend deceived him.
+ضَحَّى|ضَحَّتْ بِوَقْتِهَا مِنْ أَجْلِنَا.|She sacrificed her time for us.
+تَصَوَّرَ|لَا أَتَصَوَّرُ الْحَيَاةَ بِدُونِ مُوسِيقَى.|I can't imagine life without music.
+عَاطِفَة|يَتَّخِذُ قَرَارَاتِهِ بِالْعَاطِفَةِ لَا بِالْعَقْل.|He makes his decisions with emotion, not with reason.
+قَاوَمَ|لَمْ أَسْتَطِعْ أَنْ أُقَاوِمَ رَائِحَةَ الْخُبْز.|I could not resist the smell of the bread.
+مُسْبَقًا|يَجِبُ أَنْ تَحْجِزَ مُسْبَقًا.|You must book in advance.
+حَفَرَ|حَفَرُوا بِئْرًا فِي وَسَطِ الْقَرْيَة.|They dug a well in the middle of the village.
+مُفَاوَضَات|فَشِلَتِ الْمُفَاوَضَاتُ لِلْمَرَّةِ الثَّانِيَة.|The negotiations failed for the second time.
+مُؤَامَرَة|يَرَى مُؤَامَرَةً فِي كُلِّ شَيْء.|He sees a conspiracy in everything.
+ضَمِير|نَامَ بِضَمِيرٍ مُرْتَاح.|He slept with a clear conscience.
+تَوَصَّلَ|تَوَصَّلَ الطَّرَفَانِ إِلَى حَلّ.|The two sides arrived at a solution.
+رَحِيم|كَانَ الْقَاضِي رَحِيمًا.|The judge was merciful.
+اِكْتَفَى|اِكْتَفَيْتُ بِكُوبٍ مِنَ الشَّاي.|I was content with a cup of tea.
+اِنْهَارَ|اِنْهَارَ الْجِسْرُ بَعْدَ الْفَيَضَان.|The bridge collapsed after the flood.
+نُفَايَات|تَرْمِي الْمَصَانِعُ نُفَايَاتِهَا فِي النَّهْر.|The factories throw their waste into the river.
+وَاعَدَ|وَاعَدَنِي أَمَامَ السِّينِمَا ثُمَّ لَمْ يَأْتِ.|He arranged to meet me in front of the cinema, then did not come.
+اِتِّفَاق|وَقَّعَ الرَّئِيسَانِ عَلَى الِاتِّفَاق.|The two presidents signed the agreement.
+شَامِل|نَحْتَاجُ إِلَى خُطَّةٍ شَامِلَة.|We need a comprehensive plan.
+إِقْلِيم|لِكُلِّ إِقْلِيمٍ عَادَاتُهُ.|Every region has its customs.
+اِنْتَقَدَ|اِنْتَقَدَ الصُّحُفِيُّ قَرَارَ الْوَزِير.|The journalist criticised the minister's decision.
+مَثَل|يَقُولُ الْمَثَل: الْوَقْتُ مِنْ ذَهَب.|The proverb says: time is gold.
+فَرْدِيّ|السِّبَاحَةُ رِيَاضَةٌ فَرْدِيَّة.|Swimming is an individual sport.
+مُتَنَوِّع|يُقَدِّمُ الْمَطْعَمُ أَطْبَاقًا مُتَنَوِّعَة.|The restaurant serves varied dishes.
+وَزَّعَ|وَزَّعَ الْمُعَلِّمُ الْأَوْرَاقَ عَلَى الطُّلَّاب.|The teacher distributed the papers to the students.
+نُمُوّ|يَحْتَاجُ الطِّفْلُ إِلَى الْحَلِيبِ لِنُمُوِّهِ.|A child needs milk for its growth.
+حَاسِم|كَانَتْ لَحْظَةً حَاسِمَةً فِي حَيَاتِي.|It was a decisive moment in my life.
+عِبَادَة|الْمَسْجِدُ مَكَانٌ لِلْعِبَادَة.|The mosque is a place of worship.
+أَوْضَحَ|أَوْضَحَ الْوَزِيرُ أَسْبَابَ الْقَرَار.|The minister clarified the reasons for the decision.
+مُتَوَتِّر|كُنْتُ مُتَوَتِّرًا قَبْلَ الِامْتِحَان.|I was tense before the exam.
+كَرَامَة|لِكُلِّ إِنْسَانٍ كَرَامَتُهُ.|Every human being has their dignity.
+يَأْس|لَا تَتْرُكِ الْيَأْسَ يَغْلِبُكَ.|Don't let despair defeat you.
+ضَئِيل|فُرْصَةُ النَّجَاحِ ضَئِيلَة.|The chance of success is tiny.
+عَدْوَى|تَنْتَقِلُ الْعَدْوَى عَنْ طَرِيقِ الْهَوَاء.|The infection is transmitted through the air.
+زِرَاعِيّ|هٰذِهِ أَرْضٌ زِرَاعِيَّة.|This is agricultural land.
+إِيقَاع|رَقَصُوا عَلَى إِيقَاعِ الطَّبْل.|They danced to the rhythm of the drum.
+شِرْيَان|الشِّرْيَانُ يَحْمِلُ الدَّمَ مِنَ الْقَلْب.|An artery carries blood from the heart.
+مُتَقَدِّم|يَسْتَخْدِمُ الْمُسْتَشْفَى أَجْهِزَةً مُتَقَدِّمَة.|The hospital uses advanced equipment.
+مُتَكَرِّر|هٰذِهِ مُشْكِلَةٌ مُتَكَرِّرَة.|This is a repeated problem.
+تَلَا|تَلَا الْمُحَاضَرَةَ نِقَاشٌ طَوِيل.|A long discussion followed the lecture.
+أَثَرِيّ|زُرْنَا مَوْقِعًا أَثَرِيًّا قُرْبَ الْمَدِينَة.|We visited an archaeological site near the city.
+دَخْل|دَخْلُهُ لَا يَكْفِي لِإِيجَارِ الشَّقَّة.|His income is not enough for the rent of the flat.
+مُسَاوَاة|يُطَالِبْنَ بِالْمُسَاوَاةِ فِي الْأُجُور.|They (women) demand equality in pay.
+رِئَة|التَّدْخِينُ يَضُرُّ الرِّئَتَيْن.|Smoking harms the lungs.
+مُحَاصَر|بَقِيَتِ الْمَدِينَةُ مُحَاصَرَةً شَهْرَيْن.|The city remained besieged for two months.
+وَبَاء|أُغْلِقَتِ الْمَدَارِسُ أَثْنَاءَ الْوَبَاء.|The schools were closed during the epidemic.
+بَنْد|اِقْرَأِ الْبَنْدَ الْأَخِيرَ مِنَ الْعَقْد.|Read the last clause of the contract.
+مُخْتَصّ|اِسْتَشِرْ طَبِيبًا مُخْتَصًّا.|Consult a specialised doctor.
+إِشْعَاع|يَحْمِي الْغِلَافُ الْجَوِّيُّ الْأَرْضَ مِنَ الْإِشْعَاع.|The atmosphere protects the earth from radiation.
+إِنْسَانِيّ|أَرْسَلَتِ الدُّوَلُ مُسَاعَدَاتٍ إِنْسَانِيَّة.|The countries sent humanitarian (human) aid.
+مُعَاصِر|أُفَضِّلُ الْفَنَّ الْمُعَاصِر.|I prefer contemporary art.
+مُعَاهَدَة|أَنْهَتِ الْمُعَاهَدَةُ الْحَرْب.|The treaty ended the war.
+اِقْتَصَرَ|اِقْتَصَرَ الْحَفْلُ عَلَى أَفْرَادِ الْعَائِلَة.|The party was limited to members of the family.
+مُرْهَق|عُدْتُ مِنَ الْعَمَلِ مُرْهَقًا.|I came back from work exhausted.
+عَبَّرَ|عَبَّرَ عَنْ شُكْرِهِ بِكَلِمَاتٍ بَسِيطَة.|He expressed his thanks in simple words.
+تَفَادَى|تَفَادَى السَّائِقُ الْحَادِثَ فِي آخِرِ لَحْظَة.|The driver avoided the accident at the last moment.
+اِعْتَدَى|اِعْتَدَى عَلَيْهِ رَجُلَانِ فِي الشَّارِع.|Two men assaulted him in the street.
+مُحْبَط|يَشْعُرُ اللَّاعِبُونَ بِأَنَّهُمْ مُحْبَطُون.|The players feel frustrated.
+مُتَطَوِّر|اِشْتَرَوْا نِظَامًا مُتَطَوِّرًا.|They bought a developed, modern system.
+ظَالِم|هٰذَا قَانُونٌ ظَالِم.|This is an unjust law.
+مُتَخَلِّف|يَنْتَقِدُ الْكَاتِبُ الْأَفْكَارَ الْمُتَخَلِّفَة.|The writer criticises backward ideas.
+مُلَخَّص|اُكْتُبْ مُلَخَّصًا لِلْمَقَال.|Write a summary of the article.
+تَسَامُح|تَعَلَّمْنَا التَّسَامُحَ مِنْ جَدَّتِنَا.|We learnt tolerance from our grandmother.
+تَخَصَّصَ|تَخَصَّصَتْ فِي طِبِّ الْأَطْفَال.|She specialised in children's medicine.
+غَرِيزَة|تَحْمِي الْأُمُّ صِغَارَهَا بِالْغَرِيزَة.|A mother protects her young by instinct.
+إِزَاءَ|مَا مَوْقِفُكَ إِزَاءَ هٰذِهِ الْقَضِيَّة؟|What is your position with regard to this issue?
+مُعَاق|فِي الْمَبْنَى مَدْخَلٌ خَاصٌّ لِلْمُعَاقِين.|The building has a special entrance for the disabled.
+اِمْتَنَعَ|اِمْتَنَعَ عَنِ التَّدْخِينِ مُنْذُ سَنَة.|He has abstained from smoking for a year.
+مُسْتَهْلِك|يَحْمِي الْقَانُونُ الْمُسْتَهْلِك.|The law protects the consumer.
+رَاهَنَ|رَاهَنَ عَلَى الْحِصَانِ الْأَبْيَض.|He bet on the white horse.
+آثَار|فِي مِصْرَ آثَارٌ كَثِيرَة.|There are many antiquities in Egypt.
+مُتَفَائِل|أَنَا مُتَفَائِلٌ بِالْمُسْتَقْبَل.|I am optimistic about the future.
+تَضَخُّم|اِرْتَفَعَتِ الْأَسْعَارُ بِسَبَبِ التَّضَخُّم.|Prices rose because of inflation.
+تَدْرِيجِيًّا|تَحَسَّنَ صَوْتُهَا تَدْرِيجِيًّا.|Her voice improved gradually.
+عَلَنِيّ|قَدَّمَ اعْتِذَارًا عَلَنِيًّا.|He made a public apology.
+مَخْطُوطَة|عُمْرُ هٰذِهِ الْمَخْطُوطَةِ أَلْفُ سَنَة.|This manuscript is a thousand years old.
+حَلَّلَ|حَلَّلَ الْبَاحِثُونَ النَّتَائِج.|The researchers analysed the results.
+مُحَايِد|بَقِيَتِ الدَّوْلَةُ مُحَايِدَةً فِي الْحَرْب.|The state remained neutral in the war.
+لَعَنَ|لَعَنَ حَظَّهُ وَخَرَجَ.|He cursed his luck and went out.
+جَذْرِيّ|يَحْتَاجُ النِّظَامُ إِلَى تَغْيِيرٍ جَذْرِيّ.|The system needs radical change.
+نَدَم|النَّدَمُ لَا يُعِيدُ الْمَاضِي.|Regret does not bring back the past.
+مُقَدِّمَة|كَتَبَ صَدِيقُهُ مُقَدِّمَةَ الْكِتَاب.|His friend wrote the introduction to the book.
+جَنَّة|الْجَنَّةُ تَحْتَ أَقْدَامِ الْأُمَّهَات.|Paradise lies at the feet of mothers.
+مَعَاش|يَعِيشُ جَدِّي عَلَى مَعَاشِهِ.|My grandfather lives on his pension.
+مُؤَثِّر|كَانَتْ كَلِمَاتُهَا مُؤَثِّرَةً جِدًّا.|Her words were very moving.
+وَاثِق|أَنَا وَاثِقٌ مِنْ نَفْسِي.|I am confident in myself.
+هَاجَرَ|هَاجَرَتْ أُسْرَتُهُ إِلَى كَنَدَا.|His family emigrated to Canada.
+اِفْتَخَرَ|تَفْتَخِرُ الْمَدِينَةُ بِتَارِيخِهَا.|The city is proud of its history.
+اِشْتَرَكَ|اِشْتَرَكْتُ فِي مُسَابَقَةٍ لِلشِّعْر.|I took part in a poetry competition.
+سَجَنَ|سَجَنُوهُ بِسَبَبِ مَقَالٍ كَتَبَهُ.|They imprisoned him because of an article he wrote.
+فَعَّال|هٰذَا الدَّوَاءُ فَعَّالٌ ضِدَّ الْأَلَم.|This medicine is effective against pain.
+زَكَاة|يَدْفَعُ الْمُسْلِمُونَ الزَّكَاةَ لِلْفُقَرَاء.|Muslims pay the alms tax to the poor.
+تَفَاوَضَ|تَفَاوَضَ الْعُمَّالُ مَعَ الشَّرِكَةِ عَلَى الْأُجُور.|The workers negotiated wages with the company.
+صَادِرَات|النِّفْطُ أَهَمُّ صَادِرَاتِ الْبَلَد.|Oil is the most important of the country's exports.
+إِرَادَة|لَهَا إِرَادَةٌ قَوِيَّة.|She has a strong will.
+وَبَّخَ|وَبَّخَ الْأَبُ ابْنَهُ أَمَامَ الضُّيُوف.|The father scolded his son in front of the guests.
+تَبَيَّنَ|تَبَيَّنَ أَنَّ الْخَبَرَ كَاذِب.|It became clear that the news was false.
+مُلْفِت|كَانَ غِيَابُهَا مُلْفِتًا لِلنَّظَر.|Her absence was striking.
+نَبَّهَ|نَبَّهَنِي صَدِيقِي إِلَى الْخَطَأ.|My friend alerted me to the mistake.
+مُتَشَائِم|لَا تَكُنْ مُتَشَائِمًا.|Don't be pessimistic.
+مُلْتَزِم|نَحْنُ مُلْتَزِمُونَ بِالْمَوْعِد.|We are committed to the deadline.
+مُسْتَمِرّ|الْعَمَلُ مُسْتَمِرٌّ لَيْلًا وَنَهَارًا.|The work is continuous, night and day.
+شَجَبَ|شَجَبَتِ الْمُنَظَّمَةُ الْعُنْف.|The organisation denounced the violence.
+غَامَرَ|غَامَرَ بِكُلِّ مَالِهِ فِي التِّجَارَة.|He took a risk with all his money in trade.
+عَطَسَ|أَعْطُسُ كَثِيرًا فِي الرَّبِيع.|I sneeze a lot in spring.
+طَبَقَة|يَنْتَمِي إِلَى الطَّبَقَةِ الْوُسْطَى.|He belongs to the middle class.
+سُلْطَة|لَيْسَ لِلْمُدِيرِ سُلْطَةٌ عَلَى الطُّلَّاب.|The director has no authority over the students.
+مُهَدَّد|هٰذَا الْحَيَوَانُ مُهَدَّدٌ بِالِانْقِرَاض.|This animal is threatened with extinction.
+اِحْتَجَّ|اِحْتَجَّ السُّكَّانُ عَلَى الْقَرَار.|The residents protested against the decision.
+مُؤَكَّد|الْخَبَرُ غَيْرُ مُؤَكَّدٍ حَتَّى الْآن.|The news is not certain yet.
+خَاتِمَة|أَعْجَبَتْنِي خَاتِمَةُ الرِّوَايَة.|I liked the conclusion of the novel.
+مُقْنِع|لَمْ يَكُنْ جَوَابُهُ مُقْنِعًا.|His answer was not convincing.
+حَمْلَة|بَدَأَتْ حَمْلَةٌ لِتَنْظِيفِ الشَّوَاطِئ.|A campaign to clean the beaches has begun.
+فَخْر|تَكَلَّمَتْ عَنْ أَوْلَادِهَا بِفَخْر.|She spoke about her children with pride.
+عُنْف|الْعُنْفُ لَا يَحُلُّ الْمَشَاكِل.|Violence does not solve problems.
+اِكْتِشَاف|كَانَ ذٰلِكَ أَهَمَّ اكْتِشَافٍ فِي الْقَرْن.|That was the most important discovery of the century.
+عُمْلَة|مَا عُمْلَةُ هٰذَا الْبَلَد؟|What is the currency of this country?
+كُلْيَة|أَعْطَى أَخَاهُ إِحْدَى كُلْيَتَيْهِ.|He gave his brother one of his kidneys.
+تَفْكِير|اِتَّخَذَ الْقَرَارَ بَعْدَ تَفْكِيرٍ طَوِيل.|He made the decision after long thinking.
+عَظْم|كُسِرَ عَظْمٌ فِي يَدِهِ.|A bone in his hand was broken.
+شَكَّلَ|تُشَكِّلُ النِّسَاءُ نِصْفَ الطُّلَّاب.|Women form half of the students.
+وَارِدَات|زَادَتْ وَارِدَاتُ الْقَمْحِ هٰذَا الْعَام.|Wheat imports increased this year.
+بَرَّرَ|لَا شَيْءَ يُبَرِّرُ هٰذَا السُّلُوك.|Nothing justifies this behaviour.
+اِطَّلَعَ|اِطَّلَعْتُ عَلَى الْمِلَفِّ أَمْس.|I looked into the file yesterday.
+خَصَّصَ|خَصَّصَتِ الْمَدِينَةُ مَكَانًا لِلدَّرَّاجَات.|The city allocated a space for bicycles.
+أَخْلَاق|الْأَخْلَاقُ أَهَمُّ مِنَ الذَّكَاء.|Morals are more important than intelligence.
+عَار|لَيْسَ الْفَقْرُ عَارًا.|Poverty is no shame.
+بِالتَّالِي|خَسِرَ الْمُبَارَاة، وَبِالتَّالِي خَرَجَ مِنَ الْبُطُولَة.|He lost the match and consequently left the championship.
+رَسْمِيًّا|أُعْلِنَ الْخَبَرُ رَسْمِيًّا الْيَوْم.|The news was officially announced today.
+حِكْمَة|تَأْتِي الْحِكْمَةُ مَعَ السِّنّ.|Wisdom comes with age.
+أَحْيَاء|أُسْتَاذُ الْأَحْيَاءِ يُحِبُّ الْحَشَرَات.|The biology teacher loves insects.
+سَابِقًا|كَانَ هٰذَا الْمَبْنَى مَدْرَسَةً سَابِقًا.|This building was previously a school.
+جَمِيعًا|شُكْرًا لَكُمْ جَمِيعًا.|Thank you all.
+طَوَالَ|نَزَلَ الْمَطَرُ طَوَالَ اللَّيْل.|It rained throughout the night.
+عُمُومًا|عُمُومًا، الطَّقْسُ هُنَا مُعْتَدِل.|Generally, the weather here is mild.
+غَيْرَة|دَمَّرَتِ الْغَيْرَةُ زَوَاجَهُمَا.|Jealousy destroyed their marriage.
+بِالْإِضَافَةِ إِلَى|بِالْإِضَافَةِ إِلَى الْعَرَبِيَّة، تَتَكَلَّمُ الْفَرَنْسِيَّة.|In addition to Arabic, she speaks French.
+مِنْ نَاحِيَةٍ أُخْرَى|الشَّقَّةُ جَمِيلَة، وَمِنْ نَاحِيَةٍ أُخْرَى هِيَ بَعِيدَة.|The flat is beautiful; on the other hand, it is far away.
+بِنَاءً عَلَى|غَيَّرْنَا الْخُطَّةَ بِنَاءً عَلَى طَلَبِكُمْ.|We changed the plan based on your request.
+نَتِيجَةً لِـ|أُغْلِقَ الطَّرِيقُ نَتِيجَةً لِلْحَادِث.|The road was closed as a result of the accident.
+خَطَفَ|خَطَفَ اللِّصُّ حَقِيبَتَهَا.|The thief snatched her bag.
+سُوقُ الْعَمَل|يَدْخُلُ الشَّبَابُ سُوقَ الْعَمَلِ مُتَأَخِّرِين.|Young people enter the labour market late.
+قَمَر صِنَاعِيّ|يَدُورُ الْقَمَرُ الصِّنَاعِيُّ حَوْلَ الْأَرْض.|The satellite orbits the earth.
+لَا نِهَائِيّ|الْأَعْدَادُ سِلْسِلَةٌ لَا نِهَائِيَّة.|Numbers are an infinite series.
+صَنَعَ|صَنَعَ أَبِي هٰذِهِ الطَّاوِلَةَ بِيَدَيْه.|My father made this table with his own hands.
+طَوَّرَ|طَوَّرَتِ الشَّرِكَةُ بَرْنَامَجًا جَدِيدًا.|The company developed a new programme.
+حُزْن|رَأَيْتُ الْحُزْنَ فِي عَيْنَيْهَا.|I saw the sadness in her eyes.
+حِمَار|يَحْمِلُ الْحِمَارُ أَكْيَاسَ الْقَمْح.|The donkey is carrying the sacks of wheat.
+خَلَطَ|اِخْلِطِ الْبَيْضَ مَعَ السُّكَّر.|Mix the eggs with the sugar.
+أَصَابَ|أَصَابَتِ الْكُرَةُ النَّافِذَة.|The ball hit the window.
+شَمِلَ|يَشْمَلُ السِّعْرُ الْفُطُورَ وَالْعَشَاء.|The price includes breakfast and dinner.
+اِنْخَفَضَ|اِنْخَفَضَتْ أَسْعَارُ النَّفْطِ هٰذَا الْأُسْبُوع.|Oil prices dropped this week.
+خَدَمَ|خَدَمَ جَدِّي فِي الْجَيْشِ عَشْرَ سَنَوَات.|My grandfather served in the army for ten years.
+اِلْتَزَمَ|يَجِبُ أَنْ نَلْتَزِمَ بِالْقَوَانِين.|We must abide by the laws.
+فَلْسَفَة|يَدْرُسُ أَخِي الْفَلْسَفَةَ فِي الْجَامِعَة.|My brother studies philosophy at university.

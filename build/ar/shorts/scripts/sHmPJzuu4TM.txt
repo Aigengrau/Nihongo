@@ -1,0 +1,25 @@
+# id: sHmPJzuu4TM
+# lv: A2
+# title: Where is this place? (Egyptian)
+# topic: travel
+
+{1:الْمَكَان} {2:دَه} {3:فِين} {4:بِالظَّبْط}؟ {5:الْمَكَان} {6:دَه} {7:فِين} {8:بِالظَّبْط}؟
+{3:Where} {4:exactly} is {2:this} {1:place}? {7:Where} {8:exactly} is {6:this} {5:place}?
+
+{1:اللّٰه}! {2:الْمَكَان} {3:دَه} {4:حلو} {5:أَوِي}.
+{1:Wow}! {3:This} {2:place} is {5:really} {4:nice}.
+
+{1:لَوْ سَمَحْت}، {2:تِعْرَف} {3:الْمَكَان} {4:دَه} {5:فِين} {6:بِالظَّبْط}؟
+{1:Excuse me}, {2:do you know} {5:where} {6:exactly} {4:this} {3:place} is?
+
+{1:آه}، {2:أَعْرَف}. – {3:فِين}؟
+{1:Yes}, {2:I do}. – {3:Where}?
+
+{1:هَتِمْشِي} {2:لِآخِر} {3:الشَّارِع} {4:وَهَتْحَوِّل} {5:يمين}.
+{1:You walk} {2:to the end of} {3:the street} {4:and turn} {5:right}.
+
+{1:هَتِمْشِي} {2:خمس} {3:دَقَايِق} {4:هَتْلَاقِيه}.
+{1:Walk} {2:five} {3:minutes} and {4:you'll find it}.
+
+{1:بَسّ كِدَه}؟ – {2:آه}. – {3:تَمَام}، {4:شُكْرًا}.
+{1:Is that all}? – {2:Yes}. – {3:Great}, {4:thanks}.

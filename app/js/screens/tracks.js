@@ -1,27 +1,27 @@
-// "Beyond the JLPT" — the tracks that are not vocabulary lists.
+// "Beyond the JLPT" (or the levels) — the tracks that are not vocabulary lists.
 //
 // Travel, real casual speech, sounds & counting, dialects, business, academic.
 // Each is a set of modules in one of three shapes: a list of phrases, a
 // comparison table with an auto-generated drill, or a slot-filling template.
 // Replaces the old business-only screen; business is now one track among six.
+import * as data from '../data.js';
 import * as store from '../store.js';
 import * as dict from '../dict.js';
 import { esc, toast, buzz, speak, canSpeak, tappable, bindWordTaps } from '../ui.js';
 import { newCard } from '../srs.js';
+import { L } from '../lang/index.js';
 
 const CHEV = `<svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
-const cache = new Map();
-const getIndex = () => (cache.has('i') ? cache.get('i') : cache.set('i', fetch('./data/tracks/index.json').then((r) => r.json())).get('i'));
-const getTrack = (id) => (cache.has(id) ? cache.get(id) : cache.set(id, fetch(`./data/tracks/${id}.json`).then((r) => r.json())).get(id));
+const getIndex = data.trackIndex;
+const getTrack = data.track;
 
 // ---------------------------------------------------------------- hub
 export async function hub({ view, setChrome }) {
-  setChrome({ title: 'Beyond the JLPT', back: true });
+  setChrome({ title: L.beyond.title, back: true });
   const tracks = await getIndex();
   view.innerHTML = `
-    <p class="muted small">The JLPT teaches you to pass an exam. These are the things you
-    need in order to actually use Japanese — ordered roughly by how soon they become useful.</p>
+    <p class="muted small">${esc(L.beyond.intro)}</p>
     <div class="stack" style="margin-top:14px">
       ${tracks.map((t) => `<a class="tile" href="#/track/${esc(t.id)}">
         <span class="tile-ico">${esc(t.icon)}</span>
@@ -39,7 +39,7 @@ export async function hub({ view, setChrome }) {
 export async function track({ params, view, setChrome }) {
   const t = await getTrack(params[0]).catch(() => null);
   if (!t) { view.innerHTML = `<div class="empty"><p>Track not found.</p></div>`; return; }
-  setChrome({ title: t.title.replace(/\s*[぀-鿿].*$/, '') || t.title, back: true });
+  setChrome({ title: L.track.title(t.title), back: true });
 
   view.innerHTML = `
     <p class="muted small">${esc(t.intro)}</p>
@@ -51,7 +51,7 @@ export async function track({ params, view, setChrome }) {
         <p class="small faint" style="margin:0 2px 8px">${esc(s.note)}</p>
         <div class="stack">
           ${mods.map((m) => `<a class="tile" href="#/track/${esc(t.id)}/${esc(m.id)}">
-            <span class="tile-ico">${esc((m.title.match(/[一-鿿]/) || [t.icon])[0])}</span>
+            <span class="tile-ico">${esc(L.track.icon(m, t))}</span>
             <span class="tile-main"><span class="tile-title">${esc(m.title)}</span>
               <span class="tile-sub">${esc(m.blurb)}</span></span>
             <span class="tile-end">${CHEV}</span></a>`).join('')}
@@ -64,7 +64,7 @@ export async function module({ params, view, setChrome, signal }) {
   const [t] = await Promise.all([getTrack(params[0]).catch(() => null), dict.ready()]);
   const m = t?.modules.find((x) => x.id === params[1]);
   if (!m) { view.innerHTML = `<div class="empty"><p>Not found.</p></div>`; return; }
-  setChrome({ title: m.title.replace(/\s*[぀-鿿]+\s*$/, '') || m.title, back: true });
+  setChrome({ title: L.track.title(m.title), back: true });
 
   if (m.kind === 'transform') return transform(m, view, signal);
   if (m.kind === 'template') return template(m, view, signal);
@@ -80,12 +80,12 @@ function phrases(m, view, signal) {
     <div class="stack" style="margin-top:14px" id="items">
       ${m.items.map((it, n) => `
         <div class="card">
-          <div class="jp-md" lang="ja">${tappable(it.ja)}</div>
-          ${it.r && it.r !== it.ja ? `<div class="small faint jp-sm" lang="ja" style="margin-top:2px">${esc(it.r)}</div>` : ''}
+          <div class="jp-md" ${L.attr}>${tappable(it.ja)}</div>
+          ${it.r && it.r !== it.ja ? `<div class="small faint jp-sm" ${L.readingAttr} style="margin-top:2px">${esc(it.r)}</div>` : ''}
           <div class="ex-en" style="margin-top:6px">${esc(it.en)}</div>
           ${it.note ? `<p class="small" style="margin-top:8px;color:var(--indigo)">${esc(it.note)}</p>` : ''}
           <div class="row" style="margin-top:10px;gap:6px">
-            ${canSpeak() ? `<button class="btn btn-sm" data-say="${esc(it.r || it.ja)}">🔊</button>` : ''}
+            ${canSpeak() ? `<button class="btn btn-sm" data-say="${esc(L.sayText(it.ja, it.r))}">🔊</button>` : ''}
             <button class="btn btn-sm" data-save="${n}">☆ Save</button>
           </div>
         </div>`).join('')}
@@ -125,7 +125,7 @@ async function savePhrase(it) {
  * (standard/dialect), counters (1/3/6/8/10) and register conversion.
  */
 function transform(m, view, signal) {
-  const cols = m.columns?.length ? m.columns : [{ key: 'ja', label: 'Japanese' }];
+  const cols = m.columns?.length ? m.columns : [{ key: 'ja', label: L.track.column }];
   const has = (it, k) => it[k] && it[k] !== '—';
   let mode = 'table';
 
@@ -145,7 +145,7 @@ function transform(m, view, signal) {
   const META = new Set(['region', 'where', 'n', 'number']);
   const form = (it, c, { head = false } = {}) => {
     if (META.has(c.key)) return `<div class="xcard-meta">${esc(it[c.key])}</div>`;
-    return `<div class="jp-md ${head ? 'xcard-head' : 'xcard-form'}" lang="ja">${tappable(it[c.key] ?? '—')}
+    return `<div class="jp-md ${head ? 'xcard-head' : 'xcard-form'}" ${L.attr}>${tappable(it[c.key] ?? '—')}
       ${canSpeak() && has(it, c.key) ? `<button class="btn btn-sm xsay" data-say="${esc(it[c.key])}" aria-label="Hear it">🔊</button>` : ''}
     </div>`;
   };
@@ -197,12 +197,12 @@ function transform(m, view, signal) {
       <div class="review-top"><span>${right}/${asked}</span>
         <span class="bar" style="flex:1"><i style="width:${asked ? (right / asked) * 100 : 0}%"></i></span></div>
       <div class="review-card" style="margin-top:10px">
-        <div class="jp-lg" lang="ja">${esc(it[from])}</div>
+        <div class="jp-lg" ${L.attr}>${esc(it[from])}</div>
         ${it.en ? `<div class="muted">${esc(it.en)}</div>` : ''}
         <div style="font-size:17px;font-weight:650;margin-top:10px">→ ${esc(col.label)}</div>
       </div>
       <div class="stack" style="margin-top:12px" id="opts">
-        ${opts.map((o) => `<button class="btn btn-block jp-sm" lang="ja" data-a="${esc(o)}" style="min-height:54px">${esc(o)}</button>`).join('')}
+        ${opts.map((o) => `<button class="btn btn-block jp-sm" ${L.attr} data-a="${esc(o)}" style="min-height:54px">${esc(o)}</button>`).join('')}
       </div>`;
 
     view.querySelector('#opts').addEventListener('click', (e) => {
@@ -261,27 +261,27 @@ function template(m, view, signal) {
       <div class="stack">
         ${m.slots.map((s, i) => `
           <div class="card">
-            <div class="spread"><span class="small" style="font-weight:700" lang="ja">${esc(s.slot)}</span>
+            <div class="spread"><span class="small" style="font-weight:700" ${L.attr}>${esc(s.slot)}</span>
               <span class="small faint">${esc(s.en)}</span></div>
             <div class="stack" style="margin-top:8px">
-              ${s.options.map((o, j) => `<button class="btn btn-block jp-sm" lang="ja"
+              ${s.options.map((o, j) => `<button class="btn btn-block jp-sm" ${L.attr}
                   data-slot="${i}" data-opt="${j}"
-                  style="min-height:auto;padding:10px 12px;text-align:left;justify-content:flex-start;white-space:pre-wrap;${j === chosen[i] ? 'border-color:var(--accent)' : ''}">${esc(o)}</button>`).join('')}
+                  style="min-height:auto;padding:10px 12px;text-align:start;justify-content:flex-start;white-space:pre-wrap;${j === chosen[i] ? 'border-color:var(--accent)' : ''}">${esc(o)}</button>`).join('')}
             </div>
             ${s.note ? `<p class="small" style="margin-top:8px;color:var(--indigo)">${esc(s.note)}</p>` : ''}
           </div>`).join('')}
       </div>
 
       <h3 class="section-title">Your version</h3>
-      <div class="card"><pre class="jp-sm" lang="ja" id="out"
+      <div class="card"><pre class="jp-sm" ${L.attr} id="out"
         style="white-space:pre-wrap;margin:0;font-family:var(--jp)">${esc(compose())}</pre></div>
       <button class="btn btn-block" id="copy" style="margin-top:10px">Copy</button>
 
       ${m.cushions?.length ? `<h3 class="section-title">Useful alongside</h3>
         <div class="stack">
           ${m.cushions.map((c) => `<div class="card">
-            <div class="jp-md" lang="ja">${esc(c.ja)}</div>
-            <div class="small faint jp-sm" lang="ja">${esc(c.r)}</div>
+            <div class="jp-md" ${L.attr}>${esc(c.ja)}</div>
+            <div class="small faint jp-sm" ${L.readingAttr}>${esc(c.r)}</div>
             <div class="ex-en">${esc(c.en)}</div>
           </div>`).join('')}
         </div>` : ''}`;

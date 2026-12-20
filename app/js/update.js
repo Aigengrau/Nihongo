@@ -12,6 +12,8 @@
 // the main.js it booted from knows nothing about updates, which is exactly the
 // page that needs to.
 
+import { L, LANGS } from './lang/index.js';
+
 const UPDATE_EVERY = 60 * 60 * 1000;
 const CHECK_GAP = 5 * 60 * 1000;      // never hammer the network on tab switches
 let lastCheck = 0;
@@ -104,6 +106,12 @@ export function start() {
       const reg = await navigator.serviceWorker.register('./sw.js', { scope: './' });
 
       if (reg.waiting && navigator.serviceWorker.controller) offerUpdate(reg.waiting);
+
+      // The worker fetches the first language's dictionary and lists by
+      // itself; for any other it has to be told someone is studying it.
+      if (L !== Object.values(LANGS)[0]) {
+        navigator.serviceWorker.ready.then((r) => r.active?.postMessage({ type: 'USE_LANG', lang: L.id })).catch(() => {});
+      }
 
       reg.addEventListener('updatefound', () => {
         const w = reg.installing;

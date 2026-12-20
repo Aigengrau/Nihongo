@@ -1,13 +1,14 @@
 // The study loop: Learn (first exposure) and Review (SRS flashcards).
 import * as data from '../data.js';
 import * as store from '../store.js';
-import { esc, ruby, toast, buzz, speak, canSpeak, openWordSheet } from '../ui.js';
+import { esc, wordHTML, toast, buzz, speak, canSpeak, openWordSheet } from '../ui.js';
 import { review as schedule, preview, RATING, STATE, newCard } from '../srs.js';
 import { session, bumpToday, touchStreak, enrollLevel, enrollKanji, remainingNew, inventory, today as todayCounts } from '../progress.js';
 import { swipeable, swipeHint } from '../swipe.js';
 import { openGrammarSheet } from './grammar.js';
 import * as dict from '../dict.js';
-import { kanjiByChar, openKanjiSheet, readingsHTML, prettyReading, sayable, meaning as kanjiMeaning } from '../kanji.js';
+import { kanjiByChar, openKanjiSheet, readingsHTML, sayable, meaning as kanjiMeaning } from '../kanji.js';
+import { L } from '../lang/index.js';
 
 const GRADES = [
   { g: RATING.AGAIN, label: 'Again' },
@@ -16,9 +17,7 @@ const GRADES = [
   { g: RATING.EASY, label: 'Easy' },
 ];
 
-function wordFace(w, { furigana = true } = {}) {
-  return `<div class="jp-lg ${furigana ? '' : 'no-furi'}" lang="ja">${w.f ? ruby(w.f, w.w) : esc(w.w)}</div>`;
-}
+const wordFace = (w) => `<div class="jp-lg" ${L.attr}>${wordHTML(w)}</div>`;
 
 // ---------------------------------------------------------------- Learn
 /** First exposure: see the word, hear it, read it in a sentence, then it enters the SRS. */
@@ -26,7 +25,7 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
   const lv = params[0];
   const kind = params[1] === 'kanji' ? 'kanji' : 'vocab';
   const isKanji = kind === 'kanji';
-  setChrome({ title: `Learn ${isKanji ? 'kanji' : ''} · ${lv}`.replace('  ', ' '), back: true });
+  setChrome({ title: `Learn ${isKanji ? L.char.many : ''} · ${lv}`.replace('  ', ' '), back: true });
 
   const list = isKanji ? await data.kanji(lv) : await data.vocab(lv);
   const base = await store.setting('newPerDay', 10);
@@ -42,7 +41,7 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
     else await enrollLevel(lv, list, alreadyNew + base * 3);
   }
 
-  const noun = isKanji ? 'kanji' : 'words';
+  const noun = isKanji ? L.char.many : 'words';
   const r = await remainingNew(kind);
   const more = query?.get('more') === '1';
   let allowance = more ? base : r.left;
@@ -50,7 +49,7 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
   if (allowance <= 0) {
     // Say the true reason. This used to blame reviews even when none were due.
     const backlog = r.reason === 'backlog';
-    view.innerHTML = `<div class="empty"><div class="empty-mark">${backlog ? '休' : '✓'}</div>
+    view.innerHTML = `<div class="empty"><div class="empty-mark">${backlog ? L.icon.rest : '✓'}</div>
       <p><b>${backlog
         ? `New ${noun} are paused.`
         : `That is today's ${noun} done — ${r.doneToday} of ${r.cap}.`}</b></p>
@@ -70,8 +69,8 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
     .slice(0, allowance);
 
   if (!cards.length) {
-    view.innerHTML = `<div class="empty"><div class="empty-mark">完</div>
-      <p>You have met every ${lv} ${isKanji ? 'kanji' : 'word'}.</p>
+    view.innerHTML = `<div class="empty"><div class="empty-mark">${L.icon.done}</div>
+      <p>You have met every ${lv} ${isKanji ? L.char.one : 'word'}.</p>
       <a class="btn btn-primary" style="margin-top:16px" href="#/review">Review them</a></div>`;
     return;
   }
@@ -80,14 +79,14 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
   // Kanji cards show real words that use the character, so the learner meets it
   // in context rather than as an isolated glyph.
   const vocabById = isKanji
-    ? new Map((await data.vocab(lv)).map((v) => [v.id, v]))
+    ? (L.char.family ? (await data.allVocab()).byId : new Map((await data.vocab(lv)).map((v) => [v.id, v])))
     : new Map();
   let i = 0;
 
   const draw = () => {
     if (i >= cards.length) {
       view.innerHTML = `<div class="empty"><div class="empty-mark">✓</div>
-        <p><b>${cards.length} new ${isKanji ? 'kanji' : 'words'} learned.</b></p>
+        <p><b>${cards.length} new ${isKanji ? L.char.many : 'words'} learned.</b></p>
         <p class="small" style="margin-top:6px">They will come back for review shortly — that is when they stick.</p>
         <a class="btn btn-primary btn-block" style="margin-top:18px" href="#/review">Start reviewing</a>
         <a class="btn btn-block btn-ghost" style="margin-top:8px" href="#/today">Done for now</a></div>`;
@@ -109,21 +108,21 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
       </div>
       <div class="card" id="face" style="margin-top:12px;text-align:center;padding:26px 16px">
         ${isKanji ? `
-          <div class="jp-lg" lang="ja" style="font-size:78px;line-height:1.1">${esc(w.c)}</div>
+          <div class="jp-lg char-big" ${L.attr} style="font-size:${L.char.size || 78}px;line-height:1.1">${esc(w.c)}</div>
           <div style="font-size:18px;font-weight:600;margin-top:12px">${esc((w.m || []).slice(0, 3).join(', '))}</div>
           <div class="card" style="margin-top:14px;text-align:left">${readingsHTML(w)}</div>
           <div style="margin-top:10px">
             <span class="lv-chip lv-${w.lv}">${w.lv}</span>
-            ${w.s ? `<span class="pos-tag">${w.s} strokes</span>` : ''}
-            ${w.fq ? `<span class="pos-tag">#${w.fq} most used</span>` : ''}
+            ${L.char.tags(w).map((t) => `<span class="pos-tag">${esc(t)}</span>`).join('')}
           </div>
           ${w.comp?.length ? `<div style="margin-top:10px">
             <div class="small faint" style="margin-bottom:5px">Built from</div>
-            ${w.comp.map((c) => `<span class="pos-tag" lang="ja" style="font-size:14px">${esc(c.r)}${c.m ? ` <span class="faint">${esc(c.m)}</span>` : ''}</span>`).join('')}
+            ${w.comp.map((c) => `<span class="pos-tag" ${L.attr} style="font-size:14px">${esc(c.r)}${c.m ? ` <span class="faint">${esc(c.m)}</span>` : ''}</span>`).join('')}
           </div>` : ''}
         ` : `
           ${wordFace(w)}
-          <div class="jp-md muted" lang="ja" style="margin-top:2px">${esc(w.r)}</div>
+          <div class="jp-md muted" ${L.readingAttr} style="margin-top:2px">${esc(w.r)}</div>
+          ${L.sheet.extra({ vocab: w }, esc)}
           <div style="font-size:18px;font-weight:600;margin-top:14px">${esc(w.m.slice(0, 3).join(', '))}</div>
           <div style="margin-top:10px">
             <span class="lv-chip lv-${w.lv}">${w.lv}</span>
@@ -146,13 +145,13 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
 
       ${ex ? `<div class="card" style="margin-top:10px">
         <div class="small faint" style="margin-bottom:6px">In a sentence</div>
-        <div class="jp-md" lang="ja">${esc(ex[0])}</div>
+        <div class="jp-md" ${L.attr}>${esc(ex[0])}</div>
         <div class="ex-en">${esc(ex[1])}</div>
       </div>` : ''}
       ${isKanji && kanjiWords.length ? `<div class="card" style="margin-top:10px">
-        <div class="small faint" style="margin-bottom:6px">Words that use it</div>
+        <div class="small faint" style="margin-bottom:6px">${esc(L.char.cardWords)}</div>
         ${kanjiWords.map((v) => `<div class="spread" style="padding:5px 0">
-          <span class="jp-sm" lang="ja">${esc(v.w)}<span class="faint" style="font-size:12px"> ${esc(v.r)}</span></span>
+          <span class="jp-sm"><span ${L.attr}>${esc(v.w)}</span><span class="faint" ${L.readingAttr} style="font-size:12px"> ${esc(v.r)}</span></span>
           <span class="small muted">${esc((v.m || [])[0] || '')}</span></div>`).join('')}
       </div>` : ''}
 
@@ -204,7 +203,7 @@ export async function learn({ params, query, view, setChrome, go, signal }) {
 // ---------------------------------------------------------------- Review
 export async function review({ params, view, setChrome, go, signal }) {
   const deck = params[0] || null;
-  const deckLabel = deck ? deck.replace('level:', '').replace('grammar:', 'grammar · ') : null;
+  const deckLabel = deck ? deck.replace('level:', '').replace('grammar:', 'grammar · ').replace('kanji:', `${L.char.many} · `) : null;
   setChrome({ title: deckLabel ? `Review · ${deckLabel}` : 'Review', back: true });
 
   const { queue, buried } = await session({ deck });
@@ -221,7 +220,7 @@ export async function review({ params, view, setChrome, go, signal }) {
     vocabFor(queue),
     kanjiByChar(queue.filter((c) => c.kanji).map((c) => c.lv)),
     store.all('saved').then((rows) => new Map(rows.map((s) => [s.key, s]))),
-    store.setting('furigana', 'auto'),
+    store.setting('furigana', L.marks.start),
     loadGrammar(queue),
   ]);
 
@@ -262,7 +261,6 @@ export async function review({ params, view, setChrome, go, signal }) {
     const reading = w?.r || card.reading || savedRow?.reading || '';
     const meaning = w ? w.m.slice(0, 3).join(', ')
       : (savedRow?.meaning || card.meaning || glossOf(card.word));
-    const segs = w?.f;
     const showFuri = furiSetting === 'always';
     const ex = g ? (g.x || [])[0] : w?.x?.[0];
     const iv = preview(card);
@@ -275,36 +273,36 @@ export async function review({ params, view, setChrome, go, signal }) {
     // the word layout, which found no word and showed the character with its
     // readings run together and no English at all.
     const kanjiFace = () => `
-        <div class="qz-glyph" lang="ja">${esc(card.kanji)}</div>
+        <div class="qz-glyph" ${L.attr}>${esc(card.kanji)}</div>
         ${shown ? `
           <div style="font-size:19px;font-weight:650">${esc(k ? kanjiMeaning(k) : meaning) || '—'}</div>
           ${k ? `<div class="card" style="text-align:left;padding:6px 12px">${readingsHTML(k)}</div>`
-            : reading ? `<div class="jp-sm muted" lang="ja">${esc(reading.split('・').map(prettyReading).join('・'))}</div>` : ''}
+            : reading ? `<div class="jp-sm muted" ${L.attr}>${esc(L.char.prettyCard(reading))}</div>` : ''}
           ${kWords.length ? `<div style="text-align:left">${kWords.map((v) => `<div class="spread" style="padding:3px 0">
-            <span class="jp-sm" lang="ja">${v.f ? ruby(v.f, v.w) : esc(v.w)}</span>
+            <span class="jp-sm" ${L.attr}>${wordHTML(v)}</span>
             <span class="small muted">${esc((v.m || [])[0] || '')}</span></div>`).join('')}</div>` : ''}
         ` : `<div class="small faint">what does it mean?</div>`}`;
 
     // A grammar point is a pattern, not a word: it gets its own face, because
     // 46px of "V plain / i-adj / na-adj な / noun の + とき(に)" fits nothing.
     const faceHTML = card.kanji ? kanjiFace() : g || card.gid ? `
-        <div class="jp-md" lang="ja" style="font-weight:650">${esc(g?.pattern || card.pattern || front)}</div>
+        <div class="jp-md" ${L.attr} style="font-weight:650">${esc(g?.pattern || card.pattern || front)}</div>
         ${shown ? `
           <div style="font-size:17px;font-weight:650">${esc(g?.meaning || card.meaning || '')}</div>
-          ${g?.formation ? `<div class="jp-sm" lang="ja" style="color:var(--text-dim)">${esc(g.formation)}</div>` : ''}
+          ${g?.formation ? `<div class="jp-sm" ${L.attr} style="color:var(--text-dim)">${esc(g.formation)}</div>` : ''}
           ${ex ? `<div style="margin-top:8px;border-top:1px solid var(--line);padding-top:10px">
-              <div class="jp-sm" lang="ja">${esc(ex[0])}</div>
+              <div class="jp-sm" ${L.attr}>${esc(ex[0])}</div>
               <div class="ex-en">${esc(ex[1])}</div></div>` : ''}
         ` : `<div class="small faint">what does this pattern do?</div>`}`
       : `
         <div class="${showFuri ? '' : 'no-furi'}" id="jp">
-          <div class="jp-lg" lang="ja">${segs ? ruby(segs, front) : esc(front)}</div>
+          <div class="jp-lg" ${L.attr}>${w ? wordHTML(w, shown || showFuri) : esc(shown || showFuri ? front : L.strip(front))}</div>
         </div>
         ${shown ? `
-          <div class="jp-md muted" lang="ja">${esc(reading)}</div>
+          <div class="jp-md muted" ${L.readingAttr}>${esc(reading)}</div>
           <div style="font-size:19px;font-weight:650">${esc(meaning)}</div>
           ${ex ? `<div style="margin-top:8px;border-top:1px solid var(--line);padding-top:10px">
-              <div class="jp-sm" lang="ja">${esc(ex[0])}</div>
+              <div class="jp-sm" ${L.attr}>${esc(ex[0])}</div>
               <div class="ex-en">${esc(ex[1])}</div></div>` : ''}
         ` : `<div class="small faint">tap to reveal</div>`}`;
 
@@ -313,7 +311,7 @@ export async function review({ params, view, setChrome, go, signal }) {
         <div class="review-top">
           <span>${i + 1} / ${queue.length}</span>
           <span class="bar" style="flex:1"><i style="width:${(i / queue.length) * 100}%"></i></span>
-          ${card.gid ? '<span class="pos-tag" style="margin:0">文</span>' : ''}
+          ${card.gid ? `<span class="pos-tag" style="margin:0">${L.icon.grammar}</span>` : ''}
           ${lv ? `<span class="lv-chip lv-${lv}">${esc(lv)}</span>` : ''}
         </div>
 
@@ -405,7 +403,7 @@ async function vocabFor(queue) {
   let unknown = false;
   for (const c of queue) {
     if (c.vocabId == null && !c.kanji) continue;
-    if (c.lv && /^N[1-5]$/.test(c.lv)) levels.add(c.lv);
+    if (data.LEVELS.includes(c.lv)) levels.add(c.lv);
     else if (c.vocabId != null) unknown = true;
   }
   if (unknown) {

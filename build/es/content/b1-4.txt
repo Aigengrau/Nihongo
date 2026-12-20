@@ -1,0 +1,182 @@
+## More verbs
+suceder | to happen | v
+convertir | to turn into; to convert | v
+marcharse | to leave; to go away | v
+sonar | to sound; to ring | v
+juntar | to put together; to gather | v
+actuar | to act | v
+caber | to fit | v
+iniciar | to start; to begin | v
+controlar | to control | v
+calmar | to calm; to calm down | v
+avanzar | to advance; to move forward | v
+pegar | to hit; to stick; to glue | v
+cometer | to commit; to make (a mistake) | v
+atrapar | to catch; to trap | v
+alejarse | to move away; to get away | v
+revisar | to check; to look over | v
+reunir | to gather; to collect | v
+fijarse | to notice; to look carefully | v
+agarrar | to grab; to take (Latin America) | v
+charlar | to chat | v
+ordenar | to tidy; to put in order; to order | v
+copiar | to copy | v
+completar | to complete | v
+animar | to cheer up; to encourage | v
+inventar | to invent | v
+escoger | to choose | v
+apreciar | to appreciate | v
+picar | to sting; to bite; to itch; to chop | v
+ignorar | to ignore; not to know | v
+recorrer | to travel round; to go through | v
+emocionar | to move; to excite | v
+asesinar | to murder; to kill | v
+arrancar | to start (an engine); to pull up | v
+lastimar | to hurt (Latin America) | v
+encerrar | to lock up; to shut in | v
+## Things and ideas
+servicio | service | n
+orden | order | n
+información | information | n
+punto | point; dot; full stop | n
+frente | forehead; front | n
+acción | action | n
+atención | attention; care | n
+control | control | n
+artículo | article | n
+compañía | company | n
+miembro | member; limb | n
+movimiento | movement | n
+agente | agent; officer | n
+base | base; basis | n
+sexo | sex | n
+proceso | process | n
+condición | condition | n
+posición | position | n
+cantidad | quantity; amount | n
+opción | option; choice | n
+área | area | n
+actividad | activity | n
+banda | band; gang | n
+unidad | unit; unity | n
+diablo | devil | n
+educación | education; manners | n
+interior | inside; interior | n
+modelo | model | n
+acto | act | n
+ángel | angel | n
+defensa | defence | n
+líder | leader | n
+código | code | n
+honor | honour | n
+propiedad | property | n
+trabajador | worker; hard-working | n
+guardia | guard | n
+victoria | victory | n
+comunicación | communication | n
+comentario | comment; remark | n
+venta | sale | n
+contacto | contact | n
+autor | author | n
+héroe | hero | n
+canal | channel; canal | n
+bomba | bomb; pump | n
+intención | intention | n
+prisión | prison | n
+señal | signal; sign | n
+producción | production | n
+evento | event | n
+nave | ship; spacecraft | n
+versión | version | n
+objeto | object | n
+pieza | piece; part | n
+batalla | battle | n
+temporada | season; period | n
+construcción | construction; building | n
+protección | protection | n
+unión | union | n
+reino | kingdom | n
+territorio | territory | n
+elemento | element | n
+serie | series | n
+generación | generation | n
+emergencia | emergency | n
+motor | engine; motor | n
+turno | turn; shift | n
+universo | universe | n
+escenario | stage (in a theatre); setting | n
+figura | figure | n
+método | method | n
+sensación | feeling; sensation | n
+laboratorio | laboratory | n
+cruz | cross | n
+espectáculo | show; spectacle | n
+colega | colleague; mate | n
+expresión | expression | n
+materia | matter; subject | n
+vehículo | vehicle | n
+agencia | agency | n
+gracia | grace; charm; joke | n
+tontería | silly thing; nonsense | n
+división | division | n
+## What things are like
+nacional | national | adj
+humano | human | adj
+real | real; royal | adj
+santo | holy; saint | adj
+genial | brilliant; great | adj
+público | public | adj
+internacional | international | adj
+natural | natural | adj
+directo | direct; straight | adj
+familiar | familiar; of the family | adj
+superior | upper; higher; superior | adj
+original | original | adj
+legal | legal | adj
+particular | particular; private | adj
+práctico | practical | adj
+similar | similar | adj
+total | total | adj
+máximo | maximum; highest | adj
+mínimo | minimum; least | adj
+positivo | positive | adj
+ridículo | ridiculous | adj
+independiente | independent | adj
+religioso | religious | adj
+profesional | professional | adj
+básico | basic | adj
+cultural | cultural | adj
+clásico | classic; classical | adj
+poderoso | powerful | adj
+contrario | opposite; contrary | adj
+tradicional | traditional | adj
+eléctrico | electric | adj
+electrónico | electronic | adj
+probable | likely; probable | adj
+## Little words
+simplemente | simply; just | adv
+totalmente | totally; completely | adv
+directamente | directly; straight | adv
+definitivamente | definitely | adv
+absolutamente | absolutely | adv
+acaso | perhaps; by any chance | adv
+cuyo | whose | det
+cuanto | as much as; all that | det
+lo que | what; the thing that | phr
+ahora mismo | right now | phr
+hace falta | it is necessary | phr
+en serio | seriously; really | phr
+de verdad | really; truly | phr
+poco a poco | little by little; gradually | phr
+al mismo tiempo | at the same time | phr
+para siempre | forever | phr
+de todas formas | anyway; in any case | phr
+por cierto | by the way | phr
+por ahora | for now; for the time being | phr
+para que | so that; in order that | phr
+hasta que | until | phr
+mientras tanto | meanwhile; in the meantime | phr
+cada vez más | more and more | phr
+ya no | no longer; not any more | phr
+por la noche | at night | phr
+vuelta | turn; return; lap; change (money, Spain) | n

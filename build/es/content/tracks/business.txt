@@ -1,0 +1,99 @@
+@@ business | Spanish at work | oficina | Offices in Spain move to *tú* within minutes; in Mexico, Colombia or Peru *usted* and a title last longer. Emails are more formal than the talk that follows them, and the frame hardly changes, so learn the frame first.
+STAGE s1 | Introducing yourself | A2 | Name, position, company, what you do.
+STAGE s2 | Emails | B1 | Opening, body, closing. Fill in the middle.
+STAGE s3 | Meetings and calls | B1 | Opening, proposing, disagreeing, closing.
+STAGE s4 | Looking for a job | B2 | The interview, and the words of a contract.
+
+@ introductions | s1 | phrases | Who you are | One sentence each, and you have introduced yourself.
+- Soy el responsable de ventas. | I'm the head of sales. | A woman says *la responsable*.
+- Trabajo en el departamento de finanzas. | I work in the finance department.
+- Me dedico al diseño web. | I do web design. | The natural answer to *¿A qué te dedicas?*
+- Llevo cinco años en la empresa. | I've been with the company for five years.
+- Trabajo por cuenta propia. | I'm self-employed. | In Spain also *soy autónomo*.
+- Le presento a mi compañera Elena. | This is my colleague Elena.
+- Encantado de conocerla. | Pleased to meet you. | Said by a man to a woman.
+- Aquí tiene mi tarjeta. | Here is my card.
+- ¿A qué se dedica su empresa? | What does your company do?
+
+@ people-at-work | s1 | transform | Titles and jobs | Job titles have a feminine form, and today it is the normal one to use.
+COLS m:A man | f:A woman
+- el jefe | la jefa | boss
+- el director | la directora | director; manager
+- el ingeniero | la ingeniera | engineer | In Latin America also a form of address: *Ingeniero Díaz*.
+- el licenciado | la licenciada | graduate | In Mexico a polite title for anyone with a degree.
+- el abogado | la abogada | lawyer
+- el socio | la socia | partner (in business)
+- el empleado | la empleada | employee
+- el cliente | la clienta | customer; client | *La cliente* is also correct.
+- el gerente | la gerente | manager | *La gerenta* is heard in parts of Latin America.
+
+@ email-frame | s2 | template | The email | Every formal email is built from these parts, in this order.
+NOTE After the greeting Spanish puts a colon, not a comma: *Estimada señora Ruiz:*
+SLOT Estimado señor …: | Dear Mr …: | Estimado is “esteemed”. || Estimada señora …: || Estimados señores: || A quien corresponda: || Buenos días, Elena:
+SLOT Me pongo en contacto con usted para … | I am writing to you in order to … | The reason, in the first line. || Le escribo en relación con … || En respuesta a su correo del …, || Gracias por su mensaje.
+SLOT Le agradecería que me enviara … | I would be grateful if you could send me … | The request takes the subjunctive. || ¿Podría indicarme …? || Adjunto le envío … || Le rogamos que nos confirme …
+SLOT Quedo a la espera de su respuesta. | I look forward to your reply. | The last line before the closing. || Quedo a su disposición para cualquier duda. || Gracias de antemano por su ayuda.
+SLOT Un cordial saludo, | Kind regards, | Then your name. || Saludos cordiales, || Atentamente, || Un saludo,
+CUSHION si es posible | if possible
+CUSHION lo antes posible | as soon as possible
+CUSHION cuando le venga bien | when it suits you
+CUSHION lamentamos el retraso | we are sorry for the delay
+CUSHION no dude en escribirme | do not hesitate to write to me
+
+@ soften | s2 | transform | From blunt to polite | The same request, three ways. The conditional does most of the work.
+COLS plain:Blunt | polite:Polite | formal:Formal, written
+- Mándeme el informe. | ¿Me puede mandar el informe? | Le agradecería que me enviara el informe. | Send me the report
+- Necesito una respuesta hoy. | ¿Me podría contestar hoy? | Le agradecería una respuesta a lo largo del día. | I need an answer today
+- Está mal. | Creo que hay un error. | Nos gustaría señalar un posible error. | It's wrong
+- No puedo ir. | Lo siento, no voy a poder ir. | Lamento comunicarle que no podré asistir. | I can't come
+- ¿Cuándo lo tiene? | ¿Para cuándo cree que lo tendrá? | ¿Podría indicarme una fecha aproximada? | When will you have it?
+- No estoy de acuerdo. | No lo veo del todo claro. | Me permito plantear algunas dudas. | I don't agree
+
+@ meeting | s3 | phrases | In the meeting | Opening, steering and closing.
+- ¿Empezamos? | Shall we start?
+- El objetivo de la reunión es … | The aim of the meeting is …
+- ¿Puedo añadir algo? | Can I add something?
+- Perdona que te interrumpa. | Sorry to interrupt you.
+- Propongo que lo dejemos para el lunes. | I suggest we leave it until Monday.
+- ¿Qué os parece? | What do you all think? | Spain, to colleagues. In Latin America *¿Qué les parece?*
+- Volvamos al tema. | Let's get back to the subject.
+- ¿Quién se encarga de esto? | Who is taking care of this?
+- En resumen, … | To sum up, …
+- Quedamos en que … | So we've agreed that …
+
+@ phone | s3 | phrases | On the phone | In Spain you answer *¿Diga?* or *¿Sí?*, in Mexico *¿Bueno?*, in Colombia *¿Aló?*, in Argentina *¿Hola?*
+- ¿De parte de quién? | Who's calling? | You will hear this one.
+- Soy Marta, de la oficina de Bogotá. | It's Marta, from the Bogotá office.
+- ¿Podría hablar con el señor Díaz? | Could I speak to Mr Díaz?
+- Un momento, ahora le paso. | One moment, I'll put you through.
+- En este momento no está. | He's not in at the moment.
+- ¿Quiere dejar un mensaje? | Would you like to leave a message?
+- Se corta, no le oigo bien. | You're breaking up, I can't hear you well.
+- Le llamo más tarde. | I'll call you later. | In Latin America *lo llamo*, *la llamo*.
+
+@ interview | s4 | phrases | The job interview | The question first, then an answer to adapt.
+- Hábleme de usted. | Tell me about yourself.
+- Tengo ocho años de experiencia en … | I have eight years of experience in …
+- ¿Por qué quiere trabajar con nosotros? | Why do you want to work with us?
+- Me interesa este proyecto porque … | This project interests me because …
+- ¿Cuáles son sus puntos fuertes? | What are your strengths?
+- Se me da bien trabajar en equipo. | I'm good at working in a team.
+- ¿Y un punto débil? | And a weakness?
+- A veces soy demasiado exigente conmigo mismo. | Sometimes I'm too hard on myself. | A woman says *conmigo misma*.
+- ¿Cuáles son sus expectativas salariales? | What are your salary expectations?
+- ¿Cuándo podría incorporarse? | When could you start?
+
+@ contract-words | s4 | phrases | Words in a contract | Recognition: know these before you sign.
+- el contrato indefinido | permanent contract | Spain and several Latin American countries.
+- el contrato temporal | temporary contract
+- la jornada completa | full time | In Latin America also *tiempo completo*.
+- la media jornada | part time; half days | In Latin America also *medio tiempo*.
+- el periodo de prueba | trial period
+- el sueldo bruto | gross salary
+- el sueldo neto | net salary; take-home pay
+- la nómina | payslip; payroll
+- las horas extras | overtime
+- la baja por enfermedad | sick leave | Spain. In Mexico *incapacidad*.
+- el preaviso | notice
+- la cláusula | clause
+- el abajo firmante | the undersigned

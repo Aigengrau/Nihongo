@@ -1,0 +1,61 @@
+# id: AhAt0V2TuU4
+# lv: C1
+# title: Why is it “el agua”?
+# topic: history of Spanish
+
+¿{1:Por qué} {2:«agua»}, {3:que es} {4:una palabra femenina}, {5:lleva} {6:un artículo masculino}?
+{1:Why does} {2:agua}, {3:which is} {4:a feminine word}, {5:take} {6:a masculine article}?
+
+{1:Pues es que} {3:a lo mejor} {4:no es} {5:tan} {6:así}. {7:Los artículos} {8:en español} {9:vienen del latín}.
+{1:Well}, {3:maybe} {4:it isn't} {5:quite} {6:like that}. {7:The articles} {8:in Spanish} {9:come from Latin}.
+
+{1:El artículo femenino}, {2:concretamente}, {3:viene de} {4:«illa»}.
+{1:The feminine article}, {2:specifically}, {3:comes from} {4:illa}.
+
+{1:Digamos que} {2:en algún momento}, {3:cuando} {4:un hablante de latín} {5:quería} {6:decir} {7:«la espada»},
+{1:Let's say that} {2:at some point}, {3:when} {4:a Latin speaker} {5:wanted} {6:to say} {7:“the sword”},
+
+{1:pasó de} {2:decir} {3:«spata»}, {4:porque} {5:en latín clásico} {6:no había} {7:artículos}, {8:a decir} {9:«illa spata»}.
+{1:they went from} {2:saying} {3:spata}, {4:because} {5:in classical Latin} {6:there were no} {7:articles}, {8:to saying} {9:illa spata}.
+
+{1:Vale}, {2:pues} {3:con el tiempo} {4:ese «illa»} {5:pasó a} {6:«ela»}. {6:Ela}, {6:ela}.
+{1:OK}, {2:so} {3:over time} {4:that illa} {5:turned into} {6:ela}. {6:Ela}, {6:ela}.
+
+{1:Y} {2:aquí} {3:es donde} {4:hay que} {5:prestar mucha atención}, {6:porque} {7:podían pasar} {8:dos cosas diferentes}:
+{1:And} {2:here} {3:is where} {4:you have to} {5:pay close attention}, {6:because} {8:two different things} {7:could happen}:
+
+{1:que} {2:la palabra} {3:empezara por} {4:consonante} {5:o} {1:que} {2:la palabra} {3:empezara por} {6:una vocal}.
+{1:that} {2:the word} {3:began with} {4:a consonant} {5:or} {1:that} {2:the word} {3:began with} {6:a vowel}.
+
+{1:Cuando} {2:la palabra} {3:empezaba por} {4:consonante}, {5:se perdía} {6:esa e inicial}, {7:así que} {8:«la rosa»}.
+{1:When} {2:the word} {3:began with} {4:a consonant}, {6:that initial e} {5:was lost}, {7:so} {8:la rosa}.
+
+{1:Pero} {2:cuando} {3:la palabra} {4:empezaba por} {5:vocal}, {6:se perdía} {7:la a final}, {8:así que} {9:«el espada»}.
+{1:But} {2:when} {3:the word} {4:began with} {5:a vowel}, {7:the final a} {6:was lost}, {8:so} {9:el espada}.
+
+{1:En castellano medieval} {2:se decía} {3:«el espada»}.
+{1:In medieval Spanish} {2:people said} {3:el espada}.
+
+{1:Bueno}, {1:pues} {2:esta} {3:fue} {4:la situación habitual} {5:durante} {6:la mayor parte} {7:de la Edad Media},
+{1:Well}, {2:this} {3:was} {4:the usual situation} {5:for} {6:most} {7:of the Middle Ages},
+
+{1:hasta que} {2:a finales} {3:empezó a} {4:cambiar} {5:y} {6:se empezó a usar} {7:«la»} {8:para todos los femeninos}
+{1:until} {2:towards the end} {3:it began to} {4:change} {5:and} {7:la} {6:began to be used} {8:for all the feminines}
+
+{1:y} {2:«el»} {3:para todos los masculinos}. {4:O casi}, {5:porque} {6:hubo} {7:un grupito} {8:de palabras}
+{1:and} {2:el} {3:for all the masculines}. {4:Or almost}, {5:because} {6:there was} {7:a little group} {8:of words}
+
+{1:que} {2:sí que mantuvieron} {3:ese «el» femenino}, {4:que son} {5:las mismas} {6:que tenemos} {7:ahora}:
+{1:that} {2:did keep} {3:that feminine el}, {4:which are} {5:the same ones} {6:that we have} {7:now}:
+
+{1:las que} {2:empiezan por} {3:una a tónica}, {4:con h} {5:o} {6:sin h}, {7:como} {8:«el agua»}.
+{1:the ones that} {2:begin with} {3:a stressed a}, {4:with an h} {5:or} {6:without one}, {7:like} {8:el agua}.
+
+{1:Por eso} {2:en singular} {3:decimos} {4:«el agua»}, {5:pero} {6:en plural} {3:decimos} {7:«las aguas»},
+{1:That's why} {2:in the singular} {3:we say} {4:el agua}, {5:but} {6:in the plural} {3:we say} {7:las aguas},
+
+{1:porque} {2:este artículo} {3:es} {4:igual de femenino}. {5:Y} {6:lo mismo} {7:con otras palabras}, {8:como} {9:«hacha»}:
+{1:because} {2:this article} {3:is} {4:just as feminine}. {5:And} {6:the same} {7:with other words}, {8:like} {9:hacha} (axe):
+
+{1:«el hacha»}, {2:«las hachas»}, {3:o} {4:«el águila»}, {5:«las águilas»}.
+{1:el hacha}, {2:las hachas}, {3:or} {4:el águila} (the eagle), {5:las águilas}.

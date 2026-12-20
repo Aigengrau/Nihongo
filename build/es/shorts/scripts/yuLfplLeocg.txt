@@ -1,0 +1,37 @@
+# id: yuLfplLeocg
+# lv: B1
+# title: Taking down the decorations
+# topic: Christmas
+
+{1:La semana pasada} {2:se acabó} {3:oficialmente} {4:la Navidad}
+{1:Last week} {4:Christmas} {3:officially} {2:ended}
+
+{1:y} {2:ya es hora de} {3:quitar} {4:todas las decoraciones} {5:hasta} {6:el próximo octubre}.
+{1:and} {2:it's time to} {3:take down} {4:all the decorations} {5:until} {6:next October}.
+
+Cody {1:quitó} {2:los adornos}, {3:los envolvió} {4:en papel burbuja}
+Cody {1:took off} {2:the ornaments}, {3:wrapped them} {4:in bubble wrap}
+
+{1:y} {2:los metió} {3:en una caja} {4:de cartón}.
+{1:and} {2:put them} {3:in a} {4:cardboard} {3:box}.
+
+{1:Luego} {2:desenredó} {3:la cadena de cuentas} {4:y} {5:las luces}. {6:Estaban} {7:muy enredadas}.
+{1:Then} {2:he untangled} {3:the string of beads} {4:and} {5:the lights}. {6:They were} {7:very tangled}.
+
+{1:Cuando} {2:terminó}, {3:las metió} {4:en una bolsa}.
+{1:When} {2:he finished}, {3:he put them} {4:in a bag}.
+
+{1:Desarmó} {2:el árbol de Navidad} {3:y} {4:lo metió} {5:en la caja}. {6:Luego} {7:la cerró}.
+{1:He took apart} {2:the Christmas tree} {3:and} {4:put it} {5:in the box}. {6:Then} {7:he closed it}.
+
+{1:Subimos} {2:la persiana} {3:y} {4:yo} {5:despegué} {6:las luces} {7:de la ventana} {8:con mucha paciencia}.
+{1:We raised} {2:the blind} {3:and} {4:I} {5:took} {6:the lights} {5:off} {7:the window} {8:very patiently}.
+
+Cody {1:las organizó} {2:en su empaque original}.
+Cody {1:arranged them} {2:in their original packaging}.
+
+{1:Yo quité} {2:las guirnaldas} {3:de la ventana} {4:y} {5:luego} {6:descolgué} {7:la corona} {8:de la puerta}.
+{1:I took} {2:the garlands} {3:off the window} {4:and} {5:then} {6:took down} {7:the wreath} {8:from the door}.
+
+{1:Finalmente} {2:guardé} {3:las decoraciones} {4:en la maleta} {5:y} {6:la cerré}. ¡{7:Misión cumplida}!
+{1:Finally} {2:I put away} {3:the decorations} {4:in the suitcase} {5:and} {6:closed it}. {7:Mission accomplished}!

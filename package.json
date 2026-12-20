@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Offline language-learning PWA: Japanese (JLPT N5 to business keigo) and Arabic (A1 to C1, with the dialects).",
+  "description": "Offline language-learning PWA: Japanese (JLPT N5 to business keigo), Arabic (A1 to C1, with the dialects) and Spanish (A1 to C1, country by country).",
   "scripts": {
     "start": "node serve.mjs",
     "serve": "node serve.mjs",
@@ -14,9 +14,13 @@
     "bake:videos": "node build/bake-videos.mjs",
     "bake:videos:ar": "node build/bake-videos.mjs --lang ar",
     "build:videos:ar": "node build/ar/videos.mjs",
-    "test": "node build/test/srs.mjs && node build/test/deinflect.mjs && node build/test/tok.mjs && node build/test/grammar.mjs && node build/test/notify.mjs && node build/test/register.mjs && node push/test/webpush.test.mjs && node push/test/inbox.test.mjs && node build/ar/test.mjs",
+    "bake:videos:es": "node build/bake-videos.mjs --lang es",
+    "build:videos:es": "node build/es/videos.mjs",
+    "test": "node build/test/srs.mjs && node build/test/deinflect.mjs && node build/test/tok.mjs && node build/test/grammar.mjs && node build/test/notify.mjs && node build/test/register.mjs && node push/test/webpush.test.mjs && node push/test/inbox.test.mjs && node build/ar/test.mjs && node build/es/test.mjs",
     "build:ar": "node --max-old-space-size=6000 build/ar/dict.mjs && node build/ar/build.mjs && node build/ar/videos.mjs",
     "test:ar": "node build/ar/test.mjs",
+    "build:es": "node --max-old-space-size=6000 build/es/dict.mjs && node build/es/pick.mjs && node build/es/build.mjs && node build/es/videos.mjs",
+    "test:es": "node build/es/test.mjs",
     "test:e2e": "node build/test/run.mjs",
     "test:offline": "node build/test/offline.mjs",
     "relay:dev": "cd push && npx wrangler@4 dev",
@@ -25,6 +29,8 @@
     "fetch:shorts": "node build/shorts/fetch.mjs",
     "build:shorts:ar": "node build/build-shorts.mjs --lang ar",
     "fetch:shorts:ar": "node build/shorts/fetch.mjs --lang ar",
+    "build:shorts:es": "node build/build-shorts.mjs --lang es",
+    "fetch:shorts:es": "node build/shorts/fetch.mjs --lang es",
     "bake:audio": "node build/bake-word-audio.mjs"
   }
 }

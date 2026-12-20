@@ -1,0 +1,204 @@
+## Everyday verbs
+hacer | to do; to make | v
+ir | to go | v
+venir | to come | v
+querer | to want; to love | v
+poder | can; to be able to | v
+decir | to say; to tell | v
+hablar | to speak; to talk | v
+comer | to eat | v
+beber | to drink | v
+dormir | to sleep | v
+vivir | to live | v
+trabajar | to work | v
+estudiar | to study | v
+aprender | to learn | v
+leer | to read | v
+escribir | to write | v
+escuchar | to listen | v
+ver | to see; to watch | v
+mirar | to look; to watch | v
+comprar | to buy | v
+gustar | to please (me gusta = I like) | v
+necesitar | to need | v
+saber | to know (a fact, how to) | v
+conocer | to know (a person, a place); to meet | v
+entender | to understand | v
+dar | to give | v
+abrir | to open | v
+cerrar | to close; to shut | v
+salir | to leave; to go out | v
+entrar | to enter; to come in | v
+llegar | to arrive | v
+tomar | to take; to drink | v
+esperar | to wait; to hope | v
+ayudar | to help | v
+levantarse | to get up | v
+amar | to love | v
+jugar | to play (a game) | v
+cocinar | to cook | v
+caminar | to walk | v
+pagar | to pay | v
+costar | to cost | v
+## Time
+día | day | n
+noche | night | n
+mañana | morning | n
+tarde | afternoon; evening | n
+hoy | today | adv
+mañana | tomorrow | adv
+ayer | yesterday | adv
+ahora | now | adv
+hora | hour; time | n
+minuto | minute | n
+semana | week | n
+mes | month | n
+año | year | n
+tiempo | time; weather | n
+siempre | always | adv
+nunca | never | adv
+después | after; afterwards; later | adv
+antes | before | adv
+lunes | Monday | n
+martes | Tuesday | n
+miércoles | Wednesday | n
+jueves | Thursday | n
+viernes | Friday | n
+sábado | Saturday | n
+domingo | Sunday | n
+enero | January | n
+febrero | February | n
+marzo | March | n
+abril | April | n
+mayo | May | n
+junio | June | n
+julio | July | n
+agosto | August | n
+septiembre | September | n
+octubre | October | n
+noviembre | November | n
+diciembre | December | n
+cumpleaños | birthday | n
+## In town
+ciudad | city; town | n
+calle | street | n
+país | country | n
+tienda | shop; store | n
+mercado | market | n
+supermercado | supermarket | n
+restaurante | restaurant | n
+hotel | hotel | n
+banco | bank; bench | n
+hospital | hospital | n
+escuela | school | n
+universidad | university | n
+iglesia | church | n
+parque | park | n
+playa | beach | n
+mar | sea | n
+estación | station; season | n
+aeropuerto | airport | n
+coche | car (Spain) | n
+carro | car (Latin America) | n
+autobús | bus | n
+tren | train | n
+avión | plane; airplane | n
+taxi | taxi | n
+bicicleta | bicycle; bike | n
+billete | ticket (Spain); banknote | n
+dinero | money | n
+trabajo | work; job | n
+oficina | office | n
+## School and things
+libro | book | n
+papel | paper | n
+lápiz | pencil | n
+bolígrafo | pen | n
+página | page | n
+palabra | word | n
+pregunta | question | n
+respuesta | answer | n
+clase | class; kind | n
+profesor | teacher; professor | n
+profesora | teacher (a woman) | n
+estudiante | student | n
+idioma | language | n
+español | Spanish | adj
+inglés | English | adj
+ordenador | computer (Spain) | n
+computadora | computer (Latin America) | n
+música | music | n
+película | film; movie | n
+foto | photo | n
+cosa | thing | n
+bolsa | bag | n
+reloj | watch; clock | n
+médico | doctor | n
+## Body and clothes
+cabeza | head | n
+mano | hand | n
+ojo | eye | n
+boca | mouth | n
+pie | foot | n
+pelo | hair | n
+cara | face | n
+ropa | clothes | n
+camisa | shirt | n
+pantalón | trousers; pants | n
+zapato | shoe | n
+vestido | dress | n
+## What things are like
+bueno | good | adj
+malo | bad | adj
+grande | big; large; great | adj
+pequeño | small; little | adj
+nuevo | new | adj
+viejo | old | adj
+joven | young | adj
+bonito | pretty; nice; beautiful | adj
+feo | ugly | adj
+caliente | hot | adj
+frío | cold | adj
+calor | heat | n
+fácil | easy | adj
+difícil | difficult; hard | adj
+caro | expensive | adj
+barato | cheap | adj
+feliz | happy | adj
+triste | sad | adj
+cansado | tired | adj
+enfermo | sick; ill | adj
+alto | tall; high; loud | adj
+bajo | short; low | adj
+largo | long | adj
+abierto | open | adj
+cerrado | closed | adj
+importante | important | adj
+mucho | much; many; a lot of | det
+poco | little; few; not much | det
+todo | all; every; everything | det
+otro | other; another | det
+nada | nothing; anything | pron
+algo | something | pron
+solo | only; just | adv
+## Colours
+color | colour | n
+blanco | white | adj
+negro | black | adj
+rojo | red | adj
+azul | blue | adj
+verde | green | adj
+amarillo | yellow | adj
+## Around us
+perro | dog | n
+gato | cat | n
+árbol | tree | n
+flor | flower | n
+sol | sun | n
+lluvia | rain | n
+mundo | world | n
+izquierda | left | n
+derecha | right | n
+cerca | near; close | adv
+lejos | far | adv
+vale | OK; all right (Spain) | int

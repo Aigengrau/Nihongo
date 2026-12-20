@@ -1,0 +1,133 @@
+## News and society
+actualidad | present time; current affairs | n
+acuerdo | agreement | n
+alcalde | mayor | n
+amenaza | threat | n
+asesinato | murder | n
+asesino | murderer; killer | n
+asunto | matter; issue; business | n
+ataque | attack | n
+autoridad | authority | n
+campaña | campaign | n
+caso | case | n
+causa | cause | n
+ciudadano | citizen | n
+comercio | trade; commerce; shop | n
+comunidad | community | n
+conflicto | conflict | n
+consecuencia | consequence | n
+consumo | consumption | n
+crecimiento | growth | n
+crimen | crime | n
+crisis | crisis | n
+daño | damage; harm | n
+debate | debate | n
+delito | crime; offence | n
+democracia | democracy | n
+desarrollo | development | n
+desempleo | unemployment | n
+deuda | debt | n
+diálogo | dialogue | n
+discurso | speech | n
+economía | economy | n
+elección | election; choice | n
+encuesta | survey; poll | n
+enemigo | enemy | n
+Estado | state; government | n
+exportación | export | n
+falta | lack; mistake; foul | n
+fenómeno | phenomenon | n
+ganancia | profit; gain | n
+huelga | strike (stopping work) | n
+igualdad | equality | n
+industria | industry | n
+inmigrante | immigrant | n
+inversión | investment | n
+investigación | research; investigation | n
+justicia | justice | n
+logro | achievement | n
+lucha | fight; struggle | n
+manifestación | demonstration; protest | n
+medio ambiente | environment | phr
+medios de comunicación | the media | phr
+mercancía | goods; merchandise | n
+ministro | minister | n
+multa | fine | n
+nación | nation | n
+objetivo | goal; objective; aim | n
+organización | organization | n
+periodista | journalist | n
+población | population | n
+pobreza | poverty | n
+poder | power | n
+política | politics; policy | n
+político | politician | n
+prensa | press | n
+producto | product | n
+prueba | test; proof; evidence | n
+recurso | resource | n
+reforma | reform; renovation | n
+relación | relationship; relation | n
+responsabilidad | responsibility | n
+resultado | result | n
+riqueza | wealth | n
+riesgo | risk | n
+sindicato | trade union; union | n
+situación | situation | n
+subida | rise; climb | n
+testigo | witness | n
+tratado | treaty | n
+tribunal | court | n
+víctima | victim | n
+violencia | violence | n
+voto | vote | n
+## Science, nature, technology
+aparato | device; appliance | n
+avance | advance; progress | n
+basurero | rubbish dump; bin | n
+calentamiento global | global warming | phr
+célula | cell | n
+cerebro | brain | n
+combustible | fuel | n
+contaminación | pollution | n
+contenido | content | n
+corriente | current | n
+dispositivo | device | n
+efecto | effect | n
+energía | energy | n
+enlace | link | n
+error de ortografía | spelling mistake | phr
+escasez | shortage | n
+espacio | space | n
+especie | species; kind | n
+experimento | experiment | n
+hecho | fact; event | n
+herencia | inheritance; heritage | n
+huella | footprint; trace; print | n
+inundación | flood | n
+invento | invention | n
+máquina | machine | n
+mente | mind | n
+nivel del mar | sea level | phr
+pantano | swamp; reservoir | n
+pájaro carpintero | woodpecker | phr
+planeta | planet | n
+polvo | dust; powder | n
+pulmón | lung | n
+dolor de cabeza | headache | phr
+raíz | root | n
+rayo | ray; lightning | n
+reciclaje | recycling | n
+semilla | seed | n
+sequía | drought | n
+ser humano | human being | phr
+sistema | system | n
+superficie | surface | n
+teclado | keyboard | n
+técnica | technique | n
+tecnología | technology | n
+teoría | theory | n
+terremoto | earthquake | n
+tratamiento | treatment | n
+usuario | user | n
+vacuna | vaccine | n

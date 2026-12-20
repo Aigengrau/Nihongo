@@ -9,9 +9,12 @@
 // Words the engine uses for everyone, named after the first language it had:
 //   `ja`     in a content line: the sentence in the language being learned
 //   `kanji`  on a card, a route, a deck: the language's "building block" deck —
-//            kanji for Japanese, three-letter roots for Arabic (see pack.char)
-//   `kana`   the script stage before the first level — kana, or the alphabet
-//   `furigana` the reading aid over text — furigana, or the vowel marks
+//            kanji for Japanese, three-letter roots for Arabic, word families
+//            for Spanish (see pack.char)
+//   `kana`   the script stage before the first level — kana, the alphabet, or
+//            what its letters sound like
+//   `furigana` the reading aid over text — furigana, or the vowel marks; a pack
+//            without one says so (marks.none)
 // They stay because learners' decks and backups are already keyed by them.
 //
 // Each language has a database of its own (pack.db), so decks, streaks, saved
@@ -22,8 +25,9 @@
 // to one language, and a reload is the only way to be sure none survives.
 import { ja } from './ja/pack.js';
 import { ar } from './ar/pack.js';
+import { es } from './es/pack.js';
 
-export const LANGS = { ja, ar };
+export const LANGS = { ja, ar, es };
 const KEY = 'nihongo:lang';
 
 function current() {

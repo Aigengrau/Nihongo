@@ -1,11 +1,12 @@
 # Nihongo
 
-An offline language-learning app for your phone, with two languages in it:
+An offline language-learning app for your phone, with three languages in it:
 
 - **Japanese** — kana → JLPT N5–N1 → business keigo
 - **Arabic** — the alphabet → A1–C1 Standard Arabic → the spoken dialects
+- **Spanish** — the sounds → A1–C1 → how Spain, Mexico, Colombia and Argentina differ
 
-Both use the same screens, the same scheduler and the same games. Switch under
+All three use the same screens, the same scheduler and the same games. Switch under
 Settings → Language, or with the button at the top of Today. Each language keeps
 its own words, reviews, streak, reminders and settings; switching loses nothing.
 
@@ -157,7 +158,37 @@ example sentences come from Tatoeba; a model added their vowels, and a word keep
 them only where the dictionary or the English agrees. Nobody who speaks Arabic
 has read it all through yet.
 
-### In both
+### Spanish
+
+The same structure again, A1 through C1:
+
+| | |
+|---|---|
+| **Sounds and accents** | What each letter says, the pairs English readers mix up, and which beat of a word is loud, each with a quiz. |
+| **Words** | 2,677 words, each sounded out with its loud beat (*la CA-sa*), with its article, meaning, plural or “I” forms, and an example sentence. 2,393 of them play a person's recording; the rest use the phone's Spanish voice. |
+| **Word families** | 214 stems, in the place kanji have in Japanese: learn *hac-* once and hacer, hecho, satisfacer and difícil hang together. |
+| **Grammar** | 117 points, taught and practised the same way. |
+| **Reading and Listen** | 15 graded stories written for the app, plus sentence practice. |
+| **Watch** | 39 videos with a human-written Spanish caption track, 20 of them with English too. They play with YouTube's own captions. |
+| **Shorts** | 21 YouTube Shorts, A1 to C1, with colour-linked Spanish and English subtitles: 18 from channels in Spain, three from Colombia. |
+| **Conjugation drill** | From the present (A1) to the past subjunctive, the vosotros commands and vos (C1). |
+| **Beyond the levels** | Six tracks: travel, how people really talk, Spanish from place to place, numbers, business, and news and media. |
+
+The course teaches Spanish that is understood everywhere. Words that belong to one
+country (*coche*, *carro*, *auto*) are drawn in that country's colour.
+
+**How far the Spanish was checked.** The word lists, grammar, stories and tracks
+were written for this app and run through its own dictionary, which finds
+misspellings and wrong forms but is no native speaker. Most example sentences come
+from Tatoeba: those for the A1 and A2 words, about 2,250, were read through by eye
+and the weak ones dropped; from B1 up only a sample was read, the rest filtered for
+common slips. The Shorts' subtitles were matched against the speech track of each
+video; about 40 of their 221 lines, at least one in every Short, were also compared
+with the captions shown in the video. The recordings come from many volunteers,
+and for the two who recorded the most words the pages do not say which country they
+are from. Nobody who speaks Spanish natively has read it all through yet.
+
+### In all of them
 
 **Everywhere** — tap any word, anywhere in the app, and a sheet tells
 you what it means, what its dictionary form is, *how it was conjugated to get
@@ -182,6 +213,11 @@ Arabic puts spaces between words but glues the small ones on: وَلِكِتَا
 (`app/js/lang/ar/dict.js`) takes a word apart against a 26,000-entry index, 1.5 MB
 gzipped, and ranks the readings by how common each word is and by whichever
 vowels are written.
+
+Spanish hides its words in endings: *dámelo* is *give + me + it*, and one verb has
+some sixty forms. Its lookup (`app/js/lang/es/dict.js`) works out the verb, the form
+and the pronouns stuck to the end, and uses the word before to tell *la salida* (the
+exit) from *ha salido* (has left). 28,671 entries, 0.7 MB gzipped.
 
 About the Japanese side:
 
@@ -333,6 +369,16 @@ npm run build:shorts:ar   # build/ar/shorts/scripts/ → the Shorts feed
 npm run test:ar           # is it whole?
 ```
 
+**Spanish.** Everything written by hand is in `build/es/content/`.
+
+```bash
+npm run build:es          # dictionary, then app/data/es/  (needs build/cache/, see build/es/fetch/)
+npm run build:videos:es   # content/videos.txt → the Watch list
+npm run fetch:shorts:es   # timing tracks for build/es/shorts/catalog.json
+npm run build:shorts:es   # build/es/shorts/scripts/ → the Shorts feed
+npm run test:es           # is it whole?
+```
+
 **Japanese.**
 
 Only needed if you want fresher upstream data. `app/data/` is already built.
@@ -472,6 +518,7 @@ build/               build-time only, never shipped
   build-shorts.mjs   Shorts scripts → app/data/shorts.json
   shorts/            Shorts catalogue, hand-written scripts, caption fetcher
   ar/                everything that builds app/data/ar (content/ is written by hand)
+  es/                the same for app/data/es
   lib/               shared build helpers
   test/              SRS tests and a Playwright pass over every screen
 serve.mjs            zero-dependency local server
@@ -482,7 +529,7 @@ serve.mjs            zero-dependency local server
 ```bash
 npm test            # scheduler, deinflection, tokenizer, grammar syllabus, reminder schedule,
                     # dialect marking on real text, Web Push crypto vs RFC 8291, the relay's per-phone logic,
-                    # and the Arabic data and word lookup
+                    # and the Arabic and Spanish data and word lookup
 npm run test:e2e    # every screen in a headless phone browser
 node build/test/layout.mjs        # no screen wider than the phone, at 412/360/320px, before and after a swipe
 node build/test/quiz.mjs          # kana/kanji quiz: no repeats, strikes, best runs; kanji in review; dialect colour
@@ -494,7 +541,9 @@ node build/test/produce.mjs       # production practice
 node build/test/grammar-ui.mjs    # explain -> practise -> scheduled -> reviewed
 node build/test/swipe.mjs         # buttons reachable without scrolling, swipe + undo
 node build/test/update.mjs        # install v1, deploy v2, update in place, keep your data
-node build/test/arabic.mjs        # every Arabic screen, and that the two languages never mix
+node build/test/hurry.mjs         # tapping away before a screen has loaded never brings it back
+node build/test/arabic.mjs        # every Arabic screen, and that the languages never mix
+node build/test/spanish.mjs       # the same for Spanish
 node build/test/upgrade.mjs      # upgrade from the real previous commit, mixed-build safety
 node build/test/notify-ui.mjs     # reminders: settings, scheduling, delivery, the worker's own path
 ```
@@ -515,6 +564,10 @@ app under Settings → Credits.
 The Arabic side is built on Wiktionary (through Wiktextract), wordfreq by Robyn
 Speer and Tatoeba; recordings come from Wikimedia Commons and Lingua Libre
 volunteers; the vowels on Tatoeba's sentences were added with Abjad AI's CATT.
+
+The Spanish side is built on Wiktionary (through Wiktextract), wordfreq, Hermit Dave's
+FrequencyWords and Tatoeba; recordings come from Wikimedia Commons and Lingua Libre
+volunteers.
 
 Videos are embedded from YouTube and belong to their creators; subtitles come
 from each video's own caption track, and the Shorts subtitles are hand-corrected

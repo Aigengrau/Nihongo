@@ -1,0 +1,161 @@
+## Feelings and ideas
+alegría | joy; happiness | n
+amistad | friendship | n
+amor | love | n
+miedo | fear | n
+vergüenza | shame; embarrassment | n
+tristeza | sadness | n
+enojo | anger | n
+sorpresa | surprise | n
+esperanza | hope | n
+suerte | luck | n
+culpa | fault; blame; guilt | n
+paz | peace | n
+guerra | war | n
+libertad | freedom; liberty | n
+verdad | truth | n
+mentira | lie | n
+razón | reason | n
+duda | doubt | n
+idea | idea | n
+opinión | opinion | n
+consejo | advice; council | n
+decisión | decision | n
+deseo | wish; desire | n
+intento | attempt; try | n
+éxito | success | n
+fracaso | failure | n
+fuerza | strength; force | n
+gusto | taste; pleasure | n
+interés | interest | n
+memoria | memory | n
+recuerdo | memory; souvenir | n
+pensamiento | thought | n
+sentimiento | feeling | n
+secreto | secret | n
+silencio | silence | n
+ruido | noise | n
+voz | voice | n
+sonido | sound | n
+olor | smell | n
+risa | laughter; laugh | n
+beso | kiss | n
+abrazo | hug | n
+broma | joke | n
+chiste | joke | n
+vida | life | n
+muerte | death | n
+nacimiento | birth | n
+juventud | youth | n
+infancia | childhood | n
+adulto | adult | n
+anciano | old man; elderly person | n
+pareja | couple; partner | n
+boda | wedding | n
+matrimonio | marriage; married couple | n
+## Society and work
+problema | problem | n
+solución | solution | n
+ayuda | help | n
+cambio | change; exchange | n
+manera | way; manner | n
+modo | way; mode | n
+forma | shape; form; way | n
+parte | part | n
+resto | rest | n
+lado | side | n
+final | end; final | n
+principio | beginning; principle | n
+fin | end | n
+tipo | type; kind; guy | n
+grupo | group | n
+sociedad | society | n
+gobierno | government | n
+ley | law | n
+derecho | right; law | n
+rey | king | n
+reina | queen | n
+presidente | president | n
+ejército | army | n
+soldado | soldier | n
+arma | weapon | n
+juez | judge | n
+ladrón | thief | n
+cárcel | jail; prison | n
+accidente | accident | n
+incendio | fire | n
+peligro | danger | n
+seguridad | safety; security | n
+fábrica | factory | n
+obrero | worker | n
+campesino | farmer; peasant | n
+dueño | owner | n
+negocio | business | n
+sueldo | salary; wage; pay | n
+precio | price | n
+gasto | expense; cost | n
+impuesto | tax | n
+préstamo | loan | n
+tarjeta | card | n
+moneda | coin; currency | n
+efectivo | cash | n
+recibo | receipt | n
+oferta | offer; sale | n
+descuento | discount | n
+compra | purchase; shopping | n
+cola | queue; line; tail; glue | n
+vendedor | seller; salesman | n
+entrevista | interview | n
+experiencia | experience | n
+carrera | career; race; degree | n
+título | title; degree | n
+proyecto | project | n
+plan | plan | n
+informe | report | n
+firma | signature; firm | n
+dato | piece of data; fact | n
+red | net; network | n
+contraseña | password | n
+archivo | file; archive | n
+mensaje | message | n
+correo electrónico | e-mail | phr
+página web | web page; website | phr
+## Learning and culture
+arte | art | n
+cuadro | painting; picture | n
+dibujo | drawing | n
+novela | novel | n
+cuento | story; tale | n
+poema | poem | n
+poeta | poet | n
+obra | work (of art); play | n
+personaje | character | n
+escena | scene | n
+público | audience; public | n
+concierto | concert | n
+baile | dance | n
+instrumento | instrument | n
+cultura | culture | n
+costumbre | custom; habit | n
+tradición | tradition | n
+religión | religion | n
+ciencia | science | n
+científico | scientist; scientific | n
+matemáticas | mathematics; maths | n
+física | physics | n
+química | chemistry | n
+idioma extranjero | foreign language | phr
+frase | sentence; phrase | n
+significado | meaning | n
+pronunciación | pronunciation | n
+acento | accent; stress | n
+diccionario | dictionary | n
+conocimiento | knowledge | n
+nota | note; mark; grade | n
+tema | subject; topic; theme | n
+asignatura | subject (at school) | n
+nivel | level | n
+premio | prize; award | n
+entrenador | coach; trainer | n
+jugador | player | n
+campeón | champion | n

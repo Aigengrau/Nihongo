@@ -9,8 +9,8 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const PORT = 8099;
-const ALL = ['e2e', 'scroll', 'layout', 'blockers', 'listen', 'produce', 'drill', 'quiz', 'tracks', 'grammar-ui',
-  'swipe', 'fixes', 'offline', 'offline-level', 'notify-ui', 'push-e2e', 'update', 'upgrade', 'arabic'];
+const ALL = ['e2e', 'scroll', 'layout', 'blockers', 'hurry', 'listen', 'produce', 'drill', 'quiz', 'tracks', 'grammar-ui',
+  'swipe', 'fixes', 'offline', 'offline-level', 'notify-ui', 'push-e2e', 'update', 'upgrade', 'arabic', 'spanish'];
 const want = process.argv.slice(2).length ? process.argv.slice(2) : ALL;
 
 const server = spawn(process.execPath, [path.join(ROOT, 'serve.mjs'), String(PORT)], { cwd: ROOT, stdio: 'ignore' });

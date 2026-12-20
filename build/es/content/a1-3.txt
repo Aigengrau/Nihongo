@@ -1,0 +1,32 @@
+## More little words
+me | me; myself | pron
+te | you; yourself | pron
+lo | it; him | pron
+le | him; her; you (to him, to her) | pron
+nos | us; ourselves | pron
+se | himself; herself; itself; themselves | pron
+mí | me (after a preposition) | pron
+conmigo | with me | adv
+contigo | with you | adv
+nuestro | our | det
+aquel | that (over there) | det
+del | of the; from the | contraction
+al | to the; at the | contraction
+ni | nor; neither; not even | conj
+menos | less; minus; fewer | adv
+## More first words
+francés | French | adj
+americano | American | adj
+kilo | kilo; kilogram | n
+internet | internet | n
+bar | bar; café | n
+radio | radio | n
+colegio | school | n
+favor | favour | n
+andar | to walk | v
+otra vez | again | phr
+un poco | a little; a bit | phr
+muy bien | very good; very well | phr
+ti | you (after a preposition) | pron
+los | the (more than one, masculine) | det
+las | the (more than one, feminine) | det

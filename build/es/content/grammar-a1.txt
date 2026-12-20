@@ -1,0 +1,210 @@
+# @ id | pattern | meaning        then: detail, F: how to build it, N: note, R: related, X: Spanish | English | the part to blank
+@ gender | el … -o · la … -a | masculine and feminine nouns
+Every noun is masculine or feminine, things included. Most that end in -o are masculine, most that end in -a are feminine. Learn the noun with its article and you never have to think about it again.
+F: el + masculine noun · la + feminine noun
+N: Endings that give it away: -ción, -sión, -dad, -tad, -tud and -umbre are feminine; -aje, -or and most in -ma from Greek are masculine: el viaje, el color, el problema, el idioma.
+N: A few you meet on day one break the rule: la mano, el día, el mapa, la foto, la moto.
+R: articles, adjectives
+X: La casa es grande. | The house is big. | La casa
+X: Tengo un problema. | I have a problem. | un problema
+X: Me duele la mano. | My hand hurts. | la mano
+@ articles | el · la · los · las · un · una | the, a, some
+“The” has four forms and “a” has two; the plural unos, unas means “some, a few”.
+F: el libro → los libros · la mesa → las mesas · un libro · una mesa
+N: Spanish uses “the” for things in general, where English uses nothing: Me gusta el café “I like coffee”.
+N: No article before a job: Soy profesor “I am a teacher”.
+N: El agua, el hambre: a feminine word that starts with a stressed a- takes el for the sound, but stays feminine: el agua fría.
+R: gender, plural
+X: Los niños están en el parque. | The children are in the park. | Los
+X: Me gusta el café. | I like coffee. | el café
+X: Quiero una manzana. | I want an apple. | una
+@ plural | -s · -es | plurals
+Add -s after a vowel, -es after a consonant. Everything that goes with the noun goes plural too.
+F: libro → libros · ciudad → ciudades · vez → veces
+N: A final -z turns into -c-: luz → luces, lápiz → lápices.
+N: A word that ends in an unstressed -s stays as it is: el lunes → los lunes.
+N: The accent may come or go, because the stress stays put: joven → jóvenes, canción → canciones.
+R: articles, adjectives
+X: Compré dos lápices. | I bought two pencils. | lápices
+X: Las ciudades grandes son caras. | Big cities are expensive. | ciudades
+X: Los lunes trabajo. | On Mondays I work. | Los lunes
+@ subject-pronouns | yo · tú · él · ella · usted · nosotros · ellos · ustedes | I, you, he, she …
+The ending of the verb already says who, so the pronoun is usually left out. Put it in to contrast or to be clear.
+F: (yo) hablo · (tú) hablas · (él) habla
+N: Tú is for friends, family and children; usted is polite and takes the same verb form as él.
+N: For “you all”, Latin America says ustedes to everyone. Spain says vosotros to friends and ustedes to be polite.
+N: In Argentina, Uruguay and much of Central America “you” to a friend is vos: vos hablás, vos tenés.
+R: present-ar, tu-usted
+X: Yo soy de México y ella es de España. | I am from Mexico and she is from Spain. | ella
+X: ¿Usted habla inglés? | Do you speak English? (polite) | Usted
+X: Nosotros vivimos aquí. | We live here. | Nosotros
+@ ser | soy · eres · es · somos · son | to be: what something is
+Ser is for what a thing is: who, what, where from, what it is like by nature, whose, what time.
+F: yo soy · tú eres · él, ella, usted es · nosotros somos · vosotros sois · ellos, ustedes son
+N: Time and dates use ser: Es la una. Son las tres. Hoy es lunes.
+N: An event takes ser even for its place: La fiesta es en mi casa.
+R: estar, ser-estar, time
+X: Soy estudiante. | I am a student. | Soy
+X: Mis padres son de Perú. | My parents are from Peru. | son
+X: ¿Eres tú, Ana? | Is that you, Ana? | Eres
+@ estar | estoy · estás · está · estamos · están | to be: how or where something is
+Estar is for how a thing is at the moment, and for where it is.
+F: yo estoy · tú estás · él, ella, usted está · nosotros estamos · vosotros estáis · ellos, ustedes están
+N: Place always takes estar, however permanent: Madrid está en España.
+N: Married and dead take it as well, as the result of something: está casado, está muerto.
+R: ser, ser-estar, present-progressive
+X: ¿Cómo estás? | How are you? | estás
+X: El baño está al fondo. | The bathroom is at the back. | está
+X: Estoy cansada. | I am tired. (a woman speaking) | Estoy
+@ ser-estar | ser ≠ estar | which “to be”?
+The same adjective can go with both, and the meaning changes: ser says what someone is like, estar says what state they are in.
+F: ser + nature · estar + state or place
+N: es aburrido “he is boring”, está aburrido “he is bored” · es listo “he is clever”, está listo “he is ready” · es rico “he is rich”, está rico “it tastes good” · es malo “he is bad”, está malo “he is ill”.
+R: ser, estar
+X: La película es aburrida. | The film is boring. | es aburrida
+X: Estoy aburrido. | I am bored. | Estoy
+X: La sopa está muy rica. | The soup is delicious. | está
+@ adjectives | nombre + adjetivo | a red car — the adjective comes second
+The adjective usually follows its noun and copies its gender and number.
+F: un coche rojo · una casa roja · unos coches rojos · unas casas rojas
+N: Adjectives in -e or a consonant have no separate feminine: un libro interesante, una casa azul. Nationalities do: español, española.
+N: Bueno and malo may stand in front, and lose their -o before a masculine noun: un buen libro. Grande in front is gran and means “great”: una gran idea.
+R: gender, plural
+X: Tengo un coche rojo. | I have a red car. | rojo
+X: Es una ciudad muy bonita. | It is a very pretty city. | bonita
+X: Es un buen amigo. | He is a good friend. | buen
+@ present-ar | hablo · hablas · habla · hablamos · hablan | the present of -ar verbs
+Take off -ar and add the ending of the person. It covers “I speak”, “I am speaking” and often “I'll speak”.
+F: habl- + o, as, a, amos, áis, an
+N: This is by far the biggest group, and every new verb joins it: chatear, escanear.
+R: present-er-ir, subject-pronouns
+X: Trabajo en un hospital. | I work in a hospital. | Trabajo
+X: ¿Hablas español? | Do you speak Spanish? | Hablas
+X: Mis amigos compran pan. | My friends are buying bread. | compran
+@ present-er-ir | como · comes · come · vivimos · viven | the present of -er and -ir verbs
+The two groups share every ending but the “we” and the vosotros form.
+F: com- + o, es, e, emos, éis, en · viv- + o, es, e, imos, ís, en
+R: present-ar
+X: Como fruta todos los días. | I eat fruit every day. | Como
+X: ¿Dónde vives? | Where do you live? | vives
+X: Escribimos muchos mensajes. | We write a lot of messages. | Escribimos
+@ negation | no + verbo | not, don't
+Put no straight before the verb. There is no “do” to help.
+F: no + verb · No, no + verb
+N: “No, I don't” says it twice: No, no quiero.
+N: Nada, nadie and nunca after the verb still need no in front: No veo nada “I see nothing”.
+R: double-negative, questions
+X: No hablo francés. | I don't speak French. | No
+X: Ella no come carne. | She doesn't eat meat. | no
+X: No tengo tiempo hoy. | I don't have time today. | No tengo
+@ questions | ¿…? | asking
+A yes-or-no question is the same sentence with a rising voice; the subject may go after the verb. In writing, an upside-down mark opens it.
+F: ¿ + sentence + ?
+N: The opening mark goes where the question begins, not where the sentence does: Y tú, ¿qué quieres?
+R: question-words
+X: ¿Tienes hermanos? | Do you have brothers or sisters? | Tienes
+X: ¿Es tu coche? | Is it your car? | Es
+X: ¿Quieres un café? | Do you want a coffee? | Quieres
+@ question-words | qué · quién · dónde · cuándo · cómo · por qué · cuánto · cuál | what, who, where …
+Question words always carry an accent. A preposition comes before them, never at the end of the question.
+F: (preposition) + question word + verb
+N: ¿De dónde eres? “Where are you from?” ¿Con quién vas? “Who are you going with?”
+N: Cuál picks out of a set where English often says “what”: ¿Cuál es tu nombre?
+N: Cuánto agrees: cuánto dinero, cuántas personas. Por qué is “why”, porque is “because”.
+R: questions, because
+X: ¿Dónde está el hotel? | Where is the hotel? | Dónde
+X: ¿Cuántos años tienes? | How old are you? | Cuántos
+X: ¿Por qué estudias español? | Why are you studying Spanish? | Por qué
+@ hay | hay + nombre | there is, there are
+One word for both “there is” and “there are”. It brings in something new; for something already known use estar.
+F: hay + un, una, number, or a bare noun
+N: ¿Hay un banco por aquí? asks whether one exists. ¿Dónde está el banco? asks where the one we know is.
+R: estar
+X: Hay un gato en el jardín. | There is a cat in the garden. | Hay
+X: No hay leche. | There is no milk. | hay
+X: ¿Hay un banco cerca? | Is there a bank nearby? | Hay
+@ tener | tengo · tienes · tiene · tenemos · tienen | to have
+Irregular and everywhere. Spanish “has” many things that English “is”: age, hunger, thirst, cold, fear, luck, a hurry.
+F: tengo + noun · tengo + number + años
+N: tener hambre, sed, frío, calor, sueño, miedo, prisa, suerte, razón.
+N: “Very” becomes mucho here, because these are nouns: Tengo mucha hambre.
+R: tener-que
+X: Tengo veinte años. | I am twenty years old. | Tengo
+X: ¿Tienes hambre? | Are you hungry? | Tienes
+X: Ella tiene dos hijos. | She has two children. | tiene
+@ my-your | mi · tu · su · nuestro | my, your, his, her, our
+Short, before the noun, and never with el or la. They go plural with the thing owned, not with the owner.
+F: mi libro, mis libros · tu · su · nuestro, nuestra · vuestro (Spain)
+N: Su is “his”, “her”, “its”, “their” and polite “your”. If it is unclear, say de él, de ella, de usted.
+N: Parts of the body take el or la instead: Me lavo las manos “I wash my hands”.
+R: de-possession
+X: Mi hermana vive en Chile. | My sister lives in Chile. | Mi
+X: ¿Dónde están tus llaves? | Where are your keys? | tus
+X: Nuestra casa es pequeña. | Our house is small. | Nuestra
+@ de-possession | el … de … | the X of the Y
+There is no 's. Say the thing, then de, then the owner. De + el is always del.
+F: el libro de Ana · la puerta del coche
+N: It also says what a thing is made of or about: una mesa de madera, un libro de historia.
+R: my-your, contractions
+X: Es el coche de mi padre. | It is my father's car. | de
+X: La puerta del baño está cerrada. | The bathroom door is closed. | del
+X: Quiero un vaso de agua. | I want a glass of water. | de agua
+@ contractions | al · del | to the, of the
+A + el becomes al and de + el becomes del. These are the only two contractions in the language, and they are not optional.
+F: a + el = al · de + el = del
+N: Not with the pronoun él, nor with a name that has El in it: el libro de él, voy a El Salvador.
+R: ir-a, de-possession
+X: Voy al mercado. | I am going to the market. | al
+X: Vengo del trabajo. | I am coming from work. | del
+X: Llamo al médico. | I am calling the doctor. | al
+@ this-that | este · ese · aquel | this, that, that over there
+They agree with the noun: este libro, esta mesa, estos, estas. Ese is near you or just mentioned; aquel is far from us both.
+F: este, esta, estos, estas · ese, esa, esos, esas · aquel, aquella, aquellos, aquellas
+N: Esto, eso and aquello point at something without naming it: ¿Qué es esto?
+R: articles
+X: Este libro es muy bueno. | This book is very good. | Este
+X: ¿Cuánto cuesta esa camisa? | How much does that shirt cost? | esa
+X: ¿Qué es esto? | What is this? | esto
+@ gustar | me gusta · me gustan | I like
+Gustar means “to please”. What you like is the subject, and you are the one it pleases: me gusta el té is “tea pleases me”.
+F: me, te, le, nos, os, les + gusta + one thing or a verb · gustan + several things
+N: To say who, add a: A mi madre le gusta bailar. A mí también. A mí no.
+N: Encantar, doler, interesar, faltar and parecer work the same way.
+R: indirect-object, also-neither
+X: Me gusta la música. | I like music. | Me gusta
+X: ¿Te gustan los perros? | Do you like dogs? | gustan
+X: A Juan le gusta cocinar. | Juan likes to cook. | le gusta
+@ ir-a | voy a + infinitivo | going to do
+The everyday future: the present of ir, then a, then the verb.
+F: voy, vas, va, vamos, vais, van + a + infinitive
+N: Vamos a + verb is also “let's”: ¡Vamos a comer!
+R: future, contractions
+X: Voy a llamar a mi madre. | I am going to call my mother. | Voy a
+X: ¿Qué vas a hacer mañana? | What are you going to do tomorrow? | vas a
+X: Van a llegar tarde. | They are going to arrive late. | Van a
+@ want-can | quiero · puedo · necesito + infinitivo | want to, can, need to
+A second verb stays in the infinitive, with nothing in between: no “to” and no que, as long as one person does both.
+F: quiero, puedo, necesito, prefiero, sé + infinitive
+N: Poder is being able or allowed; saber is knowing how: No puedo nadar hoy, no sé nadar.
+N: ¿Me puede traer …? and quisiera … are the polite ways to ask.
+R: stem-change, querer-que
+X: Quiero aprender español. | I want to learn Spanish. | Quiero
+X: ¿Puedo entrar? | May I come in? | Puedo
+X: No sé nadar. | I can't swim. (I don't know how) | sé
+@ time | es la una · son las dos y media | telling the time
+Es la una for one o'clock, son las for every other hour. Then y and the minutes past, or menos and the minutes to.
+F: son las + hour + y + minutes · menos + minutes · y media · y cuarto · en punto
+N: “At” is a: a las ocho. Mornings and evenings: de la mañana, de la tarde, de la noche.
+N: Latin America often says faltan diez para las tres, or un cuarto para las tres.
+R: ser
+X: Son las tres y media. | It is half past three. | Son las
+X: Es la una. | It is one o'clock. | Es la
+X: La clase empieza a las nueve. | The class starts at nine. | a las
+@ because | porque · pero · y · o | because, but, and, or
+The words that join two halves.
+F: … porque … · … pero … · … y … · … o …
+N: Y becomes e before an i- sound: padre e hijo. O becomes u before an o- sound: siete u ocho.
+R: question-words
+X: No salgo porque llueve. | I'm not going out because it's raining. | porque
+X: Es caro, pero es bueno. | It is expensive, but it is good. | pero
+X: Hablo español e inglés. | I speak Spanish and English. | e inglés

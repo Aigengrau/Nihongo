@@ -1,0 +1,31 @@
+# id: 8wk9LgNpUd8
+# lv: A2
+# title: New Year in Colombia
+# topic: traditions
+
+{1:Cinco} {2:tradiciones} {3:para celebrar} {4:Año Nuevo} {5:en Colombia}.
+{1:Five} {2:traditions} {3:for celebrating} {4:New Year} {5:in Colombia}.
+
+{1:Pon} {2:estas espigas de trigo} {3:en la mesa} {4:para tener} {5:prosperidad} {6:y} {7:abundancia}.
+{1:Put} {2:these ears of wheat} {3:on the table} {4:to have} {5:prosperity} {6:and} {7:abundance}.
+
+¿{1:Quieres} {2:dinero}? {3:Si} {4:pones} {5:lentejas} {6:en tus bolsillos},
+{1:Do you want} {2:money}? {3:If} {4:you put} {5:lentils} {6:in your pockets},
+
+{1:vas a tener} {2:mucho} {3:el próximo año}.
+{1:you'll have} {2:lots} {3:next year}.
+
+{1:Y} {2:para} {3:un poquito de} {4:buena suerte}, {5:ponte} {6:ropa interior} {7:amarilla}.
+{1:And} {2:for} {3:a little} {4:good luck}, {5:put on} {7:yellow} {6:underwear}.
+
+{1:Si} {2:comes} {3:12 uvas} {4:un minuto} {5:antes de} {6:la medianoche},
+{1:If} {2:you eat} {3:12 grapes} {4:a minute} {5:before} {6:midnight},
+
+{1:puedes} {2:pedir} {3:12 deseos}, {4:uno} {5:por cada mes}. {6:Trata de} {7:no atorarte}.
+{1:you can} {2:make} {3:12 wishes}, {4:one} {5:for each month}. {6:Try} {7:not to choke}.
+
+{1:Dicen que} {2:si} {3:quieres} {4:viajar},
+{1:They say that} {2:if} {3:you want} {4:to travel},
+
+{1:debes} {2:correr} {3:por la calle} {4:con} {5:una maleta de viaje}. ¡{6:Feliz año}!
+{1:you should} {2:run} {3:down the street} {4:with} {5:a suitcase}. {6:Happy New Year}!

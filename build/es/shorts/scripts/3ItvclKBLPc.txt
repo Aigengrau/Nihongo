@@ -1,0 +1,46 @@
+# id: 3ItvclKBLPc
+# lv: B1
+# title: Where do the socks go?
+# topic: life's big questions
+
+{1:En el mundo} {2:hay} {3:gente} {4:que} {5:se preocupa por}, por {6:cosas} {7:importantes}.
+{1:In the world} {2:there are} {3:people} {4:who} {5:worry about} {7:important} {6:things}.
+
+¿{1:De dónde} {2:venimos}? ¿{3:A dónde} {4:vamos}?
+{1:Where} {2:do we come} {1:from}? {3:Where} {4:are we going}?
+
+¿{1:Existe} {2:la vida} {3:después de la muerte}? ¿{1:Existe} {4:Dios}?
+{1:Is there} {2:life} {3:after death}? {1:Does} {4:God} {1:exist}?
+
+¿{1:Cuál} {2:es} {3:el sentido} {4:de la vida}?
+{1:What} {2:is} {3:the meaning} {4:of life}?
+
+¿{1:Qué} {2:pasa} {3:dentro del frigorífico} {4:cuando} {5:se cierra} {6:la puerta}?
+{1:What} {2:happens} {3:inside the fridge} {4:when} {6:the door} {5:closes}?
+
+{1:Yo no}, {1:yo no} {2:me preocupo por}, por, por {3:esas cosas} {4:tan trascendentales}.
+{1:Not me}, {1:I don't} {2:worry about} {3:such} {4:profound} {3:things}.
+
+{1:Yo} {2:por lo que} {3:me preocupo} {4:es} {5:por}, {5:por} {6:esto}, {5:por} {6:esto}: {5:por} {7:mis calcetines}.
+{2:What} {1:I} {3:worry} {5:about} {4:is} {6:this}, {6:this}: {7:my socks}.
+
+{1:Cuando} {2:pongo la lavadora}, {3:siempre} {4:meto} {5:dos calcetines}, {6:el derecho} {7:y} {8:el izquierdo}.
+{1:When} {2:I do the washing}, {4:I} {3:always} {4:put in} {5:two socks}, {6:the right one} {7:and} {8:the left one}.
+
+{1:Pero}, {1:pero} {2:cuando} {3:abro} {4:la lavadora}, {5:solo} {6:hay} {7:uno}.
+{1:But}, {1:but} {2:when} {3:I open} {4:the washing machine}, {6:there's} {5:only} {7:one}.
+
+¿{1:Dónde} {2:está} {3:el otro calcetín}?
+{1:Where} {2:is} {3:the other sock}?
+
+{1:Yo no} {2:me preocupo} {3:por el misterio} {4:de la vida},
+{1:I don't} {2:worry} {3:about the mystery} {4:of life},
+
+{1:yo} {2:me preocupo} {3:por el misterio} {4:de los calcetines}.
+{1:I} {2:worry} {3:about the mystery} {4:of the socks}.
+
+{1:Tío}, ¿{2:dónde} {3:van}? ¿{2:Dónde} {3:van} {4:los calcetines}?
+{1:Man}, {2:where} {3:do they go}? {2:Where} {3:do} {4:the socks} {3:go}?
+
+{1:Y} {2:tú}, ¿{2:tú} {3:estás preocupado} {4:por algo}? ¿Eh?
+{1:And} {2:you}, {3:are} {2:you} {3:worried} {4:about something}? Eh?

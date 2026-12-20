@@ -72,7 +72,7 @@ export async function reader({ params, view, setChrome }) {
         <div><h2 style="font-size:17px">${esc(doc.title)}</h2>
           <p class="small faint">${esc(doc.subtitle || `${doc.lines.length} sentences`)}</p></div>
         <div class="row" style="gap:6px">
-          <button class="btn btn-sm" id="toggleFuri" aria-pressed="${showFuri}" aria-label="${esc(L.marks.title)}" ${L.attr}>${L.marks.button}</button>
+          ${L.marks.none ? '' : `<button class="btn btn-sm" id="toggleFuri" aria-pressed="${showFuri}" aria-label="${esc(L.marks.title)}" ${L.attr}>${L.marks.button}</button>`}
           <button class="btn btn-sm" id="toggleEn" aria-pressed="${showEn}">${showEn ? 'Hide EN' : 'Show EN'}</button>
         </div>
       </div>
@@ -102,7 +102,7 @@ export async function reader({ params, view, setChrome }) {
       }
     });
     view.querySelector('#toggleEn').addEventListener('click', () => { showEn = !showEn; render(); });
-    view.querySelector('#toggleFuri').addEventListener('click', () => { showFuri = !showFuri; render(); });
+    view.querySelector('#toggleFuri')?.addEventListener('click', () => { showFuri = !showFuri; render(); });
   };
   render();
 }

@@ -1,0 +1,268 @@
+## Ideas and argument
+abuso | abuse | n
+acontecimiento | event; happening | n
+afán | eagerness; zeal; desire | n
+alcance | scope; reach | n
+alternativa | alternative | n
+ámbito | field; sphere; scope | n
+análisis | analysis | n
+apogeo | peak; height | n
+argumento | argument; plot | n
+auge | boom; peak; rise | n
+azar | chance; fate | n
+barrera | barrier | n
+bienestar | welfare; well-being | n
+brecha | gap; breach | n
+carencia | lack; shortage | n
+certeza | certainty | n
+circunstancia | circumstance | n
+complejidad | complexity | n
+comprensión | understanding; comprehension | n
+compromiso | commitment; obligation | n
+concepto | concept | n
+conjunto | set; whole; group | n
+consenso | consensus | n
+contexto | context | n
+contradicción | contradiction | n
+creencia | belief | n
+criterio | criterion; judgement | n
+cuestión | question; matter; issue | n
+decepción | disappointment | n
+demanda | demand; lawsuit | n
+derrota | defeat | n
+desacuerdo | disagreement | n
+desastre | disaster | n
+desdén | disdain | n
+desenlace | outcome; ending | n
+desperdicio | waste | n
+destino | destination; fate; destiny | n
+dignidad | dignity | n
+dilema | dilemma | n
+disputa | dispute | n
+eje | axis; axle | n
+empeño | determination; effort | n
+enfoque | approach; focus | n
+ensayo | essay; rehearsal; test | n
+entorno | surroundings; environment | n
+equidad | fairness; equity | n
+escándalo | scandal | n
+esencia | essence | n
+estrategia | strategy | n
+ética | ethics | n
+evidencia | evidence | n
+expectativa | expectation | n
+fallo | mistake; failure; ruling | n
+fortaleza | strength; fortress | n
+hallazgo | finding; discovery | n
+hipótesis | hypothesis | n
+hito | milestone; landmark | n
+ideología | ideology | n
+incertidumbre | uncertainty | n
+ingenio | ingenuity; wit | n
+índice | index; rate | n
+índole | nature; kind | n
+infierno | hell | n
+injusticia | injustice | n
+intercambio | exchange | n
+lema | motto; slogan | n
+lógica | logic | n
+luto | mourning | n
+matiz | nuance; shade | n
+mérito | merit | n
+mito | myth | n
+nostalgia | nostalgia; homesickness | n
+obstáculo | obstacle | n
+olvido | oblivion; forgetting | n
+paradoja | paradox | n
+perspectiva | perspective; prospect | n
+pesimismo | pessimism | n
+polémica | controversy | n
+postura | position; stance; posture | n
+prejuicio | prejudice | n
+presupuesto | budget | n
+privilegio | privilege | n
+rasgo | feature; trait | n
+refrán | saying; proverb | n
+rencor | grudge; resentment | n
+rumbo | direction; course | n
+rumor | rumour | n
+sensatez | good sense | n
+sesgo | bias | n
+símbolo | symbol | n
+suceso | event; incident | n
+suposición | assumption; supposition | n
+temor | fear | n
+tendencia | tendency; trend | n
+término | term; end | n
+trampa | trap; trick | n
+trayectoria | career; path; trajectory | n
+umbral | threshold | n
+vergonzoso | shameful; embarrassing | adj
+vínculo | bond; link; tie | n
+virtud | virtue | n
+vigencia | validity | n
+## Law, money, work
+accionista | shareholder | n
+ahorro | saving | n
+bolsa de valores | stock exchange; stock market | phr
+cargo | position; post; charge | n
+competencia | competition; competence | n
+corrupción | corruption | n
+desigualdad | inequality | n
+despido | dismissal; layoff | n
+empresario | businessman; entrepreneur | n
+fraude | fraud | n
+funcionario | civil servant; official | n
+gestión | management | n
+hipoteca | mortgage | n
+ingreso | income; admission | n
+jornada | working day; day | n
+juicio | trial; judgement | n
+mano de obra | labour; workforce | phr
+monopolio | monopoly | n
+norma | rule; norm; standard | n
+patrimonio | heritage; assets | n
+plazo | deadline; term; instalment | n
+rentabilidad | profitability | n
+requisito | requirement | n
+sentencia | sentence (in court); ruling | n
+soborno | bribe; bribery | n
+subvención | subsidy; grant | n
+## What things are like
+abrumador | overwhelming | adj
+absoluto | absolute | adj
+abundante | abundant; plentiful | adj
+acogedor | cosy; welcoming | adj
+acertado | right; apt; wise | adj
+ambicioso | ambitious | adj
+ambiguo | ambiguous | adj
+arbitrario | arbitrary | adj
+astuto | cunning; astute | adj
+austero | austere | adj
+benévolo | benevolent; kind | adj
+brusco | abrupt; sudden | adj
+coherente | coherent; consistent | adj
+conmovedor | moving; touching | adj
+contundente | forceful; convincing | adj
+contradictorio | contradictory | adj
+controvertido | controversial | adj
+desgarrador | heartbreaking | adj
+despiadado | ruthless; merciless | adj
+efímero | ephemeral; fleeting | adj
+elocuente | eloquent | adj
+entrañable | endearing; beloved | adj
+equívoco | ambiguous; misleading | adj
+escéptico | sceptical | adj
+estéril | sterile; fruitless | adj
+exhaustivo | exhaustive; thorough | adj
+fiable | reliable; trustworthy | adj
+fugaz | fleeting; brief | adj
+idóneo | ideal; suitable | adj
+imparcial | impartial; unbiased | adj
+implacable | relentless; implacable | adj
+imprevisible | unpredictable | adj
+indiferente | indifferent | adj
+inevitable | inevitable; unavoidable | adj
+innato | innate | adj
+insólito | unusual; unheard-of | adj
+latente | latent | adj
+leal | loyal | adj
+letal | lethal; deadly | adj
+longevo | long-lived | adj
+lúcido | lucid; clear-headed | adj
+manso | tame; gentle; meek | adj
+mezquino | mean; petty | adj
+minucioso | meticulous; thorough | adj
+nocivo | harmful | adj
+notable | remarkable; notable | adj
+novedoso | novel; innovative | adj
+obsoleto | obsolete | adj
+perjudicial | harmful; damaging | adj
+pertinente | relevant; pertinent | adj
+precario | precarious | adj
+propenso | prone; inclined | adj
+próspero | prosperous | adj
+reacio | reluctant | adj
+relevante | relevant; important | adj
+riguroso | rigorous; strict | adj
+sagaz | shrewd | adj
+sobrio | sober; restrained | adj
+sutil | subtle | adj
+tenaz | tenacious; persistent | adj
+tenue | faint; dim | adj
+tosco | rough; crude | adj
+unánime | unanimous | adj
+vigente | in force; current | adj
+verosímil | plausible; believable | adj
+versátil | versatile | adj
+vulnerable | vulnerable | adj
+## Joining words and phrases
+a menos que | unless | phr
+a no ser que | unless | phr
+a raíz de | as a result of; following | phr
+ahora bien | now then; however | phr
+al fin y al cabo | after all; when all is said and done | phr
+asimismo | likewise; also | adv
+aparentemente | apparently; seemingly | adv
+con tal de que | provided that; as long as | phr
+conforme a | in accordance with | phr
+cabe destacar | it is worth noting | phr
+dado que | given that; since | phr
+de antemano | in advance; beforehand | phr
+de ahí que | hence; that is why | phr
+de modo que | so that; so | phr
+en absoluto | not at all | phr
+en aras de | for the sake of; in the interests of | phr
+en definitiva | in short; ultimately | phr
+en torno a | around; about | phr
+en virtud de | by virtue of; under | phr
+hasta cierto punto | to some extent; up to a point | phr
+llevar a cabo | to carry out | phr
+mejor dicho | or rather | phr
+ni siquiera | not even | phr
+pese a | despite; in spite of | phr
+poner de manifiesto | to make clear; to reveal | phr
+por ende | hence; therefore | phr
+por mucho que | however much; no matter how much | phr
+puesto que | since; given that | phr
+sobre todo | above all; especially | phr
+tal como | just as; such as | phr
+tan pronto como | as soon as | phr
+en cuanto | as soon as | phr
+echar a perder | to spoil; to ruin | phr
+hacer caso | to pay attention; to take notice | phr
+dar por sentado | to take for granted | phr
+tomar el pelo | to pull someone’s leg | phr
+meter la pata | to put one’s foot in it; to blunder | phr
+estar a punto de | to be about to | phr
+## Reading the papers and books
+alba | dawn | n
+aliento | breath; encouragement | n
+alma | soul | n
+amanecer | dawn; sunrise | n
+anochecer | nightfall; dusk | n
+bandera | flag | n
+bruma | mist | n
+cadena | chain; channel | n
+ceniza | ash | n
+cicatriz | scar | n
+dios | god | n
+escritura | writing; deed | n
+espíritu | spirit | n
+guion | script; hyphen | n
+hazaña | feat; exploit | n
+huérfano | orphan | n
+lazo | bow; tie; bond | n
+leyenda | legend; caption | n
+llanto | crying; weeping | n
+narrador | narrator | n
+portada | cover; front page | n
+prosa | prose | n
+relato | story; account | n
+rincón | corner; nook | n
+rostro | face | n
+semblante | countenance; look | n
+suspiro | sigh | n
+tinieblas | darkness | n
+titular | headline; holder | n
+verso | line of verse; verse | n

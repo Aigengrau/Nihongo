@@ -1,0 +1,162 @@
+@@ regions | Spanish from place to place | mapa | Twenty countries share one Spanish, and they understand each other. What changes is a few hundred everyday words, the word for “you”, and the music. This track puts four of them side by side: Spain, Mexico, Colombia and Argentina. Pick one to speak and learn to recognise the rest.
+STAGE s1 | The words that change most | A1 | The bus, the phone, the juice: things you need on the first day.
+STAGE s2 | How the grammar moves | A2 | Who “you” is, and what that does to the verb.
+STAGE s3 | Talking like the street | B1 | Cool, mate, money, work: the words people are proudest of.
+STAGE s4 | Listening for the accent | A2 | A few sounds tell you within a sentence where somebody is from.
+
+@ getting-around | s1 | transform | Getting around | One bus, four names.
+NOTE In Spain *coger* is the everyday verb for taking a bus. In Mexico and Argentina it is a crude word for sex, so say *tomar* there.
+COLS spain:Spain | mexico:Mexico | colombia:Colombia | argentina:Argentina
+- autobús | camión | bus | colectivo | bus | Camión is a lorry everywhere else. In Cuba and Puerto Rico the bus is *la guagua*.
+- coche | carro | carro | auto | car | All of them are understood everywhere.
+- conducir | manejar | manejar | manejar | to drive
+- coger | tomar | coger | tomar | to take (a bus, a taxi)
+- aparcar | estacionar | parquear | estacionar | to park
+- gasolina | gasolina | gasolina | nafta | petrol; gas
+- gasolinera | gasolinera | bomba | estación de servicio | petrol station; gas station
+- billete | boleto | tiquete | pasaje | ticket (bus, plane)
+- manzana | cuadra | cuadra | cuadra | block (of a street) | Manzana is also an apple.
+- acera | banqueta | andén | vereda | pavement; sidewalk
+- maleta | maleta | maleta | valija | suitcase
+
+@ at-home | s1 | transform | Around the house | What a flat is called depends on who rents it to you.
+COLS spain:Spain | mexico:Mexico | colombia:Colombia | argentina:Argentina
+- piso | departamento | apartamento | departamento | flat; apartment
+- habitación | recámara | alcoba | pieza | bedroom | Cuarto and dormitorio are understood everywhere.
+- ducha | regadera | ducha | ducha | shower
+- bañera | tina | tina | bañadera | bathtub
+- nevera | refrigerador | nevera | heladera | fridge
+- grifo | llave | llave | canilla | tap; faucet
+- armario | clóset | clóset | placard | wardrobe; closet
+- manta | cobija | cobija | frazada | blanket
+- bombilla | foco | bombillo | lamparita | light bulb
+- ascensor | elevador | ascensor | ascensor | lift; elevator
+- piscina | alberca | piscina | pileta | swimming pool
+
+@ things-you-carry | s1 | transform | Things you wear and carry | The phone in your pocket and the T-shirt on your back.
+COLS spain:Spain | mexico:Mexico | colombia:Colombia | argentina:Argentina
+- móvil | celular | celular | celular | mobile phone
+- ordenador | computadora | computador | computadora | computer
+- gafas | lentes | gafas | anteojos | glasses
+- camiseta | playera | camiseta | remera | T-shirt
+- chaqueta | chamarra | chaqueta | campera | jacket
+- jersey | suéter | saco | pulóver | jumper; sweater
+- vaqueros | pantalones de mezclilla | jeans | jeans | jeans
+- falda | falda | falda | pollera | skirt
+- calcetines | calcetines | medias | medias | socks
+- bolígrafo | pluma | esfero | birome | pen
+
+@ at-the-table | s1 | transform | Food and drink | The menu is where the map changes fastest.
+COLS spain:Spain | mexico:Mexico | colombia:Colombia | argentina:Argentina
+- zumo | jugo | jugo | jugo | juice
+- patata | papa | papa | papa | potato
+- aguacate | aguacate | aguacate | palta | avocado
+- melocotón | durazno | durazno | durazno | peach
+- fresa | fresa | fresa | frutilla | strawberry
+- piña | piña | piña | ananá | pineapple
+- plátano | plátano | banano | banana | banana
+- alubias | frijoles | fríjoles | porotos | beans
+- guisantes | chícharos | arvejas | arvejas | peas
+- judías verdes | ejotes | habichuelas | chauchas | green beans
+- mazorca | elote | mazorca | choclo | corn on the cob
+- guindilla | chile | ají | ají | chilli
+- cacahuete | cacahuate | maní | maní | peanut
+- mantequilla | mantequilla | mantequilla | manteca | butter | Elsewhere *manteca* is lard.
+- tarta | pastel | torta | torta | cake | In Mexico a *torta* is a sandwich.
+- palomitas | palomitas | crispetas | pochoclo | popcorn
+- pajita | popote | pitillo | pajita | drinking straw
+- camarero | mesero | mesero | mozo | waiter
+
+@ you-one | s2 | transform | “You”, to one friend | Spain, Mexico and most of Colombia say *tú*. Argentina, Uruguay and much of Central America say *vos*, with its own verb forms.
+NOTE The *vos* form is easy: take the infinitive, change its -r to -s and stress the end. hablar → hablás, tener → tenés, vivir → vivís.
+COLS spain:Spain | mexico:Mexico | argentina:Argentina
+- tú tienes | tú tienes | vos tenés | you have
+- tú puedes | tú puedes | vos podés | you can
+- tú quieres | tú quieres | vos querés | you want
+- tú eres | tú eres | vos sos | you are
+- tú sabes | tú sabes | vos sabés | you know
+- ven | ven | vení | come here
+- dime | dime | decime | tell me
+- mira | mira | mirá | look
+- siéntate | siéntate | sentate | sit down
+- ¿De dónde eres? | ¿De dónde eres? | ¿De dónde sos? | Where are you from?
+
+@ you-many | s2 | transform | “You”, to several people | Only Spain has a separate friendly plural. Everyone else says *ustedes*, to friends and strangers alike.
+COLS spain:Spain, to friends | america:All of Latin America
+- vosotros tenéis | ustedes tienen | you have
+- ¿Queréis comer? | ¿Quieren comer? | Do you want to eat?
+- ¿Dónde estáis? | ¿Dónde están? | Where are you?
+- ¿Vais al cine? | ¿Van al cine? | Are you going to the cinema?
+- venid | vengan | come here
+- sentaos | siéntense | sit down
+- vuestra casa | su casa | your house
+- Os quiero. | Los quiero. | I love you all.
+- ¿Cómo os llamáis? | ¿Cómo se llaman? | What are your names?
+
+@ just-now | s2 | transform | What happened today | Spain uses *he comido* for anything that still belongs to today. Most of America uses the plain past.
+COLS spain:Spain | america:Most of Latin America
+- Hoy he comido con Ana. | Hoy comí con Ana. | I had lunch with Ana today.
+- ¿Has visto mis llaves? | ¿Viste mis llaves? | Have you seen my keys?
+- Ya he terminado. | Ya terminé. | I've finished.
+- Esta mañana me he levantado tarde. | Esta mañana me levanté tarde. | I got up late this morning.
+- ¿Qué ha pasado? | ¿Qué pasó? | What happened?
+
+@ greetings | s3 | transform | Hi, what's up, okay | What friends say to each other at the door.
+COLS spain:Spain | mexico:Mexico | colombia:Colombia | argentina:Argentina
+- ¿Qué tal? | ¿Qué onda? | ¿Quiubo? | ¿Cómo andás? | What's up?; How's it going?
+- vale | órale | listo | dale | okay; all right
+- ¿Cómo? | ¿Mande? | ¿Señor? | ¿Cómo? | Sorry? (I didn't hear) | Mande is polite in Mexico, above all to older people.
+- tío | güey | parce | che | mate; dude | Between friends only. Che is mostly for getting someone's attention.
+- adiós | adiós | chao | chau | bye
+
+@ slang | s3 | transform | Cool, work, money | Say these with friends, not in a job interview.
+COLS spain:Spain | mexico:Mexico | colombia:Colombia | argentina:Argentina
+- guay | chido | chévere | copado | cool; great | Chévere is also heard in Venezuela, Peru, Ecuador and the Caribbean.
+- pasta | lana | plata | guita | money (slang) | Plata is the everyday word in most of South America.
+- curro | chamba | camello | laburo | work; job (slang)
+- chaval | chavo | pelado | pibe | kid; young guy
+- birra | chela | pola | birra | beer (slang)
+- resaca | cruda | guayabo | resaca | hangover
+- juerga | pachanga | rumba | joda | a night out; party | *Joda* is coarse: fine among friends, nowhere else.
+- majo | buena onda | querido | macanudo | nice; friendly (a person)
+
+@ right-now | s3 | phrases | When is “now”? | The smallest word with the widest range.
+- ahora mismo | right now | Everywhere. In Spain it can also mean “a moment ago”.
+- ahorita | right now; in a while; perhaps later | Mexico, Central America, Colombia. How soon depends on the voice.
+- ahoritita | this very second | Mexico. Doubling the ending makes it more serious.
+- ya | now; already | Alone and firm, it is the fastest “now” there is.
+- ya mismo | right away | Argentina and Colombia. In Puerto Rico and Ecuador it means “soon”.
+- luego | later; then | In Mexico *luego luego* is “immediately”.
+- en un rato | in a while | Understood everywhere.
+
+@ chile-and-caribbean | s3 | phrases | Chile, Peru, the Caribbean | A handful from the places this track leaves out.
+- ¿Cachái? | Get it? | Chile. From *cachar*, to catch on.
+- al tiro | right away | Chile.
+- la guagua | the baby; the bus | A baby in Chile, Peru and Ecuador. A bus in Cuba, Puerto Rico, the Dominican Republic and the Canary Islands.
+- el pololo | boyfriend | Chile. A girlfriend is *la polola*.
+- pata | mate; buddy | Peru.
+- chévere | cool; great | Venezuela, Colombia, Peru, Ecuador and the islands.
+- ¿Qué es la que hay? | What's up? | Puerto Rico.
+- asere | mate; friend | Cuba.
+- vaina | thing; thingummy | Colombia, Venezuela, the Dominican Republic. It stands for any noun at all.
+- pura vida | great; hello; you're welcome | Costa Rica's answer to everything.
+
+@ accents | s4 | transform | Six sounds to listen for | You need not imitate any of them. You do need to hear through them.
+COLS word:Word | place:Where | sound:What you hear
+- cielo, zapato | most of Spain | “th” as in *think* | sky, shoe | All of America, the Canaries and much of Andalusia say a plain s.
+- calle, yo | Buenos Aires, Montevideo | “sh”: ca-she, sho | street, I
+- calle, yo | most other places | like the y in *yes*, sometimes nearer a j | street, I
+- los amigos, esto | Caribbean, Andalusia, Chile | s turns into a breath or vanishes: loh amigo, ehto | the friends, this
+- cansado, hablado | Spain and the Caribbean, relaxed speech | the d goes: cansao, hablao | tired, spoken
+- jamón, gente | most of Spain | a hard scrape, like *loch* | ham, people
+- jamón, gente | Caribbean, Central America, Colombia | a soft English h | ham, people
+- puerta, amor | Puerto Rico, Cuba | r drifts towards l: puelta, amol | door, love
+- pan, también | Caribbean, Andalusia | a final n said at the back, like *ng* | bread, also
+
+@ false-friends-between | s4 | phrases | Harmless here, awkward there | Six words to know before you travel.
+- coger | to take | Normal in Spain. In Mexico, Argentina and several other countries it is crude. Say *tomar* or *agarrar*.
+- la concha | the shell | Crude in Argentina, Uruguay, Chile and Peru. In Spain it is even a woman's name.
+- ahora | now | In the Caribbean and much of South America it may well be “later”.
+- la torta | cake; sandwich; slap | Cake in Argentina and Colombia, a sandwich in Mexico, a slap in Spain.
+- tirar | to throw; to pull | On doors in Spain it is “pull”. In Colombia, Chile and Peru it is also slang for sex.
+- la polla | chick; pool bet | A betting pool in Chile and Colombia. Very crude in Spain.

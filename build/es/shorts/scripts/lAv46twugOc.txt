@@ -1,0 +1,55 @@
+# id: lAv46twugOc
+# lv: A2
+# title: How to ask for something politely
+# topic: being polite
+
+{1:Para} {2:pedir} {3:algo} {4:puedes decir} {5:«yo quiero»},
+{1:To} {2:ask for} {3:something}, {4:you can say} {5:“I want”},
+
+{1:«yo quería»}, {2:«yo querría»} {3:o} {4:«yo quisiera»}.
+{1:“I wanted”}, {2:“I would want”} {3:or} {4:“I would like”}.
+
+¿{1:Cuál} {2:es mejor} {3:usar}? {4:Pues} {5:depende}, {5:depende} {6:del contexto}.
+{1:Which} {2:is better} {3:to use}? {4:Well}, {5:it depends}, {5:it depends} {6:on the context}.
+
+{1:«Yo quiero»} {2:es} {3:un poco} {4:directo}. {5:Está bien}, {6:pero} {2:es} {3:un poco} {7:informal}.
+{1:“I want”} {2:is} {3:a bit} {4:direct}. {5:It's fine}, {6:but} {2:it's} {3:a bit} {7:informal}.
+
+{1:Lo puedes usar} {2:con amigos} {3:o} {4:con gente} {5:que} {6:conoces bien}.
+{1:You can use it} {2:with friends} {3:or} {4:with people} {5:that} {6:you know well}.
+
+Pepe, Pepe, {1:quiero}, {1:quiero} {2:un café} {3:con leche}, {4:por favor}.
+Pepe, Pepe, {1:I want}, {1:I want} {2:a coffee} {3:with milk}, {4:please}.
+
+{1:Si} {2:quieres} {3:ser} {4:un poco} {5:más educado}, {6:menos directo},
+{1:If} {2:you want} {3:to be} {4:a bit} {5:more polite}, {6:less direct},
+
+{1:entonces} {2:puedes usar} {3:«yo quería»}.
+{1:then} {2:you can use} {3:“I wanted”}.
+
+¿{1:Hay} {2:habitaciones} {3:libres} {4:en este hotel}? {5:Yo quería} {6:una habitación} {7:para dos noches}.
+{1:Are there} {2:rooms} {3:free} {4:in this hotel}? {5:I wanted} {6:a room} {7:for two nights}.
+
+{1:Y} {2:si} {3:quieres} {4:ser} {5:un poquito} {6:más formal},
+{1:And} {2:if} {3:you want} {4:to be} {5:a little} {6:more formal},
+
+{1:puedes usar} {2:«quisiera»} {3:o} {4:incluso} {5:«querría»}.
+{1:you can use} {2:“I would like”} {3:or} {4:even} {5:“I would want”}.
+
+Yo, hm, {1:si} {2:fuera posible}, {3:querría}, {3:querría} {4:hablar} {5:con mi profesor}.
+I, hm, {1:if} {2:it were possible}, {3:I would like}, {3:I would like} {4:to speak} {5:to my teacher}.
+
+{1:Yo quisiera}, {1:quisiera} {2:pedirle} {3:un favor}, {4:señor abogado}.
+{1:I would like}, {1:I would like} {2:to ask you} {3:a favour}, {4:sir}.
+
+{1:«Quisiera»} {2:o} {3:«querría»} {4:son} {5:demasiado} {6:formales}.
+{1:Quisiera} {2:or} {3:querría} {4:are} {5:too} {6:formal}.
+
+{1:A mí}, {2:el que} {3:más} {4:me gusta} {5:y} {2:el que} {6:yo} {3:más} {6:uso} {7:normalmente} {8:es} {9:«quería»}.
+{2:The one} {1:I} {4:like} {3:most} {5:and} {2:the one} {6:I use} {3:most} {7:normally} {8:is} {9:quería}.
+
+{1:«Quería»} {2:no es} {3:demasiado} {4:directo}, {2:no es} {3:demasiado} {5:agresivo}
+{1:Quería} {2:isn't} {3:too} {4:direct}, {2:it isn't} {3:too} {5:aggressive}
+
+{1:y} {2:tampoco} {3:es} {4:demasiado formal}. {5:«Quería»}. {6:Ese} {7:es} {8:el que} {9:yo usaría}.
+{1:and} {3:it is}{2:n't} {4:too formal} {2:either}. {5:Quería}. {6:That} {7:is} {8:the one} {9:I would use}.

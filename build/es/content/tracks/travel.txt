@@ -1,0 +1,126 @@
+@@ travel | Travel Spanish | viaje | Everything here works from Madrid to Santiago de Chile. Where a word changes on the way, the note says so. You will be answered fast, so each page has the questions you will hear as well as the ones you will ask.
+STAGE s1 | Arriving | A1 | Border, taxi, hotel.
+STAGE s2 | Eating and buying | A1 | Order, pay, bargain a little.
+STAGE s3 | Finding your way | A2 | Directions and transport.
+STAGE s4 | When something goes wrong | A2 | Not understanding, the doctor, the police.
+
+@ airport | s1 | phrases | Airport and border | Five questions, and short answers are fine.
+- ¿Cuál es el motivo de su viaje? | What is the purpose of your trip? | You will hear this one.
+- Estoy de vacaciones. | I'm on holiday.
+- Vengo por trabajo. | I'm here for work.
+- ¿Cuánto tiempo se queda? | How long are you staying? | You will hear this one.
+- Me quedo dos semanas. | I'm staying two weeks.
+- Aquí tiene mi pasaporte. | Here is my passport.
+- No tengo nada que declarar. | I have nothing to declare.
+- Mi maleta no ha llegado. | My suitcase hasn't arrived.
+- ¿Dónde puedo cambiar dinero? | Where can I change money?
+
+@ taxi | s1 | phrases | The taxi | Ask the price before you sit down, unless you see a meter.
+- ¿Cuánto cuesta ir al centro? | How much is it to the centre?
+- ¿Puede poner el taxímetro? | Can you put the meter on?
+- Lléveme a esta dirección, por favor. | Take me to this address, please.
+- Siga todo recto. | Go straight on. | In Latin America also *siga derecho*.
+- Gire a la izquierda. | Turn left. | In Latin America also *doble a la izquierda*.
+- Pare aquí, por favor. | Stop here, please.
+- ¿Me puede esperar cinco minutos? | Can you wait five minutes for me?
+- Quédese con el cambio. | Keep the change. | In Mexico and Argentina change is *el cambio* or *el vuelto*; in Spain, *la vuelta*.
+
+@ hotel | s1 | phrases | The hotel | From the front desk to the broken shower.
+- Tengo una reserva a nombre de … | I have a booking in the name of … | In Latin America also *una reservación*.
+- ¿Tienen una habitación libre para esta noche? | Do you have a room free for tonight?
+- Una habitación doble, con baño. | A double room, with a bathroom.
+- ¿El desayuno está incluido? | Is breakfast included?
+- ¿A qué hora hay que dejar la habitación? | What time do we have to leave the room?
+- ¿Cuál es la contraseña del wifi? | What is the wifi password?
+- No hay agua caliente. | There is no hot water.
+- El aire acondicionado no funciona. | The air conditioning doesn't work.
+- ¿Me puede dar otra toalla? | Can you give me another towel?
+- ¿Puedo dejar las maletas aquí? | Can I leave my bags here?
+
+@ asking-for | s2 | transform | Asking for things | One request in three tones. The middle one is right almost everywhere.
+COLS plain:Direct | polite:Friendly | formal:Very polite
+- Un café. | Un café, por favor. | ¿Me podría traer un café, por favor? | A coffee
+- La cuenta. | ¿Me trae la cuenta, por favor? | Cuando pueda, la cuenta, por favor. | The bill | Nobody brings it until you ask: it would look like throwing you out.
+- Agua. | ¿Me pone un agua? | ¿Sería tan amable de traerme un agua? | Some water | ¿Me pone…? is Spain. In Latin America say *¿Me da…?* or *¿Me regala…?* (Colombia).
+- Quiero este. | Me llevo este. | Quisiera llevarme este, por favor. | I want this one
+- Ayúdeme. | ¿Me ayuda, por favor? | ¿Le importaría ayudarme? | Help me
+- Más despacio. | ¿Puede hablar más despacio? | ¿Podría hablar un poco más despacio, por favor? | Speak more slowly
+
+@ restaurant | s2 | phrases | In the restaurant | Lunch is late and dinner is later, above all in Spain.
+- Una mesa para dos, por favor. | A table for two, please.
+- ¿Nos trae la carta? | Can you bring us the menu? | In Latin America also *el menú*. In Spain *el menú* is usually the set lunch.
+- ¿Qué me recomienda? | What do you recommend?
+- De primero, la sopa. | For the first course, the soup.
+- De segundo, el pescado. | For the main course, the fish.
+- ¿Qué lleva este plato? | What's in this dish?
+- Soy vegetariano. | I'm a vegetarian. | A woman says *vegetariana*.
+- Soy alérgico a los frutos secos. | I'm allergic to nuts. | A woman says *alérgica*.
+- Sin picante, por favor. | Not spicy, please. | In Mexico: *¿Pica mucho?*, “Is it very hot?”
+- ¡Que aproveche! | Enjoy your meal! | Spain. In Latin America: *¡Buen provecho!*
+- Estaba todo muy rico. | Everything was delicious.
+- ¿Se puede pagar con tarjeta? | Can I pay by card?
+- ¿Está incluido el servicio? | Is service included?
+
+@ shopping | s2 | phrases | Shops and markets | Say hello when you walk in. It matters more than your grammar.
+- Solo estoy mirando, gracias. | I'm just looking, thank you.
+- ¿Cuánto cuesta esto? | How much is this?
+- ¿Cuánto es en total? | How much is it altogether?
+- ¿Tiene una talla más grande? | Do you have a bigger size? | For shoes the size is *el número*.
+- ¿Me lo puedo probar? | Can I try it on?
+- Me queda pequeño. | It's too small for me.
+- Es demasiado caro. | It's too expensive.
+- ¿Me hace un descuento? | Can you give me a discount?
+- Me lo llevo. | I'll take it.
+- ¿Me da una bolsa? | Can I have a bag?
+- ¿Me da el recibo? | Can I have the receipt?
+- ¿Lo puedo devolver? | Can I return it?
+
+@ directions | s3 | phrases | Asking the way | Start with *perdone*. People will often walk part of the way with you.
+- Perdone, ¿dónde está la estación? | Excuse me, where is the station?
+- ¿Hay un cajero por aquí? | Is there a cash machine around here?
+- ¿Está lejos? | Is it far?
+- ¿Se puede ir andando? | Can you get there on foot? | In Latin America *caminando*.
+- Está a diez minutos. | It's ten minutes away.
+- La primera calle a la derecha. | The first street on the right.
+- Todo recto hasta el semáforo. | Straight on as far as the traffic light.
+- Está enfrente del banco. | It's opposite the bank.
+- Está al lado del museo. | It's next to the museum.
+- Me he perdido. | I'm lost. | In Latin America *me perdí* or *estoy perdido*.
+- ¿Me lo puede mostrar en el mapa? | Can you show me on the map?
+
+@ transport | s3 | phrases | Bus, train, metro | Say the place and how many, and you have a ticket.
+- Un billete para Toledo, por favor. | A ticket to Toledo, please. | *Boleto* in Mexico and Argentina.
+- ¿Solo ida o ida y vuelta? | One way or return? | You will hear this one. In Mexico: *¿sencillo o redondo?*
+- ¿A qué hora sale el próximo tren? | What time does the next train leave?
+- ¿De qué andén sale? | Which platform does it leave from?
+- ¿Este autobús va al centro? | Does this bus go to the centre?
+- ¿Hay que hacer transbordo? | Do I have to change?
+- ¿Cuál es la próxima parada? | What is the next stop?
+- ¿Me avisa cuando lleguemos? | Will you tell me when we get there?
+- ¿Está ocupado este asiento? | Is this seat taken?
+- El tren lleva retraso. | The train is running late.
+
+@ i-dont-understand | s4 | phrases | Keeping a conversation alive | Better than switching to English at the first bump.
+- Perdón, no le he entendido. | Sorry, I didn't understand you. | In Latin America *no le entendí*.
+- ¿Puede repetir, por favor? | Can you repeat that, please?
+- ¿Puede hablar más despacio? | Can you speak more slowly?
+- ¿Cómo se dice esto en español? | How do you say this in Spanish?
+- ¿Qué significa esta palabra? | What does this word mean?
+- ¿Cómo se escribe? | How do you write it?
+- ¿Me lo puede escribir? | Can you write it down for me?
+- Hablo un poco de español. | I speak a little Spanish.
+- Estoy aprendiendo. | I'm learning.
+
+@ emergency | s4 | phrases | Doctor, police, help | Short sentences, said loudly. The emergency number is 112 in Spain and 911 in Mexico and Argentina.
+- ¡Ayuda! | Help! | In Spain also *¡Socorro!*
+- ¡Llame a una ambulancia! | Call an ambulance!
+- Necesito un médico. | I need a doctor.
+- Me duele aquí. | It hurts here.
+- Me siento mal. | I feel ill.
+- Tengo fiebre. | I have a fever.
+- Soy alérgico a la penicilina. | I'm allergic to penicillin. | A woman says *alérgica*.
+- ¿Dónde hay una farmacia? | Where is there a chemist's?
+- Me han robado la cartera. | Someone has stolen my wallet. | In Latin America *me robaron la billetera*.
+- He perdido el pasaporte. | I've lost my passport. | In Latin America *perdí el pasaporte*.
+- Quiero poner una denuncia. | I want to report a crime.
+- ¡Cuidado! | Watch out!

@@ -1,0 +1,22 @@
+# id: 5SV1ilcggt0
+# lv: A1
+# title: Cutting a tomato
+# topic: cooking
+
+{1:Vamos a} {2:cortar} {3:el tomate} {4:con el cuchillo}.
+{1:We're going to} {2:cut} {3:the tomato} {4:with the knife}.
+
+{1:Vamos a} {2:cortar}.
+{1:We're going to} {2:cut it}.
+
+{1:Hay} {2:una pegatina}. {3:Tenía} {2:una pegatina} {4:el tomate}.
+{1:There's} {2:a sticker}. {4:The tomato} {3:had} {2:a sticker on it}.
+
+{1:Corto} {2:el tomate} {3:por la mitad}.
+{1:I cut} {2:the tomato} {3:in half}.
+
+{1:Si} {2:tienes prisa}, {3:puedes} {4:cortar} {5:el tomate} {6:en rodajas}.
+{1:If} {2:you're in a hurry}, {3:you can} {4:cut} {5:the tomato} {6:into slices}.
+
+{1:Esto es} {2:una rodaja}. {2:Una rodaja} {3:de tomate}.
+{1:This is} {2:a slice}. {2:A slice} {3:of tomato}.

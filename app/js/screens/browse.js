@@ -114,9 +114,9 @@ const P = L.script;
 const KANA_SETS = P.sets;
 const FIRST_SET = Object.keys(KANA_SETS)[0];
 const modeOf = (id) => P.modes.find((m) => m.id === id) || P.modes[0];
-const modeSeg = (script) => `<div class="seg" role="group" aria-label="Script">
+const modeSeg = (script) => (P.modes.length < 2 ? '' : `<div class="seg" role="group" aria-label="Script">
   ${P.modes.map((m) => `<button data-s="${m.id}" aria-pressed="${m.id === script}">${esc(m.label)}</button>`).join('')}
-</div>`;
+</div>`);
 const kanaQuizId = (script, set) => `kana:${script}:${set}`;
 
 export async function kana({ view, setChrome, signal }) {

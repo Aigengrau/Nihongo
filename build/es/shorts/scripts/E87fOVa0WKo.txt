@@ -1,0 +1,16 @@
+# id: E87fOVa0WKo
+# lv: B1
+# title: Everyone has their own taste
+# topic: opinions
+
+{1:Cada persona} {2:compara} {3:lo que} {4:ve}, {2:compara} {5:dos} {6:o} {7:más} {8:cosas}
+{1:Each person} {2:compares} {3:what} {4:they see}, {2:compares} {5:two} {6:or} {7:more} {8:things}
+
+{1:y}, {2:dependiendo de} {3:sus gustos}, {4:prefiere} {5:una cosa} {6:o} {7:la otra}.
+{1:and}, {2:depending on} {3:their tastes}, {4:prefers} {5:one thing} {6:or} {7:the other}.
+
+{1:Por ejemplo}, {2:yo prefiero} {3:películas} {4:de acción} {5:y} {6:de romance}
+{1:For example}, {2:I prefer} {4:action} {5:and} {6:romance} {3:films}
+
+{1:a} {2:películas} {3:de terror}, {4:pero} {5:hay} {6:personas} {7:que} {8:serán} {9:lo contrario}.
+{1:to} {3:horror} {2:films}, {4:but} {5:there are} {6:people} {7:who} {8:will be} {9:the opposite}.

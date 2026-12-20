@@ -81,7 +81,7 @@ function parseMarked(line, where) {
 }
 
 // Characters that carry no sound are skipped when matching against speech.
-const SILENT = /[\u064B-\u0652\u0670ـ،؛؟\s、。，．,.!?！？「」『』（）()…・〜~ー—\-:：;；"'“”‘’]/;
+const SILENT = /[¿¡«»\u064B-\u0652\u0670ـ،؛؟\s、。，．,.!?！？「」『』（）()…・〜~ー—\-:：;；"'“”‘’]/;
 const kataToHira = (c) => {
   const n = c.charCodeAt(0);
   return n >= 0x30a1 && n <= 0x30f6 ? String.fromCharCode(n - 0x60) : c;

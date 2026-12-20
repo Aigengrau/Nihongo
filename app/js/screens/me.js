@@ -231,14 +231,14 @@ export async function settings({ view, setChrome, signal }) {
         <div><div>Daily review cap</div><div class="small faint">Stops a backlog becoming unmanageable</div></div>
         <select id="cap" class="btn btn-sm">${[60, 120, 200, 400].map((n) => `<option ${n === reviewCap ? 'selected' : ''}>${n}</option>`).join('')}</select>
       </div>
-      <div class="switch" style="border-top:1px solid var(--line)">
+      ${L.marks.none ? '' : `<div class="switch" style="border-top:1px solid var(--line)">
         <div><div>${esc(L.marks.title)}</div><div class="small faint">${esc(L.marks.hint)}</div></div>
         <select id="furi" class="btn btn-sm">
           <option value="always" ${furi === 'always' ? 'selected' : ''}>Always</option>
           <option value="auto" ${furi === 'auto' ? 'selected' : ''}>On reveal</option>
           <option value="never" ${furi === 'never' ? 'selected' : ''}>Never</option>
         </select>
-      </div>
+      </div>`}
     </div>
 
     <h2 class="section-title">Reminders</h2>
@@ -508,7 +508,7 @@ export async function settings({ view, setChrome, signal }) {
   }));
   view.querySelector('#npd').addEventListener('change', (e) => store.setSetting('newPerDay', +e.target.value));
   view.querySelector('#cap').addEventListener('change', (e) => store.setSetting('reviewCap', +e.target.value));
-  view.querySelector('#furi').addEventListener('change', (e) => {
+  view.querySelector('#furi')?.addEventListener('change', (e) => {
     setAid(e.target.value);
     store.setSetting('furigana', e.target.value);
   });
@@ -572,7 +572,7 @@ export async function marked({ view, setChrome, signal }) {
   for (const r of rows) for (const t of r.t) (groups[t] ||= []).push(r);
 
   view.innerHTML = `
-    <p class="muted small">${rows.length} forms the app marks as casual or dialect.
+    <p class="muted small">${rows.length} forms the app marks as ${esc(L.register.kind || 'casual or dialect')}.
     ${on.size ? '' : '<b>Marking is currently off</b> — turn it on in Settings.'}</p>
     ${Object.entries(groups).map(([tag, list]) => `
       <h2 class="section-title">${register.badge(tag)} ${esc(register.LABELS[tag]?.name || tag)} · ${list.length}</h2>

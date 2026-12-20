@@ -1,0 +1,191 @@
+@ present-perfect | he hablado · has comido · ha visto | have done
+Haber and the past participle, which never changes here. For a past that still touches now: today, this week, ever, not yet.
+F: he, has, ha, hemos, habéis, han + -ado, -ido
+N: Irregular: hecho, dicho, visto, escrito, puesto, abierto, vuelto, muerto, roto, cubierto.
+N: In Spain it is also used for anything that happened today: Hoy he comido tarde. Most of Latin America says Hoy comí tarde.
+R: preterite, past-perfect
+X: ¿Has estado en Argentina? | Have you been to Argentina? | Has estado
+X: Todavía no he terminado. | I haven't finished yet. | he terminado
+X: Hemos visto esa película. | We have seen that film. | visto
+@ future | hablaré · comerás · vivirá | will do; I wonder
+Added to the whole infinitive, the same endings for every verb. In speech, voy a is commoner; this one is also how to guess about the present.
+F: infinitive + é, ás, á, emos, éis, án
+N: Twelve have a shortened stem: tendr-, vendr-, pondr-, saldr-, podr-, sabr-, querr-, habr-, har-, dir-, valdr-, cabr-.
+N: ¿Dónde estará? “Where can he be?” Serán las cinco “It must be about five”.
+R: ir-a, conditional
+X: Mañana lloverá en el norte. | Tomorrow it will rain in the north. | lloverá
+X: Te llamaré cuando llegue. | I will call you when I arrive. | llamaré
+X: ¿Quién será a esta hora? | Who can it be at this hour? | será
+@ conditional | hablaría · podría · me gustaría | would do
+The same stems as the future with the endings of -er imperfects. For what would happen, for advice, and for being polite.
+F: infinitive + ía, ías, ía, íamos, íais, ían
+N: Yo que tú … or yo en tu lugar … + conditional gives advice: “If I were you …”
+R: future, if-unreal
+X: Me gustaría viajar a Cuba. | I would like to travel to Cuba. | gustaría
+X: ¿Podría ayudarme? | Could you help me? | Podría
+X: Yo en tu lugar no iría. | In your place I wouldn't go. | iría
+@ subjunctive-form | hable · coma · tenga · vaya | the present subjunctive
+Another set of forms of the verb, for things that are wanted, doubted, felt or not yet real rather than simply stated. Take the “I” form, drop the -o, and swap the vowels.
+F: -ar: e, es, e, emos, éis, en · -er, -ir: a, as, a, amos, áis, an
+N: From tengo comes tenga, from hago haga, from conozco conozca.
+N: Six do not follow: sea (ser), esté (estar), vaya (ir), haya (haber), sepa (saber), dé (dar).
+R: querer-que, irregular-yo, ojala
+X: Espero que tengas suerte. | I hope you have luck. | tengas
+X: Quiero que vengas conmigo. | I want you to come with me. | vengas
+X: Ojalá sea verdad. | I hope it is true. | sea
+@ querer-que | quiero que + subjuntivo | want someone else to do it
+One person wants, another does: then que and the subjunctive. If it is the same person, the infinitive.
+F: querer, pedir, esperar, preferir, recomendar, permitir + que + subjunctive
+N: Quiero ir “I want to go” · Quiero que vayas “I want you to go”.
+R: subjunctive-form, want-can
+X: Quiero que me escuches. | I want you to listen to me. | escuches
+X: Mi madre prefiere que coma en casa. | My mother prefers me to eat at home. | coma
+X: Te pido que no digas nada. | I'm asking you not to say anything. | digas
+@ emotion-que | me alegro de que · siento que + subjuntivo | glad that, sorry that
+How you feel about something takes the subjunctive, even if it is a fact.
+F: me alegro de que, siento que, me molesta que, qué pena que + subjunctive
+R: querer-que, impersonal-que
+X: Me alegro de que estés aquí. | I'm glad you are here. | estés
+X: Siento que no puedas venir. | I'm sorry you can't come. | puedas
+X: Me molesta que fumen. | It bothers me that they smoke. | fumen
+@ doubt-que | creo que … · no creo que + subjuntivo | think, don't think
+Creo que states, so it takes the plain form. Deny or doubt it and the subjunctive comes.
+F: creo que + indicative · no creo que, dudo que, no es verdad que + subjunctive
+N: Quizás and tal vez take either, depending on how sure you are.
+R: subjunctive-form
+X: No creo que venga hoy. | I don't think he is coming today. | venga
+X: Creo que tienes razón. | I think you are right. | tienes
+X: Dudo que sea posible. | I doubt it is possible. | sea
+@ impersonal-que | es importante que + subjuntivo | it is important that
+A judgement on something takes the subjunctive; a statement that it is so does not.
+F: es importante, necesario, mejor, posible, normal, una pena + que + subjunctive · es verdad, es cierto, está claro + que + indicative
+N: In general, with nobody named, use the infinitive: Es importante dormir bien.
+R: doubt-que, emotion-que
+X: Es importante que duermas bien. | It is important that you sleep well. | duermas
+X: Es posible que llueva. | It may rain. | llueva
+X: Es verdad que trabaja mucho. | It is true that he works a lot. | trabaja
+@ ojala | ojalá + subjuntivo | if only; I hope
+From the Arabic for “God willing”. It always takes the subjunctive.
+F: ojalá (que) + present subjunctive “I hope” · + past subjunctive “if only”
+R: subjunctive-form, past-subjunctive
+X: Ojalá haga buen tiempo. | I hope the weather is good. | haga
+X: Ojalá no llueva mañana. | I hope it doesn't rain tomorrow. | llueva
+X: Ojalá tuviera más tiempo. | If only I had more time. | tuviera
+@ cuando-subj | cuando + subjuntivo | when (it happens, some day)
+After cuando, hasta que, en cuanto and tan pronto como, a future is put in the subjunctive, because it has not happened yet. Habits and the past stay plain.
+F: cuando + subjunctive (future) · cuando + indicative (habit, past)
+N: Never the future after cuando, unless it is a question: ¿Cuándo vendrás?
+R: antes-de-que, subjunctive-form
+X: Cuando llegues, llámame. | When you arrive, call me. | llegues
+X: Esperaré hasta que vuelvas. | I will wait until you come back. | vuelvas
+X: Cuando era joven, viajaba mucho. | When I was young, I travelled a lot. | era
+@ antes-de-que | antes de (que) · después de (que) | before, after
+With one person, de and the infinitive. With two, que and a verb — and antes de que always takes the subjunctive.
+F: antes de + infinitive · antes de que + subjunctive · después de + infinitive
+R: cuando-subj
+X: Lávate las manos antes de comer. | Wash your hands before eating. | antes de
+X: Vámonos antes de que llueva. | Let's go before it rains. | llueva
+X: Después de cenar, vimos una película. | After having dinner, we watched a film. | Después de
+@ in-order-to | para + infinitivo · para que + subjuntivo | in order to, so that
+F: para + infinitive (same person) · para que + subjunctive (someone else)
+The goal of one person is para and the infinitive; a goal for another is para que and the subjunctive.
+R: por-para, querer-que
+X: Te lo digo para que lo sepas. | I'm telling you so that you know. | sepas
+X: Trabajo para vivir. | I work to live. | para vivir
+X: Habla despacio para que te entiendan. | Speak slowly so that they understand you. | para que
+@ if-real | si + presente, futuro | if it happens
+An open condition: the present after si, then present, future or a command.
+F: si + present, + present, future, command
+N: Never the future, nor the present subjunctive, right after si.
+R: if-unreal
+X: Si llueve, me quedaré en casa. | If it rains, I will stay at home. | llueve
+X: Si tienes hambre, come algo. | If you are hungry, eat something. | tienes
+X: Si quieres, vamos juntos. | If you want, we'll go together. | Si quieres
+@ command-no | no hables · no comas · no vayas | don't do it
+A negative command is the subjunctive, for everyone. The pronoun goes back in front.
+F: no + (pronoun) + subjunctive
+N: Dímelo “tell me it” but No me lo digas “don't tell me it”.
+R: command-tu, subjunctive-form
+X: No hables tan rápido. | Don't talk so fast. | hables
+X: No te preocupes. | Don't worry. | preocupes
+X: No vayas solo. | Don't go alone. | vayas
+@ command-usted | hable · coma · pase · siéntese | telling someone politely
+The polite command, yes or no, is the subjunctive as well. With ustedes, add -n.
+F: subjunctive + (pronoun) · no + (pronoun) + subjunctive
+N: You will hear these everywhere you are a customer: pase, dígame, siéntese, firme aquí, no se preocupe.
+R: command-no, command-tu
+X: Pase, por favor. | Come in, please. | Pase
+X: Siéntese aquí, señora. | Sit here, madam. | Siéntese
+X: No se preocupen. | Don't worry. (to several people) | preocupen
+@ two-pronouns | me lo · te la · se lo | it to me, it to him
+Two pronouns together: the person first, then the thing. Le and les turn into se before lo, la, los, las.
+F: me, te, se, nos, os + lo, la, los, las + verb · verb + both, glued
+N: Le lo does not exist: Se lo di “I gave it to him”.
+N: Glued on, they need an accent: dámelo, decírselo, comprártelo.
+R: direct-object, indirect-object
+X: ¿El libro? Se lo di a Marta. | The book? I gave it to Marta. | Se lo
+X: ¿Me lo puedes explicar? | Can you explain it to me? | Me lo
+X: Voy a decírselo. | I am going to tell him. | decírselo
+@ relative | que · quien · donde · lo que | who, which, where, what
+Que covers people and things and can never be left out. After a preposition use quien for people, el que or la que for things. Lo que is “what, the thing that”.
+F: noun + que + verb · preposition + quien, el que · lo que + verb
+R: relative-cuyo
+X: La chica que vive aquí es médica. | The girl who lives here is a doctor. | que vive
+X: No entiendo lo que dices. | I don't understand what you are saying. | lo que
+X: Es la casa donde nací. | It is the house where I was born. | donde
+@ se-impersonal | se vende · se habla · se puede | one does; it is done
+With se and no one named, the verb is about people in general. On signs it is everywhere.
+F: se + verb (he, she) · se venden + plural noun
+N: ¿Cómo se dice …? ¿Se puede pagar con tarjeta? Se alquila. No se puede fumar.
+R: reflexive, passive
+X: Aquí se habla español. | Spanish is spoken here. | se habla
+X: ¿Se puede pagar con tarjeta? | Can one pay by card? | Se puede
+X: ¿Cómo se dice “book”? | How do you say “book”? | se dice
+@ accidental-se | se me olvidó · se me cayó | it slipped my mind
+When something goes wrong by itself, the thing is the subject and you are only the one it happened to.
+F: se + me, te, le, nos, les + verb (agrees with the thing)
+N: Se me cayó el vaso “I dropped the glass” — literally, it fell itself on me. Nobody is blamed.
+R: se-impersonal, gustar
+X: Se me olvidó tu nombre. | I forgot your name. | Se me
+X: Se le rompieron las gafas. | His glasses broke. | rompieron
+X: Se nos acabó el pan. | We have run out of bread. | Se nos
+@ seguir-gerund | seguir, ir, andar + -ando | still doing, gradually doing
+The -ando form goes with other verbs than estar, each with its own colour.
+F: seguir + gerund “still, go on” · ir + gerund “little by little” · andar + gerund “going around”
+R: present-progressive, llevar-time
+X: Sigo viviendo con mis padres. | I still live with my parents. | Sigo
+X: Va mejorando poco a poco. | It is getting better little by little. | mejorando
+X: ¿Sigues trabajando ahí? | Are you still working there? | trabajando
+@ llevar-time | llevo + tiempo + -ando | have been doing for
+The natural way to say how long something has been going on.
+F: llevar + time + gerund · llevar + time + sin + infinitive
+N: Ask with ¿Cuánto tiempo llevas …?
+R: hace-time, seguir-gerund
+X: Llevo tres años estudiando español. | I have been studying Spanish for three years. | Llevo
+X: Llevamos una hora esperando. | We have been waiting for an hour. | esperando
+X: Lleva dos días sin dormir. | He hasn't slept for two days. | Lleva
+@ past-perfect | había hablado · habías comido | had done
+The past before the past.
+F: había, habías, había, habíamos, habíais, habían + participle
+R: present-perfect, preterite
+X: Cuando llegué, ya se habían ido. | When I arrived, they had already left. | habían
+X: Nunca había visto el mar. | I had never seen the sea. | había visto
+X: Ya habíamos cenado. | We had already had dinner. | habíamos
+@ adverb-mente | -mente | -ly
+Put the adjective in the feminine and add -mente. Any accent stays.
+F: lenta → lentamente · rápida → rápidamente · fácil → fácilmente
+N: With two in a row only the last takes it: lenta y cuidadosamente.
+N: In speech con + noun is often lighter: con cuidado, con frecuencia.
+R: adjectives
+X: Habla lentamente, por favor. | Speak slowly, please. | lentamente
+X: Normalmente ceno a las nueve. | I normally have dinner at nine. | Normalmente
+X: Lo hizo perfectamente. | He did it perfectly. | perfectamente
+@ tu-usted | tú · usted · vos | which “you”?
+It depends on the country as much as on the person. Start with usted to older people and officials; they will tell you to change.
+F: tú tienes · vos tenés · usted tiene
+N: Spain goes to tú quickly. Colombia and Costa Rica use usted even with friends. Argentina and Uruguay say vos to everybody close.
+N: Tutear is “to call someone tú”: ¿Nos tuteamos? “Shall we say tú?”
+R: subject-pronouns, command-usted
+X: ¿Usted es el señor Gómez? | Are you Mr Gómez? | Usted
+X: Puedes tutearme. | You can call me tú. | tutearme
+X: ¿Vos sos de acá? | Are you from here? (Argentina) | sos

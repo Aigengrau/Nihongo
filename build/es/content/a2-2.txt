@@ -1,0 +1,258 @@
+## Out and about
+viaje | trip; journey | n
+vacaciones | holidays; vacation | n
+maleta | suitcase | n
+pasaporte | passport | n
+mapa | map | n
+frontera | border | n
+extranjero | foreign; foreigner | adj
+turista | tourist | n
+habitante | inhabitant | n
+barrio | neighbourhood | n
+centro | centre; downtown | n
+plaza | square (in a town); place | n
+esquina | corner | n
+puente | bridge | n
+camino | way; path; road | n
+carretera | road; highway | n
+semáforo | traffic light | n
+tráfico | traffic | n
+metro | underground; subway; metre | n
+parada | stop (bus, taxi) | n
+puerto | port; harbour | n
+barco | boat; ship | n
+moto | motorbike | n
+camión | lorry; truck | n
+gasolina | petrol; gasoline | n
+entrada | entrance; ticket | n
+salida | exit; departure | n
+museo | museum | n
+teatro | theatre | n
+cine | cinema; movie theatre | n
+biblioteca | library | n
+farmacia | pharmacy; chemist’s | n
+panadería | bakery | n
+librería | bookshop; bookstore | n
+policía | police; police officer | n
+ayuntamiento | town hall | n
+castillo | castle | n
+pueblo | village; town; people | n
+campo | countryside; field | n
+montaña | mountain | n
+río | river | n
+lago | lake | n
+isla | island | n
+bosque | forest; woods | n
+cielo | sky; heaven | n
+luna | moon | n
+estrella | star | n
+viento | wind | n
+nieve | snow | n
+nube | cloud | n
+tormenta | storm | n
+animal | animal | n
+pájaro | bird | n
+caballo | horse | n
+vaca | cow | n
+pez | fish (alive) | n
+ratón | mouse | n
+## Time and order
+fecha | date | n
+fin de semana | weekend | phr
+primavera | spring | n
+verano | summer | n
+otoño | autumn; fall | n
+invierno | winter | n
+siglo | century | n
+rato | while; short time | n
+momento | moment | n
+vez | time; occasion | n
+último | last; latest | adj
+próximo | next | adj
+pasado | past; last | adj
+temprano | early | adv
+pronto | soon | adv
+luego | later; then | adv
+entonces | then; so | adv
+todavía | still; yet | adv
+ya | already; now | adv
+a veces | sometimes | phr
+a menudo | often | phr
+casi | almost; nearly | adv
+quizás | perhaps; maybe | adv
+tal vez | maybe; perhaps | phr
+de repente | suddenly | phr
+durante | during; for | prep
+desde | from; since | prep
+hasta | until; up to | prep
+hacia | towards | prep
+entre | between; among | prep
+sobre | on; about; over | prep
+contra | against | prep
+según | according to | prep
+cuando | when | conj
+mientras | while | conj
+aunque | although; even though | conj
+como | like; as | conj
+segundo | second | adj
+tercero | third | adj
+medio | half; middle | adj
+mitad | half | n
+doble | double | adj
+## Where
+arriba | up; upstairs; above | adv
+abajo | down; downstairs; below | adv
+dentro | inside | adv
+fuera | outside; out | adv
+delante | in front; ahead | adv
+detrás | behind | adv
+encima | on top; above | adv
+debajo | underneath; below | adv
+enfrente | opposite; across | adv
+al lado | next to; beside | phr
+allá | over there | adv
+norte | north | n
+sur | south | n
+este | east | n
+oeste | west | n
+recto | straight | adj
+## People and work
+edad | age | n
+apellido | surname; last name | n
+dirección | address; direction | n
+novio | boyfriend; groom | n
+novia | girlfriend; bride | n
+marido | husband | n
+nieto | grandson; grandchild | n
+sobrino | nephew | n
+vecino | neighbour | n
+compañero | companion; colleague; classmate | n
+jefe | boss | n
+empresa | company; business | n
+empleo | job; employment | n
+abogado | lawyer | n
+enfermero | nurse | n
+dentista | dentist | n
+ingeniero | engineer | n
+cocinero | cook | n
+escritor | writer | n
+artista | artist | n
+actor | actor | n
+cantante | singer | n
+conductor | driver | n
+cliente | customer; client | n
+reunión | meeting | n
+examen | exam; test | n
+deberes | homework; duties | n
+tarea | task; homework | n
+error | mistake; error | n
+ejercicio | exercise | n
+lección | lesson | n
+curso | course; school year | n
+historia | history; story | n
+ejemplo | example | n
+juego | game | n
+deporte | sport | n
+fútbol | football; soccer | n
+partido | match; game; party (political) | n
+equipo | team; equipment | n
+pelota | ball | n
+fiesta | party; holiday | n
+canción | song | n
+guitarra | guitar | n
+## Body and health
+cuerpo | body | n
+brazo | arm | n
+pierna | leg | n
+dedo | finger; toe | n
+espalda | back (of the body) | n
+corazón | heart | n
+estómago | stomach | n
+nariz | nose | n
+oreja | ear | n
+diente | tooth | n
+cuello | neck | n
+rodilla | knee | n
+sangre | blood | n
+dolor | pain; ache | n
+fiebre | fever | n
+gripe | flu | n
+medicina | medicine | n
+pastilla | pill; tablet | n
+cita | appointment; date | n
+salud | health | n
+sueño | dream; sleep | n
+## Clothes
+abrigo | coat | n
+chaqueta | jacket | n
+falda | skirt | n
+camiseta | T-shirt | n
+calcetín | sock | n
+sombrero | hat | n
+gafas | glasses (Spain) | n
+bolsillo | pocket | n
+talla | size (clothes) | n
+paraguas | umbrella | n
+## What things are like
+mejor | better; best | adj
+peor | worse; worst | adj
+mayor | older; bigger; greatest | adj
+menor | younger; smaller; least | adj
+mismo | same; self | adj
+diferente | different | adj
+posible | possible | adj
+seguro | sure; safe | adj
+listo | ready; clever | adj
+ocupado | busy; occupied | adj
+libre | free | adj
+solo | alone; lonely | adj
+contento | happy; pleased; glad | adj
+nervioso | nervous | adj
+enojado | angry (Latin America) | adj
+enfadado | angry (Spain) | adj
+preocupado | worried | adj
+aburrido | boring; bored | adj
+divertido | fun; funny | adj
+interesante | interesting | adj
+simpático | nice; friendly | adj
+amable | kind; friendly | adj
+inteligente | intelligent; clever; smart | adj
+tonto | silly; stupid | adj
+guapo | handsome; good-looking | adj
+hermoso | beautiful | adj
+gordo | fat | adj
+delgado | thin; slim | adj
+fuerte | strong; loud | adj
+débil | weak | adj
+rápido | fast; quick | adj
+lento | slow | adj
+limpio | clean | adj
+sucio | dirty | adj
+seco | dry | adj
+pobre | poor | adj
+claro | clear; light | adj
+oscuro | dark | adj
+corto | short | adj
+ancho | wide | adj
+pesado | heavy; annoying | adj
+tranquilo | calm; quiet | adj
+peligroso | dangerous | adj
+famoso | famous | adj
+casado | married | adj
+soltero | single; unmarried | adj
+marrón | brown | adj
+gris | grey | adj
+rosa | pink; rose | adj
+cada | each; every | det
+ningún | no; none; not any | det
+algún | some; any | det
+varios | several | det
+demasiado | too; too much | adv
+bastante | quite; enough | adv
+tan | so; as | adv
+tanto | so much; so many | det
+juntos | together | adj
+alguien | someone; somebody; anyone | pron
+nadie | nobody; no one | pron
+despacio | slowly | adv
+tampoco | neither; not either | adv

@@ -1,0 +1,43 @@
+# id: jAT8OBNs4bk
+# lv: B2
+# title: Where does “vos” come from?
+# topic: history of Spanish
+
+¿{1:Por qué} {2:en Argentina} {3:se usa} {4:«vos»}? {5:Bueno}, {6:lo primero} {7:es que} {8:no es exclusivo} {9:de Argentina},
+{1:Why} {3:do people use} {4:vos} {2:in Argentina}? {5:Well}, {6:the first thing} {7:is that} {8:it isn't exclusive} {9:to Argentina},
+
+{1:se usa} {2:en muchos países} {3:de Latinoamérica} {4:y} {5:además} {6:hay} {7:de varios tipos},
+{1:it's used} {2:in many countries} {3:of Latin America}, {4:and} {5:besides}, {6:there are} {7:several kinds},
+
+{1:pero} {2:no vamos a entrar en eso} {3:ahora}, {4:porque}, {5:no nos vamos a engañar}, {6:el más famoso} {7:es} {8:el de Argentina}.
+{1:but} {2:we won't go into that} {3:now}, {4:because}, {5:let's not kid ourselves}, {6:the most famous} {7:is} {8:Argentina's}.
+
+{1:Bueno}, {1:pues} {2:el «vos»} {3:en latín} {4:era} {5:la segunda persona plural}, {6:como} {7:el «vosotros»} {8:ahora}.
+{1:Well}, {2:vos} {3:in Latin} {4:was} {5:the second person plural}, {6:like} {7:vosotros} {8:now}.
+
+{1:Luego}, {2:en la Edad Media}, {3:siguió} {4:con el mismo significado},
+{1:Then}, {2:in the Middle Ages}, {3:it kept} {4:the same meaning},
+
+{1:pero} {2:además} {3:se usaba} {4:como} {5:fórmula de cortesía}, {6:o sea}, {7:algo similar} {8:al «usted»} {9:de ahora}.
+{1:but} {2:also} {3:it was used} {4:as} {5:a polite form}, {6:that is}, {7:something similar} {8:to the usted} {9:of today}.
+
+¿{1:Qué} {2:pasa}? {3:Pues que} {4:con el tiempo} {5:se fue usando} {7:cada vez con más} {8:y} {7:con más} {9:gente},
+{1:What} {2:happens}? {3:Well}, {4:over time} {5:it came to be used} {7:with more} {8:and} {7:more} {9:people},
+
+{1:y} {2:se usaba} {3:tanto} {4:que} {5:al final} {6:dejó de ser} {7:una fórmula de cortesía}
+{1:and} {2:it was used} {3:so much} {4:that} {5:in the end} {6:it stopped being} {7:a polite form}
+
+{1:y} {2:se convirtió en} {3:una forma} {4:de uso general}.
+{1:and} {2:became} {3:a form} {4:in general use}.
+
+{1:En algunas zonas} {2:incluso} {3:conviven} {4:«tú», «vos» y «usted»} {5:en una escala diferente} {6:de formalidad},
+{1:In some areas} {4:tú, vos and usted} {2:even} {3:live side by side} {5:on a different scale} {6:of formality},
+
+{1:pero} {2:en otros sitios} {3:el «tú»} {4:directamente} {5:desapareció}, {6:que es} {7:lo que pasó} {8:en Argentina}.
+{1:but} {2:in other places} {3:tú} {4:simply} {5:disappeared}, {6:which is} {7:what happened} {8:in Argentina}.
+
+{1:Y} {2:una cosa} {3:muy interesante} {4:con el pronombre «vos»}
+{1:And} {2:a} {3:very interesting} {2:thing} {4:about the pronoun vos}
+
+{1:es que} {2:le acompañó} {3:el desgaste} {4:de su forma verbal}, {5:es decir}, {6:de} {7:«vos cantáis»} {8:pasamos a} {9:«vos cantás»}.
+{1:is that} {3:the wearing down} {4:of its verb form} {2:went along with it}, {5:that is}, {6:from} {7:vos cantáis} {8:we went to} {9:vos cantás}.

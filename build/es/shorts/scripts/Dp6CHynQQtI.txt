@@ -1,0 +1,34 @@
+# id: Dp6CHynQQtI
+# lv: B1
+# title: Turn on the light
+# topic: problems
+
+{1:A veces} {2:tenemos} {3:muchos problemas}, {4:preocupaciones}, {5:y} {6:no vemos} {7:la solución}.
+{1:Sometimes} {2:we have} {3:lots of problems}, {4:worries}, {5:and} {6:we don't see} {7:the solution}.
+
+{1:A veces} {2:tenemos} {3:la solución} {4:delante}, {5:delante de las narices}, {6:y} {7:no la vemos},
+{1:Sometimes} {2:we have} {3:the solution} {4:in front of us}, {5:right under our noses}, {6:and} {7:we don't see it},
+
+{1:porque} {2:lo vemos}, {2:lo vemos} {3:todo} {4:muy oscuro}, {5:muy negro}.
+{1:because} {2:we see}, {2:we see} {3:everything} {4:very dark}, {5:very black}.
+
+{1:Vivimos} {2:en la oscuridad}. {3:Enciende} {4:la luz}, {3:enciende} {4:la luz}.
+{1:We live} {2:in the dark}. {3:Turn on} {4:the light}, {3:turn on} {4:the light}.
+
+{1:Ya está}, ¿{2:ves}? {3:Con} {4:la luz} {5:encendida} {6:todo} {7:parece} {8:mejor}.
+{1:There}, {2:you see}? {3:With} {4:the light} {5:on}, {6:everything} {7:looks} {8:better}.
+
+{1:Enciende} {2:la luz}, {3:tío}, {1:enciende} {2:la luz}. {4:Dale} {5:al interruptor}.
+{1:Turn on} {2:the light}, {3:man}, {1:turn on} {2:the light}. {4:Flick} {5:the switch}.
+
+{1:Y} {2:cuando} {3:te vayas}, {2:cuando} {4:salgas} {5:de la habitación}, {6:apaga} {7:la luz}.
+{1:And} {2:when} {3:you go}, {2:when} {4:you leave} {5:the room}, {6:turn off} {7:the light}.
+
+{1:Dale} {2:al interruptor} {3:y} {4:apaga} {5:la luz}, {6:tío}.
+{1:Flick} {2:the switch} {3:and} {4:turn off} {5:the light}, {6:man}.
+
+{1:Enciende} {2:la luz}, {3:apaga} {2:la luz}. {1:Enciende} {2:la luz}, {3:apaga} {2:la luz}.
+{1:Turn on} {2:the light}, {3:turn off} {2:the light}. {1:Turn on} {2:the light}, {3:turn off} {2:the light}.
+
+{1:Ya está}, {2:tío}, {1:ya está}, {1:ya está}. {3:La vida} {4:es} {5:más fácil} {6:de lo que} {7:tú piensas}. ¡{8:Ay}!
+{1:That's it}, {2:man}, {1:that's it}, {1:that's it}. {3:Life} {4:is} {5:easier} {6:than} {7:you think}. {8:Ow}!

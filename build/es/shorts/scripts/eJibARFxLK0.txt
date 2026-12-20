@@ -1,0 +1,31 @@
+# id: eJibARFxLK0
+# lv: B1
+# title: In the lift with a neighbour
+# topic: small talk
+
+{1:Todos} {2:hemos estado} {3:alguna vez} {4:en un ascensor} {5:con un vecino}
+{2:We've} {1:all} {2:been} {4:in a lift} {3:at some point} {5:with a neighbour}
+
+{1:o} {2:con un extraño} {3:y} {4:se ha formado} {5:un silencio} {6:incómodo}.
+{1:or} {2:with a stranger} {3:and} {5:an} {6:awkward} {5:silence} {4:has set in}.
+
+{1:Para no hablar} {2:con el vecino}, {3:miras} {4:el teléfono}
+{1:So as not to talk} {2:to the neighbour}, {3:you look at} {4:your phone}
+
+{1:o}, {2:antes}, {3:cuando} {4:no había} {5:teléfonos}, {6:mirabas} {7:a la pared}.
+{1:or}, {2:before}, {3:when} {4:there were no} {5:phones}, {6:you looked} {7:at the wall}.
+
+{1:Pero} {2:a veces}, {3:en el ascensor}, {4:en vez de haber} {5:un silencio incómodo},
+{1:But} {2:sometimes}, {3:in the lift}, {4:instead of there being} {5:an awkward silence},
+
+{1:hay} {2:un tema de conversación} {3:y}, {4:mayoritariamente},
+{1:there is} {2:a topic of conversation} {3:and}, {4:mostly},
+
+{1:el tema de conversación} {2:es} {3:el tiempo}.
+{1:the topic of conversation} {2:is} {3:the weather}.
+
+¿{1:Por qué} {2:funciona} {3:tan bien}?
+{1:Why} {2:does it work} {3:so well}?
+
+{1:Porque} {2:el tiempo} {3:es} {4:un tema de conversación} {5:universal}.
+{1:Because} {2:the weather} {3:is} {4:a} {5:universal} {4:topic of conversation}.

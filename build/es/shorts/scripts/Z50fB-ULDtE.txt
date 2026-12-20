@@ -1,0 +1,34 @@
+# id: Z50fB-ULDtE
+# lv: B1
+# title: The man with the umbrella
+# topic: weather
+
+{1:Soy} {2:un hombre} {3:muy precavido}, eh. {4:He venido} {5:al parque}.
+{1:I'm} {3:a very cautious} {2:man}, eh. {4:I've come} {5:to the park}.
+
+{1:Hacía muy buen día} {2:y} {3:de pronto} {4:se ha puesto a} {5:llover}, eh, {4:se ha puesto a} {5:llover}.
+{1:It was a lovely day} {2:and} {3:suddenly} {4:it started} {5:raining}, eh, {4:it started} {5:raining}.
+
+{1:Está lloviendo} {2:un montón}. {3:Pero} {4:yo soy} {5:un hombre} {6:muy precavido}.
+{1:It's raining} {2:a lot}. {3:But} {4:I'm} {6:a very cautious} {5:man}.
+
+{1:Y} {2:soy} {3:el único}, {3:el único} {4:tío} {5:con paraguas}.
+{1:And} {2:I'm} {3:the only}, {3:the only} {4:guy} {5:with an umbrella}.
+
+{1:Me he traído}, {1:me he traído}, {1:me he traído} {2:el paraguas}
+{1:I've brought}, {1:I've brought}, {1:I've brought} {2:my umbrella}
+
+{1:y} {2:soy} {3:el único tío} {4:que} {5:tiene} {6:paraguas} {7:aquí} {8:en el parque}.
+{1:and} {2:I'm} {3:the only guy} {4:who} {5:has} {6:an umbrella} {7:here} {8:in the park}.
+
+{1:Todos los demás} {2:están} {3:en pantalones cortos}, {4:en camiseta} {5:y} {6:mojándose}.
+{1:Everyone else} {2:is} {3:in shorts}, {4:in a T-shirt} {5:and} {6:getting wet}.
+
+{1:Y} {2:yo}, {3:fíjate}, eh. {4:Hombre precavido} {5:vale}, {5:vale} {6:por dos}.
+{1:And} {2:me}, {3:look}, eh. {4:A cautious man} {5:is worth}, {5:is worth} {6:two}.
+
+{1:Es} {2:la primera vez} {3:que} {4:me pasa}, eh. {1:Es} {2:la primera vez} {3:que} {4:me pasa},
+{1:It's} {2:the first time} {3:that} {4:this has happened to me}, eh. {1:It's} {2:the first time} {3:that} {4:this has happened to me},
+
+{1:porque} {2:normalmente}, {2:normalmente} {3:me mojo}, {2:normalmente} me… {4:siempre} {5:me olvido} {6:del paraguas}.
+{1:because} {2:normally}, {2:normally} {3:I get wet}, {2:normally} I… {5:I} {4:always} {5:forget} {6:my umbrella}.

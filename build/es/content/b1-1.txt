@@ -1,0 +1,169 @@
+## Verbs
+aceptar | to accept | v
+acercarse | to approach; to come closer | v
+aconsejar | to advise | v
+acordarse | to remember | v
+acostumbrarse | to get used to | v
+admitir | to admit | v
+agradecer | to thank; to be grateful for | v
+ahorrar | to save (money, time) | v
+alcanzar | to reach; to catch up with | v
+alegrarse | to be glad | v
+alquilar | to rent | v
+añadir | to add | v
+apagar | to turn off; to put out | v
+aparecer | to appear | v
+apoyar | to support; to lean | v
+aprobar | to pass (an exam); to approve | v
+aprovechar | to make the most of; to take advantage of | v
+apuntar | to note down; to aim; to point | v
+arreglar | to fix; to repair; to arrange | v
+asustar | to frighten; to scare | v
+atender | to attend to; to serve; to pay attention | v
+aumentar | to increase | v
+avisar | to warn; to let know | v
+bastar | to be enough | v
+besar | to kiss | v
+borrar | to erase; to delete | v
+caer | to fall | v
+calentar | to heat; to warm up | v
+callarse | to be quiet; to shut up | v
+cargar | to load; to charge; to carry | v
+celebrar | to celebrate | v
+coger | to take; to catch (Spain) | v
+colgar | to hang; to hang up | v
+colocar | to place; to put | v
+comenzar | to begin; to start | v
+compartir | to share | v
+comprender | to understand | v
+comprobar | to check | v
+confiar | to trust | v
+conseguir | to get; to manage to | v
+considerar | to consider | v
+construir | to build | v
+continuar | to continue | v
+convencer | to convince; to persuade | v
+convertirse | to become; to turn into | v
+crear | to create | v
+crecer | to grow | v
+cubrir | to cover | v
+cuidar | to take care of; to look after | v
+cumplir | to fulfil; to keep (a promise); to turn (an age) | v
+darse cuenta | to realize; to notice | phr
+decidir | to decide | v
+dedicarse | to do for a living; to devote oneself | v
+demostrar | to prove; to show | v
+desaparecer | to disappear | v
+descubrir | to discover; to find out | v
+desear | to wish; to want | v
+despedirse | to say goodbye | v
+destruir | to destroy | v
+detener | to stop; to arrest | v
+devolver | to return; to give back | v
+dibujar | to draw | v
+discutir | to argue; to discuss | v
+disfrutar | to enjoy | v
+disculpar | to excuse; to forgive | v
+dudar | to doubt; to hesitate | v
+durar | to last | v
+echar | to throw; to pour; to throw out | v
+echar de menos | to miss (someone) | phr
+encantar | to delight (me encanta = I love it) | v
+encender | to turn on; to light | v
+enfadarse | to get angry (Spain) | v
+enojarse | to get angry (Latin America) | v
+engañar | to deceive; to cheat; to trick | v
+entregar | to hand over; to deliver; to hand in | v
+equivocarse | to make a mistake; to be wrong | v
+escapar | to escape | v
+esconder | to hide | v
+evitar | to avoid | v
+existir | to exist | v
+extrañar | to miss (someone, Latin America); to surprise | v
+faltar | to be missing; to be lacking | v
+felicitar | to congratulate | v
+firmar | to sign | v
+funcionar | to work; to function | v
+fumar | to smoke | v
+golpear | to hit; to knock | v
+gritar | to shout; to scream | v
+guardar | to keep; to put away; to save | v
+importar | to matter; to import | v
+imaginar | to imagine | v
+interesar | to interest | v
+irse | to leave; to go away | v
+jurar | to swear | v
+lanzar | to throw; to launch | v
+levantar | to lift; to raise | v
+llenar | to fill | v
+llover | to rain | v
+lograr | to achieve; to manage to | v
+luchar | to fight; to struggle | v
+matar | to kill | v
+mejorar | to improve; to get better | v
+mentir | to lie (not tell the truth) | v
+meter | to put in | v
+mover | to move | v
+mudarse | to move house; to move | v
+nevar | to snow | v
+notar | to notice | v
+obligar | to force; to oblige | v
+ocurrir | to happen; to occur | v
+odiar | to hate | v
+ofrecer | to offer | v
+oler | to smell | v
+opinar | to think; to have an opinion | v
+organizar | to organize | v
+pararse | to stop; to stand up (Latin America) | v
+pelear | to fight | v
+permitir | to allow; to permit | v
+pertenecer | to belong | v
+pintar | to paint | v
+practicar | to practise | v
+preparar | to prepare | v
+presentar | to introduce; to present | v
+prestar | to lend | v
+prohibir | to forbid; to ban; to prohibit | v
+prometer | to promise | v
+proponer | to propose; to suggest | v
+proteger | to protect | v
+publicar | to publish | v
+quejarse | to complain | v
+quemar | to burn | v
+realizar | to carry out; to make | v
+recoger | to pick up; to collect | v
+recomendar | to recommend | v
+reconocer | to recognize; to admit | v
+reducir | to reduce | v
+regalar | to give (as a present) | v
+regresar | to return; to go back; to come back | v
+relajarse | to relax | v
+repetir | to repeat | v
+reservar | to book; to reserve | v
+resolver | to solve; to resolve | v
+respetar | to respect | v
+respirar | to breathe | v
+resultar | to turn out; to result | v
+reunirse | to meet; to get together | v
+robar | to steal; to rob | v
+saltar | to jump | v
+saludar | to greet; to say hello | v
+salvar | to save; to rescue | v
+secar | to dry | v
+señalar | to point at; to point out | v
+servir | to serve; to be useful | v
+significar | to mean | v
+sorprender | to surprise | v
+soñar | to dream | v
+sufrir | to suffer | v
+suponer | to suppose | v
+tardar | to take (time); to be late | v
+temer | to fear; to be afraid | v
+tener que | to have to; must | phr
+tirar | to throw; to throw away; to pull | v
+traducir | to translate | v
+tratar | to try; to treat; to deal with | v
+unir | to join; to unite | v
+utilizar | to use | v
+valer | to be worth; to cost | v
+volar | to fly | v

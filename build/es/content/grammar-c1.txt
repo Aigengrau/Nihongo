@@ -1,0 +1,165 @@
+@ concessive-por | por más que · por mucho que · por muy … que | however much, no matter how
+F: por más que + verb · por mucho + noun + que · por muy + adjective + que
+With the subjunctive for what is unknown or makes no difference, the plain form for what is simply so.
+R: aunque
+X: Por más que lo intente, no lo consigo. | However hard I try, I can't do it. | Por más que
+X: Por muy caro que sea, lo compraré. | However expensive it is, I will buy it. | Por muy
+X: Por mucho que insistas, no iré. | However much you insist, I won't go. | insistas
+@ reduplicated | sea lo que sea · pase lo que pase | whatever it may be, come what may
+The subjunctive said twice, round a relative. It brushes every possibility aside.
+F: subjunctive + lo que, quien, donde, como + the same subjunctive
+R: concessive-por
+X: Pase lo que pase, estaré contigo. | Come what may, I will be with you. | Pase lo que pase
+X: Diga lo que diga, no le creo. | Whatever he says, I don't believe him. | Diga lo que diga
+X: Vayas donde vayas, te encontraré. | Wherever you go, I will find you. | donde vayas
+@ de-conditional | de + infinitivo · de haber + participio | if (formal)
+De with the infinitive replaces a whole si-clause, above all for what did not happen.
+F: de + infinitive · de haber + participle, habría …
+R: if-past
+X: De haberlo sabido, no habría venido. | Had I known, I wouldn't have come. | De haberlo sabido
+X: De seguir así, perderemos. | If we go on like this, we will lose. | De seguir
+X: De ser cierto, sería un escándalo. | If it is true, it would be a scandal. | De ser cierto
+@ gerund-clauses | -ando como oración | by doing, while doing, since
+A gerund alone stands for a whole clause of manner, cause or condition. It needs the same subject as the main verb.
+F: gerund + , main clause
+N: Using it for a consequence that comes later (“se cayó, muriendo al día siguiente”) is marked as a mistake.
+N: It cannot describe a noun: “a box containing …” is una caja que contiene …
+R: present-progressive, participle-clauses
+X: Viajando se aprende mucho. | One learns a lot by travelling. | Viajando
+X: Siendo tan joven, sabe demasiado. | For someone so young, he knows too much. | Siendo
+X: Salió corriendo de la casa. | He ran out of the house. | corriendo
+@ participle-clauses | terminada la reunión … | once it was finished
+A participle in front, agreeing with its noun, says that one thing was complete before the next. Pure written Spanish.
+F: (una vez) + participle + noun, main clause
+R: gerund-clauses
+X: Terminada la reunión, todos se marcharon. | Once the meeting was over, everyone left. | Terminada
+X: Una vez firmado el contrato, no hay vuelta atrás. | Once the contract is signed, there is no turning back. | firmado
+X: Dicho esto, sigamos. | That said, let us continue. | Dicho esto
+@ cleft | fue … quien · es aquí donde · lo que … es | it was … who
+To put one piece in the light, split the sentence with ser. The relative matches the piece: quien, donde, cuando, como.
+F: ser + piece + quien, el que, donde, cuando, como + rest · lo que + verb + ser + piece
+N: Latin America often uses que for all of them: Fue aquí que nos conocimos. In Spain that sounds foreign.
+R: relative, lo-neuter
+X: Fue él quien me lo contó. | It was he who told me. | quien
+X: Es aquí donde vivíamos. | It is here that we used to live. | donde
+X: Lo que necesito es descansar. | What I need is to rest. | Lo que necesito
+@ order | salió el sol · a Juan lo vi ayer | word order and the topic
+The order is free, and it means something: what is known comes first, the news comes last. If an object is put in front, a pronoun repeats it.
+F: verb + subject (the subject is the news) · object, + pronoun + verb
+R: direct-object
+X: Llegaron dos cartas. | Two letters arrived. | Llegaron
+X: A tu hermano lo vi ayer. | I saw your brother yesterday. | lo vi
+X: El pan ya lo compré. | I've already bought the bread. | ya lo
+@ ra-literary | hubiera podido · quisiera · pudiera | the -ra form instead of -ría
+With querer, poder, deber and haber the past subjunctive can stand for the conditional. It is polite in speech and elegant in writing.
+F: quisiera, pudiera, debiera, hubiera + …
+N: In older prose and in newspapers the -ra form is also a past perfect: el que fuera presidente “the former president”.
+R: past-subjunctive, conditional
+X: Quisiera hacerle una pregunta. | I would like to ask you a question. | Quisiera
+X: Hubiera sido mejor callar. | It would have been better to keep quiet. | Hubiera
+X: Debieras descansar más. | You really ought to rest more. | Debieras
+@ como-si | como si + -ra | as if
+Always the past subjunctive, whatever the tense of the main verb.
+F: como si + past subjunctive · como si hubiera + participle
+R: past-subjunctive
+X: Habla como si lo supiera todo. | He talks as if he knew everything. | supiera
+X: Me miró como si no me conociera. | She looked at me as if she didn't know me. | como si
+X: Actúa como si nada hubiera pasado. | He acts as if nothing had happened. | hubiera
+@ el-que-subj | el hecho de que · el que + subjuntivo | the fact that
+A whole clause made into a noun. As the subject it usually takes the subjunctive, even for a fact.
+F: el hecho de que, el que + subjunctive + verb
+R: emotion-que
+X: El hecho de que sea joven no importa. | The fact that he is young doesn't matter. | El hecho de que
+X: Me sorprende el hecho de que no llamara. | The fact that he didn't call surprises me. | llamara
+X: El que no quiera no tiene que venir. | Anyone who doesn't want to need not come. | El que
+@ no-because | no porque + subjuntivo, sino porque | not because … but because
+A reason that is turned down takes the subjunctive; the real one takes the plain form.
+F: no porque + subjunctive, sino porque + indicative · no es que + subjunctive
+R: sino, doubt-que
+X: No es que no quiera, es que no puedo. | It's not that I don't want to, it's that I can't. | quiera
+X: Lo hago no porque deba, sino porque quiero. | I do it not because I must, but because I want to. | deba
+X: No es que sea malo. | It's not that it's bad. | No es que
+@ dative-interest | se me fue · no me comas · me lo cuidas | the “me” of caring
+A pronoun with no job in the grammar, only a person who is touched by what happens.
+F: me, te, le, nos + verb
+N: Comerse, beberse, leerse: the extra se says that all of it was finished: Se comió la tarta entera.
+R: accidental-se, two-pronouns
+X: Se comió todo el pastel. | He ate up the whole cake. | Se comió
+X: Cuídamelo bien. | Take good care of it for me. | Cuídamelo
+X: No te me vayas. | Don't go leaving me. | te me
+@ se-le-formal | se le(s) + verbo · se ruega · se prohíbe | the voice of notices and letters
+Formal Spanish hides the one who speaks behind se and fixed formulas.
+F: se ruega, se prohíbe, se comunica + noun, infinitive, que + subjunctive
+N: Letters open with Estimado, Estimada and a colon, and close with Atentamente or Un cordial saludo.
+R: se-impersonal
+X: Se ruega no fumar. | You are requested not to smoke. | Se ruega
+X: Se prohíbe la entrada. | Entry is forbidden. | Se prohíbe
+X: Se les informa de que el vuelo está cancelado. | You are informed that the flight is cancelled. | Se les informa
+@ connectors-contrast | no obstante · ahora bien · en cambio · por el contrario | however, whereas
+Between sentences, set off with commas. Ahora bien brings a reservation; en cambio sets two things side by side; por el contrario turns one over.
+F: … . No obstante, … · … ; en cambio, …
+R: sino, connectors-order
+X: Es caro; no obstante, merece la pena. | It is expensive; nevertheless, it is worth it. | no obstante
+X: Yo madrugo; mi hermano, en cambio, duerme hasta tarde. | I get up early; my brother, on the other hand, sleeps late. | en cambio
+X: Es una buena idea. Ahora bien, ¿quién la paga? | It is a good idea. Now then, who is paying for it? | Ahora bien
+@ connectors-order | por un lado … por otro · en primer lugar · en definitiva | ordering an argument
+F: en primer lugar, … en segundo lugar, … por último, … en definitiva, …
+The bones of an essay or a talk. Asimismo adds, es decir rewords, en definitiva sums up.
+R: connectors-contrast
+X: Por un lado es cómodo; por otro, es caro. | On the one hand it is convenient; on the other, it is expensive. | Por un lado
+X: En primer lugar, gracias por venir. | First of all, thank you for coming. | En primer lugar
+X: En definitiva, hemos ganado. | In short, we have won. | En definitiva
+@ consequence | de ahí que + subj · de modo que · tan … que | hence, so that, so … that
+De ahí que takes the subjunctive although what follows is a fact. De modo que with the plain form is a result, with the subjunctive an aim.
+F: de ahí que + subjunctive · tan + adjective + que + indicative · tanto que
+R: cause-effect
+X: Estaba agotado; de ahí que no viniera. | He was exhausted; hence his not coming. | de ahí que
+X: Hacía tanto frío que nos fuimos. | It was so cold that we left. | tanto
+X: Es tan tímido que no habla con nadie. | He is so shy that he talks to nobody. | tan tímido
+@ nominal-style | la subida de los precios | the noun instead of the verb
+News and reports pack an action into a noun: “prices rose” becomes “the rise of prices”.
+F: subir → la subida · aumentar → el aumento · construir → la construcción · cerrar → el cierre
+N: Endings that do it: -ción, -miento, -aje, -ada, -ida, or just -o, -a, -e: el uso, la compra, el cierre.
+R: passive
+X: La subida de los precios preocupa a todos. | The rise in prices worries everyone. | La subida
+X: Exigen el cierre de la fábrica. | They are demanding the closure of the factory. | el cierre
+X: El aumento del paro es grave. | The increase in unemployment is serious. | El aumento
+@ word-building | des- · in- · re- · -ero · -dor · -eza | building words from words
+One root, many words. Learn the pieces and you can guess the family.
+F: des-, in- (im-, i-) “not, undo” · re- “again” · -ero, -dor, -ista “who does it” · -eza, -dad, -ez “-ness” · -oso “full of” · -ble “that can be”
+N: agua → aguacero, desaguar, acuático · pan → panadero, panadería, empanada.
+R: diminutives, nominal-style
+X: Es un problema inevitable. | It is an unavoidable problem. | inevitable
+X: El panadero se levanta a las tres. | The baker gets up at three. | panadero
+X: Tuve que deshacer la maleta. | I had to unpack the suitcase. | deshacer
+@ future-doubt | será · habrá sido · serían | guessing with the future
+The future guesses about now, the future perfect about what has just happened, the conditional about then.
+F: serán las ocho (now) · habrá salido (just now) · serían las ocho (then)
+R: future, conditional-perfect
+X: Serían las tres cuando llegó. | It must have been about three when he arrived. | Serían
+X: Tendrá unos cuarenta años. | He must be about forty. | Tendrá
+X: ¿Habrá olvidado la cita? | Could he have forgotten the appointment? | Habrá olvidado
+@ subjunctive-main | que te vaya bien · que pase | wishes and orders with que
+Que with the subjunctive, with no main verb, wishes something on someone or passes an order along.
+F: que + subjunctive
+N: Que te mejores “get well soon”, que aproveche “enjoy your meal”, que descanses “sleep well”, que en paz descanse “may he rest in peace”.
+R: ojala, command-usted
+X: ¡Que te vaya bien! | All the best! | vaya
+X: Que pase el siguiente. | Send in the next one. | Que pase
+X: ¡Que te mejores pronto! | Get well soon! | mejores
+@ voseo | vos tenés · vos sos · vení | talking like Buenos Aires
+From Argentina and Uruguay to Central America, vos replaces tú. The stress moves to the ending and the stem no longer breaks.
+F: hablás, comés, vivís · sos · command: hablá, comé, vení, decime
+N: The pronouns stay those of tú: Vos te llamás Ana. The possessive is tu.
+R: tu-usted, subject-pronouns
+X: ¿Vos tenés hermanos? | Do you have brothers or sisters? | tenés
+X: Decime la verdad. | Tell me the truth. | Decime
+X: ¿De dónde sos? | Where are you from? | sos
+@ proverbs | a quien madruga … · más vale … que | how proverbs are built
+Proverbs leave out articles and verbs, like balance and rhyme, and are quoted by their first half only.
+F: más vale A que B · quien + verb, verb · A falta de A, B
+N: People say just A quien madruga … and leave the rest to you.
+R: concessive-por
+X: Más vale tarde que nunca. | Better late than never. | Más vale
+X: Quien mucho abarca, poco aprieta. | Grasp all, lose all. | Quien mucho abarca
+X: No hay mal que por bien no venga. | Every cloud has a silver lining. | No hay mal

@@ -1,7 +1,7 @@
 // Today, Levels, and the per-level hub.
 import * as data from '../data.js';
 import * as store from '../store.js';
-import { esc, toast, openSheet, closeSheet } from '../ui.js';
+import { esc, prose, toast, openSheet, closeSheet } from '../ui.js';
 import { inventory, today as todayCounts, streak, newAllowance, remainingNew, enrollLevel, enrollKanji, stage, STAGES } from '../progress.js';
 import { readyCount } from './produce.js';
 import { L, LANGS, switchLang } from '../lang/index.js';
@@ -240,7 +240,7 @@ export async function levels({ view, setChrome }) {
       ${tracks.map((t) => `<a class="tile" href="#/track/${esc(t.id)}">
         <span class="tile-ico">${esc(t.icon)}</span>
         <span class="tile-main"><span class="tile-title">${esc(t.title)}</span>
-          <span class="tile-sub">${esc(t.blurb)}</span></span>
+          <span class="tile-sub">${prose(t.blurb)}</span></span>
         <span class="tile-end">${CHEV}</span></a>`).join('')}
     </div>
   `;

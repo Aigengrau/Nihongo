@@ -1,0 +1,22 @@
+# id: EyxFM71NMxE
+# lv: A1
+# title: My favourite drink
+# topic: food
+
+{1:Falta} {2:el Colacao}. {3:Cogemos} {4:la leche} {5:y} {6:el vaso}.
+{2:The Cola Cao} {1:is missing}. {3:We take} {4:the milk} {5:and} {6:the glass}.
+
+{1:Echamos} {2:leche} {3:en el vaso}, {4:en la taza}.
+{1:We pour} {2:milk} {3:into the glass}, {4:into the cup}.
+
+{1:Esto es} {2:una taza}, {2:una taza} {3:de cerámica}.
+{1:This is} {2:a cup}, {2:a} {3:ceramic} {2:cup}.
+
+{1:Y} {2:a la leche} {3:le echamos} {4:Colacao}.
+{1:And} {3:we add} {4:Cola Cao} {2:to the milk}.
+
+{1:A mí me gusta} {2:echar} {3:tres} {4:cucharadas} {5:de estas}.
+{1:I like} {2:to put in} {3:three} {5:of these} {4:spoonfuls}.
+
+{1:Una}, {2:dos} {3:y} {4:tres}.
+{1:One}, {2:two} {3:and} {4:three}.

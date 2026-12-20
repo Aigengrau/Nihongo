@@ -1,0 +1,155 @@
+# @ id | title | level | topic      then: Spanish | English
+@ my-day | Mi día | A1 | Daily life
+Me llamo Lucía y vivo en una ciudad grande. | My name is Lucía and I live in a big city.
+Trabajo en un hospital. Soy médica. | I work in a hospital. I am a doctor.
+Todos los días me levanto a las seis. | Every day I get up at six.
+Bebo un café y como pan con queso. | I drink a coffee and eat bread with cheese.
+Salgo de casa a las siete y tomo el autobús. | I leave home at seven and take the bus.
+En el hospital hablo con mucha gente. | At the hospital I talk to a lot of people.
+Por la tarde estoy muy cansada. | In the evening I am very tired.
+Mi esposo cocina y yo leo un libro. | My husband cooks and I read a book.
+A las once de la noche duermo. | At eleven at night I go to sleep.
+No es una vida fácil, pero me gusta. | It is not an easy life, but I like it.
+@ the-cat | El gato de la abuela | A1 | Family
+Mi abuela tiene un gato negro. | My grandmother has a black cat.
+El gato se llama Domingo. | The cat is called Sunday.
+Es muy grande y muy viejo. | He is very big and very old.
+Domingo duerme todo el día en la silla de la cocina. | Sunday sleeps all day on the kitchen chair.
+Hoy Domingo no está en la silla. | Today Sunday is not on the chair.
+¿Dónde está? Mi abuela mira en la habitación, en el baño y en el jardín. | Where is he? My grandmother looks in the bedroom, in the bathroom and in the garden.
+No está. Mi abuela está muy triste. | He is not there. My grandmother is very sad.
+Entonces abre la puerta de la nevera para beber agua. | Then she opens the door of the fridge to drink some water.
+El pollo de la cena no está. | The chicken for dinner is gone.
+Y debajo de la mesa hay un gato muy feliz. | And under the table there is a very happy cat.
+@ at-the-cafe | En el café | A1 | Food
+Hola, buenos días. ¿Qué quiere tomar? | Hello, good morning. What would you like to have?
+Buenos días. Quiero un café con leche, por favor. | Good morning. I want a coffee with milk, please.
+¿Grande o pequeño? | Large or small?
+Pequeño, gracias. ¿Hay algo de comer? | Small, thank you. Is there anything to eat?
+Sí, hay pan con tomate, huevos y fruta. | Yes, there is bread with tomato, eggs and fruit.
+Pan con tomate, entonces. ¿Cuánto es? | Bread with tomato, then. How much is it?
+Son cinco euros. | That is five euros.
+Perdón, ¿dónde está el baño? | Excuse me, where is the bathroom?
+Al fondo, a la derecha. | At the back, on the right.
+Muchas gracias. El café está muy bueno. | Thank you very much. The coffee is very good.
+@ lost-keys | Las llaves | A2 | Daily life
+Ayer perdí las llaves de mi casa. | Yesterday I lost the keys to my house.
+Salí del trabajo a las seis y fui al supermercado. | I left work at six and went to the supermarket.
+Cuando llegué a la puerta de mi casa, busqué en los bolsillos. | When I got to my front door, I looked in my pockets.
+No había nada. Busqué en la bolsa. Nada. | There was nothing. I looked in my bag. Nothing.
+Llovía y hacía mucho frío. | It was raining and it was very cold.
+Volví al supermercado y pregunté a todos. | I went back to the supermarket and asked everyone.
+Una chica me dijo que no sabía nada. | A girl told me that she knew nothing.
+Llamé a mi hermano, pero no contestó. | I called my brother, but he didn't answer.
+Entonces vino mi vecina, la señora Ruiz. | Then my neighbour came, Mrs Ruiz.
+«Muchacho», me dijo, «tus llaves están en la puerta. Están ahí desde esta mañana». | “Young man,” she told me, “your keys are in the door. They have been there since this morning.”
+@ the-market | El precio de un sombrero | A2 | Travel
+Elena estaba de vacaciones en Oaxaca. | Elena was on holiday in Oaxaca.
+En el mercado vio un sombrero muy bonito. | In the market she saw a very pretty hat.
+—¿Cuánto cuesta? —preguntó. | “How much is it?” she asked.
+—Quinientos pesos, señorita. | “Five hundred pesos, miss.”
+—Es demasiado caro. Le doy trescientos. | “That's too expensive. I'll give you three hundred.”
+El vendedor sonrió. Era un hombre viejo, de manos grandes. | The seller smiled. He was an old man with big hands.
+—Este sombrero lo hice yo. Tardé tres días. | “I made this hat myself. It took me three days.”
+Elena miró el sombrero otra vez. Luego sacó el dinero. | Elena looked at the hat again. Then she took out the money.
+—Tiene razón. Aquí tiene los quinientos. | “You're right. Here are the five hundred.”
+—Muchas gracias —dijo el hombre—. Y esta flor es un regalo. | “Thank you very much,” said the man. “And this flower is a present.”
+@ first-day | El primer día de clase | A2 | Learning
+El lunes empecé a estudiar español en una escuela de Madrid. | On Monday I started to study Spanish at a school in Madrid.
+En mi clase hay diez estudiantes de ocho países. | In my class there are ten students from eight countries.
+La profesora se llama Carmen y habla muy rápido. | The teacher is called Carmen and she speaks very fast.
+Al principio no entendí casi nada. | At first I understood almost nothing.
+Carmen me preguntó: «¿Estás casado?» | Carmen asked me: “Are you married?”
+Yo quería decir que estaba cansado, porque dormí muy poco. | I wanted to say that I was tired, because I slept very little.
+Así que contesté: «Sí, muy casado, desde el domingo». | So I answered: “Yes, very married, since Sunday.”
+Todos se rieron, y yo también. | Everyone laughed, and so did I.
+Ahora toda la clase me pregunta por mi esposa. | Now the whole class asks me about my wife.
+@ the-flight | El vuelo de las ocho | B1 | Travel
+El avión salía a las ocho, y a las siete y media todavía estábamos en el taxi. | The plane was leaving at eight, and at half past seven we were still in the taxi.
+—No se preocupe —dijo el conductor—. Yo conozco un camino. | “Don't worry,” said the driver. “I know a way.”
+El camino pasaba por un mercado, dos escuelas y el jardín de alguien. | The way went through a market, two schools and somebody's garden.
+Mi padre se agarraba al asiento con las dos manos y no decía nada. | My father was holding on to the seat with both hands and saying nothing.
+Llegamos al aeropuerto a las ocho menos diez y corrimos hasta la puerta. | We reached the airport at ten to eight and ran to the gate.
+—Lo siento —nos dijo una señora muy tranquila—, el vuelo tiene un retraso de cuatro horas. | “I'm sorry,” a very calm lady told us, “the flight has a delay of four hours.”
+Mi padre se sentó, respiró profundamente y por fin habló. | My father sat down, took a deep breath, and at last he spoke.
+—Si hubiera sabido eso, habría disfrutado del jardín. | “If I had known that, I would have enjoyed the garden.”
+@ the-recipe | La tortilla perfecta | B1 | Food
+Mi abuelo decía que la tortilla de patatas es una cosa muy seria. | My grandfather used to say that the potato omelette is a very serious matter.
+Primero hay que cortar las patatas, ni muy gruesas ni muy finas. | First you have to cut the potatoes, neither too thick nor too thin.
+Luego se fríen despacio, con mucho aceite y un poco de sal. | Then they are fried slowly, with a lot of oil and a little salt.
+La cebolla es un problema, porque media España la quiere y la otra media la odia. | The onion is a problem, because half of Spain wants it and the other half hates it.
+Después se mezclan las patatas con los huevos y se espera diez minutos. | Afterwards you mix the potatoes with the eggs and wait ten minutes.
+«Esperar es lo más difícil», decía él, «pero sin paciencia no hay tortilla». | “Waiting is the hardest part,” he used to say, “but without patience there is no tortilla.”
+Al final llega el momento del miedo: darle la vuelta con un plato. | In the end comes the moment of fear: turning it over with a plate.
+Ayer la hice yo solo por primera vez. La mitad se me cayó al suelo. | Yesterday I made it on my own for the first time. Half of it fell on the floor.
+La otra mitad estaba buenísima, y tenía cebolla. | The other half was delicious, and it had onion.
+@ the-letter | Una carta sin nombre | B1 | Mystery
+Cuando Marta abrió el buzón, encontró una carta sin nombre. | When Marta opened the mailbox, she found a letter without a name.
+Dentro solo había una frase: «Mañana a las cinco, en el banco del parque». | Inside there was only one sentence: “Tomorrow at five, on the bench in the park.”
+Marta pensó que era una broma, pero la curiosidad no la dejó dormir. | Marta thought it was a joke, but curiosity didn't let her sleep.
+Al día siguiente fue al parque y se sentó en el único banco libre. | The next day she went to the park and sat down on the only free bench.
+A las cinco llegó un hombre mayor con un perro pequeño. | At five an older man arrived with a small dog.
+—¿Usted también recibió una carta? —le preguntó él. | “Did you get a letter too?” he asked her.
+Pronto llegaron cuatro personas más, todas con el mismo papel en la mano. | Soon four more people arrived, all with the same paper in their hand.
+Vivían en el mismo edificio desde hacía años y nunca habían hablado. | They had lived in the same building for years and had never talked.
+Nadie supo quién escribió las cartas, aunque la niña del tercero sonreía mucho. | Nobody found out who wrote the letters, although the little girl from the third floor was smiling a lot.
+Ahora se reúnen allí todos los jueves. | Now they meet there every Thursday.
+@ the-interview | La entrevista de trabajo | B2 | Work
+Daniel llevaba seis meses buscando trabajo cuando por fin lo llamaron para una entrevista. | Daniel had been looking for work for six months when at last they called him for an interview.
+Se puso su único traje, que le quedaba un poco estrecho, y salió con tiempo de sobra. | He put on his only suit, which was a little tight on him, and left with time to spare.
+En el ascensor se encontró con una mujer cargada de cajas que no podía apretar el botón. | In the lift he met a woman loaded with boxes who couldn't press the button.
+—¿A qué piso va? Déjeme que la ayude —le dijo. | “Which floor are you going to? Let me help you,” he said to her.
+Subieron juntos, dejaron las cajas en un despacho y él llegó tarde a su cita. | They went up together, left the boxes in an office, and he arrived late for his appointment.
+—Lamento el retraso —explicó, nervioso—, es que estaba ayudando a una señora. | “I'm sorry about the delay,” he explained nervously, “it's just that I was helping a lady.”
+El director miró el reloj sin demasiado interés y le hizo cuatro preguntas. | The director looked at the clock without much interest and asked him four questions.
+Daniel ya se daba por vencido cuando se abrió la puerta y entró la mujer de las cajas. | Daniel was already giving up when the door opened and the woman with the boxes came in.
+—Ah, veo que ya conoces a nuestro candidato —dijo ella, y se sentó en la silla de la presidenta. | “Ah, I see you've already met our candidate,” she said, and sat down in the president's chair.
+@ the-village | El pueblo que se quedó sin gente | B2 | Society
+En invierno solo doce personas viven en Valdeolmos. | In winter only twelve people live in Valdeolmos.
+Hace cincuenta años había una escuela, dos bares y un médico que venía a caballo. | Fifty years ago there was a school, two bars and a doctor who came on horseback.
+Los jóvenes se fueron a la ciudad, y con ellos se fue el ruido. | The young people left for the city, and the noise left with them.
+«Aquí no falta espacio, lo que falta es futuro», dice Aurora, que tiene ochenta y tres años. | “There's no lack of space here; what's lacking is a future,” says Aurora, who is eighty-three.
+Sin embargo, el año pasado ocurrió algo que nadie esperaba. | However, last year something happened that nobody expected.
+Una pareja de Barcelona compró la casa vieja de la plaza y abrió una panadería. | A couple from Barcelona bought the old house on the square and opened a bakery.
+Al principio los vecinos desconfiaban: ¿quién iba a comprar tanto pan? | At first the neighbours were distrustful: who was going to buy so much bread?
+Ahora vienen de cinco pueblos cercanos, y los domingos hay que hacer cola. | Now people come from five nearby villages, and on Sundays you have to queue.
+Aurora ha vuelto a oír niños en la calle, y dice que con eso le basta. | Aurora has heard children in the street again, and she says that is enough for her.
+@ the-translator | Palabras que no se dejan traducir | B2 | Language
+Hay palabras que viajan mal. | There are words that travel badly.
+Un traductor español me contó que pasó tres días buscando cómo decir «sobremesa» en inglés. | A Spanish translator told me he spent three days looking for a way to say “sobremesa” in English.
+La sobremesa es el rato que pasamos en la mesa, hablando, cuando ya hemos terminado de comer. | The sobremesa is the time we spend at the table, talking, when we have already finished eating.
+No es la comida ni el café: es no tener prisa. | It isn't the meal or the coffee: it is not being in a hurry.
+«Madrugada» tampoco es fácil, porque es de noche y ya es mañana. | “Madrugada” is not easy either, because it is night and it is already morning.
+Y «estrenar» significa usar algo por primera vez, con la alegría de lo nuevo. | And “estrenar” means to use something for the first time, with the joy of what is new.
+El inglés lo dice en ocho palabras; el español, en una. | English says it in eight words; Spanish, in one.
+Al final, el traductor escribió una nota al pie de la página. | In the end, the translator wrote a note at the foot of the page.
+Decía: «Quédese sentado un poco más». | It said: “Stay sitting a little longer.”
+@ the-clockmaker | El relojero | C1 | Literary
+Don Anselmo llevaba cuarenta años arreglando el tiempo de los demás. | Don Anselmo had spent forty years mending other people's time.
+En su taller, apenas más ancho que un pasillo, latían doscientos relojes, y no había dos que coincidieran. | In his workshop, hardly wider than a corridor, two hundred clocks were beating, and no two of them agreed.
+«La puntualidad es una superstición», solía decir mientras limpiaba una rueda diminuta. | “Punctuality is a superstition,” he used to say while he cleaned a tiny wheel.
+Una tarde de noviembre entró una muchacha con un reloj de bolsillo envuelto en un pañuelo. | One November afternoon a girl came in with a pocket watch wrapped in a handkerchief.
+—Era de mi padre. Se paró el día en que murió, y no sé si quiero que vuelva a andar. | “It was my father's. It stopped the day he died, and I don't know whether I want it to go again.”
+El relojero lo abrió con una delicadeza insólita y permaneció largo rato en silencio. | The watchmaker opened it with unusual delicacy and remained silent for a long while.
+—No está roto —dijo al fin—. Nadie le ha dado cuerda. | “It isn't broken,” he said at last. “Nobody has wound it.”
+La muchacha se echó a reír, y luego, sin transición, a llorar. | The girl burst out laughing, and then, without transition, crying.
+Cuando se marchó, por primera vez en cuarenta años, todos los relojes dieron la hora a la vez. | When she left, for the first time in forty years, all the clocks struck the hour at once.
+@ on-noise | Elogio del silencio | C1 | Essay
+Vivimos rodeados de un ruido que ya ni siquiera percibimos. | We live surrounded by a noise that we no longer even notice.
+No me refiero únicamente al tráfico, sino a esa conversación perpetua que llevamos en el bolsillo. | I am not referring only to the traffic, but to that perpetual conversation we carry in our pocket.
+Se nos ha convencido de que callar equivale a no tener nada que decir. | We have been persuaded that keeping quiet amounts to having nothing to say.
+Ahora bien, cualquiera que haya escuchado de verdad sabe que ocurre exactamente lo contrario. | And yet anyone who has really listened knows that exactly the opposite is the case.
+El silencio no es un vacío, sino un espacio en el que las palabras adquieren peso. | Silence is not a void but a space in which words acquire weight.
+Quien teme la pausa acaba por temer también la respuesta. | Whoever fears the pause ends up fearing the answer too.
+De ahí que las mejores conversaciones estén llenas de huecos. | Hence the best conversations are full of gaps.
+No propongo que huyamos al monte, por muy tentador que resulte. | I am not proposing that we flee to the hills, however tempting that may be.
+Bastaría con que, de vez en cuando, dejáramos que alguien terminara su frase. | It would be enough if, from time to time, we let someone finish their sentence.
+@ the-sea | Lo que trajo el mar | C1 | Literary
+Aquella mañana el mar amaneció tan quieto que los pescadores desconfiaron de él. | That morning the sea dawned so still that the fishermen distrusted it.
+Sobre la arena, entre algas y maderas podridas, había una puerta. | On the sand, among seaweed and rotten wood, there was a door.
+No los restos de una puerta, sino una puerta entera, con su marco, su cerradura y su pintura azul. | Not the remains of a door but a whole door, with its frame, its lock and its blue paint.
+El alcalde sostuvo que pertenecía a algún barco hundido; el cura prefirió no pronunciarse. | The mayor maintained that it belonged to some sunken ship; the priest preferred not to comment.
+Durante semanas nadie se atrevió a tocarla, aunque todos encontraban algún pretexto para pasar por allí. | For weeks nobody dared touch it, although everyone found some pretext for passing by.
+Fue una niña quien, harta de tanta prudencia, giró el picaporte y la abrió. | It was a little girl who, fed up with so much caution, turned the handle and opened it.
+Al otro lado, como era de esperar, estaba el mar. | On the other side, as was to be expected, was the sea.
+Pero juraría que olía de otra manera, y que la luz no era la nuestra. | But I would swear that it smelled different, and that the light was not ours.

@@ -1,0 +1,179 @@
+@@ numbers | Numbers, dates and prices | cifra | Spanish numbers are regular once you are past fifteen. What trips people up is speed: a price, a phone number and a date, each said once. Practise these until they need no thought.
+STAGE s1 | Nought to a hundred | A1 | The names, and where the *y* goes.
+STAGE s2 | Time, dates, money | A1 | Where you will meet numbers every day.
+STAGE s3 | Counting and measuring | A2 | First, second, half, a dozen, a couple.
+STAGE s4 | Large numbers | B1 | Hundreds that agree, years, percentages, sums.
+
+@ digits | s1 | transform | Nought to fifteen | Sixteen names to learn by heart. Everything after is built from them.
+COLS digit:Digit | word:Word
+- 0 | cero | zero
+- 1 | uno | one | *Un* before a masculine noun, *una* before a feminine one: un café, una mesa.
+- 2 | dos | two
+- 3 | tres | three
+- 4 | cuatro | four
+- 5 | cinco | five
+- 6 | seis | six
+- 7 | siete | seven
+- 8 | ocho | eight
+- 9 | nueve | nine
+- 10 | diez | ten
+- 11 | once | eleven
+- 12 | doce | twelve
+- 13 | trece | thirteen
+- 14 | catorce | fourteen
+- 15 | quince | fifteen
+
+@ teens | s1 | transform | Sixteen to twenty-nine | “Ten and six”, run together into one word.
+NOTE From 16 to 29 it is one word, from 31 on it is three: *veintiuno*, but *treinta y uno*.
+COLS digit:Digit | word:Word
+- 16 | dieciséis | sixteen
+- 17 | diecisiete | seventeen
+- 18 | dieciocho | eighteen
+- 19 | diecinueve | nineteen
+- 20 | veinte | twenty
+- 21 | veintiuno | twenty-one | veintiún años, veintiuna casas
+- 22 | veintidós | twenty-two
+- 23 | veintitrés | twenty-three
+- 26 | veintiséis | twenty-six
+- 29 | veintinueve | twenty-nine
+
+@ tens | s1 | transform | The tens | 60 and 70 are the pair to keep apart: *sesenta* has the s of *seis*, *setenta* the t of *siete*.
+COLS digit:Digit | word:Word
+- 30 | treinta | thirty
+- 31 | treinta y uno | thirty-one
+- 40 | cuarenta | forty
+- 45 | cuarenta y cinco | forty-five
+- 50 | cincuenta | fifty
+- 60 | sesenta | sixty
+- 67 | sesenta y siete | sixty-seven
+- 70 | setenta | seventy
+- 76 | setenta y seis | seventy-six
+- 80 | ochenta | eighty
+- 90 | noventa | ninety
+- 100 | cien | a hundred | *Cien* exactly, *ciento* when more follows: ciento uno.
+
+@ clock | s2 | phrases | What time is it? | One o'clock is singular, all the others plural: *es la una*, *son las dos*.
+- ¿Qué hora es? | What time is it? | In Latin America also *¿Qué horas son?*
+- Es la una. | It's one o'clock.
+- Son las tres. | It's three o'clock.
+- Son las tres y cuarto. | It's a quarter past three.
+- Son las tres y media. | It's half past three.
+- Son las cuatro menos cuarto. | It's a quarter to four. | In Latin America *un cuarto para las cuatro*.
+- Son las cinco y diez. | It's ten past five.
+- Son las ocho en punto. | It's eight o'clock sharp.
+- a las nueve de la mañana | at nine in the morning
+- a las nueve de la noche | at nine at night
+- a mediodía | at midday
+- a medianoche | at midnight
+- ¿A qué hora abre? | What time does it open?
+
+@ days | s2 | transform | The days of the week | Small letters, and *el* does the work of “on”: *el lunes*, on Monday. *Los lunes* is every Monday.
+COLS day:Day | short:On a calendar
+- lunes | L | Monday
+- martes | M | Tuesday
+- miércoles | X | Wednesday | X so as not to mix it up with Tuesday. Many calendars simply print M.
+- jueves | J | Thursday
+- viernes | V | Friday
+- sábado | S | Saturday
+- domingo | D | Sunday
+
+@ months | s2 | transform | The months | Also with small letters. *En enero*, in January.
+COLS month:Month | short:Short
+- enero | ene. | January
+- febrero | feb. | February
+- marzo | mar. | March
+- abril | abr. | April
+- mayo | may. | May
+- junio | jun. | June
+- julio | jul. | July
+- agosto | ago. | August
+- septiembre | sept. | September
+- octubre | oct. | October
+- noviembre | nov. | November
+- diciembre | dic. | December
+
+@ dates | s2 | phrases | Dates | Day, month, year, with *de* between them. 5/8 is the fifth of August.
+- ¿Qué día es hoy? | What day is it today?
+- Hoy es cinco de agosto. | Today is the fifth of August.
+- el uno de mayo | the first of May | In Latin America *el primero de mayo*.
+- Nací en mil novecientos noventa y dos. | I was born in 1992. | The year is read as one number, never in pairs.
+- en el año dos mil veintiséis | in the year 2026
+- hace tres años | three years ago
+- dentro de dos semanas | in two weeks' time
+- pasado mañana | the day after tomorrow
+- ¿Cuántos años tienes? | How old are you?
+- Tengo treinta y un años. | I'm thirty-one.
+
+@ money | s2 | phrases | Prices | The comma and the point change places: 1.250,50 in Spain and South America, 1,250.50 in Mexico.
+- ¿Cuánto cuesta? | How much does it cost?
+- Cuesta doce euros con cincuenta. | It costs twelve euros fifty.
+- Son ochenta pesos. | That's eighty pesos.
+- ¿Tiene cambio de cincuenta? | Do you have change for a fifty?
+- ¿Me lo cobra, por favor? | Can I pay for this, please?
+- Está rebajado. | It's reduced.
+- dos por uno | two for one
+- Es gratis. | It's free.
+- ¿Lo pagamos a medias? | Shall we split it?
+
+@ ordinals | s3 | transform | First to tenth | They agree with the noun. After tenth people simply use the plain number: *el piso doce*.
+COLS digit:Digit | word:Word
+- 1.º | primero | first | *Primer* before a masculine noun: el primer día.
+- 2.º | segundo | second
+- 3.º | tercero | third | *Tercer* before a masculine noun: el tercer piso.
+- 4.º | cuarto | fourth
+- 5.º | quinto | fifth
+- 6.º | sexto | sixth
+- 7.º | séptimo | seventh
+- 8.º | octavo | eighth
+- 9.º | noveno | ninth
+- 10.º | décimo | tenth
+
+@ amounts | s3 | phrases | Amounts | Ready-made, with the *de* in its place.
+- medio kilo de tomates | half a kilo of tomatoes
+- un cuarto de hora | a quarter of an hour
+- una docena de huevos | a dozen eggs
+- un par de días | a couple of days
+- un trozo de pan | a piece of bread
+- una botella de agua | a bottle of water
+- un montón de cosas | a lot of things; a heap of things
+- la mitad del dinero | half of the money
+- el doble | twice as much
+- cada dos días | every other day
+- una vez a la semana | once a week
+- unas veinte personas | about twenty people
+
+@ phone | s3 | phrases | Numbers out loud | Phone numbers are usually said in pairs or threes.
+- ¿Cuál es tu número de teléfono? | What's your phone number?
+- seis doce, treinta y cuatro, cero cinco, noventa | 612 34 05 90
+- ¿Me lo repites más despacio? | Can you say it again more slowly?
+- con be de Barcelona | with a b, as in Barcelona | B and v sound the same, so people add a word.
+- con uve de Valencia | with a v, as in Valencia | In Latin America v is *ve corta* or *ve chica*.
+- guion bajo | underscore
+- arroba | at (@)
+- punto com | dot com
+
+@ hundreds | s4 | transform | The hundreds | From 200 on they agree: *doscientas personas*. Three of them do not follow the pattern.
+COLS digit:Number | word:Word
+- 101 | ciento uno | a hundred and one
+- 200 | doscientos | two hundred
+- 300 | trescientos | three hundred
+- 500 | quinientos | five hundred | Irregular.
+- 700 | setecientos | seven hundred | Irregular: *sete-*, not *siete-*.
+- 900 | novecientos | nine hundred | Irregular: *nove-*, not *nueve-*.
+- 1.000 | mil | a thousand | Never *un mil*.
+- 2.000 | dos mil | two thousand
+- 100.000 | cien mil | a hundred thousand
+- 1.000.000 | un millón | a million | Takes *de*: un millón de euros.
+- 1.000.000.000 | mil millones | a billion | *Un billón* is a million millions: an English trillion.
+
+@ maths | s4 | phrases | Percentages, fractions, sums | The percentage takes *el* or *un*.
+- el veinte por ciento | twenty per cent
+- un tercio | a third
+- tres cuartos | three quarters
+- dos coma cinco | two point five | In Mexico *dos punto cinco*.
+- Dos más dos son cuatro. | Two plus two is four.
+- Diez menos tres son siete. | Ten minus three is seven.
+- Cinco por seis son treinta. | Five times six is thirty.
+- Doce entre cuatro son tres. | Twelve divided by four is three.
+- tres veces más grande | three times bigger
+- metro y medio | a metre and a half

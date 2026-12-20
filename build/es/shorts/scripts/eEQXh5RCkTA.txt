@@ -1,0 +1,40 @@
+# id: eEQXh5RCkTA
+# lv: B1
+# title: This morning I made coffee
+# topic: cooking
+
+{1:Preparemos} {2:un café} {3:y} {4:escuchemos} {5:los verbos} {6:en pasado}.
+{1:Let's make} {2:a coffee} {3:and} {4:listen to} {5:the verbs} {6:in the past}.
+
+{1:Esta mañana} {2:llené} {3:el hervidor} {4:con agua}, {5:lo tapé},
+{1:This morning} {2:I filled} {3:the kettle} {4:with water}, {5:put the lid on},
+
+{1:lo conecté} {2:al tomacorriente} {3:y} {4:lo prendí}.
+{1:plugged it} {2:into the socket} {3:and} {4:switched it on}.
+
+{1:Bajé} {2:el cono} {3:de vidrio} {4:y} {5:el molinillo}.
+{1:I took down} {2:the} {3:glass} {2:cone} {4:and} {5:the grinder}.
+
+{1:Saqué} {2:un filtro} {3:de papel} {4:y} {5:lo doblé}.
+{1:I took out} {2:a} {3:paper} {2:filter} {4:and} {5:folded it}.
+
+{1:Lo puse} {2:con cuidado} {3:en el cono} {4:de vidrio}.
+{1:I put it} {2:carefully} {3:in the} {4:glass} {3:cone}.
+
+{1:Abrí} {2:la bolsa} {3:y} {4:usé} {5:una cuchara medidora} {6:para sacar} {7:un poco de} {8:café en grano}.
+{1:I opened} {2:the bag} {3:and} {4:used} {5:a measuring spoon} {6:to take out} {7:a few} {8:coffee beans}.
+
+{1:Puse} {2:el café} {3:en el molinillo} {4:y} {5:lo prendí}.
+{1:I put} {2:the coffee} {3:in the grinder} {4:and} {5:switched it on}.
+
+{1:Enjuagué} {2:el filtro} {3:de papel} {4:y} {5:vacié} {6:el agua}.
+{1:I rinsed} {2:the} {3:paper} {2:filter} {4:and} {5:emptied out} {6:the water}.
+
+{1:Puse} {2:el café molido} {3:en el filtro} {4:y} {5:lentamente} {6:vertí} {7:el agua caliente} {8:en círculos}.
+{1:I put} {2:the ground coffee} {3:in the filter} {4:and} {5:slowly} {6:poured} {7:the hot water} {8:in circles}.
+
+{1:Apagué} {2:el hervidor} {3:y} {4:desconecté} {5:todo}.
+{1:I switched off} {2:the kettle} {3:and} {4:unplugged} {5:everything}.
+
+{1:Luego} {2:serví} {3:mi café} {4:en el pocillo} {5:y} {6:me senté} {7:a tomarlo}.
+{1:Then} {2:I poured} {3:my coffee} {4:into the cup} {5:and} {6:sat down} {7:to drink it}.

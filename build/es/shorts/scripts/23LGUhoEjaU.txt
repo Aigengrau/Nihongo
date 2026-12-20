@@ -1,0 +1,52 @@
+# id: 23LGUhoEjaU
+# lv: A2
+# title: What do you feel like doing?
+# topic: inviting someone
+
+{1:El verbo} {2:apetecer} {3:es} {4:muy} {5:útil}.
+{1:The verb} {2:apetecer} {3:is} {4:very} {5:useful}.
+
+{1:Es} {2:un poco} {3:difícil} {4:de pronunciar}. {5:Apetece}.
+{1:It's} {2:a bit} {3:hard} {4:to pronounce}. {5:Apetece}.
+
+¿{1:Qué} {2:te apetece}?
+{1:What} {2:do you feel like}?
+
+{1:Practícalo} {2:tú solo} {3:delante de} {4:un espejo}, {5:por ejemplo}.
+{1:Practise it} {2:on your own} {3:in front of} {4:a mirror}, {5:for example}.
+
+¿{1:Te apetece}? ¿{2:No} {1:te apetece}? {3:Practícalo} {4:porque} {5:es muy útil}.
+{1:Do you feel like it}? {2:Don't} {1:you feel like it}? {3:Practise it}, {4:because} {5:it's very useful}.
+
+{1:Oye}, {1:oye}, ¿{2:te apetece}, {2:te apetece} {3:ir} {4:al cine}?
+{1:Hey}, {1:hey}, {2:do you feel like}, {2:do you feel like} {3:going} {4:to the cinema}?
+
+¿{1:Te apetece} {2:ver} {3:esta película} {4:conmigo}, {5:eh}? ¿{1:Te apetece}?
+{1:Do you feel like} {2:seeing} {3:this film} {4:with me}, {5:eh}? {1:Do you feel like it}?
+
+Ehm, {1:sí}, {1:sí}. {2:Tiene buena pinta}.
+Um, {1:yes}, {1:yes}. {2:It looks good}.
+
+{1:Quedamos}, {1:quedamos} {2:en} {3:la puerta} {4:del cine}.
+{1:Let's meet}, {1:let's meet} {2:at} {4:the cinema} {3:entrance}.
+
+{1:Oye}, ¿{2:te apetece}, {2:te apetece} {3:una pizza} {4:para cenar}?
+{1:Hey}, {2:do you fancy}, {2:do you fancy} {3:a pizza} {4:for dinner}?
+
+{1:Pizza} {2:no}, {2:no}, {2:no}, {2:no}. {3:Hoy}, {3:hoy} {4:tengo ganas de} {5:comer} {6:lechuga}.
+{2:No} {1:pizza}, {2:no}, {2:no}, {2:no}. {3:Today}, {3:today} {4:I feel like} {5:eating} {6:lettuce}.
+
+Mmm, {1:qué buena}, {1:qué buena} {2:está} {3:la lechuga}.
+Mmm, {1:how good}, {1:how good} {3:lettuce} {2:is}.
+
+{1:Oye}, ¿{2:te apetece}, {2:te apetece} {3:dar un paseo} {4:por el parque} {5:conmigo}?
+{1:Hey}, {2:do you feel like}, {2:do you feel like} {3:taking a walk} {4:in the park} {5:with me}?
+
+{1:No}, {2:no} {3:me apetece}. {4:Estoy} {5:muy cansado}
+{1:No}, {3:I do}{2:n't} {3:feel like it}. {4:I'm} {5:very tired},
+
+{1:y} {2:además}, {2:además} {3:está nublado}.
+{1:and} {2:besides}, {2:besides}, {3:it's cloudy}.
+
+{1:No} {2:me apetece}. ¿{3:Y} {4:a ti}? ¿{4:A ti} {5:qué} {6:te apetece}?
+{2:I do}{1:n't} {2:feel like it}. {3:And} {4:you}? {5:What} {6:do} {4:you} {6:feel like}?

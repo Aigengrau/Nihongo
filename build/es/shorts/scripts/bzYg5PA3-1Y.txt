@@ -1,0 +1,49 @@
+# id: bzYg5PA3-1Y
+# lv: A2
+# title: Tea or coffee?
+# topic: deciding
+
+{1:Yo} {2:soy} {3:la persona} {4:más indecisa} {5:del mundo}.
+{1:I} {2:am} {3:the} {4:most indecisive} {3:person} {5:in the world}.
+
+{1:Me cuesta muchísimo} {2:tomar decisiones}.
+{1:I find it very hard} {2:to make decisions}.
+
+{1:Nunca} {2:sé} {3:qué} {4:hacer}.
+{2:I} {1:never} {2:know} {3:what} {4:to do}.
+
+¿{1:Qué} {2:tomo}? ¿{3:Café} {4:o} {5:té}?
+{1:What} {2:shall I have}? {3:Coffee} {4:or} {5:tea}?
+
+{1:Esto es} {2:té} {3:y} {1:esto es} {4:café}.
+{1:This is} {2:tea} {3:and} {1:this is} {4:coffee}.
+
+¿{1:Tomo} {2:café} {3:o} {1:tomo} {4:té}?
+{1:Shall I have} {2:coffee} {3:or} {1:shall I have} {4:tea}?
+
+¿{1:Té}? ¿{2:Café}? ¿{3:Qué} {4:tomo}? ¿{1:Té} {5:o} {2:café}?
+{1:Tea}? {2:Coffee}? {3:What} {4:shall I have}? {1:Tea} {5:or} {2:coffee}?
+
+{1:Me cuesta muchísimo} {2:tomar decisiones} {3:en la vida}.
+{1:I find it very hard} {2:to make decisions} {3:in life}.
+
+{1:Yo creo que} {3:soy} {4:la persona} {5:más indecisa} {6:del mundo}, {7:de verdad}.
+{1:I think} {3:I'm} {4:the} {5:most indecisive} {4:person} {6:in the world}, {7:really}.
+
+¿{1:Té} {2:o} {3:café}? ¿{1:Té} {2:o} {3:café}? ¿{1:Té} {2:o} {3:café}?
+{1:Tea} {2:or} {3:coffee}? {1:Tea} {2:or} {3:coffee}? {1:Tea} {2:or} {3:coffee}?
+
+{1:Bueno}, {2:basta}, {2:basta}. {3:Voy a tomar}… {4:té}.
+{1:Right}, {2:enough}, {2:enough}. {3:I'm going to have}… {4:tea}.
+
+{1:Voy a tomar} {2:té}, {3:sí, señor}.
+{1:I'm going to have} {2:tea}, {3:yes, sir}.
+
+¿{1:Con} {2:leche} {3:o} {4:sin} {2:leche}?
+{1:With} {2:milk} {3:or} {4:without} {2:milk}?
+
+¡{1:Ay}, {2:qué locura}, {2:qué locura}!
+{1:Oh}, {2:this is madness}, {2:this is madness}!
+
+{1:Oye}, ¿{2:tú} {3:qué} {4:prefieres}, {5:el té} {6:o} {7:el café}?
+{1:Hey}, {3:which} {4:do} {2:you} {4:prefer}, {5:tea} {6:or} {7:coffee}?

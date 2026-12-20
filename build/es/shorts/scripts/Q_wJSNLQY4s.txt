@@ -1,0 +1,13 @@
+# id: Q_wJSNLQY4s
+# lv: A1
+# title: A typical Spanish breakfast
+# topic: food
+
+{1:Así que} {2:vamos a preparar} {3:un desayuno} {4:español}.
+{1:So} {2:we're going to make} {3:a} {4:Spanish} {3:breakfast}.
+
+{1:Es} {2:muy} {3:fácil}: {4:una tostada}
+{1:It's} {2:very} {3:easy}: {4:a piece of toast}
+
+{1:con} {2:tomate} {3:y} {4:un Colacao}.
+{1:with} {2:tomato} {3:and} {4:a Cola Cao} (chocolate milk).

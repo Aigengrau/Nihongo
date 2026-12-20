@@ -1,0 +1,175 @@
+# word | meaning | part — in teaching order.
+## Greetings
+hola | hello; hi | int
+buenos días | good morning | phr
+buenas tardes | good afternoon; good evening | phr
+buenas noches | good night; good evening | phr
+adiós | goodbye; bye | int
+hasta luego | see you later | phr
+hasta mañana | see you tomorrow | phr
+por favor | please | phr
+gracias | thank you; thanks | int
+de nada | you’re welcome | phr
+perdón | sorry; excuse me | int
+lo siento | I’m sorry | phr
+sí | yes | adv
+no | no; not | adv
+bien | well; fine; good | adv
+mal | badly; bad; wrong | adv
+mucho gusto | nice to meet you | phr
+señor | Mr; sir; gentleman | n
+señora | Mrs; madam; lady | n
+bienvenido | welcome | adj
+## People
+yo | I | pron
+tú | you (to a friend) | pron
+usted | you (polite) | pron
+él | he; him | pron
+ella | she; her | pron
+nosotros | we; us | pron
+ustedes | you (all of you) | pron
+vosotros | you (all of you, in Spain) | pron
+ellos | they; them | pron
+persona | person | n
+hombre | man | n
+mujer | woman; wife | n
+niño | boy; child | n
+niña | girl | n
+chico | boy; guy | n
+chica | girl; young woman | n
+amigo | friend | n
+amiga | friend (a woman) | n
+nombre | name | n
+gente | people | n
+## Being and having
+ser | to be (what something is) | v
+estar | to be (how or where something is) | v
+tener | to have | v
+hay | there is; there are | v
+llamarse | to be called | v
+## Questions
+qué | what; which | pron
+quién | who | pron
+cómo | how | adv
+dónde | where | adv
+cuándo | when | adv
+por qué | why | phr
+cuánto | how much; how many | det
+cuál | which; which one | pron
+porque | because | conj
+## Little words
+el | the (masculine) | det
+la | the (feminine) | det
+un | a; an; one | det
+una | a; an; one (feminine) | det
+y | and | conj
+o | or | conj
+pero | but | conj
+de | of; from | prep
+a | to; at | prep
+en | in; on; at | prep
+con | with | prep
+sin | without | prep
+para | for; in order to | prep
+por | for; by; through; because of | prep
+mi | my | det
+tu | your (to a friend) | det
+su | his; her; their; your | det
+este | this | det
+ese | that | det
+esto | this (thing) | pron
+eso | that (thing) | pron
+que | that; who; which | conj
+si | if | conj
+también | also; too | adv
+muy | very | adv
+más | more; plus | adv
+aquí | here | adv
+allí | there | adv
+## Family
+familia | family | n
+padre | father | n
+madre | mother | n
+papá | dad | n
+mamá | mum; mom | n
+padres | parents | n
+hijo | son; child | n
+hija | daughter | n
+hermano | brother | n
+hermana | sister | n
+abuelo | grandfather | n
+abuela | grandmother | n
+esposo | husband | n
+esposa | wife | n
+bebé | baby | n
+tío | uncle | n
+tía | aunt | n
+primo | cousin | n
+## Numbers
+número | number | n
+uno | one | num
+dos | two | num
+tres | three | num
+cuatro | four | num
+cinco | five | num
+seis | six | num
+siete | seven | num
+ocho | eight | num
+nueve | nine | num
+diez | ten | num
+once | eleven | num
+doce | twelve | num
+quince | fifteen | num
+veinte | twenty | num
+treinta | thirty | num
+cien | a hundred | num
+mil | a thousand | num
+primero | first | adj
+## Home
+casa | house; home | n
+habitación | room; bedroom | n
+puerta | door | n
+ventana | window | n
+mesa | table | n
+silla | chair | n
+cama | bed | n
+cocina | kitchen | n
+baño | bathroom; bath | n
+llave | key | n
+teléfono | telephone; phone | n
+televisión | television | n
+luz | light | n
+jardín | garden | n
+piso | floor; flat (Spain) | n
+## Food and drink
+comida | food; meal; lunch | n
+agua | water | n
+pan | bread | n
+café | coffee; café | n
+té | tea | n
+leche | milk | n
+azúcar | sugar | n
+sal | salt | n
+arroz | rice | n
+carne | meat | n
+pollo | chicken | n
+pescado | fish (as food) | n
+huevo | egg | n
+queso | cheese | n
+fruta | fruit | n
+manzana | apple | n
+naranja | orange | n
+verdura | vegetable | n
+ensalada | salad | n
+sopa | soup | n
+cerveza | beer | n
+vino | wine | n
+zumo | juice (Spain) | n
+jugo | juice (Latin America) | n
+desayuno | breakfast | n
+cena | dinner; supper | n
+hambre | hunger | n
+sed | thirst | n
+plato | plate; dish | n
+vaso | glass (for drinking) | n
+cuchara | spoon | n

@@ -26,6 +26,8 @@ const cards = (db) => page.evaluate((name) => new Promise((res) => {
 
 // ------------------------------------------------- Japanese first, as always
 await page.goto(`${BASE}/#/today`, { waitUntil: 'load' });
+// On a first visit the app installs its worker and then reloads itself, once.
+await page.waitForFunction(() => navigator.serviceWorker.controller && performance.getEntriesByType('navigation')[0]?.type === 'reload', null, { timeout: 60000 });
 await page.waitForSelector('.tile');
 check('opens in Japanese', (await page.evaluate(() => document.documentElement.dataset.lang)) === 'ja');
 await go('/learn/N5', '.btn');
@@ -40,7 +42,9 @@ await page.getByRole('button', { name: 'Arabic', exact: true }).click();
 await reload;
 await page.waitForFunction(() => document.documentElement.dataset.lang === 'ar', null, { timeout: 10000 });
 await go('/today', '.tile');
-check('switches to Arabic from Settings', /A1/.test(await text()) && !/N5/.test(await text()));
+// Wait for the level itself: Today draws its tiles before its numbers are in.
+await page.waitForFunction(() => /A1/.test(document.querySelector('main').innerText), null, { timeout: 10000 }).catch(() => {});
+{ const t = await text(); check('switches to Arabic from Settings', /A1/.test(t) && !/N5/.test(t), `${page.url()} ${t.slice(0, 300)}`.replace(/\s+/g, ' ')); }
 
 // -------------------------------------------------------------- every screen
 const screens = ['/today', '/levels', '/level/A1', '/level/C1', '/words/A1', '/words/A1/list', '/words/B2/cards', '/words/A1/quiz', '/words/A1/match', '/words/A1/listen',

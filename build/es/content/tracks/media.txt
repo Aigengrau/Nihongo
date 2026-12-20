@@ -1,0 +1,120 @@
+@@ media | News, books and signs | prensa | Written Spanish likes long sentences and is proud of them. Signs are the opposite: one infinitive and no subject. Between the two lies the press, with its own set phrases, the same in Bogotá as in Madrid.
+STAGE s1 | Signs and notices | A1 | One or two words, and they matter.
+STAGE s2 | Headlines and news | B1 | The verbs of reporting and the phrases that return every day.
+STAGE s3 | Essays and argument | B2 | The connectors that hold a long sentence together.
+STAGE s4 | Literary Spanish | C1 | Turns you meet in novels and good columns.
+
+@ signs | s1 | phrases | Signs | The words on doors, walls and roads.
+- Salida | Exit
+- Entrada | Entrance
+- Abierto | Open
+- Cerrado | Closed
+- Empujar | Push
+- Tirar | Pull | Spain. In Latin America *jalar* or *halar*.
+- Prohibido fumar | No smoking
+- Prohibido el paso | No entry
+- Aseos | Toilets | Spain. In Latin America *baños* or *sanitarios*.
+- Caballeros | Gentlemen
+- Señoras | Ladies | Also *damas*.
+- Ocupado | Occupied
+- Libre | Free; vacant
+- No tocar | Do not touch
+- Peligro | Danger
+- Fuera de servicio | Out of order
+- Se alquila | To let; for rent | In Mexico *se renta*.
+- Se vende | For sale
+- Rebajas | Sales
+- Ceda el paso | Give way; yield
+- Pare | Stop | On road signs in South America. Mexico writes *Alto*, Spain *Stop*.
+
+@ buttons | s1 | phrases | On the phone and at the machine | Set your phone to Spanish for a week: these will stick by themselves.
+- Aceptar | OK; accept
+- Cancelar | Cancel
+- Guardar | Save
+- Borrar | Delete
+- Enviar | Send
+- Buscar | Search
+- Siguiente | Next
+- Atrás | Back
+- Iniciar sesión | Log in
+- Cerrar sesión | Log out
+- Contraseña | Password
+- Descargar | Download
+- Configuración | Settings | In Spain also *Ajustes*.
+- Introduzca su tarjeta | Insert your card
+- Retire su dinero | Take your money
+- Pulse aquí | Press here
+
+@ headlines | s2 | transform | Reading a headline | Headlines drop the articles and the verb *ser*, and use the present for what has just happened.
+COLS headline:Headline | plain:In a full sentence
+- Detenido un hombre por robar un banco | Han detenido a un hombre por robar un banco. | A man arrested for robbing a bank
+- Sube el precio de la luz | El precio de la luz ha subido. | The price of electricity goes up
+- Muere el escritor a los 89 años | El escritor ha muerto a los 89 años. | The writer dies at 89
+- El Gobierno aprobará la ley en mayo | El Gobierno va a aprobar la ley en mayo. | The Government will pass the law in May
+- Huelga de médicos en todo el país | Los médicos están en huelga en todo el país. | Doctors' strike across the country
+- Aumentan las ventas de coches | Las ventas de coches han aumentado. | Car sales rise
+
+@ reporting | s2 | phrases | Who said it | A news article is a chain of these.
+- según fuentes oficiales | according to official sources
+- El ministro afirmó que … | The minister stated that …
+- El portavoz señaló que … | The spokesman pointed out that … | In Latin America also *el vocero*.
+- La empresa ha negado que … | The company has denied that … | Followed by the subjunctive.
+- Los expertos advierten de … | Experts warn of …
+- tal y como informó ayer la prensa | as the press reported yesterday
+- de acuerdo con el informe | according to the report
+- El presidente declaró ayer que … | The president declared yesterday that …
+- El presunto ladrón | The alleged thief
+- Se espera que … | It is expected that … | Followed by the subjunctive.
+
+@ news-words | s2 | phrases | Phrases of every bulletin | Two or three words that always travel together.
+- las elecciones generales | the general election
+- el cambio climático | climate change
+- la subida de los precios | the rise in prices
+- los derechos humanos | human rights
+- el jefe del Estado | the head of state
+- la Unión Europea | the European Union
+- la bolsa | the stock exchange
+- el paro | unemployment | Spain. In Latin America *el desempleo*; there *un paro* is a strike.
+- la rueda de prensa | press conference | In Latin America also *conferencia de prensa*.
+- tomar medidas | to take measures
+- llegar a un acuerdo | to reach an agreement
+- a nivel mundial | worldwide
+
+@ connectors | s3 | phrases | Holding an argument together | Spanish prose loves long sentences. These are the joints.
+- sin embargo | however
+- no obstante | nevertheless | More formal than *sin embargo*.
+- por un lado … por otro | on the one hand … on the other
+- en cambio | on the other hand; by contrast
+- además | moreover
+- asimismo | likewise; also | Written.
+- por lo tanto | therefore
+- de ahí que | hence | Followed by the subjunctive.
+- es decir | that is to say
+- dicho de otro modo | in other words
+- a pesar de que | in spite of the fact that
+- en cuanto a | as for; regarding
+- ahora bien | that said; however
+- en definitiva | all things considered; ultimately
+
+@ essay-frame | s3 | template | The short essay | Four moves. Examiners look for them, and so do readers.
+SLOT En la actualidad, uno de los temas más debatidos es … | Nowadays, one of the most debated subjects is … | Opening. || No cabe duda de que … || En este texto se analizará …
+SLOT Hay quienes sostienen que … | There are those who maintain that … | The view you will discuss. || Se suele afirmar que … || Es habitual oír que …
+SLOT Ahora bien, … | That said, … | The turn. || No obstante, conviene recordar que … || Si bien es cierto que …, también lo es que …
+SLOT En conclusión, … | In conclusion, … | Closing. || Para concluir, cabe afirmar que … || Por todo ello, …
+CUSHION hasta cierto punto | to some extent
+CUSHION a mi juicio | in my judgement
+CUSHION en líneas generales | broadly speaking
+CUSHION es probable que | it is likely that
+CUSHION a modo de ejemplo | by way of example
+
+@ literary | s4 | phrases | Turns from novels | You will meet these on the first pages of almost any novel.
+- Érase una vez … | Once upon a time there was …
+- acaso | perhaps | Literary. In speech *quizá* or *tal vez*.
+- apenas hubo salido | no sooner had he left | A past tense that lives only in books.
+- en pos de | in pursuit of
+- so pena de | on pain of | Legal and literary.
+- antaño | in days gone by
+- cual si fuera | as if it were | *Como si fuera* in plain Spanish.
+- otrora | formerly
+- huelga decir que | needless to say
+- amén de | besides; in addition to

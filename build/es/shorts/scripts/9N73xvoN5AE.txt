@@ -1,0 +1,16 @@
+# id: 9N73xvoN5AE
+# lv: A1
+# title: This is bread
+# topic: food
+
+{1:Pan}. {2:Esto} {3:es} {1:pan}.
+{1:Bread}. {2:This} {3:is} {1:bread}.
+
+{1:Es} {2:pan de molde}.
+{1:It's} {2:sliced bread}.
+
+{1:Mi} {2:pan} {3:tiene} {4:muchas} {5:semillas}.
+{1:My} {2:bread} {3:has} {4:lots of} {5:seeds}.
+
+{1:Es} {2:un pan} {3:con} {4:semillas}.
+{1:It's} {2:bread} {3:with} {4:seeds}.

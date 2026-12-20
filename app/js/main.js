@@ -9,7 +9,7 @@ import { L, LANGS, switchLang } from './lang/index.js';
 // Re-exported so anything already importing these from main.js keeps working.
 export { checkForUpdate, appVersion };
 
-const view = document.getElementById('view');
+let view = document.getElementById('view');
 const appbar = document.getElementById('appbar');
 const tabbar = document.getElementById('tabbar');
 const titleEl = document.getElementById('appbarTitle');
@@ -110,11 +110,18 @@ async function render() {
     // Blank the outgoing screen BEFORE scrolling. Scrolling first left the
     // previous screen on display while it jumped to the top, which read as the
     // old menu flashing up for a moment on every navigation.
-    view.innerHTML = '';
-    view.scrollTop = 0;
+    //
+    // The new screen gets an element of its own. Most screens paint after
+    // waiting for the deck or the network, and one left behind mid-wait used to
+    // paint over its successor: tap away from Settings quickly and Settings
+    // came back under Today's address. Now it paints into a page nobody sees.
+    const page = view.cloneNode(false);
+    view.replaceWith(page);
+    view = page;
     window.scrollTo(0, 0);
+    const chrome = (c) => { if (token === currentToken) setChrome(c); };
     try {
-      await screen({ params: m.slice(1), query: new URLSearchParams(query), view, setChrome, go, signal: ac.signal });
+      await screen({ params: m.slice(1), query: new URLSearchParams(query), view: page, setChrome: chrome, go, signal: ac.signal });
     } catch (e) {
       console.error(e);
       // The screen may have been abandoned mid-await; do not paint over its successor.

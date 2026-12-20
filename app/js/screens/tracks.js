@@ -7,7 +7,7 @@
 import * as data from '../data.js';
 import * as store from '../store.js';
 import * as dict from '../dict.js';
-import { esc, toast, buzz, speak, canSpeak, tappable, bindWordTaps } from '../ui.js';
+import { esc, prose, toast, buzz, speak, canSpeak, tappable, bindWordTaps } from '../ui.js';
 import { newCard } from '../srs.js';
 import { L } from '../lang/index.js';
 
@@ -27,7 +27,7 @@ export async function hub({ view, setChrome }) {
         <span class="tile-ico">${esc(t.icon)}</span>
         <span class="tile-main">
           <span class="tile-title">${esc(t.title)}</span>
-          <span class="tile-sub">${esc(t.blurb)}</span>
+          <span class="tile-sub">${prose(t.blurb)}</span>
           <span class="tile-sub faint">${t.modules} modules · ${t.items} items · from ${esc(t.from)}</span>
         </span>
         <span class="tile-end">${CHEV}</span>
@@ -42,18 +42,18 @@ export async function track({ params, view, setChrome }) {
   setChrome({ title: L.track.title(t.title), back: true });
 
   view.innerHTML = `
-    <p class="muted small">${esc(t.intro)}</p>
+    <p class="muted small">${prose(t.intro)}</p>
     ${t.stages.map((s) => {
       const mods = t.modules.filter((m) => m.stage === s.id);
       if (!mods.length) return '';
       return `
         <h2 class="section-title">${esc(s.name)} · from ${esc(s.after)}</h2>
-        <p class="small faint" style="margin:0 2px 8px">${esc(s.note)}</p>
+        <p class="small faint" style="margin:0 2px 8px">${prose(s.note)}</p>
         <div class="stack">
           ${mods.map((m) => `<a class="tile" href="#/track/${esc(t.id)}/${esc(m.id)}">
             <span class="tile-ico">${esc(L.track.icon(m, t))}</span>
             <span class="tile-main"><span class="tile-title">${esc(m.title)}</span>
-              <span class="tile-sub">${esc(m.blurb)}</span></span>
+              <span class="tile-sub">${prose(m.blurb)}</span></span>
             <span class="tile-end">${CHEV}</span></a>`).join('')}
         </div>`;
     }).join('')}`;
@@ -75,15 +75,15 @@ export async function module({ params, view, setChrome, signal }) {
 function phrases(m, view, signal) {
   view.innerHTML = `
     <h2 style="font-size:18px">${esc(m.title)}</h2>
-    <p class="muted small" style="margin-top:4px">${esc(m.blurb)}</p>
-    ${m.note ? `<p class="small" style="margin-top:8px;color:var(--indigo)">${esc(m.note)}</p>` : ''}
+    <p class="muted small" style="margin-top:4px">${prose(m.blurb)}</p>
+    ${m.note ? `<p class="small" style="margin-top:8px;color:var(--indigo)">${prose(m.note)}</p>` : ''}
     <div class="stack" style="margin-top:14px" id="items">
       ${m.items.map((it, n) => `
         <div class="card">
           <div class="jp-md" ${L.attr}>${tappable(it.ja)}</div>
           ${it.r && it.r !== it.ja ? `<div class="small faint jp-sm" ${L.readingAttr} style="margin-top:2px">${esc(it.r)}</div>` : ''}
           <div class="ex-en" style="margin-top:6px">${esc(it.en)}</div>
-          ${it.note ? `<p class="small" style="margin-top:8px;color:var(--indigo)">${esc(it.note)}</p>` : ''}
+          ${it.note ? `<p class="small" style="margin-top:8px;color:var(--indigo)">${prose(it.note)}</p>` : ''}
           <div class="row" style="margin-top:10px;gap:6px">
             ${canSpeak() ? `<button class="btn btn-sm" data-say="${esc(L.sayText(it.ja, it.r))}">🔊</button>` : ''}
             <button class="btn btn-sm" data-save="${n}">☆ Save</button>
@@ -163,7 +163,7 @@ function transform(m, view, signal) {
               <div class="xcard-label xcard-label-alt">${esc(c.label)}</div>
               ${form(it, c)}
             </div>`).join('')}
-          ${it.note ? `<p class="small xcard-note">${esc(it.note)}</p>` : ''}
+          ${it.note ? `<p class="small xcard-note">${prose(it.note)}</p>` : ''}
         </div>`).join('')}
     </div>`;
   };
@@ -222,8 +222,8 @@ function transform(m, view, signal) {
   const render = () => {
     view.innerHTML = `
       <h2 style="font-size:18px">${esc(m.title)}</h2>
-      <p class="muted small" style="margin-top:4px">${esc(m.blurb)}</p>
-      ${m.note ? `<p class="small" style="margin-top:8px;color:var(--indigo)">${esc(m.note)}</p>` : ''}
+      <p class="muted small" style="margin-top:4px">${prose(m.blurb)}</p>
+      ${m.note ? `<p class="small" style="margin-top:8px;color:var(--indigo)">${prose(m.note)}</p>` : ''}
       <div class="seg" style="margin:14px 0">
         <button data-m="table" aria-pressed="${mode === 'table'}">Compare</button>
         <button data-m="drill" aria-pressed="${mode === 'drill'}">Drill</button>
@@ -254,8 +254,8 @@ function template(m, view, signal) {
   const render = () => {
     view.innerHTML = `
       <h2 style="font-size:18px">${esc(m.title)}</h2>
-      <p class="muted small" style="margin-top:4px">${esc(m.blurb)}</p>
-      ${m.note ? `<p class="small" style="margin-top:8px;color:var(--indigo)">${esc(m.note)}</p>` : ''}
+      <p class="muted small" style="margin-top:4px">${prose(m.blurb)}</p>
+      ${m.note ? `<p class="small" style="margin-top:8px;color:var(--indigo)">${prose(m.note)}</p>` : ''}
 
       <h3 class="section-title">Build it block by block</h3>
       <div class="stack">
@@ -268,7 +268,7 @@ function template(m, view, signal) {
                   data-slot="${i}" data-opt="${j}"
                   style="min-height:auto;padding:10px 12px;text-align:start;justify-content:flex-start;white-space:pre-wrap;${j === chosen[i] ? 'border-color:var(--accent)' : ''}">${esc(o)}</button>`).join('')}
             </div>
-            ${s.note ? `<p class="small" style="margin-top:8px;color:var(--indigo)">${esc(s.note)}</p>` : ''}
+            ${s.note ? `<p class="small" style="margin-top:8px;color:var(--indigo)">${prose(s.note)}</p>` : ''}
           </div>`).join('')}
       </div>
 

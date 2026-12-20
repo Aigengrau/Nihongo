@@ -1,0 +1,212 @@
+## Verbs
+abandonar | to abandon; to leave | v
+abrazar | to hug; to embrace | v
+acompañar | to accompany; to go with | v
+acusar | to accuse | v
+adaptarse | to adapt | v
+adelgazar | to lose weight; to slim down | v
+adivinar | to guess | v
+admirar | to admire | v
+adoptar | to adopt | v
+advertir | to warn; to notice | v
+afectar | to affect | v
+afirmar | to state; to claim; to affirm | v
+agotar | to exhaust; to use up; to sell out | v
+aguantar | to bear; to stand; to put up with | v
+alimentar | to feed; to nourish | v
+amenazar | to threaten | v
+analizar | to analyse | v
+anunciar | to announce; to advertise | v
+aplicar | to apply | v
+apostar | to bet | v
+apretar | to press; to squeeze; to tighten | v
+arrepentirse | to regret; to repent | v
+arriesgar | to risk | v
+asegurar | to assure; to secure; to insure | v
+asistir | to attend | v
+asumir | to assume; to take on | v
+atacar | to attack | v
+atar | to tie | v
+atraer | to attract | v
+atravesar | to cross; to go through | v
+atreverse | to dare | v
+averiguar | to find out | v
+barrer | to sweep | v
+bromear | to joke | v
+calcular | to calculate | v
+cansarse | to get tired | v
+carecer | to lack | v
+castigar | to punish | v
+causar | to cause | v
+cazar | to hunt | v
+chocar | to crash; to collide | v
+cobrar | to charge (money); to get paid | v
+cocer | to boil; to cook; to bake | v
+combatir | to fight; to combat | v
+comparar | to compare | v
+competir | to compete | v
+componer | to compose; to make up | v
+comportarse | to behave | v
+comunicar | to communicate | v
+concluir | to conclude | v
+condenar | to condemn; to sentence | v
+confesar | to confess | v
+confirmar | to confirm | v
+confundir | to confuse; to mix up | v
+consistir | to consist | v
+consultar | to consult | v
+consumir | to consume; to use | v
+contener | to contain | v
+contratar | to hire | v
+contribuir | to contribute | v
+corregir | to correct | v
+coser | to sew | v
+criar | to raise; to bring up | v
+criticar | to criticize | v
+cultivar | to grow; to cultivate | v
+curar | to cure; to heal | v
+debatir | to debate; to discuss | v
+declarar | to declare; to testify | v
+defender | to defend | v
+definir | to define | v
+depender | to depend | v
+derrotar | to defeat | v
+desarrollar | to develop | v
+descargar | to download; to unload | v
+describir | to describe | v
+despedir | to fire (from a job); to see off | v
+determinar | to determine | v
+dirigir | to direct; to manage; to lead | v
+diseñar | to design | v
+disminuir | to decrease; to reduce | v
+disponer | to have available; to arrange | v
+disparar | to shoot; to fire | v
+distinguir | to distinguish; to tell apart | v
+distribuir | to distribute | v
+dividir | to divide | v
+elaborar | to make; to draw up | v
+eliminar | to eliminate; to remove | v
+emborracharse | to get drunk | v
+emplear | to employ; to use | v
+empujar | to push | v
+enamorarse | to fall in love | v
+encargarse | to take charge; to take care of | v
+enfrentar | to face; to confront | v
+engordar | to get fat; to put on weight | v
+enterarse | to find out; to hear about | v
+enterrar | to bury | v
+entretener | to entertain | v
+esforzarse | to make an effort; to try hard | v
+establecer | to establish | v
+estacionar | to park (Latin America) | v
+aparcar | to park (Spain) | v
+estornudar | to sneeze | v
+exigir | to demand; to require | v
+experimentar | to experience; to experiment | v
+explotar | to explode; to exploit | v
+exponer | to expose; to exhibit; to set out | v
+expresar | to express | v
+fabricar | to manufacture; to make | v
+fallar | to fail; to miss | v
+fingir | to pretend | v
+formar | to form; to train | v
+fracasar | to fail | v
+freír | to fry | v
+fregar | to scrub; to wash (dishes) | v
+fundar | to found | v
+generar | to generate | v
+gobernar | to govern; to rule | v
+grabar | to record | v
+herir | to wound; to hurt | v
+hervir | to boil | v
+huir | to flee; to run away | v
+hundir | to sink | v
+impedir | to prevent; to stop | v
+imprimir | to print | v
+incluir | to include | v
+indicar | to indicate; to show | v
+influir | to influence | v
+informar | to inform; to report | v
+insistir | to insist | v
+insultar | to insult | v
+interrumpir | to interrupt | v
+invertir | to invest; to reverse | v
+investigar | to investigate; to research | v
+jubilarse | to retire | v
+juzgar | to judge | v
+lamentar | to regret; to be sorry | v
+limitar | to limit | v
+madrugar | to get up early | v
+mandar un mensaje | to send a message | phr
+mantener | to maintain; to keep | v
+marcar | to mark; to dial; to score | v
+medir | to measure | v
+mencionar | to mention | v
+merecer | to deserve | v
+mezclar | to mix | v
+molestar | to bother; to annoy; to disturb | v
+montar | to ride; to assemble; to set up | v
+morder | to bite | v
+multiplicar | to multiply | v
+navegar | to sail; to browse | v
+negar | to deny; to refuse | v
+obedecer | to obey | v
+observar | to observe; to watch | v
+obtener | to obtain; to get | v
+ocultar | to hide | v
+ocupar | to occupy; to take up | v
+operar | to operate | v
+oponerse | to oppose; to be against | v
+participar | to take part; to participate | v
+perdonar | to forgive; to pardon | v
+perseguir | to pursue; to chase | v
+pesar | to weigh | v
+pescar | to fish; to catch | v
+planchar | to iron | v
+planear | to plan | v
+predecir | to predict | v
+prevenir | to prevent | v
+producir | to produce | v
+pronunciar | to pronounce | v
+proporcionar | to provide | v
+quebrar | to break; to go bankrupt | v
+rechazar | to reject; to refuse; to turn down | v
+reclamar | to claim; to complain | v
+recuperar | to recover; to get back | v
+referirse | to refer; to mean | v
+reflejar | to reflect | v
+registrar | to register; to search | v
+relacionar | to relate; to connect | v
+renunciar | to give up; to resign | v
+repartir | to share out; to deliver; to distribute | v
+representar | to represent | v
+rescatar | to rescue | v
+resistir | to resist | v
+responsabilizarse | to take responsibility | v
+retirar | to withdraw; to remove | v
+rezar | to pray | v
+rodear | to surround | v
+rogar | to beg; to ask | v
+roncar | to snore | v
+sacar | to take out; to get | v
+saltarse | to skip | v
+satisfacer | to satisfy | v
+sembrar | to sow; to plant | v
+separar | to separate | v
+soltar | to let go; to release | v
+someter | to subject; to submit | v
+soportar | to bear; to stand; to put up with | v
+sospechar | to suspect | v
+sostener | to hold; to support; to maintain | v
+sugerir | to suggest | v
+superar | to overcome; to exceed; to get over | v
+suspender | to fail (an exam, Spain); to suspend | v
+sustituir | to replace; to substitute | v
+temblar | to tremble; to shake | v
+tender | to tend; to hang out (washing) | v
+transformar | to transform | v
+tropezar | to trip; to stumble | v
+variar | to vary | v
+vencer | to defeat; to overcome; to expire | v
+vigilar | to watch over; to guard | v
+votar | to vote | v

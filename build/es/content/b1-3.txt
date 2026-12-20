@@ -1,0 +1,222 @@
+## Nature and body
+naturaleza | nature | n
+tierra | earth; land; soil | n
+planta | plant; floor (of a building) | n
+hoja | leaf; sheet | n
+hierba | grass; herb | n
+fuego | fire | n
+aire | air | n
+humo | smoke | n
+piedra | stone | n
+arena | sand | n
+madera | wood | n
+hierro | iron | n
+oro | gold | n
+plata | silver; money (Latin America) | n
+vidrio | glass (material) | n
+metal | metal | n
+plástico | plastic | n
+temperatura | temperature | n
+grado | degree | n
+nublado | cloudy | adj
+niebla | fog | n
+costa | coast | n
+ola | wave | n
+desierto | desert | n
+selva | jungle | n
+valle | valley | n
+cueva | cave | n
+oso | bear | n
+lobo | wolf | n
+león | lion | n
+mono | monkey | n
+conejo | rabbit | n
+oveja | sheep | n
+serpiente | snake | n
+araña | spider | n
+mosca | fly | n
+abeja | bee | n
+piel | skin; leather | n
+hueso | bone | n
+labio | lip | n
+lengua | tongue; language | n
+garganta | throat | n
+hombro | shoulder | n
+pecho | chest; breast | n
+barba | beard | n
+lágrima | tear | n
+herida | wound; injury | n
+enfermedad | illness; disease | n
+tos | cough | n
+receta | recipe; prescription | n
+dieta | diet | n
+peso | weight; peso (money) | n
+## Everyday things
+aguja | needle | n
+alfombra | carpet; rug | n
+almohada | pillow | n
+anillo | ring | n
+armario | wardrobe; cupboard | n
+asiento | seat | n
+cajón | drawer | n
+cartera | wallet; briefcase | n
+cinturón | belt | n
+collar | necklace; collar | n
+corbata | tie | n
+cuerda | rope; string | n
+guante | glove | n
+herramienta | tool | n
+joya | jewel | n
+juguete | toy | n
+martillo | hammer | n
+muñeca | doll; wrist | n
+olla | pot | n
+pila | battery; pile | n
+rueda | wheel | n
+sábana | sheet (on a bed) | n
+sobre | envelope | n
+tijeras | scissors | n
+traje | suit; costume | n
+vela | candle; sail | n
+zapatilla | slipper; trainer; sneaker | n
+harina | flour | n
+miel | honey | n
+salsa | sauce; salsa | n
+bebida | drink | n
+alimento | food | n
+pedazo | piece | n
+trozo | piece; bit | n
+montón | pile; heap; a lot | n
+medida | measure; measurement | n
+tamaño | size | n
+altura | height | n
+distancia | distance | n
+velocidad | speed | n
+vista | view; sight | n
+aspecto | appearance; aspect | n
+imagen | image; picture | n
+lugar | place | n
+sitio | place; site | n
+zona | area; zone | n
+región | region | n
+capital | capital | n
+aldea | village | n
+granja | farm | n
+taller | workshop; garage | n
+vuelo | flight | n
+viajero | traveller; passenger | n
+equipaje | luggage; baggage | n
+aduana | customs | n
+huésped | guest | n
+reserva | booking; reservation | n
+retraso | delay | n
+## What things are like
+alegre | cheerful; happy | adj
+amargo | bitter | adj
+antiguo | old; ancient; former | adj
+cierto | true; certain | adj
+ciego | blind | adj
+cobarde | cowardly; coward | adj
+cómodo | comfortable | adj
+común | common | adj
+correcto | correct; right | adj
+culpable | guilty | adj
+distinto | different | adj
+duro | hard; tough | adj
+educado | polite; educated | adj
+egoísta | selfish | adj
+emocionado | excited; moved | adj
+entero | whole; entire | adj
+estrecho | narrow; tight | adj
+extraño | strange; odd | adj
+falso | false; fake | adj
+favorito | favourite | adj
+frecuente | frequent; common | adj
+generoso | generous | adj
+gracioso | funny | adj
+gratis | free (of charge) | adj
+grave | serious | adj
+grosero | rude | adj
+honesto | honest | adj
+húmedo | damp; humid | adj
+igual | equal; the same | adj
+imposible | impossible | adj
+increíble | incredible; unbelievable | adj
+incómodo | uncomfortable; awkward | adj
+inútil | useless | adj
+justo | fair; just | adj
+ligero | light (not heavy) | adj
+loco | crazy; mad | adj
+maravilloso | wonderful; marvellous | adj
+mojado | wet | adj
+muerto | dead | adj
+necesario | necessary | adj
+normal | normal | adj
+orgulloso | proud | adj
+perezoso | lazy | adj
+perfecto | perfect | adj
+principal | main; principal | adj
+privado | private | adj
+profundo | deep; profound | adj
+propio | own | adj
+puro | pure | adj
+raro | strange; rare; odd | adj
+redondo | round | adj
+serio | serious | adj
+sencillo | simple; easy | adj
+sano | healthy | adj
+sordo | deaf | adj
+suave | soft; gentle; smooth | adj
+terrible | terrible | adj
+tímido | shy | adj
+único | only; unique | adj
+útil | useful | adj
+valiente | brave | adj
+verdadero | true; real | adj
+vivo | alive; living; bright | adj
+## Joining words
+además | besides; also; what’s more | adv
+así | like this; so; that way | adv
+sin embargo | however; nevertheless | phr
+por eso | that’s why; so | phr
+por lo tanto | therefore | phr
+en cambio | on the other hand; instead | phr
+por ejemplo | for example | phr
+por supuesto | of course | phr
+por fin | at last; finally | phr
+al final | in the end; at the end | phr
+al principio | at first; at the beginning | phr
+de acuerdo | agreed; all right | phr
+desde luego | of course; certainly | phr
+en vez de | instead of | phr
+a pesar de | in spite of; despite | phr
+debido a | due to; because of | phr
+a través de | through; across | phr
+alrededor | around | adv
+excepto | except | prep
+salvo | except | prep
+sino | but (rather) | conj
+pues | well; since; then | conj
+incluso | even | adv
+apenas | hardly; scarcely; barely | adv
+aún | still; yet | adv
+aun | even | adv
+quizá | perhaps; maybe | adv
+probablemente | probably | adv
+realmente | really | adv
+normalmente | normally; usually | adv
+especialmente | especially | adv
+inmediatamente | immediately | adv
+recientemente | recently | adv
+completamente | completely | adv
+exactamente | exactly | adv
+generalmente | generally; usually | adv
+finalmente | finally | adv
+adelante | forward; ahead; come in | adv
+atrás | back; behind; ago | adv
+anoche | last night | adv
+anteayer | the day before yesterday | adv
+jamás | never; ever | adv
+ambos | both | det
+cualquier | any | det
+suficiente | enough; sufficient | adj

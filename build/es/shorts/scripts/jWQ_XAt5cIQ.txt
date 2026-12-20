@@ -1,0 +1,43 @@
+# id: jWQ_XAt5cIQ
+# lv: A2
+# title: What is this called?
+# topic: forgetting a word
+
+{1:Necesito} {2:tu ayuda}. {3:Estoy preparando} {4:un vídeo}
+{1:I need} {2:your help}. {3:I'm preparing} {4:a video}
+
+{1:y} {2:hay} {3:una palabra}, {2:hay} {3:una palabra} {4:que} {5:no}, {5:no} {6:puedo recordar}.
+{1:and} {2:there's} {3:a word}, {2:there's} {3:a word} {4:that} {6:I ca}{5:n't}, {6:I ca}{5:n't} {6:remember}.
+
+{1:Creo que} {3:llevo} {4:demasiado tiempo} {5:en Londres}.
+{1:I think} {3:I've been} {5:in London} {4:too long}.
+
+{1:Se me está olvidando} {2:el español}.
+{1:I'm forgetting} {2:my Spanish}.
+
+¿{1:Cómo} {2:se llama} {3:esto}?
+{1:What} {2:is} {3:this} {2:called}?
+
+{1:No} {2:lo recuerdo}. {3:Lo tengo} {4:aquí}.
+{2:I do}{1:n't} {2:remember it}. {3:I have it} {4:here}.
+
+{1:Lo tengo} {2:en la punta de la lengua}, {3:tío}, {4:aquí}.
+{1:I have it} {2:on the tip of my tongue}, {3:man}, {4:here}.
+
+¿{1:Cómo} {2:se llama} {3:esto}? {4:Me estoy poniendo} {5:muy nervioso}, eh.
+{1:What} {2:is} {3:this} {2:called}? {4:I'm getting} {5:very nervous}, eh.
+
+{1:Me estoy poniendo} {2:muy nervioso}. ¿{3:Tú} {4:lo recuerdas}?
+{1:I'm getting} {2:very nervous}. {4:Do} {3:you} {4:remember it}?
+
+¿{1:Un enchufe}? {2:No}, {2:no}, {2:no}, {2:no}, {2:no}, {2:no}.
+{1:A plug}? {2:No}, {2:no}, {2:no}, {2:no}, {2:no}, {2:no}.
+
+{1:Esto} {2:es} {3:un enchufe}, {4:pero} {5:esto}… ¿{5:Esto} {6:cómo} {7:se llama}?
+{1:This} {2:is} {3:a plug}, {4:but} {5:this}… {6:What} {7:is} {5:this} {7:called}?
+
+{1:Si} {2:tú} {3:lo recuerdas}, {4:dímelo}, {5:por favor}. {4:Dímelo}, {5:por favor}.
+{1:If} {2:you} {3:remember it}, {4:tell me}, {5:please}. {4:Tell me}, {5:please}.
+
+{1:Me estoy poniendo} {2:muy nervioso}.
+{1:I'm getting} {2:very nervous}.

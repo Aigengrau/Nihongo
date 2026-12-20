@@ -1,0 +1,40 @@
+# id: ihpLlNG9CrQ
+# lv: A2
+# title: Do you brush your teeth?
+# topic: daily routine
+
+{1:Yo} {2:me lavo} {3:los dientes} {4:todos los días}.
+{1:I} {2:brush} {3:my teeth} {4:every day}.
+
+{1:Por cierto}, {1:por cierto}, {2:no te olvides de} {3:cerrar} {4:el tubo} {5:de la pasta de dientes}.
+{1:By the way}, {1:by the way}, {2:don't forget to} {3:close} {4:the} {5:toothpaste} {4:tube}.
+
+{1:No cuesta nada}, {2:tío}.
+{1:It's no trouble}, {2:man}.
+
+{1:Yo} {2:me lavo} {3:los dientes} {4:tres veces} {5:al día}:
+{1:I} {2:brush} {3:my teeth} {4:three times} {5:a day}:
+
+{1:después de} {2:desayunar}, {1:después de} {3:almorzar}
+{1:after} {2:breakfast}, {1:after} {3:lunch}
+
+{1:y} {2:también} {3:después de} {4:cenar}.
+{1:and} {2:also} {3:after} {4:dinner}.
+
+{1:Si} {2:quieres} {3:tener} {4:los dientes} {5:sanos},
+{1:If} {2:you want to} {3:have} {5:healthy} {4:teeth},
+
+{1:te los} {2:tienes que} {3:lavar} {4:todos los días}.
+you {2:have to} {3:brush} {1:them} {4:every day}.
+
+{1:La pregunta} {2:que} {3:te hago} {4:es}:
+{1:The question} {2:that} {3:I ask you} {4:is}:
+
+¿{1:cepillo de dientes} {2:manual} {3:o} {4:eléctrico}, {5:qué} {6:prefieres}?
+a {2:manual} {1:toothbrush} {3:or} {4:an electric one}, {5:which} {6:do you prefer}?
+
+¿{1:Manual} {2:o} {3:eléctrico}? ¿Mmm?
+{1:Manual} {2:or} {3:electric}? Hmm?
+
+{1:En cualquier caso}, {1:en cualquier caso}, {2:nunca} {3:te olvides de} {4:usar} {5:hilo dental}.
+{1:In any case}, {1:in any case}, {2:never} {3:forget to} {4:use} {5:dental floss}.

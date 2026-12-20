@@ -1,0 +1,155 @@
+@@ spoken | How people really talk | charla | Textbook Spanish is correct and a little bare. Real talk is full of small words that mean nothing much and do a great deal: they buy time, soften a no, show that you are still listening. Learn thirty of them and you will sound less like a book.
+STAGE s1 | Small words | A1 | Yes, no, well, so: the ones in every second sentence.
+STAGE s2 | Keeping a conversation alive | A2 | Reactions, fillers, agreeing and disagreeing.
+STAGE s3 | Politeness and warmth | A2 | Tú or usted, set replies, what to say at somebody's home.
+STAGE s4 | Idioms and proverbs | B1 | What the words say and what they mean.
+
+@ shortcuts | s1 | transform | From the page to the mouth | The same sentence, written with care and said in a hurry. Recognition: write the left one.
+NOTE These are heard nearly everywhere in relaxed speech. In writing they belong to messages between friends.
+COLS page:On the page | mouth:In the mouth
+- para | pa | for; to | para allá → pa'llá
+- cansado | cansao | tired | Above all in Spain and the Caribbean.
+- está bien | ta bien | it's fine
+- ¿Dónde está? | ¿Dónde tá? | Where is it?
+- nada | na | nothing | Spain, above all the south, and the Caribbean.
+- todo el mundo | to'l mundo | everybody
+- por favor | porfa | please | Friendly, and fine in a message.
+- fin de semana | finde | weekend | Spain and Argentina.
+- la televisión | la tele | television | Everyone, every day.
+- la película | la peli | film | Above all in Spain and Argentina.
+- la universidad | la uni | university; uni
+
+@ small-words | s1 | phrases | The smallest words | One at a time they are nothing. Together they are half of conversation.
+- pues | well; then | Buys you a second. In Spain it starts half of all answers.
+- bueno | well; okay | In Mexico it is also how you answer the phone.
+- vale | okay | Spain.
+- claro | of course | With *que*: *claro que sí*, *claro que no*.
+- a ver | let's see | Said before trying or thinking.
+- es que | the thing is | The beginning of every excuse.
+- o sea | I mean; that is
+- entonces | so; then
+- ya | right; I know | Said to show you are following.
+- mira | look | To start an explanation. To someone you call *usted*: *mire*.
+- oye | hey; listen | To a friend. To someone you call *usted*: *oiga*.
+
+@ reactions | s2 | phrases | Showing that you are listening | Silence sounds like disagreement. Fill it.
+- ¿En serio? | Seriously?
+- ¿De verdad? | Really?
+- ¡No me digas! | You don't say!
+- ¡Qué bien! | How nice!
+- ¡Qué pena! | What a pity! | In Colombia it also means “I'm so sorry”, “how embarrassing”.
+- ¡Qué vergüenza! | How embarrassing!
+- ¡Qué rabia! | How annoying!
+- ¡Qué raro! | How odd!
+- ¡Qué suerte! | What luck!
+- ¡Menos mal! | Thank goodness!
+- ¡Madre mía! | Oh my goodness! | Above all in Spain.
+- ¡Ánimo! | Come on, you can do it!
+- ¡Enhorabuena! | Congratulations! | Above all in Spain. *¡Felicidades!* works everywhere.
+- Lo siento mucho. | I'm very sorry. | For bad news and for real mistakes.
+
+@ fillers | s2 | phrases | Buying time | What to say while you look for the next word.
+- ¿Cómo te diría? | How shall I put it?
+- ¿Cómo se llama? | What's it called?
+- Déjame pensar. | Let me think.
+- la verdad es que | the truth is that | It often adds nothing but a breath.
+- más o menos | more or less
+- por así decirlo | so to speak
+- en fin | anyway | Closes a story, sometimes with a sigh.
+- total, que | so, in the end | Jumps to the point of a story.
+- por cierto | by the way
+- Se me ha ido la palabra. | The word has escaped me. | In Latin America *se me fue la palabra*.
+
+@ opinions | s2 | phrases | Agreeing and disagreeing | A friendly “no” usually starts with a “yes”.
+- Estoy de acuerdo. | I agree. | Always with *estar*, never *soy*.
+- Tienes razón. | You're right.
+- Exacto. | Exactly.
+- Ya, pero… | Yes, but… | The everyday way of disagreeing.
+- Depende. | It depends.
+- No estoy tan seguro. | I'm not so sure. | A woman says *segura*.
+- Yo no lo veo así. | I don't see it that way.
+- ¡Qué va! | No way!; not at all | Spain.
+- Para nada. | Not at all.
+- Ni hablar. | Out of the question.
+- Me da igual. | I don't mind. | With a flat voice it sounds like “I don't care”.
+- Puede ser. | Could be. | A polite way of not agreeing.
+
+@ tu-or-usted | s3 | transform | Tú or usted? | The line moves with the country. If in doubt start with *usted*: people will tell you to drop it.
+NOTE Spain is quick to say *tú*, even in shops. Mexico keeps *usted* for older people and officials. In much of Colombia and Costa Rica people say *usted* even at home.
+COLS tu:To a friend | usted:To a stranger or an elder
+- ¿Cómo estás? | ¿Cómo está? | How are you?
+- ¿Cómo te llamas? | ¿Cómo se llama? | What's your name?
+- ¿Tienes hora? | ¿Tiene hora? | Do you have the time?
+- Perdona. | Perdone. | Excuse me
+- Pasa, pasa. | Pase, por favor. | Come in
+- Siéntate. | Siéntese. | Sit down
+- ¿Qué quieres tomar? | ¿Qué quiere tomar? | What would you like to drink?
+- Te llamo mañana. | Le llamo mañana. | I'll call you tomorrow
+- Encantado de conocerte. | Encantado de conocerlo. | Pleased to meet you | A woman says *encantada*. To a woman you call *usted*: *conocerla*.
+- Podemos tutearnos. | Nos podemos tutear, si le parece. | We can say tú to each other
+
+@ courtesy-pairs | s3 | transform | Say this, answer that | Most courtesies have a set reply.
+COLS say:When you hear | answer:You answer
+- Gracias. | De nada. | Thank you / You're welcome | In Mexico and Colombia also *con gusto* or *por nada*.
+- ¿Qué tal? | Bien, ¿y tú? | How are you? / Fine, and you?
+- Mucho gusto. | Igualmente. | Pleased to meet you / Likewise
+- Perdón. | No pasa nada. | Sorry / No problem
+- ¡Salud! | Gracias. | Bless you! / Thank you | Said after a sneeze, and as “cheers”. In Spain also *¡Jesús!*
+- ¡Que te mejores! | Gracias. | Get well soon! / Thank you
+- ¡Buen viaje! | Gracias, hasta la vuelta. | Have a good trip! / Thanks, see you when I'm back
+- ¿Se puede? | Adelante. | May I come in? / Come in
+- ¡Que descanses! | Igualmente. | Sleep well! / You too
+- Con permiso. | Propio. | Excuse me (getting past) / Of course | *Propio* is Mexico. Elsewhere: *adelante*.
+
+@ visiting | s3 | phrases | At somebody's home | Refuse once, accept the second time, and never leave in a hurry.
+- Estás en tu casa. | Make yourself at home.
+- ¿Quieres tomar algo? | Would you like something to drink?
+- No te molestes. | Don't go to any trouble.
+- ¡Qué casa tan bonita! | What a lovely house!
+- Está buenísimo. | It's delicious.
+- ¿Quieres repetir? | Would you like seconds?
+- Estoy lleno, gracias. | I'm full, thank you. | A woman says *llena*.
+- Bueno, se hace tarde. | Well, it's getting late. | The first of several goodbyes.
+- Muchas gracias por todo. | Thank you for everything.
+- La próxima vez, en mi casa. | Next time, at my place.
+
+@ texting | s3 | phrases | Messages | How friends write. Read these; use them once somebody has used them with you.
+- q | que | q haces = ¿qué haces?
+- xq | porque; por qué | The x is the “times” sign, said *por*.
+- tb | también; also
+- tqm | I love you lots | From *te quiero mucho*. To friends and family.
+- bss | kisses | From *besos*.
+- jaja | haha | The j does the laughing.
+- finde | weekend
+- dnd | where | From *dónde*.
+- grax | thanks
+
+@ idioms | s4 | transform | What it says, what it means | Translate word by word and smile; then learn the meaning.
+COLS idiom:Idiom | literal:Word by word
+- meter la pata | to put the paw in | to put your foot in it
+- tomar el pelo a alguien | to take somebody's hair | to pull somebody's leg
+- estar en las nubes | to be in the clouds | to be daydreaming
+- costar un ojo de la cara | to cost an eye of the face | to cost a fortune
+- no tener pelos en la lengua | to have no hairs on the tongue | to speak your mind
+- ser pan comido | to be eaten bread | to be a piece of cake
+- tener mala leche | to have bad milk | to be bad-tempered | Spain, and a little coarse.
+- ponerse las pilas | to put your batteries in | to get your act together
+- echar de menos | to throw of less | to miss somebody | Spain. In Latin America *extrañar*.
+- quedarse de piedra | to end up made of stone | to be stunned
+- ir al grano | to go to the grain | to get to the point
+- pasar la noche en blanco | to spend the night in white | not to sleep a wink
+- dar en el clavo | to hit on the nail | to hit the nail on the head
+- tirar la toalla | to throw the towel | to give up
+- estar hasta las narices | to be up to the noses | to be fed up | Spain.
+
+@ proverbs | s4 | phrases | Proverbs people still use | Often only the first half is said. The listener supplies the rest.
+- Más vale tarde que nunca. | Better late than never.
+- A quien madruga, Dios le ayuda. | The early bird catches the worm. | “God helps the one who gets up early.”
+- Poco a poco se llega lejos. | Little by little one goes far.
+- No hay mal que por bien no venga. | Every cloud has a silver lining. | “There is no bad that does not come for good.”
+- Ojos que no ven, corazón que no siente. | What the eye doesn't see, the heart doesn't grieve over.
+- En boca cerrada no entran moscas. | Silence is golden. | “Flies do not enter a closed mouth.”
+- Dime con quién andas y te diré quién eres. | Tell me who your friends are and I'll tell you who you are.
+- Al mal tiempo, buena cara. | Put a brave face on it. | “To bad weather, a good face.”
+- El que no arriesga no gana. | Nothing ventured, nothing gained.
+- Cada loco con su tema. | Each to their own. | “Every madman with his subject.”

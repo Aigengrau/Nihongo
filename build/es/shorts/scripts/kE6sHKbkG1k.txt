@@ -1,0 +1,40 @@
+# id: kE6sHKbkG1k
+# lv: A2
+# title: I've got a cold
+# topic: health
+
+{1:Escucha} {2:con atención} {3:esta conversación}.
+{1:Listen} {2:carefully} {3:to this conversation}.
+
+{1:Oye}, {2:te veo mala cara}. ¿{3:Qué} {4:te pasa}?
+{1:Hey}, {2:you don't look well}. {3:What's} {4:the matter}?
+
+Uf, {1:estoy} {2:resfriadísimo}. {3:El otro día} {4:salí} {5:a tomar algo}
+Ugh, {1:I have} {2:a terrible cold}. {3:The other day} {4:I went out} {5:for a drink}
+
+{1:y} {2:cogí frío}, {1:y} {3:pues} {4:me he resfriado}.
+{1:and} {2:I got cold}, {1:and} {3:so} {4:I've caught a cold}.
+
+{1:Toma}, {2:un kleenex}. {3:Gracias}.
+{1:Here}, {2:a tissue}. {3:Thanks}.
+
+{1:Es que} {2:tengo} {3:muchos mocos} {4:y} {5:estoy} {6:todo el día} {5:sonándome la nariz}.
+{1:The thing is}, {2:I have} {3:a very runny nose} {4:and} {5:I'm blowing my nose} {6:all day long}.
+
+¿{1:Estás tomando} {2:medicamentos}? ¿{3:Ibuprofeno} {4:o algo}?
+{1:Are you taking} {2:any medicine}? {3:Ibuprofen} {4:or something}?
+
+{1:No}, {1:no}, {2:no} {3:estoy tomando} {4:nada}.
+{1:No}, {1:no}, {3:I'm} {2:not} {3:taking} {4:anything}.
+
+{1:Pues} {2:lo mejor} {3:para el resfriado} {4:es} {5:tomar} {6:zumo de naranja} {7:con miel}.
+{1:Well}, {2:the best thing} {3:for a cold} {4:is} {5:to have} {6:orange juice} {7:with honey}.
+
+{1:No}, {1:no}, {2:no} {3:me gusta} {4:tomar} {5:remedios caseros}.
+{1:No}, {1:no}, {3:I do}{2:n't} {3:like} {4:taking} {5:home remedies}.
+
+{1:Voy a aprovechar} {2:mejor} {3:para estudiar} {4:algo de español}.
+{2:Instead} {1:I'll use the time} {3:to study} {4:a bit of Spanish}.
+
+{1:Y} {2:ahora} {3:te toca a ti}: ¿{4:qué} {5:has aprendido} {6:en esta conversación}?
+{1:And} {2:now} {3:it's your turn}: {4:what} {5:have you learned} {6:in this conversation}?

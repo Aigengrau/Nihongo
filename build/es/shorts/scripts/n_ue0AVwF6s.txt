@@ -1,0 +1,22 @@
+# id: n_ue0AVwF6s
+# lv: A2
+# title: Hot or cold?
+# topic: seasons
+
+¿{1:Qué} {2:preferís}? ¿{3:El frío} {4:o} {5:el calor}?
+{1:Which} {2:do you all prefer}? {3:The cold} {4:or} {5:the heat}?
+
+¿{1:El verano} {2:o} {3:el invierno}?
+{1:Summer} {2:or} {3:winter}?
+
+{1:No vale} {2:la típica} {3:respuesta} {4:de} {5:ni uno} {6:ni el otro}, {7:ni frío} {8:ni calor}.
+{2:The usual} {3:answer} {4:of} {5:neither one} {6:nor the other}, {7:neither cold} {8:nor hot}, {1:doesn't count}.
+
+{1:Yo} {2:prefiero} {3:una temperatura} {4:neutral}, {5:la primavera} {6:o} {7:el otoño}.
+{1:I} {2:prefer} {3:a} {4:neutral} {3:temperature}, {5:spring} {6:or} {7:autumn}.
+
+{1:Eso} {2:no vale}. {3:La pregunta} {4:es} {5:o frío} {6:o calor}.
+{1:That} {2:doesn't count}. {3:The question} {4:is} {5:either cold} {6:or hot}.
+
+{1:No hay} {2:más} {3:opciones}.
+{1:There are no} {2:other} {3:options}.

@@ -1,0 +1,133 @@
+## Verbs
+abarcar | to cover; to span; to take in | v
+abordar | to tackle; to approach; to board | v
+abrumar | to overwhelm | v
+abstenerse | to abstain; to refrain | v
+acatar | to comply with; to abide by | v
+acechar | to lurk; to stalk | v
+acoger | to welcome; to take in | v
+acontecer | to happen; to occur | v
+acudir | to go to; to come; to turn to | v
+adquirir | to acquire; to purchase | v
+afrontar | to face; to confront | v
+agobiar | to overwhelm; to stress | v
+agravar | to aggravate; to make worse | v
+ahondar | to go deeper; to delve | v
+alardear | to boast; to show off | v
+albergar | to house; to harbour | v
+alegar | to claim; to allege | v
+alentar | to encourage | v
+aludir | to allude; to refer | v
+ampliar | to extend; to expand; to enlarge | v
+anhelar | to long for; to yearn for | v
+aplazar | to postpone; to put off | v
+apoderarse | to seize; to take over | v
+aportar | to contribute; to provide | v
+apresurarse | to hurry; to rush | v
+arrastrar | to drag | v
+arrebatar | to snatch; to seize | v
+arrojar | to throw; to hurl; to yield | v
+asombrar | to amaze; to astonish | v
+atribuir | to attribute | v
+brindar | to toast; to offer | v
+brotar | to sprout; to spring up | v
+capacitar | to train; to enable | v
+captar | to grasp; to capture | v
+ceder | to give in; to yield; to give up | v
+coincidir | to coincide; to agree | v
+compaginar | to combine; to fit together | v
+compadecer | to pity; to feel sorry for | v
+concebir | to conceive; to imagine | v
+conceder | to grant; to concede | v
+conllevar | to entail; to involve | v
+conmover | to move; to touch | v
+consolar | to comfort; to console | v
+constar | to consist of; to be on record | v
+contemplar | to contemplate; to gaze at | v
+contradecir | to contradict | v
+convivir | to live together; to coexist | v
+cuestionar | to question | v
+culminar | to culminate; to end | v
+dañar | to damage; to harm | v
+deducir | to deduce; to deduct | v
+delatar | to give away; to inform on | v
+deplorar | to deplore | v
+derivar | to derive; to lead to | v
+derramar | to spill; to shed | v
+derribar | to knock down; to demolish | v
+derrochar | to waste; to squander | v
+desafiar | to challenge; to defy | v
+desalentar | to discourage | v
+descartar | to rule out; to discard | v
+descuidar | to neglect | v
+desempeñar | to carry out; to play (a role) | v
+desencadenar | to trigger; to unleash | v
+desmentir | to deny; to refute | v
+despreciar | to despise; to look down on | v
+destacar | to stand out; to highlight | v
+desvanecerse | to vanish; to fade | v
+difundir | to spread; to broadcast | v
+discernir | to discern; to tell apart | v
+disimular | to hide; to conceal; to pretend | v
+emprender | to undertake; to set out on | v
+encabezar | to lead; to head | v
+enriquecer | to enrich | v
+entablar | to start; to strike up | v
+envejecer | to age; to grow old | v
+estallar | to burst; to break out; to explode | v
+estimular | to stimulate; to encourage | v
+exagerar | to exaggerate | v
+fomentar | to promote; to encourage | v
+forjar | to forge | v
+gozar | to enjoy | v
+impartir | to teach; to give (classes) | v
+implicar | to imply; to involve | v
+imponer | to impose | v
+incrementar | to increase | v
+inculcar | to instil | v
+infringir | to break (a law); to infringe | v
+intuir | to sense; to intuit | v
+involucrar | to involve | v
+lidiar | to deal with; to cope | v
+manipular | to manipulate; to handle | v
+menospreciar | to underestimate; to look down on | v
+otorgar | to grant; to award | v
+padecer | to suffer from | v
+percibir | to perceive; to notice | v
+permanecer | to remain; to stay | v
+persuadir | to persuade | v
+plantear | to raise; to pose; to propose | v
+poseer | to possess; to own | v
+postergar | to postpone; to put off | v
+prescindir | to do without | v
+presumir | to show off; to presume | v
+pretender | to try to; to intend; to claim | v
+procurar | to try to; to make sure | v
+promover | to promote | v
+reanudar | to resume | v
+recalcar | to stress; to emphasize | v
+recaudar | to collect; to raise (money) | v
+recurrir | to resort to; to turn to | v
+rehusar | to refuse | v
+reivindicar | to claim; to demand | v
+remontarse | to date back | v
+reprochar | to reproach; to blame | v
+requerir | to require | v
+restringir | to restrict | v
+retrasar | to delay | v
+revelar | to reveal | v
+señalizar | to signpost; to signal | v
+socavar | to undermine | v
+subrayar | to underline; to emphasize | v
+surgir | to arise; to emerge; to come up | v
+suscitar | to arouse; to provoke | v
+susurrar | to whisper | v
+tergiversar | to distort; to twist | v
+titubear | to hesitate; to waver | v
+tolerar | to tolerate | v
+transcurrir | to elapse; to pass | v
+trasladar | to move; to transfer | v
+ubicar | to locate; to place | v
+vacilar | to hesitate | v
+vincular | to link; to bind | v
+vislumbrar | to glimpse | v

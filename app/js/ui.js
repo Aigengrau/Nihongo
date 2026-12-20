@@ -28,6 +28,8 @@ export function ruby(segs, fallback = '') {
 // cannot be read aloud by a beginner); Japanese shows it only where asked.
 let aid = L.marks.start;
 store.setting('furigana', L.marks.start).then((v) => { aid = v || L.marks.start; });
+/** Prose of ours with words of the language in it, set off by *stars*. */
+export const prose = (s) => esc(s).replace(/\*([^*]+)\*/g, (_, w) => `<b class="in-prose" ${L.attr}>${w}</b>`);
 export const aidInText = () => !!L.marks.inText && aid !== 'never';
 export const setAid = (v) => { aid = v; };
 
@@ -425,7 +427,7 @@ export async function openWordSheet(surface, base = null, { here = '', onClose =
         <b class="reg-name">${esc(register.LABELS[mark.tag]?.name || mark.tag)}</b></div>
       <p class="small muted" style="margin-top:6px">${esc(register.LABELS[mark.tag]?.hint || '')}</p>
       ${mark.en ? `<p class="small" style="margin-top:4px">${esc(mark.en)}</p>` : ''}
-      ${mark.note ? `<p class="small" style="margin-top:6px;color:var(--indigo)">${esc(mark.note)}</p>` : ''}
+      ${mark.note ? `<p class="small" style="margin-top:6px;color:var(--indigo)">${prose(mark.note)}</p>` : ''}
       ${mark.src ? `<a class="btn btn-sm" style="margin-top:8px" href="#/track/${esc(mark.src.split('/')[0])}/${esc(mark.src.split('/')[1])}">Where this comes from</a>` : ''}
     </div>` : ''}
 

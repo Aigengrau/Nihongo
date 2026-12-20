@@ -1,0 +1,130 @@
+# word | Spanish | English        for words the outside sentences leave without an example
+hasta luego | Me voy a casa. ¡Hasta luego! | I'm going home. See you later!
+padres | Mis padres viven en Sevilla. | My parents live in Seville.
+cerrado | El banco está cerrado los domingos. | The bank is closed on Sundays.
+sangre | Tienes un poco de sangre en la mano. | You have a little blood on your hand.
+estúpido | Fue un error estúpido, lo siento. | It was a stupid mistake, I'm sorry.
+japonés | Mi vecino japonés cocina muy bien. | My Japanese neighbour cooks very well.
+paciente/adjective | Mi madre es muy paciente con los niños. | My mother is very patient with the children.
+este/noun | El sol sale por el este. | The sun rises in the east.
+salida | ¿Dónde está la salida? | Where is the exit?
+cuarto de hora | El tren sale dentro de un cuarto de hora. | The train leaves in a quarter of an hour.
+matar | El frío puede matar las plantas. | The cold can kill the plants.
+muerto | El teléfono está muerto, no funciona. | The phone is dead, it doesn't work.
+sexo | Todavía no saben el sexo del bebé. | They don't know the baby's sex yet.
+asesinar | En la novela quieren asesinar al rey. | In the novel they want to murder the king.
+joya | Esta joya era de mi abuela. | This jewel belonged to my grandmother.
+generalmente | Generalmente ceno a las nueve. | I usually have dinner at nine.
+vista | Desde aquí hay una vista preciosa del mar. | There is a beautiful view of the sea from here.
+tener que | Tengo que trabajar mañana. | I have to work tomorrow.
+asesinato | La policía investiga el asesinato. | The police are investigating the murder.
+asesino | Al final sabemos quién es el asesino. | In the end we find out who the murderer is.
+Estado | El Estado paga una parte de los estudios. | The state pays for part of the studies.
+disponer | Disponemos de poco tiempo. | We have little time available.
+sector | Trabaja en el sector del turismo. | He works in the tourism sector.
+rodear | Las montañas rodean el pueblo. | The mountains surround the village.
+ministerio | El ministerio de Educación publicó los resultados. | The ministry of Education published the results.
+hecho | Es un hecho que la ciudad ha cambiado. | It is a fact that the city has changed.
+institución | Esta institución ayuda a familias pobres. | This institution helps poor families.
+fundar | Mi abuelo fundó la empresa en 1950. | My grandfather founded the company in 1950.
+actualidad | Leo el periódico para seguir la actualidad. | I read the newspaper to keep up with current affairs.
+conocido | Es un actor muy conocido en su país. | He is a very well-known actor in his country.
+elaborar | Tenemos que elaborar un plan. | We have to draw up a plan.
+hábil | Es muy hábil con las manos. | She is very skilful with her hands.
+cansancio | El cansancio no me dejaba pensar. | Tiredness wouldn't let me think.
+tratado | Los dos países firmaron un tratado de paz. | The two countries signed a peace treaty.
+emborracharse | Se emborrachó en la boda de su hermano. | He got drunk at his brother's wedding.
+reciclaje | El reciclaje del papel ahorra mucha agua. | Recycling paper saves a lot of water.
+mirada | Me lanzó una mirada fría. | She gave me a cold look.
+parecido | Tu abrigo es muy parecido al mío. | Your coat is very similar to mine.
+subida | La subida del precio de la luz preocupa a todos. | The rise in the price of electricity worries everyone.
+mandar un mensaje | Te mando un mensaje cuando llegue. | I'll send you a message when I arrive.
+error de ortografía | Hay un error de ortografía en la primera línea. | There is a spelling mistake in the first line.
+estado de ánimo | La música cambia mi estado de ánimo. | Music changes my mood.
+en cuanto a | En cuanto a la fecha, no hemos decidido nada. | As for the date, we haven't decided anything.
+tener ganas de | Tengo ganas de verte. | I feel like seeing you.
+hacer falta | No hace falta reservar mesa. | There is no need to book a table.
+valer la pena | El viaje es largo, pero vale la pena. | The journey is long, but it's worth it.
+producto interior bruto | El producto interior bruto creció un dos por ciento. | Gross domestic product grew by two per cent.
+infierno | El tráfico de los viernes es un infierno. | Friday traffic is hell.
+gestión | La buena gestión salvó la empresa. | Good management saved the company.
+otorgar | Le otorgaron el primer premio. | They awarded her first prize.
+criterio | No entiendo con qué criterio eligen. | I don't understand by what criterion they choose.
+vincular | El estudio vincula el sueño con la memoria. | The study links sleep to memory.
+patrimonio | Estas ruinas son patrimonio de todos. | These ruins are everyone's heritage.
+acoger | El pueblo acogió a decenas de familias. | The village took in dozens of families.
+certeza | Nadie lo sabe con certeza. | Nobody knows with certainty.
+vigente | La ley sigue vigente. | The law is still in force.
+abarcar | El curso abarca tres siglos de historia. | The course covers three centuries of history.
+accionista | Los accionistas votaron en contra. | The shareholders voted against it.
+estimular | Leer estimula la imaginación. | Reading stimulates the imagination.
+polémica | Sus palabras provocaron una polémica. | His words caused a controversy.
+capacitar | El programa capacita a jóvenes sin empleo. | The programme trains young people without jobs.
+despido | El despido fue injusto, según el juez. | The dismissal was unfair, according to the judge.
+contundente | La respuesta fue breve y contundente. | The answer was short and forceful.
+transcurrir | Transcurrieron tres meses sin noticias. | Three months passed without news.
+hazaña | Subir esa montaña fue una hazaña. | Climbing that mountain was a feat.
+implacable | El paso del tiempo es implacable. | The passage of time is relentless.
+subvención | El teatro recibe una subvención cada año. | The theatre receives a grant every year.
+auge | El turismo rural vive un gran auge. | Rural tourism is enjoying a great boom.
+desencadenar | La noticia desencadenó una crisis. | The news triggered a crisis.
+escéptico | Sigo siendo escéptico ante tantas promesas. | I remain sceptical in the face of so many promises.
+estéril | Fue una discusión larga y estéril. | It was a long and fruitless argument.
+acogedor | Es un café pequeño y acogedor. | It's a small, cosy café.
+anochecer | Volvimos a casa al anochecer. | We went home at nightfall.
+fugaz | Fue un encuentro fugaz. | It was a fleeting encounter.
+afán | Su afán de aprender no tiene límites. | His eagerness to learn has no limits.
+tinieblas | La casa quedó en tinieblas. | The house was left in darkness.
+arbitrario | La decisión parece arbitraria. | The decision seems arbitrary.
+equidad | Piden más equidad en los salarios. | They are asking for more fairness in pay.
+minucioso | Hizo un análisis minucioso de los datos. | She made a meticulous analysis of the data.
+precario | Muchos jóvenes tienen un trabajo precario. | Many young people have a precarious job.
+índole | Surgieron problemas de índole económica. | Problems of an economic nature arose.
+vigencia | El contrato pierde su vigencia en junio. | The contract loses its validity in June.
+latente | El conflicto sigue latente. | The conflict is still latent.
+entablar | Entablaron una conversación en el tren. | They struck up a conversation on the train.
+reivindicar | Los trabajadores reivindican mejores horarios. | The workers are demanding better hours.
+tosco | Era un mueble tosco, pero resistente. | It was a rough piece of furniture, but sturdy.
+desmentir | El ministro desmintió la noticia. | The minister denied the news.
+apogeo | El imperio estaba en su apogeo. | The empire was at its height.
+idóneo | No es el momento idóneo para hablar. | It isn't the ideal moment to talk.
+suscitar | El tema suscita mucho interés. | The subject arouses a lot of interest.
+olvido | Su obra cayó en el olvido. | His work fell into oblivion.
+sensatez | Actuó con sensatez. | She acted with good sense.
+rentabilidad | Buscan rentabilidad a corto plazo. | They are looking for short-term profitability.
+recalcar | Quiero recalcar una cosa. | I want to stress one thing.
+desgarrador | Fue un relato desgarrador. | It was a heartbreaking account.
+agobiar | El trabajo me agobia últimamente. | Work has been overwhelming me lately.
+desdén | Lo miró con desdén. | She looked at him with disdain.
+entrañable | Es un personaje entrañable. | He is an endearing character.
+imprevisible | El tiempo en la montaña es imprevisible. | The weather in the mountains is unpredictable.
+bruma | La bruma ocultaba el puerto. | The mist hid the harbour.
+discernir | Cuesta discernir la verdad de la mentira. | It is hard to discern truth from lies.
+intuir | Intuyo que no nos lo ha contado todo. | I sense that he hasn't told us everything.
+inculcar | Sus padres le inculcaron el amor por los libros. | His parents instilled in him a love of books.
+benévolo | El jurado fue benévolo con él. | The jury was kind to him.
+austero | Llevaba una vida austera. | He led an austere life.
+sagaz | Hizo una observación sagaz. | She made a shrewd remark.
+ahondar | El libro no ahonda en las causas. | The book does not go deeper into the causes.
+longevo | Los japoneses son un pueblo longevo. | The Japanese are a long-lived people.
+verosímil | La historia no es muy verosímil. | The story is not very plausible.
+equívoco | Dio una respuesta equívoca. | He gave an ambiguous answer.
+señalizar | El camino está mal señalizado. | The path is badly signposted.
+deplorar | Deploramos la falta de diálogo. | We deplore the lack of dialogue.
+mano de obra | Falta mano de obra en el campo. | There is a shortage of labour in the countryside.
+a raíz de | Dimitió a raíz del escándalo. | He resigned as a result of the scandal.
+conforme a | Actuaron conforme a la ley. | They acted in accordance with the law.
+cabe destacar | Cabe destacar que nadie resultó herido. | It is worth noting that nobody was hurt.
+en aras de | Cedieron en aras de la paz. | They gave way for the sake of peace.
+poner de manifiesto | La crisis puso de manifiesto los errores. | The crisis revealed the mistakes.
+por ende | Hay menos lluvia y, por ende, menos cosecha. | There is less rain and hence a smaller harvest.
+echar a perder | La lluvia echó a perder la fiesta. | The rain ruined the party.
+hacer caso | Nunca me haces caso. | You never take any notice of me.
+dar por sentado | Dimos por sentado que vendrías. | We took it for granted that you would come.
+tomar el pelo | ¿Me estás tomando el pelo? | Are you pulling my leg?
+meter la pata | Metí la pata al preguntar por su marido. | I put my foot in it by asking about her husband.
+tío | Mi tío tiene una tienda de ropa. | My uncle has a clothes shop.
+tía | Mi tía vive en el campo. | My aunt lives in the country.
+título | No recuerdo el título de la canción. | I don't remember the title of the song.
+de nada | ¡Muchas gracias por todo! De nada. | Thanks a lot for everything! You’re welcome.
+hasta mañana | Ya es tarde. ¡Hasta mañana! | It’s late now. See you tomorrow!

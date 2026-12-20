@@ -1,0 +1,227 @@
+## People and life
+actitud | attitude | n
+afición | hobby; liking | n
+ambiente | atmosphere; environment | n
+ansiedad | anxiety | n
+apoyo | support | n
+aprendizaje | learning | n
+arrepentimiento | regret | n
+belleza | beauty | n
+calidad | quality | n
+cansancio | tiredness; fatigue | n
+capacidad | ability; capacity | n
+carácter | character; personality | n
+cariño | affection; darling | n
+castigo | punishment | n
+celos | jealousy | n
+cifra | figure; number | n
+comportamiento | behaviour | n
+confianza | trust; confidence | n
+conciencia | conscience; awareness | n
+conducta | conduct; behaviour | n
+contrato | contract | n
+cualidad | quality | n
+curiosidad | curiosity | n
+desafío | challenge | n
+desventaja | disadvantage | n
+detalle | detail | n
+diferencia | difference | n
+dificultad | difficulty | n
+divorcio | divorce | n
+embarazada | pregnant | adj
+enseñanza | teaching; education | n
+entusiasmo | enthusiasm | n
+época | time; era; period | n
+equilibrio | balance | n
+esfuerzo | effort | n
+estado de ánimo | mood | phr
+estilo | style | n
+etapa | stage | n
+existencia | existence | n
+fe | faith | n
+felicidad | happiness | n
+fondo | bottom; back; fund | n
+fuente | fountain; source | n
+funeral | funeral | n
+gesto | gesture | n
+hábito | habit | n
+habilidad | skill; ability | n
+hogar | home; household | n
+humor | mood; humour | n
+identidad | identity | n
+imaginación | imagination | n
+importancia | importance | n
+inteligencia | intelligence | n
+límite | limit | n
+locura | madness | n
+meta | goal; finish line | n
+mirada | look; gaze | n
+motivo | reason; motive | n
+nacionalidad | nationality | n
+necesidad | need; necessity | n
+obligación | obligation; duty | n
+ocasión | occasion; opportunity | n
+odio | hatred; hate | n
+oportunidad | opportunity; chance | n
+orgullo | pride | n
+origen | origin | n
+paciencia | patience | n
+paisaje | landscape; scenery | n
+papel higiénico | toilet paper | phr
+paso | step; pace | n
+pena | sorrow; pity; penalty | n
+pérdida | loss | n
+permiso | permission; permit | n
+pesadilla | nightmare | n
+placer | pleasure | n
+posibilidad | possibility; chance | n
+preocupación | worry; concern | n
+promesa | promise | n
+propósito | purpose | n
+propuesta | proposal | n
+prisa | hurry; haste | n
+queja | complaint | n
+raza | race; breed | n
+realidad | reality | n
+regla | rule; ruler | n
+respeto | respect | n
+reto | challenge | n
+sabiduría | wisdom | n
+sentido | sense; meaning; direction | n
+soledad | loneliness; solitude | n
+sombra | shadow; shade | n
+sonrisa | smile | n
+sospecha | suspicion | n
+talento | talent | n
+valor | value; courage | n
+ventaja | advantage | n
+venganza | revenge | n
+vejez | old age | n
+visita | visit; visitor | n
+voluntad | will | n
+## What things are like
+absurdo | absurd | adj
+actual | current; present | adj
+adecuado | suitable; appropriate; right | adj
+agotado | exhausted; sold out | adj
+agradable | pleasant; nice | adj
+agresivo | aggressive | adj
+ajeno | someone else’s; foreign | adj
+amplio | wide; broad; spacious | adj
+anterior | previous; earlier | adj
+ansioso | anxious; eager | adj
+apropiado | appropriate; suitable | adj
+asombroso | amazing; astonishing | adj
+atento | attentive; thoughtful | adj
+atractivo | attractive | adj
+avergonzado | ashamed; embarrassed | adj
+brillante | bright; brilliant; shiny | adj
+calvo | bald | adj
+capaz | capable; able | adj
+cercano | near; nearby; close | adj
+complejo | complex | adj
+conocido | known; well-known | adj
+consciente | aware; conscious | adj
+cotidiano | everyday; daily | adj
+crudo | raw; harsh | adj
+cruel | cruel | adj
+curioso | curious | adj
+decepcionado | disappointed | adj
+desagradable | unpleasant | adj
+desconocido | unknown; stranger | adj
+desnudo | naked; bare | adj
+diario | daily | adj
+digno | worthy; decent | adj
+disponible | available | adj
+doloroso | painful | adj
+económico | economic; cheap | adj
+eficaz | effective | adj
+enorme | enormous; huge | adj
+escaso | scarce; limited | adj
+espeso | thick | adj
+estricto | strict | adj
+exigente | demanding | adj
+exitoso | successful | adj
+firme | firm; steady | adj
+futuro | future | adj
+global | global | adj
+grueso | thick | adj
+hábil | skilful; clever | adj
+imprescindible | essential; indispensable | adj
+inesperado | unexpected | adj
+ingenuo | naive | adj
+inocente | innocent | adj
+injusto | unfair; unjust | adj
+insoportable | unbearable | adj
+izquierdo | left | adj
+derecho | right; straight | adj
+lejano | distant; far-off | adj
+maduro | mature; ripe | adj
+mayoría | majority; most | n
+minoría | minority | n
+moderno | modern | adj
+mudo | mute; silent | adj
+mundial | world; worldwide | adj
+obvio | obvious | adj
+pálido | pale | adj
+parecido | similar; alike | adj
+podrido | rotten | adj
+popular | popular | adj
+posterior | later; rear | adj
+presente | present | adj
+previo | previous; prior | adj
+razonable | reasonable | adj
+reciente | recent | adj
+responsable | responsible | adj
+sabio | wise | adj
+salvaje | wild; savage | adj
+sensible | sensitive | adj
+siguiente | next; following | adj
+sincero | sincere; honest | adj
+social | social | adj
+sorprendente | surprising | adj
+terco | stubborn | adj
+testarudo | stubborn | adj
+urgente | urgent | adj
+vago | lazy; vague | adj
+valioso | valuable | adj
+vulgar | vulgar; common | adj
+zurdo | left-handed | adj
+## Joining words and phrases
+a causa de | because of | phr
+a lo largo de | along; throughout | phr
+a lo mejor | maybe; perhaps | phr
+a partir de | from; starting from | phr
+acerca de | about | phr
+al menos | at least | phr
+por lo menos | at least | phr
+ante | before; in the face of; faced with | prep
+bajo | under | prep
+de hecho | in fact; actually | phr
+en cuanto a | as for; regarding | phr
+en realidad | actually; in reality | phr
+en seguida | right away; at once | phr
+en lugar de | instead of | phr
+es decir | that is to say; in other words | phr
+hoy en día | nowadays; these days | phr
+junto a | next to; beside | phr
+mediante | by means of; through | prep
+no obstante | nevertheless; however | phr
+o sea | I mean; that is | phr
+por casualidad | by chance | phr
+por culpa de | because of; the fault of | phr
+por desgracia | unfortunately | phr
+por otro lado | on the other hand | phr
+por un lado | on the one hand | phr
+por otra parte | on the other hand; besides | phr
+respecto a | regarding; with regard to | phr
+siempre que | whenever; as long as | phr
+tras | after; behind | prep
+ya que | since; because | phr
+de vez en cuando | from time to time; now and then | phr
+cuanto antes | as soon as possible | phr
+tener ganas de | to feel like | phr
+hacer falta | to be necessary; to need | phr
+tener en cuenta | to take into account; to bear in mind | phr
+llevarse bien | to get along | phr
+valer la pena | to be worth it | phr

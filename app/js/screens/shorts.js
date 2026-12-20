@@ -427,7 +427,7 @@ export async function feed({ view, setChrome, signal }) {
       <h2>Subtitles</h2>
       <div class="card" style="margin-top:12px">
         <label class="switch"><span>English translation</span><input type="checkbox" data-o="en" ${o.en ? 'checked' : ''}></label>
-        <label class="switch"><span>${esc(L.marks.feed)}</span><input type="checkbox" data-o="furi" ${o.furi ? 'checked' : ''}></label>
+        ${L.marks.none ? '' : `<label class="switch"><span>${esc(L.marks.feed)}</span><input type="checkbox" data-o="furi" ${o.furi ? 'checked' : ''}></label>`}
         <label class="switch"><span>Pause after each line</span><input type="checkbox" data-o="linePause" ${o.linePause ? 'checked' : ''}></label>
         <label class="switch"><span>Go to the next Short when one ends</span><input type="checkbox" data-o="autoNext" ${o.autoNext ? 'checked' : ''}></label>
       </div>

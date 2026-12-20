@@ -1,0 +1,174 @@
+@ past-subjunctive | hablara · comiera · fuera · tuviera | the past subjunctive
+Take the “they” form of the past, drop -ron, and add the endings. There are no exceptions at all.
+F: hablaron → hablara · tuvieron → tuviera · dijeron → dijera + ra, ras, ra, ´ramos, rais, ran
+N: A second set in -se (hablase, tuviese) means the same and is commoner in Spain and in books.
+N: It is used wherever the main verb is in the past or the conditional: Quería que vinieras.
+R: subjunctive-form, if-unreal
+X: Quería que vinieras. | I wanted you to come. | vinieras
+X: Me pidió que lo ayudara. | He asked me to help him. | ayudara
+X: No había nadie que hablara inglés. | There was nobody who spoke English. | hablara
+@ if-unreal | si + -ra, -ría | if it were so
+For what is not so, or hardly likely: the past subjunctive after si, the conditional in the other half.
+F: si + past subjunctive, conditional
+R: if-real, if-past, past-subjunctive
+X: Si tuviera dinero, viajaría más. | If I had money, I would travel more. | tuviera
+X: Si fuera tú, no lo haría. | If I were you, I wouldn't do it. | fuera
+X: ¿Qué harías si ganaras la lotería? | What would you do if you won the lottery? | harías
+@ if-past | si hubiera …, habría … | if it had been so
+For what did not happen. Both halves can be hubiera in speech.
+F: si + hubiera + participle, habría (hubiera) + participle
+R: if-unreal, conditional-perfect
+X: Si hubiera sabido, te habría llamado. | If I had known, I would have called you. | hubiera sabido
+X: Si hubieras venido, lo habrías visto. | If you had come, you would have seen it. | habrías visto
+X: Habríamos llegado antes si no hubiera llovido. | We would have arrived earlier if it hadn't rained. | Habríamos
+@ conditional-perfect | habría hecho · habrá hecho | would have, will have done
+Haber in the conditional or the future with a participle. The future one is also a guess about the past.
+F: habría + participle · habrá + participle
+N: ¿Dónde habrá ido? “Where can he have gone?”
+R: if-past, future
+X: Yo no lo habría dicho. | I wouldn't have said it. | habría dicho
+X: Para el lunes habré terminado. | By Monday I will have finished. | habré
+X: Se habrá perdido. | He must have got lost. | habrá
+@ aunque | aunque + indicativo / subjuntivo | although; even if
+With the plain form it is a fact: “although”. With the subjunctive it makes no difference whether it is so: “even if”.
+F: aunque + indicative · aunque + subjunctive
+R: a-pesar-de, concessive-por
+X: Aunque llueve, voy a salir. | Although it is raining, I am going out. | llueve
+X: Aunque llueva, voy a salir. | Even if it rains, I am going out. | llueva
+X: Aunque es caro, lo compraré. | Although it is expensive, I will buy it. | Aunque
+@ a-pesar-de | a pesar de (que) | in spite of
+F: a pesar de + noun, infinitive · a pesar de que + verb
+Before a noun or an infinitive it is a pesar de; before a whole sentence a pesar de que. Pese a is the written version.
+R: aunque
+X: Salimos a pesar de la lluvia. | We went out in spite of the rain. | a pesar de
+X: A pesar de que estaba enfermo, fue a trabajar. | Even though he was ill, he went to work. | A pesar de que
+X: A pesar de ser rico, vive sencillamente. | In spite of being rich, he lives simply. | A pesar de
+@ passive | fue escrito por · se construyó | it was written by
+Ser with a participle that agrees. It belongs to news and books; in speech people prefer se or simply “they”.
+F: ser + participle + por + doer · se + verb · verb in the “they” form
+N: Me robaron el móvil “My phone was stolen” — literally “they stole it from me”.
+N: Estar + participle is the result: La puerta está cerrada “the door is closed”.
+R: se-impersonal
+X: La novela fue escrita por una mujer. | The novel was written by a woman. | fue escrita
+X: El puente se construyó en 1900. | The bridge was built in 1900. | se construyó
+X: Me robaron la cartera. | My wallet was stolen. | robaron
+@ reported | dijo que … | he said that
+After a past verb of saying, the tenses step back: present → imperfect, future → conditional, perfect → past perfect. A command becomes the past subjunctive.
+F: «Vengo» → dijo que venía · «Vendré» → dijo que vendría · «Ven» → dijo que viniera
+N: Yes-or-no questions are reported with si: Me preguntó si quería café.
+R: past-subjunctive, conditional
+X: Dijo que vendría mañana. | He said he would come tomorrow. | vendría
+X: Me preguntó si tenía hambre. | She asked me if I was hungry. | tenía
+X: Me dijo que esperara. | He told me to wait. | esperara
+@ relative-indef | busco a alguien que + subjuntivo | someone who (if there is one)
+If the person or thing is known, the plain form. If you are only looking for one, or there is none, the subjunctive.
+F: tengo un amigo que habla … · busco un amigo que hable … · no hay nadie que hable …
+R: relative, subjunctive-form
+X: Busco un piso que tenga balcón. | I am looking for a flat that has a balcony. | tenga
+X: No hay nadie que lo sepa. | There is nobody who knows. | sepa
+X: Tengo un amigo que vive en Lima. | I have a friend who lives in Lima. | vive
+@ conditions-que | con tal de que · a menos que · sin que · por si | provided that, unless, without
+These conjunctions always take the subjunctive, because what follows is never yet a fact.
+F: con tal de que, a menos que, sin que, en caso de que, a no ser que + subjunctive
+N: Por si takes the plain form: Lleva un paraguas por si llueve “in case it rains”.
+R: antes-de-que, in-order-to
+X: Iré con tal de que me acompañes. | I will go provided you come with me. | acompañes
+X: Salió sin que nadie lo viera. | He left without anyone seeing him. | sin que
+X: No iré a menos que me inviten. | I won't go unless they invite me. | a menos que
+@ becoming | ponerse · volverse · hacerse · quedarse · llegar a ser | five ways to become
+Spanish chooses by the kind of change. Ponerse: a passing mood or colour. Volverse: a lasting change of nature. Hacerse: by effort or belief. Quedarse: left in a state by what happened. Llegar a ser: after a long road.
+F: ponerse nervioso · volverse loco · hacerse médico · quedarse solo · llegar a ser presidente
+N: Often one verb says it all: enfadarse, cansarse, enriquecerse, envejecer.
+R: reflexive
+X: Se puso rojo. | He went red. | Se puso
+X: Se hizo abogada. | She became a lawyer. | Se hizo
+X: Me quedé sin palabras. | I was left speechless. | Me quedé
+@ lo-neuter | lo + adjetivo | the good thing, how good
+Lo in front of an adjective makes an idea of it: “the … thing, the … part”.
+F: lo bueno, lo malo, lo importante · lo + adjective + que “how …”
+N: In lo … que the adjective still agrees: No sabes lo cansada que estoy.
+R: relative
+X: Lo importante es participar. | The important thing is to take part. | Lo importante
+X: Lo mejor de todo fue la comida. | The best thing of all was the food. | Lo mejor
+X: No sabes lo difícil que es. | You don't know how difficult it is. | lo difícil
+@ relative-cuyo | cuyo · el cual | whose; which (formal)
+Cuyo agrees with the thing owned, not with the owner. El cual is que in a suit, for after longer prepositions.
+F: noun + cuyo, cuya, cuyos, cuyas + noun · preposition + el cual, la cual
+N: In speech people avoid cuyo: un chico que su padre … is heard everywhere and marked wrong.
+R: relative
+X: Es un autor cuyas novelas me encantan. | He is an author whose novels I love. | cuyas
+X: La razón por la cual vine es simple. | The reason for which I came is simple. | la cual
+X: El hombre cuyo coche está fuera es mi jefe. | The man whose car is outside is my boss. | cuyo
+@ infinitive-noun | el + infinitivo · al + infinitivo | doing as a noun; on doing
+Where English uses “-ing” as a noun, Spanish uses the infinitive — never the -ando form. Al with it means “on, when”.
+F: (el) + infinitive + verb · al + infinitive · preposition + infinitive
+R: antes-de-que, present-progressive
+X: Fumar es malo para la salud. | Smoking is bad for your health. | Fumar
+X: Al entrar, vi a mi hermana. | On going in, I saw my sister. | Al entrar
+X: Se fue sin decir nada. | He left without saying anything. | sin decir
+@ verb-prepositions | pensar en · soñar con · depender de | verbs with their own preposition
+The preposition belongs to the verb and is rarely the English one. Learn the pair.
+F: en: pensar, confiar, insistir, fijarse · con: soñar, contar, casarse · de: depender, acordarse, enamorarse, tratar · a: ayudar, aprender, empezar
+R: infinitive-noun
+X: Pienso mucho en ti. | I think about you a lot. | en ti
+X: Depende del tiempo. | It depends on the weather. | del
+X: Anoche soñé con mi abuelo. | Last night I dreamt about my grandfather. | con
+@ cause-effect | como · ya que · por eso · así que | as, since, that's why, so
+Como gives the cause before the result and opens the sentence; porque comes after.
+F: como + cause, result · result, porque + cause · cause, así que, por eso + result
+N: Debido a and a causa de take a noun: debido a la lluvia.
+R: because
+X: Como era tarde, tomé un taxi. | As it was late, I took a taxi. | Como
+X: No había autobuses, así que caminé. | There were no buses, so I walked. | así que
+X: Estaba enferma; por eso no vino. | She was ill; that's why she didn't come. | por eso
+@ diminutives | -ito · -ita · -cito | small, dear, a little
+It makes things small, or warm, or softens a request. Mexico and the Andes use it constantly.
+F: casa → casita · café → cafecito · Juan → Juanito · ahora → ahorita
+N: Spelling keeps the sound: amigo → amiguito, poco → poquito.
+N: The opposite, -ón and -azo, is big or strong: cucharón, golpazo. In Spain -illo is common.
+R: superlative
+X: ¿Quieres un cafecito? | Would you like a nice little coffee? | cafecito
+X: Espera un momentito. | Wait just a moment. | momentito
+X: Tiene una casita en el campo. | He has a little house in the country. | casita
+@ estar-por-para | estar a punto de · estar por · estar para | about to; in the mood for
+F: estar a punto de + infinitive · estar por + infinitive · no estar para + noun
+Estar a punto de is safe everywhere. Estar por is “about to” in Latin America and “tempted to” in Spain.
+R: por-para
+X: Estaba a punto de llamarte. | I was about to call you. | a punto de
+X: El tren está por salir. | The train is about to leave. | por salir
+X: No estoy para bromas. | I'm in no mood for jokes. | para bromas
+@ subjunctive-perfect | haya hecho · hubiera hecho | that he has done, had done
+The perfect tenses in the subjunctive: haya for a past seen from now, hubiera for one seen from then.
+F: haya, hayas, haya, hayamos, hayan + participle · hubiera + participle
+R: present-perfect, emotion-que
+X: Me alegro de que hayas venido. | I'm glad you have come. | hayas
+X: No creo que haya salido. | I don't think he has left. | haya salido
+X: Ojalá me lo hubieras dicho. | If only you had told me. | hubieras
+@ comparisons-cuanto | cuanto más …, más … | the more …, the more …
+F: cuanto más + verb, más + verb · cada vez más + adjective
+Two things growing together. Cada vez más is “more and more”.
+R: comparative
+X: Cuanto más estudio, más entiendo. | The more I study, the more I understand. | Cuanto más
+X: Cada vez hay más turistas. | There are more and more tourists. | Cada vez
+X: Cuanto menos duermo, peor trabajo. | The less I sleep, the worse I work. | Cuanto menos
+@ reciprocal | nos vemos · se quieren | each other
+The plural reflexive is also “each other”. Add el uno al otro when it could be misread.
+F: nos, os, se + plural verb
+R: reflexive
+X: Nos vemos mañana. | See you tomorrow. (We see each other) | Nos vemos
+X: Se quieren mucho. | They love each other very much. | Se quieren
+X: Se ayudan el uno al otro. | They help each other. | el uno al otro
+@ sino | sino · sino que · pero | but: correcting
+After a no that is corrected, “but” is sino; before a verb, sino que. Pero only adds.
+F: no A, sino B · no + verb, sino que + verb · no solo … sino también
+R: because
+X: No es español, sino mexicano. | He is not Spanish but Mexican. | sino
+X: No solo canta, sino que también baila. | She not only sings but also dances. | sino que
+X: No quiero té, sino café. | I don't want tea, but coffee. | sino café
+@ ser-estar-participle | ser + participio ≠ estar + participio | being done, being finished
+Ser is the action, estar is what it leaves behind.
+F: fue abierta “was opened” · estaba abierta “was open”
+R: passive, ser-estar
+X: La tienda está cerrada. | The shop is closed. | está cerrada
+X: La carta ya está escrita. | The letter is already written. | escrita
+X: El ladrón fue detenido ayer. | The thief was arrested yesterday. | fue detenido

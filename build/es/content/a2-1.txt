@@ -1,0 +1,161 @@
+## Daily life
+acostarse | to go to bed; to lie down | v
+despertarse | to wake up | v
+ducharse | to have a shower | v
+vestirse | to get dressed | v
+lavar | to wash | v
+limpiar | to clean | v
+desayunar | to have breakfast | v
+almorzar | to have lunch | v
+cenar | to have dinner; to have supper | v
+descansar | to rest | v
+empezar | to begin; to start | v
+terminar | to finish; to end | v
+volver | to return; to come back; to go back | v
+quedarse | to stay; to remain | v
+sentarse | to sit down; to sit | v
+sentirse | to feel | v
+ponerse | to put on; to become | v
+poner | to put; to set | v
+quitar | to take away; to remove; to take off | v
+traer | to bring | v
+llevar | to carry; to take; to wear | v
+buscar | to look for; to search | v
+encontrar | to find; to meet | v
+perder | to lose; to miss | v
+olvidar | to forget | v
+recordar | to remember; to remind | v
+pensar | to think | v
+creer | to believe; to think | v
+preguntar | to ask (a question) | v
+responder | to answer; to reply | v
+contestar | to answer | v
+pedir | to ask for; to order | v
+explicar | to explain | v
+enseñar | to teach; to show | v
+mostrar | to show | v
+contar | to tell; to count | v
+llamar | to call | v
+enviar | to send | v
+mandar | to send; to order | v
+recibir | to receive; to get | v
+usar | to use | v
+cambiar | to change | v
+elegir | to choose | v
+preferir | to prefer | v
+intentar | to try | v
+probar | to try; to taste; to prove | v
+conducir | to drive (Spain) | v
+manejar | to drive (Latin America); to handle | v
+viajar | to travel | v
+visitar | to visit | v
+pasar | to pass; to happen; to spend (time) | v
+seguir | to follow; to continue | v
+parar | to stop | v
+correr | to run | v
+nadar | to swim | v
+bailar | to dance | v
+cantar | to sing | v
+tocar | to touch; to play (an instrument) | v
+reír | to laugh | v
+llorar | to cry | v
+sonreír | to smile | v
+morir | to die | v
+nacer | to be born | v
+casarse | to get married; to marry | v
+invitar | to invite | v
+vender | to sell | v
+gastar | to spend (money) | v
+ganar | to win; to earn | v
+cortar | to cut | v
+romper | to break | v
+subir | to go up; to climb; to get on | v
+bajar | to go down; to get off; to lower | v
+cruzar | to cross | v
+doblar | to turn; to fold | v
+girar | to turn; to spin | v
+oír | to hear | v
+parecer | to seem; to look like | v
+deber | must; should; to owe | v
+dejar | to leave; to let | v
+acabar | to finish; to end | v
+soler | to usually do | v
+doler | to hurt | v
+preocuparse | to worry | v
+divertirse | to have fun; to enjoy oneself | v
+## House and things
+cuarto | room; quarter | n
+dormitorio | bedroom | n
+salón | living room; hall | n
+sala | room; hall; living room | n
+apartamento | apartment; flat | n
+edificio | building | n
+escalera | stairs; ladder | n
+ascensor | lift; elevator | n
+pared | wall | n
+suelo | floor; ground | n
+techo | roof; ceiling | n
+mueble | piece of furniture | n
+sofá | sofa | n
+lámpara | lamp | n
+espejo | mirror | n
+nevera | fridge | n
+horno | oven | n
+ducha | shower | n
+jabón | soap | n
+toalla | towel | n
+manta | blanket | n
+caja | box; checkout | n
+basura | rubbish; garbage; trash | n
+cuchillo | knife | n
+tenedor | fork | n
+taza | cup | n
+botella | bottle | n
+copa | wine glass; drink; cup (prize) | n
+correo | mail; post | n
+carta | letter; menu | n
+paquete | package; parcel | n
+regalo | present; gift | n
+móvil | mobile phone (Spain) | n
+celular | mobile phone; cell phone (Latin America) | n
+pantalla | screen | n
+cámara | camera | n
+periódico | newspaper | n
+revista | magazine | n
+noticia | news; piece of news | n
+## Food
+cuenta | bill; account | n
+menú | menu | n
+camarero | waiter (Spain) | n
+propina | tip (money) | n
+postre | dessert | n
+helado | ice cream | n
+pastel | cake; pie | n
+chocolate | chocolate | n
+galleta | biscuit; cookie | n
+mantequilla | butter | n
+aceite | oil | n
+pimienta | pepper (spice) | n
+ajo | garlic | n
+cebolla | onion | n
+tomate | tomato | n
+patata | potato (Spain) | n
+papa | potato (Latin America) | n
+zanahoria | carrot | n
+lechuga | lettuce | n
+limón | lemon | n
+plátano | banana | n
+fresa | strawberry | n
+uva | grape | n
+cerdo | pig; pork | n
+jamón | ham | n
+bocadillo | sandwich (Spain) | n
+hielo | ice | n
+sabor | flavour; taste | n
+delicioso | delicious | adj
+rico | rich; delicious | adj
+dulce | sweet | adj
+picante | spicy; hot | adj
+fresco | fresh; cool | adj
+lleno | full | adj
+vacío | empty | adj

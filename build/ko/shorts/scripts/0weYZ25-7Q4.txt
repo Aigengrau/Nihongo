@@ -1,0 +1,37 @@
+# id: 0weYZ25-7Q4
+# lv: T3
+# title: A letter from my best friend
+# topic: friends and letters
+
+{1:사실} {2:저는} {3:친구가} {4:별로 없어요}.
+{1:Actually}, {2:I} {4:don't have many} {3:friends}.
+
+{1:그래서} {2:올해도} {3:생일을} {4:조용히} {5:보냈어요}.
+{1:So} {2:this year, too}, I {5:spent} {3:my birthday} {4:quietly}.
+
+{1:근데} {2:제 베프는} {3:매년} {4:제 생일을} {5:축하해 주고} {6:선물}도 {7:줘요}.
+{1:But} {2:my best friend} {5:celebrates} {4:my birthday} {3:every year} and {7:gives} me {6:a present}.
+
+{1:올해도} {2:친구가} {3:속옷하고} {4:가방을} {5:선물로} {6:줬어요}.
+{1:This year, too}, {2:my friend} {6:gave} me {3:underwear and} {4:a bag} {5:as presents}.
+
+{1:너무} {2:마음에 들어요}.
+I {2:like them} {1:so much}.
+
+{1:그리고} {2:편지}도 {3:써 줬어요}.
+{1:And} my friend {3:wrote} me {2:a letter} too.
+
+{1:저는} {2:편지를} {3:읽으면} {4:항상} {5:눈물 나요}.
+{1:I} {4:always} {5:cry} {3:when I read} {2:a letter}.
+
+{1:그리고} {2:편지는} {3:쓸 때도} {4:받을 때도} {5:너무} {6:행복해요}.
+{1:And} {2:letters} make me {5:so} {6:happy}, {3:writing them} and {4:getting them}.
+
+{1:그래서} {2:저}도 {3:자주} {4:편지를} {5:써요}.
+{1:So} {2:I} {5:write} {4:letters} {3:often} too.
+
+{1:여러분은} {2:언제} {3:마지막으로} {4:편지를} {5:썼어요}?
+{2:When} did {1:you} {3:last} {5:write} {4:a letter}?
+
+{1:누구한테} {2:썼어요}?
+{1:Who} did you {2:write} it {1:to}?

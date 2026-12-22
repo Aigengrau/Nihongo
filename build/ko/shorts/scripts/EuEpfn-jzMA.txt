@@ -1,0 +1,34 @@
+# id: EuEpfn-jzMA
+# lv: T3
+# title: On a Korean bus
+# topic: buses
+
+{1:근데} {2:여러분} {3:그거 알아요}?
+{1:By the way}, {2:everyone}, {3:did you know}?
+
+{1:한국 버스에서는} {2:음료수를} {3:들고 타면} {4:안 돼요}.
+{1:On Korean buses} you {4:can't} {3:get on holding} {2:a drink}.
+
+{1:이런} {2:뚜껑이 있는} {3:음료수는} {4:괜찮은데}
+{3:Drinks} {2:with a lid} {1:like this} {4:are fine}, but
+
+{1:뚜껑이 없는} {2:테이크아웃 컵은} {3:들고 타면} {4:안 돼요}.
+you {4:can't} {3:get on with} {2:a takeaway cup} {1:with no lid}.
+
+{1:기사님이} "{2:커피} {3:안 돼요}." {4:이렇게} {5:말할 거예요}.
+{1:The driver} {5:will say} {4:something like}: "{3:No} {2:coffee}."
+
+{1:아}, {2:그리고} {3:요즘} {4:한국 버스에서는} {5:버스 요금을} {6:어} {7:계좌 이체로} {8:보낼 수 있어요}.
+{1:Oh}, {2:and} {3:these days} {4:on Korean buses} you {8:can pay} {5:the fare} {6:um}, {7:by bank transfer}.
+
+{1:아까} {2:폴댄스 학원에서} {3:집에 오는 길에}
+{1:Earlier}, {3:on my way home} {2:from pole-dance class},
+
+{1:교통카드를} {2:집에} {3:두고 왔어요}.
+I'd {3:left} {1:my transport card} {2:at home}.
+
+{1:그래서} {2:버스를 탔을 때} {3:조금} {4:당황했어요}.
+{1:So} {2:when I got on the bus} I {4:panicked} {3:a little}.
+
+{1:기사님께} {2:계좌 이체로} {3:돈을 보내고} {4:버스를 탈 수 있었어요}.
+I {3:sent the money} {1:to the driver} {2:by bank transfer} and {4:could ride the bus}.

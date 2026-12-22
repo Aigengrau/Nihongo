@@ -298,6 +298,7 @@ export async function review({ params, view, setChrome, go, signal }) {
         <div class="${showFuri || (L.marks.ruby && w?.amb) ? '' : 'no-furi'}" id="jp">
           <div class="jp-lg" ${L.attr}>${w ? wordHTML(w, shown || showFuri) : esc(shown || showFuri ? front : L.strip(front))}</div>
         </div>
+        ${w?.h ? `<div class="word-hint">${esc(w.h)}</div>` : ''}
         ${shown ? `
           <div class="jp-md muted" ${L.readingAttr}>${esc(reading)}</div>
           <div style="font-size:19px;font-weight:650">${esc(meaning)}</div>

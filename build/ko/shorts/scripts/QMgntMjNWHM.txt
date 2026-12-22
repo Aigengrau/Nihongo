@@ -1,0 +1,73 @@
+# id: QMgntMjNWHM
+# lv: T1
+# title: How have you been?
+# topic: meeting a friend again
+
+{1:안녕하세요}, {2:케빈 씨}. {3:잘 지냈어요}?
+{1:Hello}, {2:Kevin}. {3:How have you been}?
+
+{1:네}, {2:잘 지냈어요}.
+{1:Yes}, {2:I've been well}.
+
+{1:지수 씨는요}?
+{1:And you, Jisu}?
+
+{1:저도} {2:잘 지냈어요}.
+{1:I}{2:'ve been well} {1:too}.
+
+{1:그런데} {2:요즘} {3:좀} {4:바빴어요}.
+{1:But} I{4:'ve been} {3:a bit} {4:busy} {2:lately}.
+
+{1:그래요}?
+{1:Really}?
+
+{1:이제는} {2:괜찮아요}?
+{2:Are you OK} {1:now}?
+
+{1:네}, {2:이제는} {3:괜찮아요}.
+{1:Yes}, I{3:'m OK} {2:now}.
+
+{1:나중에} {2:밥} {3:한번} {4:먹어요}.
+{4:Let's have} {2:a meal} {3:together} {1:sometime}.
+
+{1:좋아요}.
+{1:Sounds good}.
+
+{1:연락} {2:주세요}.
+{2:Give me} {1:a call}.
+
+{1:잘 지냈어요}?
+{1:How have you been}?
+
+{1:잘 지냈어요}?
+{1:How have you been}?
+
+{1:네}. {2:잘 지냈어요}.
+{1:Yes}, {2:I've been well}.
+
+{1:네}. {2:잘 지냈어요}.
+{1:Yes}, {2:I've been well}.
+
+{1:요즘} {2:좀} {3:바빴어요}.
+I{3:'ve been} {2:a bit} {3:busy} {1:lately}.
+
+{1:요즘} {2:좀} {3:바빴어요}.
+I{3:'ve been} {2:a bit} {3:busy} {1:lately}.
+
+{1:이제는} {2:괜찮아요}.
+I{2:'m OK} {1:now}.
+
+{1:이제는} {2:괜찮아요}.
+I{2:'m OK} {1:now}.
+
+{1:나중에} {2:밥} {3:한번} {4:먹어요}.
+{4:Let's have} {2:a meal} {3:together} {1:sometime}.
+
+{1:나중에} {2:밥} {3:한번} {4:먹어요}.
+{4:Let's have} {2:a meal} {3:together} {1:sometime}.
+
+{1:연락} {2:주세요}.
+{2:Give me} {1:a call}.
+
+{1:연락} {2:주세요}.
+{2:Give me} {1:a call}.

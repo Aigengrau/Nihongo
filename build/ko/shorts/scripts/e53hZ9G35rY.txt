@@ -1,0 +1,55 @@
+# id: e53hZ9G35rY
+# lv: T4
+# title: Tuna soft-tofu stew in five minutes
+# topic: cooking
+
+{1:도마랑 칼 없이} {2:가위만을 사용해서} {3:딱 5분이면} {4:만들 수 있으니까} {5:꼭 만들어 봐}.
+{1:No chopping board or knife}: {2:with just scissors} you {4:can make it} {3:in five minutes flat}, so {5:do try it}.
+
+{1:초간단} {2:참치순두부찌개} {3:시작}.
+{1:Super-easy} {2:tuna soft-tofu stew}: {3:let's go}.
+
+{1:먼저} {2:냄비에} {3:참치|캔 기름과} {4:식용유를} {5:둘러 줘}.
+{1:First}, {5:pour} {3:the oil from the tuna can and} {4:some cooking oil} {2:into the pot}.
+
+{1:참치|캔 기름을} {2:먹어도} {3:문제없나요}?
+{3:Is it OK} {2:to eat} {1:the oil from a tuna can}?
+
+{1:저거} {2:그냥} {3:식용유란다}.
+{1:That}{3:'s} {2:just} {3:cooking oil}.
+
+{1:그리고} {2:고춧가루와} {3:다진 마늘을} {4:넣어 준 다음}
+{1:Then} {4:add} {2:chilli powder and} {3:crushed garlic},
+
+{1:가위로} {2:대파를} {3:숭덩숭덩} {4:잘라서} {5:넣어 줄 거야}.
+{4:cut} {2:a spring onion} {3:into big chunks} {1:with scissors} and {5:put it in}.
+
+{1:이제} {2:불을} {3:약불로} {4:놓고} {5:살살} {6:볶아 주면 되는데}
+{1:Now} {4:turn} {2:the heat} {3:down low} and {6:fry} it {5:gently},
+
+{1:고춧가루가} {2:굉장히} {3:쉽게} {4:타기 때문에}
+but {4:because} {1:chilli powder} {4:burns} {2:very} {3:easily},
+
+{1:항상} {2:옆에} {3:물|을} {4:준비해 놨다가} {5:탈 것 같을 때} {6:바로} {7:부어 줘}.
+{1:always} {4:keep} {3:water} {2:at hand} and {7:pour it in} {6:straight away} {5:when it starts to burn}.
+
+{1:그리고} {2:간은} {3:딱} {4:참치액으로만} {5:맞춰 줄 거야}.
+{1:And} {5:we'll season} {2:it} {3:just} {4:with tuna sauce}.
+
+{1:마지막으로} {2:순두부 하나를} {3:넣고} {4:먹기 좋은 크기로} {5:잘라 준 다음}
+{1:Finally}, {3:add} {2:a pack of soft tofu}, {5:cut it} {4:into bite-sized pieces},
+
+{1:아까} {2:기름을 빼고 남은} {3:참치와} {4:계란을} {5:톡 하나 까서} {6:넣어 줘}.
+then {6:add} {3:the tuna} {2:left after draining the oil} {1:earlier}, and {5:crack in one} {4:egg}.
+
+{1:그리고} {2:취향껏} {3:청양고추와} {4:후추} {5:뿌려 주면}
+{1:Then} {5:sprinkle on} {3:hot green chilli and} {4:pepper} {2:to taste}, and
+
+{1:진짜} {2:별 게 안 들어갔고} {3:설거지 거리도} {4:거의 안 나오는} {5:초간단 참치순두부찌개} {6:끝}.
+{6:that's} your {5:super-easy tuna soft-tofu stew}: {1:really} {2:hardly anything in it} and {4:almost no} {3:washing up}.
+
+{1:님들아} {2:이게} {3:비주얼은 좀 그래 보여도} {4:맛 하나는} {5:기가 막히더라고요}.
+{1:Guys}, {2:this} {3:may not look like much}, but {4:the taste} {5:is amazing}.
+
+{1:뚝딱}.
+{1:Done!}

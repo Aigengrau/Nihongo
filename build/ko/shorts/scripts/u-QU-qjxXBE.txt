@@ -1,0 +1,83 @@
+# id: u-QU-qjxXBE
+# lv: T3
+# title: Guess where I'm going
+# topic: summer holidays
+# The same minute is said twice.
+
+{1:벌써} {2:7월}{3:이에요}.
+{3:It's} {1:already} {2:July}.
+
+{1:많은 사람들이} {2:7월이나} {3:8월에} {4:여름 휴가를} {5:가요}.
+{1:Lots of people} {5:go on} {4:their summer holiday} {2:in July or} {3:August}.
+
+{1:저}도 {2:곧} {3:여름 휴가를} {4:갈 거예요}.
+{1:I}{4:'m going on} {3:a summer holiday} {2:soon} too.
+
+{1:너무} {2:기대돼요}.
+I{2:'m} {1:so} {2:excited}.
+
+{1:어}, {2:처음에는} {3:포르투갈에} {4:가고 싶었어요}.
+{1:Um}, {2:at first} I {4:wanted to go} {3:to Portugal}.
+
+{1:멕시코에}도 {2:가고 싶었어요}.
+I {2:wanted to go} {1:to Mexico} too.
+
+{1:하지만} {2:비행기표가} {3:너무} {4:비쌌어요}.
+{1:But} {2:the plane tickets} were {3:too} {4:expensive}.
+
+{1:그래서} {2:저는} {3:다른 나라에} {4:가요}.
+{1:So} {2:I}{4:'m going} {3:to another country}.
+
+{1:어}, {2:벌써} {3:비행기표를} {4:예매하고} {5:숙소}도 {6:예약했어요}.
+{1:Um}, I{2:'ve already} {4:booked} {3:the plane ticket} and {6:reserved} {5:a place to stay} too.
+
+{1:제가} {2:어느 나라에} {3:갈까요}?
+{2:Which country} {3:am} {1:I} {3:going to}?
+
+{1:맞춰 보세요}.
+{1:Guess}.
+
+{1:이 나라는} {2:정말} {3:열정적이고} {4:아름다워요}.
+{1:This country} is {2:really} {3:passionate} and {4:beautiful}.
+
+{1:어}, {2:여러분은} {3:올해} {4:어디로} {5:여름 휴가를} {6:가요}?
+{1:Um}, {4:where} {2:are you} {6:going} {5:on holiday} {3:this year}?
+
+{1:벌써} {2:7월}{3:이에요}.
+{3:It's} {1:already} {2:July}.
+
+{1:많은 사람들이} {2:7월이나} {3:8월에} {4:여름 휴가를} {5:가요}.
+{1:Lots of people} {5:go on} {4:their summer holiday} {2:in July or} {3:August}.
+
+{1:저}도 {2:곧} {3:여름 휴가를} {4:갈 거예요}.
+{1:I}{4:'m going on} {3:a summer holiday} {2:soon} too.
+
+{1:너무} {2:기대돼요}.
+I{2:'m} {1:so} {2:excited}.
+
+{1:어}, {2:처음에는} {3:포르투갈에} {4:가고 싶었어요}.
+{1:Um}, {2:at first} I {4:wanted to go} {3:to Portugal}.
+
+{1:멕시코에}도 {2:가고 싶었어요}.
+I {2:wanted to go} {1:to Mexico} too.
+
+{1:하지만} {2:비행기표가} {3:너무} {4:비쌌어요}.
+{1:But} {2:the plane tickets} were {3:too} {4:expensive}.
+
+{1:그래서} {2:저는} {3:다른 나라에} {4:가요}.
+{1:So} {2:I}{4:'m going} {3:to another country}.
+
+{1:어}, {2:벌써} {3:비행기표를} {4:예매하고} {5:숙소}도 {6:예약했어요}.
+{1:Um}, I{2:'ve already} {4:booked} {3:the plane ticket} and {6:reserved} {5:a place to stay} too.
+
+{1:제가} {2:어느 나라에} {3:갈까요}?
+{2:Which country} {3:am} {1:I} {3:going to}?
+
+{1:맞춰 보세요}.
+{1:Guess}.
+
+{1:이 나라는} {2:정말} {3:열정적이고} {4:아름다워요}.
+{1:This country} is {2:really} {3:passionate} and {4:beautiful}.
+
+{1:어}, {2:여러분은} {3:올해} {4:어디로} {5:여름 휴가를} {6:가요}?
+{1:Um}, {4:where} {2:are you} {6:going} {5:on holiday} {3:this year}?

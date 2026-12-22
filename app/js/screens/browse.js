@@ -251,10 +251,12 @@ export async function kanaQuiz({ view, setChrome, signal }) {
     const c = picker.next();
     // Some things can only be asked by ear: a tone is what you hear, not what you read.
     const ear = !!P.ear?.(c);
-    const reverse = !ear && asked >= 3 && !sameSound(c) && Math.random() < 0.3;
-    const look = P.confuse(c, script)
+    // Where the sounds next door would give the answer away, the chart names wrong ones itself.
+    const traps = P.traps?.(c);
+    const reverse = !ear && !traps && asked >= 3 && !sameSound(c) && Math.random() < 0.3;
+    const look = traps ? traps.map((r, n) => ({ id: -1 - n, trap: r })) : P.confuse(c, script)
       .map((ch) => pool.find((x) => P.glyph(x, P.modes[0].id) === ch || glyph(x) === ch)).filter(Boolean);
-    const label = (o) => (ear ? P.earLabel(o) : reverse ? glyph(o) : sound(o));
+    const label = (o) => o.trap || (ear ? P.earLabel(o) : reverse ? glyph(o) : sound(o));
     const opts = [c];
     for (const o of [...quiz.shuffle(look), ...quiz.shuffle(pool)]) {
       if (opts.length >= 4) break;

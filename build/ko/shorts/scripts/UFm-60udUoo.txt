@@ -1,0 +1,46 @@
+# id: UFm-60udUoo
+# lv: T6
+# title: Below zero again
+# topic: the weather forecast
+
+{1:어제에 이어} {2:오늘도} {3:추위가} {4:만만치 않습니다}.
+{1:Following yesterday}, {3:the cold} {4:is no joke} {2:today either}.
+
+{1:현재} {2:지도에} {3:남색을 띠는} {4:중부와 전북 내륙은} {5:영하 8도 안팎},
+{1:Right now}, {4:the central region and inland North Jeolla}, {3:in dark blue} {2:on the map}, are {5:around minus 8 degrees},
+
+{1:그 밖의} {2:대부분 지역}도 {3:영하권 기온으로} {4:떨어져 있습니다}.
+and {2:most} {1:other} {2:places} {4:have dropped} {3:below zero} too.
+
+{1:자세한} {2:지역별} {3:현재 기온} {4:보시면}
+{4:Looking at} {1:detailed} {3:current temperatures} {2:by region},
+
+{1:서울이} {2:영하 4.8도}, {3:대전} {4:영하 5.2도}, {5:전주} {6:영하 4.5도로} {7:시작하고요}.
+{1:Seoul} {7:starts} at {2:minus 4.8}, {3:Daejeon} at {4:minus 5.2} and {5:Jeonju} at {6:minus 4.5}.
+
+{1:오늘 한낮에} {2:서울 3도}, {3:대전 5도}, {4:대구 7도로}
+{1:At midday today} it'll be {2:3 degrees in Seoul}, {3:5 in Daejeon}, {4:7 in Daegu},
+
+{1:오늘도} {2:보온에} {3:각별히} {4:신경 써 주셔야겠습니다}.
+so {1:again today}, please {4:take} {3:special} {4:care} {2:to keep warm}.
+
+{1:한편} {2:동쪽 지역의} {3:눈비는} {4:대부분} {5:그쳤습니다}.
+{1:Meanwhile}, {3:the rain and snow} {2:in the east} has {4:mostly} {5:stopped}.
+
+{1:오전까지} {2:영남 해안과 제주를 비롯한} {3:일부 섬 지역은}
+{1:Until midday}, {3:some islands} {2:as well as the Yeongnam coast and Jeju}
+
+{1:약하게} {2:비나 눈이} {3:조금 더} {4:내리다} {5:그치겠고요}.
+will {4:get} {3:a little more} {1:light} {2:rain or snow} before it {5:stops}.
+
+{1:그 밖의 지역의} {2:하늘은} {3:대체로} {4:맑겠습니다}.
+{2:Skies} {1:elsewhere} will be {3:mostly} {4:clear}.
+
+{1:또} {2:오늘} {3:제주와 영남 해안 지역은} {4:바람이} {5:강하게} {6:불겠고요}.
+{1:Also}, {2:today} {4:the wind} will {6:blow} {5:hard} {3:on Jeju and the Yeongnam coast}.
+
+{1:어제 내린} {2:눈비가} {3:얼어붙어} {4:동쪽 지역의} {5:도로는} {6:미끄럽습니다}.
+{2:The rain and snow} {1:from yesterday} {3:has frozen}, so {5:roads} {4:in the east} {6:are slippery}.
+
+{1:오늘} {2:출근길} {3:교통과} {4:보행자 안전에} {5:모두} {6:신경 써 주셔야겠습니다}.
+{5:Everyone}, please {6:take care} {2:on the way to work} {1:today}, {3:on the roads} and {4:on foot}.

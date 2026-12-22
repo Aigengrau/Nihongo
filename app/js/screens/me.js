@@ -214,7 +214,7 @@ export async function settings({ view, setChrome, signal }) {
 
     <h2 class="section-title">Language</h2>
     <div class="card">
-      <div class="seg" role="group" aria-label="Language you are studying">
+      <div class="seg seg-wrap" role="group" aria-label="Language you are studying">
         ${Object.values(LANGS).map((x) => `<button data-lang="${x.id}" aria-pressed="${x.id === L.id}">${esc(x.name)}</button>`).join('')}
       </div>
       <p class="small faint" style="margin-top:10px">Each language has its own words, reviews, streak,

@@ -1,0 +1,102 @@
+@@ numbers | Numbers and counting | 수 | Korean runs two sets of numbers side by side, and every thing you count has its own counting word. A short track that pays off every day.
+STAGE basic | Two sets | T1 | Which set goes with what.
+STAGE things | Counting things | T2 | A word for cups, animals, books and shoes.
+STAGE big | Big numbers and time | T3 | Ten thousands, dates, lengths of time.
+@ sets | basic | transform | One to ten, twice | Korean numbers for counting, Chinese ones for money and dates
+COLS n:Number | ja:Korean | sino:Chinese-Korean
+- 1 | 하나 | 일 | one
+- 2 | 둘 | 이 | two
+- 3 | 셋 | 삼 | three
+- 4 | 넷 | 사 | four
+- 5 | 다섯 | 오 | five
+- 6 | 여섯 | 육 | six
+- 7 | 일곱 | 칠 | seven
+- 8 | 여덟 | 팔 | eight | 여덟 is said 여덜.
+- 9 | 아홉 | 구 | nine
+- 10 | 열 | 십 | ten
+- 20 | 스물 | 이십 | twenty
+- 30 | 서른 | 삼십 | thirty
+- 40 | 마흔 | 사십 | forty
+- 50 | 쉰 | 오십 | fifty
+- 100 | 백 | 백 | a hundred | From a hundred on there is only the one set.
+@ which | basic | transform | Which set? | The same number, said one way or the other
+COLS n:What | ja:You say
+NOTE A rule of thumb: counting things and hours is Korean; numbers on a label (minutes, money, floors, dates, phone numbers) are Chinese-Korean.
+- 3:00 | 세 시 | three o’clock | Hours: Korean.
+- 3:30 | 세 시 삼십 분 | half past three | Minutes: Chinese-Korean. Also 세 시 반.
+- 20 | 스무 살 | twenty years old | Age: Korean.
+- 3 | 삼 층 | third floor
+- 5,000 | 오천 원 | five thousand won
+- 7 | 칠월 칠 일 | the seventh of July
+- 2 | 이 번 출구 | exit number two | A number as a name.
+- 2 | 두 번 | twice | How often: Korean.
+- 010 | 공일공 | zero one zero | How every mobile number begins. Zero is 공 in phone numbers.
+- 1 | 일 인분 | one portion
+@ counters | things | transform | Counting words for people and things | One for each family of things
+COLS ja:Korean | mw:Counted by
+- 커피 한 잔 | 잔 | a cup of coffee
+- 맥주 두 병 | 병 | two bottles of beer
+- 친구 세 명 | 명 | three friends | For people you respect: 분. 손님 두 분.
+- 고양이 네 마리 | 마리 | four cats | All animals, fish and birds.
+- 책 다섯 권 | 권 | five books
+- 종이 여섯 장 | 장 | six sheets of paper | Also tickets, photos, T-shirts.
+- 사과 일곱 개 | 개 | seven apples | When in doubt, use 개.
+- 차 한 대 | 대 | one car | Also bicycles, computers, planes.
+- 옷 한 벌 | 벌 | a set of clothes
+- 신발 한 켤레 | 켤레 | a pair of shoes | Also socks and gloves.
+- 꽃 한 송이 | 송이 | one flower
+- 집 두 채 | 채 | two houses
+- 나무 한 그루 | 그루 | one tree
+- 연필 한 자루 | 자루 | one pencil
+- 밥 한 그릇 | 그릇 | a bowl of rice
+- 물 한 모금 | 모금 | a sip of water
+@ often | things | phrases | How many times, which one | 번 with two faces
+- 한 번 더 해 주세요. | Once more, please.
+- 하루에 세 번 드세요. | Take it three times a day.
+- 처음이에요. | It’s my first time.
+- 첫 번째 줄에 앉아 있어요. | I’m sitting in the first row. | 첫 번째, 두 번째, 세 번째 …
+- 삼 번 버스를 타세요. | Take bus number three.
+- 한두 개만 주세요. | Just one or two, please. | 한두, 두세, 서너: one or two, two or three, three or four.
+@ man | big | transform | Ten thousand and up | The jump comes after four digits, not three
+COLS n:Number | ja:Korean
+- 1,000 | 천 | a thousand | Never 일천 in everyday use.
+- 10,000 | 만 | ten thousand
+- 15,000 | 만 오천 | fifteen thousand
+- 100,000 | 십만 | a hundred thousand
+- 350,000 | 삼십오만 | three hundred and fifty thousand
+- 1,000,000 | 백만 | a million
+- 10,000,000 | 천만 | ten million | A little more than the population of Seoul.
+- 50,000,000 | 오천만 | fifty million | About the population of South Korea.
+- 100,000,000 | 억 | a hundred million | With one: 일억.
+- 1,000,000,000 | 십억 | a billion
+@ days | big | transform | How long: days, weeks, months | Days have names of their own
+COLS n:How long | ja:Korean
+- 1 day | 하루 | one day
+- 2 days | 이틀 | two days
+- 3 days | 사흘 | three days | Not four, although 사 is four: even Koreans mix it up.
+- 4 days | 나흘 | four days
+- 10 days | 열흘 | ten days
+- 1 week | 일주일 | one week
+- 2 weeks | 이 주 | two weeks
+- 1 month | 한 달 | one month | Also 일 개월, a little more formal.
+- 1 year | 일 년 | one year
+- half a year | 반년 | half a year
+@ parts | big | transform | Parts, per cent, about | The whole comes first
+COLS n:Number | ja:Korean
+- 1/2 | 이분의 일 | one half | “Of two parts, one.” In talk: 반.
+- 3/4 | 사분의 삼 | three quarters
+- 0.5 | 영 점 오 | nought point five
+- 50% | 오십 퍼센트 | fifty per cent | Often said 프로.
+- 2x | 두 배 | twice as much
+- ~10 | 열 개쯤 | about ten
+- 10+ | 열 개 넘게 | more than ten
+- 30s | 삼십 대 | in one’s thirties
+@ age | big | phrases | Age and luck | Why everyone asks how old you are
+NOTE Since June 2023 Korea officially counts age from birth, like the rest of the world. In everyday talk many still give the old “Korean age”, a year or two higher, so people often just name their year of birth.
+- 몇 살이에요? | How old are you? | To someone your age or younger.
+- 연세가 어떻게 되세요? | May I ask your age? | To an older person.
+- 몇 년생이에요? | What year were you born?
+- 구십팔 년생이에요. | I was born in ’98.
+- 만으로 스물다섯이에요. | I’m twenty-five, counted from birth.
+- 저랑 동갑이네요! | We’re the same age!
+- 사 층 대신 에프 층이라고 써 있어요. | It says F instead of 4 for the fourth floor. | 사 “four” sounds like 사 “death”, so some lifts show F.

@@ -1,0 +1,55 @@
+# id: 1UnF1hP8y5w
+# lv: T5
+# title: Work dinners don't fix anything
+# topic: colleagues
+
+{1:회식해서} {2:왜} {3:관계가} {4:풀립니까}?
+{2:Why} would {1:a work dinner} {4:fix} {3:a relationship}?
+
+{1:그} {2:착시 현상}{3:이에요}.
+{3:It's} {1:an} {2:illusion}.
+
+{1:취해서} {2:그런 거예요}.
+{2:It's just because} {1:you're drunk}.
+
+{1:예}. {2:왜냐하면} {3:술이 깨면} {4:현실이 시작되고}
+{1:Yes}. {2:Because} {3:when you sober up}, {4:reality starts},
+
+{1:당신의 패턴은} {2:변하지 않을 거고} {3:당신은} {4:또} {5:나를} {6:지적할 거고} {7:나는} {8:또} {9:작아질 건데}.
+{1:your ways} {2:won't change}, {3:you}{6:'ll criticise} {5:me} {4:again}, and {7:I}{9:'ll feel small} {8:again}.
+
+{1:어떻게} {2:풀려요}?
+{1:How} would that {2:fix it}?
+
+{1:일하는 중에} {2:관계를 쌓는} {3:효과적인 방법}이요?
+An {3:effective way} {2:to build relationships} {1:at work}?
+
+{1:상대의} {2:존재를} {3:건드리지만 않으셔도 됩니다}.
+{3:Just don't attack} {1:the other person} {2:as a person}.
+
+{1:감정만} {2:건드리지 마세요}.
+{2:Just don't hurt} {1:their feelings}.
+
+{1:야}, {2:업무에 대해서} {3:얘기하는 거는} {4:분노하고} {5:화가 나도} {6:당신이} {7:미워지진 않아요}.
+"{1:Hey}" — {3:when we talk} {2:about the work}, {5:even if} I'm {4:furious} and {5:angry}, I {7:don't come to hate} {6:you}.
+
+{1:관계가} {2:어려워졌다}? {3:네가} {4:밉다는 건데}
+{1:The relationship} {2:has got hard}? That means {4:I hate} {3:you}.
+
+{1:아}, {2:일하는 사이에} {3:일에 대해서만} {4:얘기해 주면} {5:얼마나 좋아요}.
+{1:Ah}, {5:how good it would be} if, {2:working together}, {4:we talked} {3:only about the work}.
+
+{1:가끔} {2:인간이라} {3:또} {4:존재를 건드리기도 하죠}.
+{1:Sometimes}, {2:being human}, {4:we hurt the person} {3:anyway}.
+
+{1:그럼} {2:뭐 해야 될까요}?
+{1:Then} {2:what should you do}?
+
+{1:빨리} {2:미안하다고 하세요}.
+{2:Say sorry} {1:quickly}.
+
+{1:야}, {2:미안해}.
+"{1:Hey}, {2:I'm sorry}."
+
+{1:그것만 해도} {2:관계} {3:쌓여요}.
+{1:That alone} {3:builds} {2:a relationship}.

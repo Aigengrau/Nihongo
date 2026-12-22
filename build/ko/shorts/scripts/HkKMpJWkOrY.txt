@@ -1,0 +1,25 @@
+# id: HkKMpJWkOrY
+# lv: T1
+# title: At the cinema
+# topic: going to the cinema
+
+{1:영화관에} {2:도착했어요}.
+I've {2:arrived} {1:at the cinema}.
+
+{1:저는} {2:미리} {3:예매를 하고} {4:왔어요}.
+{1:I} {3:booked} {2:in advance} {4:before coming}.
+
+{1:그래서} {2:예매 번호를} {3:입력해요}.
+{1:So} I {3:type in} {2:the booking number}.
+
+{1:오늘} {2:볼} {3:영화가} {4:떠요}.
+{3:The film} I'm {2:seeing} {1:today} {4:comes up}.
+
+{1:티켓을} {2:출력해요}.
+I {2:print} {1:the ticket}.
+
+{1:시작까지} {2:시간이} {3:조금} {4:남아서}
+{4:There's} {3:a little} {2:time} {4:left} {1:before it starts}, so
+
+{1:아까} {2:산} {3:토스트를} {4:먹을게요}.
+{4:I'll eat} {3:the toast} I {2:bought} {1:earlier}.

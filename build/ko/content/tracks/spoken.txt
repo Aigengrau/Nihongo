@@ -1,0 +1,109 @@
+@@ spoken | What people really say | 말 | Textbook sentences are complete and polite; spoken ones are short, and which ending you choose says who you are to each other. Ready replies, casual speech, and the small sounds in between.
+STAGE easy | Small talk | T2 | Replies that fit almost anywhere.
+STAGE real | Among friends | T3 | Casual speech, fillers, feelings.
+STAGE rich | With colour | T4 | Shortened words and sayings.
+@ replies | easy | phrases | Ready replies | One-second answers for everyday moments
+- 네. | Yes; I see; go on. | Also said with a rising voice: 네? “pardon?”
+- 아, 그래요? | Oh, really?
+- 진짜요? | Really?
+- 맞아요. | That’s right.
+- 그럼요. | Of course.
+- 저도요. | Me too.
+- 괜찮아요. | It’s fine; no, thanks. | It both accepts and refuses. Look at the hand: a wave means no.
+- 글쎄요. | Well, I’m not sure. | A soft way not to agree.
+- 아마도요. | Probably.
+- 할 수 없죠. | It can’t be helped.
+- 다음에요. | Another time. | Usually a gentle no.
+- 잠깐만요. | Just a moment. | Also what you say when squeezing past someone.
+@ greet | easy | phrases | Hello without 안녕하세요 | What people who know each other say
+NOTE Asking about meals is a greeting, not an invitation. 네, 먹었어요 is a perfectly good answer even if you haven’t.
+- 밥 먹었어요? | Have you eaten? | “How are you?” in Korean.
+- 어디 가세요? | Off somewhere? | Not nosy. Answer: 네, 잠깐 어디 좀 가요.
+- 오랜만이에요. | It’s been a while.
+- 잘 지냈어요? | How have you been?
+- 그냥 그래요. | So-so.
+- 똑같아요. | Same as ever.
+- 고생하셨습니다. | Thank you for your hard work. | Said when work ends, or to someone who has made an effort for you.
+- 먼저 갈게요. | I’m off. | What you say when leaving first.
+- 조심히 가세요. | Get home safely.
+- 들어가세요. | Goodbye. | Literally “go in (home)”; also ends phone calls.
+- 또 봐요. | See you.
+@ banmal | real | transform | Polite and casual | The same sentence for a stranger and for a friend
+COLS plain:Polite | ja:Casual
+NOTE Casual speech (반말) is for close friends of your age, children and people who have agreed on it. Between adults someone asks first: 말 놓을까요? “shall we drop the formal speech?”
+- 뭐 해요? | 뭐 해? | What are you doing?
+- 저는 학생이에요. | 나는 학생이야. | I’m a student. | 저 turns into 나, 제 into 내.
+- 갔어요? | 갔어? | Did they go?
+- 같이 가요. | 같이 가자. | Let’s go together.
+- 앉으세요. | 앉아. | Sit down.
+- 하지 마세요. | 하지 마. | Don’t.
+- 네. | 응. | Yes. | Also 어.
+- 아니요. | 아니. | No.
+- 이름이 뭐예요? | 이름이 뭐야? | What’s your name?
+- 고마워요. | 고마워. | Thanks.
+- 미안해요. | 미안해. | Sorry.
+- 안녕히 가세요. | 잘 가. | Goodbye.
+- 먹을래요? | 먹을래? | Want some?
+- 할 거예요. | 할 거야. | I’m going to do it.
+@ fillers | real | phrases | Thinking aloud | What fills the gap while you search for a word
+- 음…… | um …
+- 그…… | er … | Drawn out: 그으….
+- 뭐랄까…… | how shall I put it …
+- 있잖아요…… | you know what …
+- 그러니까…… | I mean …; so …
+- 근데…… | but, by the way … | Short for 그런데, and how half of all sentences begin.
+- 아무튼…… | anyway …
+- 사실은…… | actually …
+- 솔직히 말해서…… | to be honest …
+- 아 맞다! | Oh, right! | When you remember something.
+- 저기…… | excuse me; well … | A soft way to begin asking.
+@ feelings | real | phrases | Feelings | From delighted to fed up
+- 대박! | Wow, amazing! | From “jackpot”.
+- 헐. | No way. | Shock or disbelief, among friends.
+- 웃겨 죽겠어. | That’s hilarious. | ……죽겠다 exaggerates anything: 배고파 죽겠어, 더워 죽겠어.
+- 배고파 죽겠어요. | I’m starving.
+- 깜짝이야! | You made me jump!
+- 짜증 나. | So annoying.
+- 답답해요. | It’s so frustrating. | Literally “stuffy”: when things don’t move or someone doesn’t understand.
+- 아쉬워요. | What a pity. | For something nearly good that ends or slips away.
+- 부러워요. | I’m jealous. | Said kindly: “lucky you”.
+- 힘내세요! | Hang in there!
+- 파이팅! | You can do it! | From “fighting”; also 화이팅.
+- 축하해요! | Congratulations!
+- 수고했어. | Well done today.
+@ sounds | real | transform | What it looks like and what you hear | Everyday contractions
+COLS plain:Written | ja:Spoken
+- 무엇을 해요? | 뭐 해요? | What are you doing?
+- 것은 | 건 | the thing (topic) | So 이것은 → 이건, 저것은 → 저건.
+- 그런데 | 근데 | but, by the way
+- 그러면 | 그럼 | then
+- 나는 | 난 | I
+- 너의 | 네 | your | Written 네, usually said 니.
+- 이 아이 | 얘 | this child, this one | 그 아이 → 걔, 저 아이 → 쟤.
+- 사이 | 새 | gap, while | So 요사이 → 요새 “these days”.
+- 어떻게 해? | 어떡해? | What shall I do?
+- 재미있어요 | 재밌어요 | it’s fun
+- 마음 | 맘 | heart, mind
+- 조금 | 좀 | a little; please
+@ polite-no | real | phrases | Saying no | Refusing without the word no
+NOTE A flat 싫어요 sounds childish or rude. People hesitate, give a reason and leave the future open.
+- 오늘은 좀 힘들 것 같아요. | I’m afraid today is a bit difficult.
+- 그날은 약속이 있어요. | I have something on that day.
+- 생각해 볼게요. | I’ll think about it. | Often a no.
+- 다음에 꼭 같이 가요. | Let’s definitely go another time.
+- 마음만 받을게요. | It’s the thought that counts. | Turning down a gift: “I’ll accept just your kindness”.
+- 죄송하지만 어렵겠습니다. | I’m sorry, but that won’t be possible. | At work.
+- 저는 술을 잘 못 마셔요. | I’m not much of a drinker.
+@ sayings | rich | phrases | Sayings | The dozen proverbs everybody knows
+- 가는 말이 고와야 오는 말이 곱다. | Speak kindly and you’ll be spoken to kindly.
+- 낮말은 새가 듣고 밤말은 쥐가 듣는다. | Walls have ears. | “Birds hear what is said by day, mice what is said by night.”
+- 원숭이도 나무에서 떨어진다. | Even monkeys fall from trees.
+- 티끌 모아 태산. | Small things add up. | “Gather dust and you have a great mountain.”
+- 시작이 반이다. | Starting is half the work.
+- 호랑이도 제 말 하면 온다. | Speak of the devil. | “Even the tiger comes when you talk of it.”
+- 천 리 길도 한 걸음부터. | A long journey begins with one step.
+- 백 번 듣는 것보다 한 번 보는 것이 낫다. | Seeing once beats hearing a hundred times.
+- 소 잃고 외양간 고친다. | Locking the stable door after the cow is gone.
+- 금강산도 식후경. | Food first, sights later. | Even the famous Diamond Mountains are for after the meal.
+- 하늘이 무너져도 솟아날 구멍이 있다. | There is always a way out. | “Even if the sky falls there is a hole to escape through.”
+- 고생 끝에 낙이 온다. | After hardship comes joy.

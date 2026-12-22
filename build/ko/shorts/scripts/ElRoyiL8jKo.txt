@@ -1,0 +1,40 @@
+# id: ElRoyiL8jKo
+# lv: T6
+# title: Winter is here
+# topic: the weather forecast
+
+{1:북쪽 한기가} {2:남하하면서} {3:오늘 아침은} {4:겨울 추위가} {5:제법} {6:실감이 납니다}.
+{2:As} {1:cold air from the north} {2:moves south}, {3:this morning} you {5:can really} {6:feel} {4:the winter cold}.
+
+{1:나오실 때} {2:어제보다} {3:한층 더} {4:옷차림 따뜻하게 하고 나오셔야겠습니다}.
+{1:When you go out}, {4:dress} {3:even more} {4:warmly} {2:than yesterday}.
+
+{1:현재} {2:서울 기온} {3:영하 0.3도에}
+{1:Right now} {2:Seoul} is at {3:minus 0.3 degrees},
+
+{1:찬바람에} {2:체감 온도는} {3:영하 2도까지} {4:떨어져 있고요}.
+and {1:with the cold wind} {2:it feels like} it {4:has dropped} {3:to minus 2}.
+
+{1:특히} {2:남부 지방을 중심으로} {3:기온이} {4:어제보다} {5:5도에서 10도 가량} {6:크게 떨어지며}
+{1:Especially} {2:in the south}, {3:temperatures} {6:have fallen sharply}, {5:by 5 to 10 degrees} {4:from yesterday},
+
+{1:곳곳이} {2:영하권 기온을} {3:보이고 있습니다}.
+and {1:many places} {3:are} {2:below zero}.
+
+{1:주말에는} {2:서울의} {3:아침 기온이} {4:영하 5도 안팎까지} {5:뚝 떨어지며} {6:추위가} {7:더} {8:심해지겠습니다}.
+{1:At the weekend} {2:Seoul's} {3:morning temperature} will {5:plunge} {4:to around minus 5}, and {6:the cold} will {8:get} {7:even} {8:worse}.
+
+{1:현재} {2:동해안을 중심으로} {3:강풍 주의보가} {4:발효 중인 가운데}
+{1:With} {3:a strong wind warning} {4:in force} {2:along the east coast},
+
+{1:오전까지} {2:전국에} {3:바람이} {4:강하게} {5:불겠습니다}.
+{3:the wind} will {5:blow} {4:hard} {2:across the country} {1:until midday}.
+
+{1:오늘 낮 기온} {2:서울 3도}, {3:전주 7도로} {4:대체로} {5:낮 동안에는} {6:평년과 비슷하겠습니다}.
+{1:Today's highs}: {2:Seoul 3}, {3:Jeonju 7}, {4:mostly} {6:normal for the time of year} {5:in the daytime}.
+
+{1:내일 오후} {2:제주를 시작으로} {3:모레} {4:수도권을 제외한} {5:전국에} {6:비나 눈이} {7:내리겠습니다}.
+{2:Starting with Jeju} {1:tomorrow afternoon}, {6:rain or snow} will {7:fall} {5:everywhere} {4:but the capital region} {3:the day after}.
+
+{1:지금까지} {2:[여의도] 환승센터에서} {3:날씨} {4:전해 드렸습니다}.
+{1:That was} {3:the weather}, {4:from} {2:the Yeouido transfer centre}.

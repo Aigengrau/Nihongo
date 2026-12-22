@@ -14,7 +14,7 @@
  *  - Range requests are answered with a real 206, or Safari's <audio> silently
  *    refuses to play.
  */
-const BUILD = 'v1.8.0';
+const BUILD = 'v1.9.0';
 const SHELL = `shell-${BUILD}`;
 // Versioned with the build: a fixed name meant shipped data corrections
 // could never reach anyone who had already installed.
@@ -58,6 +58,12 @@ const SHELL_FILES = [
   './js/lang/zh/text.js',
   './js/lang/zh/conj.js',
   './js/lang/zh/letters.js',
+  './js/lang/ko/pack.js',
+  './js/lang/ko/dict.js',
+  './js/lang/ko/tokenize.js',
+  './js/lang/ko/text.js',
+  './js/lang/ko/conj.js',
+  './js/lang/ko/letters.js',
   './js/screens/home.js',
   './js/screens/browse.js',
   './js/screens/review.js',
@@ -150,6 +156,21 @@ const CORE = {
     './data/zh/levels/hsk1/vocab.json',
     './data/zh/levels/hsk1/hanzi.json',
     './data/zh/levels/hsk1/grammar.json',
+  ],
+  ko: [
+    './data/ko/index.json',
+    './data/ko/hangul.json',
+    './data/ko/dict/common.json',
+    './data/ko/register.json',
+    './data/ko/tracks/index.json',
+    './data/ko/i1.json',
+    './data/ko/sentence-words.json',
+    './data/ko/stories/index.json',
+    './data/ko/videos/index.json',
+    './data/ko/audio.json',
+    './data/ko/levels/t1/vocab.json',
+    './data/ko/levels/t1/roots.json',
+    './data/ko/levels/t1/grammar.json',
   ],
 };
 // Its first file is how a language is recognised as being in use here.
@@ -416,7 +437,7 @@ const NOTIF_TAG = 'nihongo-notify';
 const NOTIF_PREFIX = 'notif:';
 const NOTIF_GRACE = 2 * 60 * 60 * 1000;
 // One database per language (pack.db in js/lang/*/pack.js).
-const NOTIF_DBS = { ja: 'nihongo', ar: 'nihongo-ar', es: 'nihongo-es', zh: 'nihongo-zh' };
+const NOTIF_DBS = { ja: 'nihongo', ar: 'nihongo-ar', es: 'nihongo-es', zh: 'nihongo-zh', ko: 'nihongo-ko' };
 /** A reminder's link, naming its language so the app opens in the right one. */
 const inLang = (url, lang) => (/[?&]lang=/.test(url) ? url : `${url}${url.includes('?') ? '&' : '?'}lang=${lang}`);
 const langOf = (url) => /[?&]lang=([a-z]+)/.exec(url || '')?.[1] || 'ja';

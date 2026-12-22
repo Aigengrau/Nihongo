@@ -1,0 +1,40 @@
+# id: Fk5jQkqyhxk
+# lv: T2
+# title: Doing the laundry
+# topic: housework
+
+{1:제가} {2:지금} {3:뭐} {4:해요}?
+{3:What} {4:am} {1:I} {4:doing} {2:now}?
+
+{1:빨래를} {2:해요}.
+I{2:'m doing} {1:the laundry}.
+
+{1:세탁기를} {2:돌릴 거예요}.
+I{2:'m going to run} {1:the washing machine}.
+
+{1:먼저} {2:빨래를} {3:세탁기에} {4:넣어요}.
+{1:First} I {4:put} {2:the laundry} {3:in the washing machine}.
+
+{1:그리고} {2:세제}.
+{1:And} {2:detergent}.
+
+{1:세제}도 {2:세탁기에} {3:넣어요}.
+I {3:put} {1:the detergent} {2:in the machine} too.
+
+{1:빨래는} {2:한 시간 정도} {3:걸려요}.
+{1:The wash} {3:takes} {2:about an hour}.
+
+{1:빨래가} {2:다 됐어요}.
+{1:The laundry} {2:is done}.
+
+{1:저는} {2:빨래를} {3:널어요}.
+{1:I} {3:hang up} {2:the laundry}.
+
+{1:건조기가 있으면} {2:더} {3:편하지만}
+{1:With a dryer} it's {2:more} {3:convenient}, but
+
+{1:저는} {2:집에} {3:건조기가} {4:없어요}.
+{1:I} {4:don't have} {3:a dryer} {2:at home}.
+
+{1:여러분의} {2:집에는} {3:건조기가} {4:있어요}?
+{4:Is there} {3:a dryer} {2:in} {1:your} {2:home}?

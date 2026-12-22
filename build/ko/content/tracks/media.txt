@@ -1,0 +1,87 @@
+@@ media | News, dramas and print | 글 | The news speaks one way, a palace drama another, a love song a third. Learn the endings and words that belong to each.
+STAGE notice | Notices | T3 | Forecasts and loudspeakers.
+STAGE news | The news | T4 | How headlines and reports are built.
+STAGE screen | On screen and in print | T5 | Dramas, period speech, essays.
+@ weather | notice | phrases | The weather forecast | Sky, temperature, advice
+- 내일은 전국이 대체로 맑겠습니다. | Tomorrow will be mostly fine across the country. | -겠- is the forecaster’s ending.
+- 오후부터 비가 내리겠습니다. | Rain will fall from the afternoon.
+- 아침 최저 기온은 영하 오 도입니다. | The morning low will be minus five.
+- 미세 먼지 농도가 높겠습니다. | Fine-dust levels will be high.
+- 바람이 강하게 불겠습니다. | There will be strong winds.
+- 우산을 챙기시기 바랍니다. | Please take an umbrella.
+- 큰 일교차에 주의하세요. | Beware of the big difference between day and night.
+@ announce | notice | phrases | Over the loudspeaker | Stations, trains, shops
+- 지금 열차가 들어오고 있습니다. | The train is now approaching.
+- 한 걸음 물러서 주시기 바랍니다. | Please step back.
+- 이번 역은 시청, 시청역입니다. | This stop is City Hall.
+- 내리실 문은 왼쪽입니다. | Doors open on the left.
+- 두고 내리는 물건이 없는지 확인하시기 바랍니다. | Please make sure you have all your belongings.
+- 승강장과 열차 사이가 넓습니다. | Mind the gap.
+- 고객님께 안내 말씀 드리겠습니다. | Attention, customers.
+- 영업시간은 저녁 열 시까지입니다. | We are open until ten in the evening.
+@ headline | news | transform | Headline words | Short Chinese-Korean nouns, no particles, no endings
+COLS ja:In the news | plain:In conversation
+- 개최 | 열다 | to hold (an event)
+- 발표 | 알리다 | to announce
+- 증가 | 늘다 | to rise
+- 감소 | 줄다 | to fall
+- 급증 | 갑자기 많이 늘다 | to soar
+- 체포 | 잡다 | to arrest
+- 사망 | 죽다 | to die
+- 부상 | 다치다 | to be injured
+- 합의 | 서로 약속하다 | to reach an agreement
+- 연기 | 미루다 | to postpone
+- 취소 | 안 하기로 하다 | to cancel
+- 논란 | 말이 많다 | controversy
+- 전망 | 그럴 것 같다 | outlook, forecast
+@ frame | news | phrases | How a report is built | Formulas that open and close the news
+- 오늘의 주요 뉴스입니다. | Here is today’s main news.
+- 정부는 새로운 대책을 발표했습니다. | The government has announced new measures.
+- 경찰에 따르면 다친 사람은 없습니다. | According to the police nobody was hurt.
+- 이번 사고로 세 명이 부상을 입었습니다. | Three people were injured in the accident.
+- 정확한 원인은 아직 밝혀지지 않았습니다. | The exact cause is not yet known.
+- 경찰은 사고 원인을 조사하고 있습니다. | The police are investigating the cause of the accident.
+- 작년 같은 기간보다 십 퍼센트 늘었습니다. | That is ten per cent more than in the same period last year.
+- 지금까지 서울역에서 전해 드렸습니다. | Reporting from Seoul Station.
+@ short | news | transform | Shortened names | The news takes one syllable from each word
+COLS ja:Short | plain:In full
+- 한미 | 한국과 미국 | South Korea and the United States
+- 한일 | 한국과 일본 | South Korea and Japan
+- 남북 | 남한과 북한 | South and North Korea
+- 방미 | 미국을 방문하다 | to visit the United States
+- 노사 | 노동자와 사용자 | workers and management
+- 수능 | 대학수학능력시험 | the university entrance exam | Planes are kept from landing during the listening test.
+- 지자체 | 지방 자치 단체 | local government
+@ drama | screen | phrases | Drama lines | You will hear each of these within a week
+- 어떻게 나한테 이럴 수가 있어? | How could you do this to me?
+- 너 미쳤어? | Are you out of your mind?
+- 나 너 좋아해. | I like you. | How love is confessed; 사랑해 comes much later.
+- 우리 헤어지자. | Let’s break up.
+- 가지 마. | Don’t go.
+- 내가 지켜 줄게. | I’ll protect you.
+- 라면 먹고 갈래? | Want to come in for some ramyeon? | Goes back to a film of 2001; ever since, it has not been about noodles.
+- 말도 안 돼. | That’s impossible.
+- 네가 뭘 알아? | What do you know about it?
+- 다 끝났어. | It’s all over.
+@ palace | screen | transform | Palace speech | What kings and servants say in period dramas (사극)
+COLS ja:In the palace | plain:Today
+NOTE Nobody talks like this now, except as a joke. It is worth knowing for the dramas.
+- 전하 | 임금님 | Your Majesty
+- 마마 | 왕비님 | Your Highness
+- 짐 | 나 | We (an emperor of himself)
+- 소인 | 저 | your humble servant
+- 그러하옵니다 | 그렇습니다 | it is so
+- 아니 되옵니다 | 안 됩니다 | it must not be! | Shouted by ministers on their knees.
+- 망극하옵니다 | 정말 감사합니다 | your grace knows no bounds
+- 여봐라 | 여기요 | You there! | Calling the guards.
+- 물러가거라 | 나가세요 | you may withdraw
+@ essay | screen | phrases | Building an argument | The joints of an essay, and of the TOPIK writing paper
+- 최근 들어 이 문제에 대한 관심이 높아지고 있다. | In recent times interest in this problem has been growing.
+- 먼저 장점부터 살펴보겠다. | Let us first look at the advantages.
+- 반면에 다음과 같은 문제점도 있다. | On the other hand there are the following problems.
+- 예를 들어 노인들은 기계를 사용하기 어렵다. | For example, elderly people find the machines hard to use.
+- 이는 비용이 적게 들기 때문이다. | This is because it costs little.
+- 따라서 정부의 지원이 필요하다. | Support from the government is therefore needed.
+- 그럼에도 불구하고 변화는 피할 수 없다. | Nevertheless, change cannot be avoided.
+- 지금까지 살펴본 바와 같이 두 의견 모두 일리가 있다. | As we have seen, both views have something to them.
+- 결론적으로 균형이 중요하다고 할 수 있다. | In conclusion, it can be said that balance is what matters.

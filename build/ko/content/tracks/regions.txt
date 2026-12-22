@@ -1,0 +1,131 @@
+@@ regions | Regions, North and online | 땅 | The standard is the speech of Seoul; half the characters in Korean films don’t speak it. Words from one region are marked in their own colour wherever they turn up in the app.
+STAGE south | The south-east | T3 | Busan and Daegu: the dialect you will hear most.
+STAGE west | The west and Jeju | T4 | Jeolla, Chungcheong and the island.
+STAGE north | North Korea | T4 | The same language after eighty years apart.
+STAGE net | Online | T3 | What comments and chats are written in.
+@ gs-talk | south | transform | Busan and Gyeongsang: how it sounds | Short, direct and with a melody of its own
+COLS standard:Standard | gyeongsang:Gyeongsang
+NOTE Gyeongsang speech keeps old pitch accents, so words rise and fall where Seoul stays level. Questions end in -노 with a question word and in -나 without one.
+- 뭐 해? | 뭐 하노? | What are you doing? | A question word, so -노.
+- 밥 먹었어? | 밥 뭇나? | Have you eaten? | No question word, so -나.
+- 어디 가? | 어데 가노? | Where are you going?
+- 왜 그래? | 와 카노? | What’s the matter with you?
+- 뭐라고 해? | 뭐라 카노? | What are you saying? | 카다 is 고 하다 run together.
+- 어떻게 하지? | 우짜노? | What shall we do?
+- 그랬잖아 | 그랬다 아이가 | I told you so, didn’t I | 아이가 is 아니가: “isn’t it?”
+- 안녕히 가세요 | 잘 가이소 | goodbye | -이소 is a polite request: 오이소, 보이소.
+- 이리 와 | 일로 온나 | come here
+- 내가 할게 | 내가 하께 | I’ll do it
+- 춥다 | 춥데이 | it’s cold | -데이 warns or stresses.
+@ gs-words | south | transform | Gyeongsang: words | From the market in Busan to the living room in Daegu
+COLS standard:Standard | gyeongsang:Gyeongsang
+- 아주 / 매우 | 억수로 | very, tons
+- 단단히 | 단디 | properly, firmly | 단디 해라: “do it properly”, also “take care”.
+- 할머니 | 할매 | grandmother
+- 할아버지 | 할배 | grandfather
+- 아저씨 | 아재 | mister, uncle | 아재 개그 is a “dad joke” all over Korea.
+- 빨리 | 퍼뜩 | quickly
+- 무엇 / 뭐 | 머 | what
+- 왜 | 와 | why
+- 부추 | 정구지 | garlic chives
+- 별로다 | 파이다 | it’s no good
+- 조금 | 쪼매 | a little
+@ jl | west | transform | Jeolla | The south-west: warm, long vowels, and food everyone envies
+COLS standard:Standard | jeolla:Jeolla
+- 그러니까 | 긍께 | so, that’s why
+- 했다니까 | 했당께 | I’m telling you I did | -당께 is -다니까.
+- 아주 / 매우 | 겁나게 | terribly, very | Now said for fun all over the country.
+- 아주 / 매우 | 허벌나게 | an awful lot
+- 빨리빨리 | 싸게싸게 | quick, quick
+- 그것 | 거시기 | that thing, what’s-its-name | It can stand for any word you can’t think of.
+- 어머 | 워메 | oh my!
+- 지금 | 시방 | now
+- 간신히 | 포도시 | only just
+- 많이 | 솔찬히 | quite a lot
+- 왜 | 으째 | why
+- 괜찮다 | 암시랑토 않다 | it’s perfectly all right
+- 그래 | 그랴 | yes, right
+@ cc | west | transform | Chungcheong | The middle: slow, gentle, and rarely a straight answer
+COLS standard:Standard | chungcheong:Chungcheong
+- 안녕하세요 | 안녕하세유 | hello | -요 becomes -유.
+- 그래요 | 그래유 | that’s right
+- 괜찮아요 | 괜찮아유 | it’s fine | Often means it isn’t.
+- 됐어요 | 됐슈 | that’ll do; no thanks
+- 어디 | 워디 | where
+- 뭐야? | 뭐여? | what’s this?
+- 왜 그래? | 왜 그랴? | what’s wrong?
+- 빨리 오세요 | 얼른 와유 | come quickly
+- 그것이 아니에요 | 그게 아녀유 | that’s not it
+@ jj | west | transform | Jeju | So different that UNESCO lists it as an endangered language
+COLS standard:Standard | jeju:Jeju
+- 어서 오세요 | 혼저 옵서 | welcome | On signs all over the island. 혼저 is “quickly”, not “alone”.
+- 수고하셨습니다 | 폭삭 속았수다 | thank you for your hard work | Not “you have been fooled”, as it sounds; the title of a famous drama.
+- 할머니 | 할망 | grandmother
+- 할아버지 | 하르방 | grandfather | The island’s stone statues are 돌하르방.
+- 어머니 | 어멍 | mother
+- 아버지 | 아방 | father
+- 많이 | 하영 | a lot
+- 왜 | 무사 | why
+- 바다 | 바당 | sea
+- 어디 가세요? | 어디 감수과? | where are you going?
+- 있어요 | 있수다 | there is
+- 감자 | 지슬 | potato
+- 고구마 | 감저 | sweet potato | Jeju 감저 is the sweet one.
+@ nk-words | north | transform | Everyday words in the North | Fewer English words, and different choices
+COLS standard:South | north:North
+NOTE Taken from what Koreans on both sides report about daily speech. Lists online often add jokes, such as “ice-cream peach” for ice cream; those are left out here.
+- 화장실 | 위생실 | toilet
+- 도시락 | 곽밥 | packed lunch
+- 휴대폰 | 손전화 | mobile phone
+- 달걀 | 닭알 | egg
+- 채소 | 남새 | vegetables
+- 초등학교 | 소학교 | primary school
+- 헬리콥터 | 직승기 | helicopter
+- 장인 | 가시아버지 | father-in-law (wife’s father)
+- 괜찮다 | 일없다 | it’s all right | In the South 일없다 sounds like “none of your business”.
+- 곧 | 인차 | soon, right away
+- 스킨 | 살결물 | skin toner
+- 한국어 | 조선말 | the Korean language
+- 북한 | 조선 | North Korea | What the North calls itself.
+@ nk-sounds | north | transform | The r at the start | The North keeps an ㄹ and ㄴ that the South has dropped
+COLS standard:South | north:North
+- 여자 | 녀자 | woman
+- 노동 | 로동 | labour
+- 요리 | 료리 | cooking, dish
+- 역사 | 력사 | history
+- 냉면 | 랭면 | cold noodles | Pyongyang’s most famous dish.
+- 이용 | 리용 | use
+- 연습 | 련습 | practice
+- 이 | 리 | Lee, the surname
+- 내일 | 래일 | tomorrow
+@ net-short | net | phrases | Letters that talk | Consonants only, typed at speed
+- ㅋㅋㅋ | ha ha ha | The k of 크크크. One ㅋ alone sounds cold; three or more is friendly.
+- ㅎㅎ | heh heh | Softer than ㅋㅋ.
+- ㅠㅠ | crying | Two eyes with tears. Also ㅜㅜ.
+- ㅇㅇ | yep | From 응.
+- ㄴㄴ | nope | From 노노, “no no”.
+- ㅇㅋ | OK
+- ㄱㅅ | thanks | From 감사.
+- ㅈㅅ | sorry | From 죄송. Not for a real apology.
+- ㅊㅋ | congrats | From 축하, as it sounds: 추카.
+- ㄱㄱ | let’s go | From “go go”.
+- ㄹㅇ | for real | From 리얼.
+@ net-words | net | transform | Online words | Born in comments, now said aloud
+COLS net:Online | standard:Plainly
+- 꿀잼 | 아주 재미있다 | great fun | “Honey fun”. The opposite is 노잼.
+- 노잼 | 재미없다 | boring
+- 맛집 | 맛있는 식당 | a place with great food
+- 혼밥 | 혼자 먹는 밥 | eating alone | Also 혼술, drinking alone.
+- 치맥 | 치킨과 맥주 | fried chicken and beer
+- 인싸 | 친구가 많은 사람 | popular, in with the crowd | From “insider”.
+- 아싸 | 혼자 지내는 사람 | a loner | From “outsider”.
+- 심쿵 | 가슴이 뛰다 | heart-stopping (cute, handsome)
+- 셀카 | 자기 사진 | selfie | From “self camera”.
+- 인증샷 | 증거 사진 | a photo to prove you were there
+- 가성비 | 가격에 비한 성능 | value for money
+- 꿀팁 | 좋은 정보 | a really useful tip
+- 갑분싸 | 갑자기 분위기가 싸늘해짐 | an awkward chill in the room
+- 갓생 | 부지런한 생활 | living at your most disciplined | “God” and 인생, life.
+- 워라밸 | 일과 생활의 균형 | work-life balance
+- 최애 | 가장 좋아하는 사람 | one’s favourite member (of a group)
+- 덕질 | 좋아하는 것에 빠져 지내기 | being a devoted fan | From Japanese “otaku”.

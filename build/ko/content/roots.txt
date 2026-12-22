@@ -1,0 +1,403 @@
+# root and its character | what it means            — the family is worked out from the dictionary (roots.mjs)
+# native piece | what it means | taught words with it
+적 的 | -ic, -al (makes a describing word)
+인 人 | person
+학 學 | learning, study
+국 國 | country
+대 大 | big
+생 生 | life, being born
+지 地 | ground, land
+자 者 | person who does it
+동 動 | moving
+력 力 | strength, power
+출 出 | going out
+사 事 | matter, work
+행 行 | going, doing
+일 日 | day, sun
+물 物 | thing
+장 場 | place where it happens
+회 會 | meeting
+리 理 | reason; handling
+체 體 | body
+금 金 | money, gold
+자 自 | self
+식 食 | eating, food
+주 主 | main; owner
+분 分 | part; dividing
+부 部 | section, part
+기 氣 | air; mood, energy
+업 業 | work, business
+정 定 | fixed, decided
+감 感 | feeling
+정 正 | right, correct
+일 一 | one
+당 當 | that very; fitting
+자 子 | child; small thing
+중 中 | middle
+색 色 | colour
+시 時 | time
+간 間 | between, a stretch
+본 本 | origin, basis
+소 所 | place
+입 入 | going in
+전 全 | whole
+가 家 | house; expert
+편 便 | convenient; side; mail
+성 性 | nature, quality; sex
+작 作 | making
+공 公 | public
+발 發 | setting off, coming out
+상 上 | above, up
+대 對 | facing, against
+전 電 | electricity
+운 運 | moving, carrying; luck
+심 心 | heart, mind
+장 長 | long; head of
+기 機 | machine; occasion
+의 意 | meaning, intention
+도 道 | road, way
+사 社 | company, society
+실 實 | real; fruit
+원 員 | member, staff
+문 文 | writing, letters
+화 化 | change, -ise
+품 品 | goods
+상 相 | each other
+월 月 | month, moon
+기 期 | period
+수 數 | number
+안 安 | peace, safety
+법 法 | law, method
+신 新 | new
+민 民 | the people
+성 成 | becoming, achieving
+용 用 | use
+명 名 | name; famous
+수 手 | hand; person who does it
+한 韓 | Korea
+십 十 | ten
+실 室 | room
+외 外 | outside
+공 空 | sky; empty
+명 明 | bright, clear
+불 不 | not
+신 身 | body
+후 後 | after, behind
+도 度 | degree
+방 方 | direction; way
+최 最 | most
+산 山 | mountain
+관 關 | connection
+교 敎 | teaching
+통 通 | passing through
+점 點 | point
+수 水 | water
+하 下 | below, down
+정 情 | feeling; circumstances
+식 式 | ceremony; style
+대 代 | generation; in place of; fee
+년 年 | year
+차 車 | vehicle
+원 院 | institution
+문 門 | door, gate
+내 內 | inside
+고 高 | high
+어 語 | language, word
+별 別 | separate, special
+정 政 | government
+특 特 | special
+단 單 | single, simple
+신 信 | trust; signal
+서 書 | writing, book
+경 經 | passing through, managing
+연 演 | performing
+예 豫 | beforehand
+해 害 | harm
+산 産 | producing; property
+무 無 | without
+원 原 | original
+합 合 | joining, fitting
+의 義 | what is right; meaning
+번 番 | number, turn
+요 要 | needed, important
+계 計 | counting, planning
+현 現 | present; appearing
+질 質 | quality, stuff
+기 技 | skill
+처 處 | place; dealing with
+해 解 | untying, solving
+고 告 | telling
+결 決 | deciding
+형 形 | shape
+자 資 | funds, material
+면 面 | face, side
+관 觀 | seeing, view
+세 世 | world, generation
+진 眞 | true
+약 藥 | medicine
+전 傳 | passing on
+기 記 | writing down
+위 位 | position
+전 戰 | war, fight
+보 報 | reporting; repaying
+목 目 | eye; item
+절 節 | season; joint
+전 轉 | turning
+독 獨 | alone
+과 科 | subject, department
+기 器 | tool, vessel
+진 進 | going forward
+퇴 退 | going back, withdrawing
+농 農 | farming
+지 支 | supporting; branch
+전 前 | before, front
+문 問 | asking
+녀 女 | woman
+화 話 | talk
+선 選 | choosing
+비 備 | preparing
+술 術 | skill, art
+활 活 | lively, living
+여 旅 | travel
+결 結 | tying, result
+강 強 | strong
+실 失 | losing
+의 議 | discussing
+격 格 | standard, status
+소 小 | small
+설 說 | explaining, telling
+능 能 | ability
+무 務 | duty, work
+치 治 | governing; curing
+연 然 | so, being so
+과 過 | passing; too much
+평 平 | level, ordinary, peaceful
+휴 休 | resting
+사 士 | qualified person
+종 種 | kind; seed
+표 表 | showing; surface; table
+야 野 | field, outdoors
+장 張 | stretching
+각 各 | each
+임 任 | duty, being entrusted
+지 指 | finger; pointing
+동 同 | same
+증 證 | proof
+요 曜 | day of the week
+보 保 | keeping safe
+대 待 | waiting, receiving
+수 收 | taking in
+남 男 | man
+교 校 | school
+상 常 | always, usual
+이 理 | reason
+화 畫 | picture
+매 每 | every
+론 論 | discussion, theory
+사 四 | four
+미 美 | beautiful
+고 故 | cause; the late
+만 萬 | ten thousand
+건 建 | building
+공 工 | work, making
+부 夫 | husband, man
+삼 三 | three
+가 價 | price
+급 急 | urgent
+신 神 | god, spirit
+연 連 | linking, in a row
+답 答 | answer
+해 海 | sea
+교 交 | exchanging, crossing
+화 火 | fire
+언 言 | words
+습 習 | practising
+료 料 | material; fee
+명 命 | life; order
+안 案 | plan, proposal
+확 確 | certain
+이 利 | benefit
+복 服 | clothes
+기 基 | base
+한 限 | limit
+근 勤 | being at work
+매 賣 | selling
+비 費 | cost
+판 判 | judging
+아 兒 | child
+제 題 | topic, problem
+여 女 | woman
+경 警 | guarding, warning
+음 飮 | drinking
+건 件 | matter, item
+영 映 | projecting
+죄 罪 | crime, guilt
+병 病 | illness
+사 師 | teacher, trained person
+접 接 | touching, receiving
+용 容 | containing; looks
+주 週 | week
+시 市 | city; market
+직 職 | job
+경 競 | competing
+음 音 | sound
+혼 婚 | marriage
+소 消 | vanishing, using up
+약 約 | promise
+대 臺 | stand, platform
+상 傷 | wound
+정 精 | spirit; fine
+군 軍 | army
+변 變 | changing
+쟁 爭 | fighting over
+호 號 | number, sign
+구 球 | ball
+검 檢 | checking
+경 境 | border, situation
+관 館 | building for the public
+호 護 | protecting
+사 使 | using; sending
+규 規 | rule
+통 統 | uniting, ruling
+자 字 | letter, character
+지 紙 | paper
+행 幸 | good luck
+복 福 | blessing, luck
+고 苦 | suffering; bitter
+개 開 | opening
+등 等 | grade, rank
+풍 風 | wind; style
+격 擊 | striking
+록 錄 | recording
+망 亡 | perishing, fleeing
+남 南 | south
+토 土 | earth, soil
+경 景 | scenery
+초 初 | beginning
+응 應 | responding
+광 光 | light
+세 勢 | force
+양 洋 | ocean; Western
+폭 暴 | violent
+제 制 | system; restraining
+시 示 | showing
+배 配 | handing out
+천 天 | heaven, sky
+장 裝 | fitting out, dressing
+복 復 | again, returning
+악 惡 | evil
+유 遺 | leaving behind
+극 極 | extreme
+친 親 | close; parent
+속 續 | continuing
+정 程 | extent, course
+계 界 | world of, border
+시 試 | trying out, testing
+이 以 | from that point
+모 母 | mother
+과 果 | result; fruit
+개 個 | single one
+왕 王 | king
+반 半 | half
+근 近 | near
+육 育 | raising, bringing up
+이 二 | two
+백 百 | hundred
+국 局 | office
+험 險 | dangerous
+절 絕 | cutting off; absolute
+로 路 | road
+향 向 | facing towards
+태 態 | state, manner
+소 素 | plain; element
+반 反 | against, back
+도 圖 | picture; plan
+숙 宿 | lodging
+주 住 | living somewhere
+장 障 | obstacle
+점 店 | shop
+표 票 | ticket
+이 移 | moving
+총 總 | overall, chief
+양 兩 | both
+구 救 | rescuing
+제 製 | manufacturing
+소 少 | few, young
+북 北 | north
+부 富 | rich
+중 重 | heavy; important
+구 口 | mouth, opening
+주 注 | pouring; paying attention
+다 多 | many
+책 策 | plan, measure
+객 客 | guest, customer
+치 致 | reaching, bringing about
+승 勝 | winning
+리 利 | benefit; sharp
+환 換 | exchanging
+등 登 | climbing; entering in a list
+전 展 | unfolding
+권 權 | power, right
+가 加 | adding
+상 想 | thinking, imagining
+영 營 | running, managing
+집 集 | gathering
+권 券 | ticket, certificate
+상 象 | shape, image
+유 有 | having
+항 航 | sailing, flying
+부 不 | not (before ㄷ and ㅈ)
+정 停 | stopping
+독 毒 | poison
+의 疑 | doubt
+비 非 | not; wrong
+여 與 | giving, taking part
+흥 興 | excitement, rising
+방 防 | keeping out
+세 細 | fine, small
+논 論 | discussing
+석 席 | seat
+각 角 | corner, angle
+# ---- native pieces: what they mean, and taught words with them
+들어- | going in | 들어가다 들어오다 들어서다
+올라- | going up | 올라가다 올라오다 떠오르다 끌어올리다
+내려- | going down | 내려가다 내려오다 내려놓다 내리다
+돌아- | turning, going back or round | 돌아가다 돌아오다 돌아보다 돌아다니다 돌아가시다
+나- | going out | 나가다 나오다 나타나다 나서다 나아가다
+다가- | coming closer | 다가오다 다가가다
+뛰어- | running, jumping | 뛰어가다 뛰어오다 뛰어다니다 뛰어들다 뛰어나다
+떠- | leaving the ground or the place | 떠나다 떠오르다 떠올리다 떠돌다 떠돌아다니다
+-오다 | coming, towards the speaker | 들어오다 나오다 돌아오다 올라오다 내려오다 가져오다 찾아오다 다가오다 데려오다
+-가다 | going, away from the speaker | 들어가다 나가다 돌아가다 올라가다 내려가다 가져가다 찾아가다 다가가다 데려가다
+-내다 | getting it done, to the end or out | 해내다 끝내다 알아내다 찾아내다 나타내다 드러내다 끌어내다 빼내다
+-받다 | receiving; having it done to one | 받다 물려받다 주고받다 받아들이다
+-하다 | doing; being | 공부하다 일하다 말하다 생각하다 시작하다 좋아하다 사랑하다 깨끗하다 조용하다
+-아/어지다 | getting to be; coming about by itself | 헤어지다 떨어지다 이루어지다 달라지다 나빠지다 높아지다 커지다 많아지다 끊어지다 밝혀지다
+-스럽다 | having the feel of | 자연스럽다 고통스럽다 사랑스럽다 자랑스럽다 갑작스럽다 조심스럽다 부담스럽다 먹음직스럽다
+-롭다 | being full of | 새롭다 해롭다 외롭다 자유롭다 흥미롭다 괴롭다 평화롭다 지혜롭다
+-없다 | without | 재미없다 맛없다 상관없다 형편없다 끊임없다 틀림없다 소용없다 버릇없다 쓸데없다
+-음 | makes a noun out of a verb | 웃음 울음 얼음 믿음 죽음 느낌 그림 꿈 춤 잠 걸음 모임 도움 싸움
+-기 | makes a noun out of a verb: -ing | 말하기 듣기 읽기 쓰기 크기 달리기 보기
+-개 | a tool for doing it | 지우개 베개 이쑤시개 날개 덮개
+-이 | makes a noun or an adverb | 놀이 높이 길이 깊이 넓이 먹이 같이 많이 일찍이
+-히 | -ly | 열심히 천천히 조용히 안녕히 특별히 완전히 분명히 솔직히 자세히 간단히 충분히
+-게 | -ly, in such a way | 이렇게 그렇게 어떻게 저렇게
+-쟁이 · -장이 | person known for it | 거짓말쟁이 멋쟁이 겁쟁이
+-님 | respect for a person | 선생님 손님 부모님 아버님 어머님 하느님 형님
+-째 | -th in a row; whole | 첫째 둘째 셋째 번째 통째
+-들 | more than one | 아이들 사람들 우리들
+첫- | the first | 첫째 첫날 첫눈 첫인상
+한- | one; right in the middle; the same | 한번 한쪽 한동안 한꺼번에 한복판 한밤중 한숨 한마디 한눈
+헛- | in vain | 헛되다 헛소리
+맨- | bare | 맨손 맨발
+새- | new; vivid | 새롭다 새해 새싹 새까맣다
+손- | hand | 손가락 손목 손바닥 손수건 손길 손대다 손꼽다 맨손
+눈- | eye; look | 눈물 눈치 눈빛 눈앞 눈길 눈썹
+물- | water | 눈물 콧물 강물 물고기 물속 물결 빗물 물방울 국물
+말- | words, speech | 말하다 말씀 거짓말 말투 말문 옛말 말다툼 반말
+길- | way, road | 길거리 눈길 손길 발길 갈림길 길이
+-집 | house, shop | 집안 집들이 빵집 술집 꽃집 옆집 하숙집 중국집 집값 집집
+-값 | price | 값 집값 땅값 책값
+-끝 | end | 끝 끝나다 끝내다 끝없이 끝내
+되- | back again | 되찾다 되돌리다 되돌아보다 되풀이
+뒤- | behind, back; over | 뒤집다 뒤지다 뒤엎다 뒤집어쓰다 뒤쪽 뒷산

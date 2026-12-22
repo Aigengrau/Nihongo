@@ -1,0 +1,46 @@
+# id: 3_ORXYp74ss
+# lv: T2
+# title: Breakfast
+# topic: the morning
+
+{1:저는} {2:아침을} {3:다} {4:준비했어요}.
+{1:I}{4:'ve} {3:finished} {4:making} {2:breakfast}.
+
+{1:어}, {2:요거트|볼을} {3:만들었어요}.
+{1:Um}, I {3:made} {2:a yoghurt bowl}.
+
+{1:바나나}도 {2:한 개} {3:넣었어요}.
+I {3:put in} {2:a} {1:banana} too.
+
+{1:그리고} {2:빵을} {3:이렇게} {4:잘랐어요}.
+{1:And} I {4:cut} {2:the bread} {3:like this}.
+
+{1:너무} {2:맛있어 보여요}.
+It {2:looks} {1:so} {2:good}.
+
+{1:냄새}도 {2:정말} {3:좋아요}.
+{1:It smells} {2:really} {3:good} too.
+
+{1:맛이} {2:기대돼요}.
+{2:I can't wait} {1:to taste it}.
+
+{1:저는} {2:이 빵에} {3:땅콩|버터를} {4:발라서} {5:먹을 거예요}.
+{1:I}{5:'m going to} {4:spread} {3:peanut butter} {2:on this bread} and {5:eat it}.
+
+{1:땅콩|버터는} {2:정말} {3:질리지가 않아요}.
+I {2:really} {3:never get tired of} {1:peanut butter}.
+
+{1:그리고} {2:저는} {3:항상} {4:이렇게} {5:따뜻한 차를} {6:마셔요}.
+{1:And} {2:I} {3:always} {6:drink} {5:hot tea} {4:like this}.
+
+{1:저는} {2:커피를} {3:좋아하지만}
+{1:I} {3:like} {2:coffee}, but
+
+{1:어}, {2:아침에는} {3:물을} {4:많이} {5:마시고 싶어서} {6:이렇게} {7:차를} {8:마셔요}.
+{1:um}, {2:in the morning} I {5:want to drink} {4:lots of} {3:water}, so I {8:drink} {7:tea} {6:like this}.
+
+{1:이건} {2:음}, {3:복숭아|향} {4:차}{5:예요}.
+{1:This} {5:is} {2:um}, {3:peach} {4:tea}.
+
+{1:저는} {2:아침을} {3:먹으면서} {4:넷플릭스} {5:드라마를} {6:볼 거예요}.
+{3:While} {1:I} {3:eat} {2:breakfast} {1:I}{6:'m going to watch} {5:a drama} {4:on Netflix}.

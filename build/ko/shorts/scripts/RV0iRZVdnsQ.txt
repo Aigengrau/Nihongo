@@ -1,0 +1,16 @@
+# id: RV0iRZVdnsQ
+# lv: T2
+# title: What Koreans eat after moving
+# topic: moving house
+
+{1:서울에서} {2:강릉으로} {3:이사했어요}.
+I {3:moved} {1:from Seoul} {2:to Gangneung}.
+
+{1:한국 사람들이} {2:이사를 하면} {3:뭘} {4:먹는지} {5:알아요}?
+{5:Do you know} {3:what} {1:Koreans} {4:eat} {2:when they move house}?
+
+{1:한국 사람들은} {2:이사를 하고} {3:짜장면을} {4:먹어요}.
+{1:Koreans} {4:eat} {3:jajangmyeon} {2:after moving}.
+
+{1:저도} {2:이사를 하고} {3:짜장면을} {4:먹었어요}.
+{1:I} {4:ate} {3:jajangmyeon} {2:after moving}, {1:too}.

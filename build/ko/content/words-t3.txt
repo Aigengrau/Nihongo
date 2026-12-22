@@ -1,0 +1,838 @@
+# number | word | meaning | part — TOPIK 3
+30200 | 당신 | you (between spouses; in print) | pronoun
+17186 | 않다 | not to do, not to be (after -지) | verb
+42812 | 널다 | to hang out (washing) | verb
+57310 | 자기 | oneself; honey (to a partner) | pronoun
+75763 | 적 | enemy; opponent | noun
+86300 | 대하다 | to treat; to face (에 대해: about) | verb
+65937 | 씨 | seed | noun
+82137 | 죽이다 | to kill | verb
+29736 | 위하다 | to do for the sake of (을 위해: for) | verb
+37062 | 그러다 | to do so; to say so | verb
+89918 | 없이 | without | adverb
+25945 | 자 | come on; well then | interjection
+88105 | 대다 | to touch, to put against | verb
+58169 | 통하다 | to go through; to get across, to work | verb
+36013 | 근데 | by the way; but; well | adverb
+61395 | 따다 | to pick; to win; to get (a licence) | verb
+67836 | 온 | whole, entire | determiner
+14730 | 당하다 | to suffer, to be hit by | verb
+20530 | 거지 | beggar | noun
+26205 | 오 | oh; ah | interjection
+31749 | 정부 | government | noun
+47458 | 데다 | to burn oneself; to scald | verb
+62381 | 점 | point; dot; (that …) aspect | noun
+62406 | 법 | law; way (of doing) | noun
+14626 | 말다 | to roll up | verb
+15654 | 사건 | incident; event; affair | noun
+17260 | 결국 | in the end, eventually | noun
+26031 | 그렇지 | that’s right; of course | interjection
+29551 | 전쟁 | war | noun
+29764 | 막다 | to block; to close; to fend off | verb
+31788 | 제발 | please, I beg you | adverb
+61387 | 당장 | right now, at once | noun
+64547 | 따르다 | to follow | verb
+66582 | 인간 | human being | noun
+70896 | 제대로 | properly | adverb
+71487 | 지역 | area; region | noun
+75789 | 정신 | mind, spirit | noun
+16582 | 상황 | situation; condition | noun
+24837 | 작품 | product; production; piece of work | noun
+31701 | 절대 | absolutely; absolute | noun
+32493 | 기다 | to crawl | verb
+32542 | 김 | steam; (김) seaweed is another 김 | noun
+62449 | 인생 | life; lifetime | noun
+64647 | 수도 | tap water, water supply | noun
+71575 | 집다 | to pick up (with fingers, tongs) | verb
+74893 | 알 | egg (of a bird, insect); grain | noun
+15991 | 멋지다 | to be great, stylish | adjective
+16489 | 상태 | condition; state | noun
+24838 | 이러다 | to do this, to act like this | verb
+25132 | 일단 | first, for now | adverb
+26713 | 원 | circle | noun
+29728 | 각 | each; every | determiner
+61524 | 경우 | case, situation | noun
+62322 | 물다 | to bite | verb
+66122 | 신 | shoes; footwear | noun
+70878 | 정보 | information; data | noun
+13994 | 신경 | nerves; attention (신경을 쓰다) | noun
+14247 | 삶 | living; life | noun
+16203 | 간 | saltiness, seasoning | noun
+16231 | 새다 | to leak | verb
+16451 | 심장 | heart | noun
+25521 | 총 | gun | noun
+37076 | 그저 | just, only | adverb
+41586 | 녀석 | guy, rascal | counter
+49297 | 원래 | originally, by nature | noun
+50537 | 딱 | exactly, just right | adverb
+55485 | 대통령 | president | noun
+58299 | 구하다 | to look for; to get | verb
+58495 | 벗어나다 | to get out of, to escape | verb
+62382 | 국가 | state; nation; country | noun
+62596 | 쏘다 | to shoot; to launch; to sting | verb
+62742 | 미치다 | to go crazy | verb
+62802 | 삶다 | to boil (in water) | verb
+65119 | 시대 | era, age | noun
+65302 | 시절 | days, years (of one’s life) | noun
+66262 | 대신 | instead of; in place of | noun
+66315 | 이루다 | to achieve, to form | verb
+66373 | 상대 | the other person, opponent | noun
+66643 | 사라지다 | to disappear; to vanish; to die | verb
+69580 | 살리다 | to save (a life); to make good use of | verb
+70656 | 잡히다 | to be caught | verb
+71097 | 순간 | moment; instant | noun
+72129 | 총 | total, in all | determiner
+72241 | 양 | both | determiner
+14455 | 범인 | criminal; offender | noun
+15205 | 여기다 | to regard as, to think of as | verb
+15904 | 배다 | to soak in, to be ingrained | verb
+15979 | 감독 | director; coach | noun
+16246 | 선 | line | noun
+22152 | 완전 | completeness; totally (slang) | noun
+23460 | 개발 | development; exploitation | noun
+29733 | 단 | only, just | determiner
+32546 | 까다 | to peel, to crack open | verb
+36269 | 그러게 | right, I know | interjection
+46607 | 대단하다 | to be great, impressive | adjective
+48362 | 대리 | deputy; acting for someone | noun
+49093 | 환경 | environment; condition | noun
+58174 | 밝히다 | to reveal, to make clear; to light up | verb
+60100 | 국민 | people; national; citizen | noun
+62079 | 빛 | light | noun
+62281 | 끌다 | to pull; to drive; to lead | verb
+62479 | 박사 | doctor (PhD); expert | noun
+62487 | 짓 | act, (bad) behaviour | noun
+62496 | 지다 | to set (sun); to fall (petals) | verb
+62879 | 연구 | research; study | noun
+63498 | 숨다 | to hide; to be hidden | verb
+64533 | 달다 | to hang, to attach | verb
+65529 | 떨다 | to shake, to tremble | verb
+66263 | 대표 | representative; head (of a company) | noun
+66312 | 새끼 | young (of an animal); (rude) brat | noun
+71697 | 일으키다 | to raise; to cause | verb
+73355 | 기술 | technology; skill | noun
+74135 | 활동 | activity; movement | noun
+75236 | 조 | trillion | number
+86877 | 현장 | scene, site | noun
+89775 | 오랜 | long (time) | determiner
+89810 | 향하다 | to head for, to face | verb
+90416 | 대로 | main road | noun
+91093 | 맘 | heart, mind (short for 마음) | noun
+91125 | 터지다 | to burst, to explode, to break out | verb
+91328 | 이리 | this way, over here | adverb
+14385 | 도대체 | (what) on earth | adverb
+15319 | 무기 | weapon; arms | noun
+15524 | 무대 | stage; set | noun
+15942 | 망하다 | to go bust, to be ruined | verb
+15956 | 겪다 | to go through, to experience | verb
+16110 | 면 | side, aspect | noun
+16617 | 선거 | election | noun
+19487 | 공격 | attack | noun
+24286 | 싸움 | fight; struggle | noun
+24810 | 작업 | work | noun
+25114 | 인하다 | to be due to (로 인해) | verb
+25673 | 본인 | person concerned; person in question | pronoun
+26752 | 거래 | deal, transaction | noun
+29559 | 부모 | parents | noun
+29778 | 챙기다 | to pack, to take care of, not to forget | verb
+32499 | 기록 | record; documentation | noun
+32514 | 기업 | company; enterprise; business | noun
+36254 | 그대 | you (poetic) | pronoun
+37072 | 그만하다 | to stop, to leave it at that | verb
+37609 | 책임 | duty; responsibility; obligation | noun
+42001 | 단지 | just; but | adverb
+52139 | 또한 | also; as well; additionally | adverb
+55273 | 명령 | order; command | noun
+55480 | 모 | a certain (Mr. X) | pronoun
+56092 | 마치 | as if | adverb
+58165 | 여보 | darling (between spouses) | interjection
+61342 | 데리다 | to take (someone) along (데리고) | verb
+62314 | 풀리다 | to come undone; to be solved; to ease | verb
+62316 | 지다 | to carry on one’s back | verb
+62328 | 몰다 | to drive | verb
+62396 | 역할 | role; part | noun
+62454 | 죽음 | death | noun
+62810 | 구하다 | to save, to rescue | verb
+62824 | 놓치다 | to miss, to let slip | verb
+65551 | 넘어가다 | to go over; to fall over; to move on | verb
+66283 | 실력 | skill, ability | noun
+66576 | 예정 | plan, schedule | noun
+70898 | 제품 | product | noun
+71118 | 의견 | opinion | noun
+71485 | 평생 | one’s whole life | noun
+71582 | 쪽 | page | noun
+73283 | 담다 | to put in (a container), to hold | verb
+76331 | 진정하다 | to be true, genuine | adjective
+83164 | 별 | special, particular; all kinds of | determiner
+85548 | 피해 | damage, harm | noun
+88102 | 후보 | candidate; candidacy; nomination | noun
+14132 | 실험 | test; trial; experimentation | noun
+14259 | 당시 | at that time | noun
+14433 | 때리다 | to hit; to beat; to strike | verb
+14445 | 뛰어나다 | to be remarkable; outstanding | adjective
+15090 | 가치 | value | noun
+15118 | 엄청나다 | to be enormous; colossal; stupendous | adjective
+15218 | 여전히 | still, as before | adverb
+15517 | 무너지다 | to collapse | verb
+15823 | 박다 | to drive in, to hammer in | verb
+15893 | 방식 | way; means | noun
+16152 | 목숨 | life | noun
+16205 | 삼다 | to make (someone, something) one’s … | verb
+16269 | 간 | liver | noun
+17312 | 감정 | emotion; feeling; sentiment | noun
+17971 | 이끌다 | to lead | verb
+18694 | 공간 | space | noun
+24612 | 존재 | existence; presence | noun
+25678 | 볼 | cheek | noun
+26665 | 우주 | the universe; the cosmos | noun
+27745 | 증거 | evidence | noun
+28346 | 다루다 | to deal with, to handle | verb
+28359 | 다행 | good luck, a relief | noun
+28562 | 넘기다 | to turn (a page); to get through; to hand over | verb
+28991 | 진실 | truth | noun
+29034 | 생명 | life | noun
+30355 | 관리 | management, looking after | noun
+49497 | 당연히 | naturally; fairly | adverb
+49923 | 막 | just (now); just about to | adverb
+49925 | 막 | recklessly, wildly | adverb
+59072 | 벌이다 | to start, to stage, to set up | verb
+59483 | 꺼지다 | to go out (light, fire) | verb
+59937 | 갈다 | to change, to replace | verb
+60101 | 군대 | army, the military | noun
+61183 | 나서다 | to step forward, to come forward | verb
+62052 | 조사 | investigation, survey | noun
+62405 | 효과 | effect; efficacy | noun
+62463 | 숨 | breath | noun
+63790 | 가만히 | still, quietly | adverb
+64391 | 낳다 | to give birth; to deliver | verb
+64532 | 단체 | group; society; association | noun
+64685 | 맡기다 | to leave (with someone), to entrust | verb
+65098 | 쌓이다 | to pile up | verb
+65867 | 뿌리다 | to sprinkle, to spray | verb
+66563 | 떼다 | to take off, to detach | verb
+67121 | 어쩌면 | maybe; perhaps; possibly | adverb
+67315 | 얼른 | quickly; immediately | adverb
+69489 | 받아들이다 | to accept | verb
+71047 | 분명히 | clearly; firmly; surely | adverb
+71361 | 집안 | family; household | noun
+71690 | 이루어지다 | to come true, to be made up of | verb
+72132 | 최선 | the best; one’s best | noun
+72390 | 표정 | facial expression | noun
+75623 | 정책 | policy | noun
+82176 | 파다 | to dig | verb
+85176 | 높이다 | to raise | verb
+85911 | 피하다 | to avoid | verb
+87055 | 훈련 | training; drill; discipline | noun
+91759 | 종일 | all day long | adverb
+13966 | 시스템 | system | noun
+14102 | 영향 | influence | noun
+14244 | 살인 | murder; killing | noun
+14318 | 양 | sheep | noun
+14457 | 범죄 | crime | noun
+14618 | 마이크 | microphone | noun
+14867 | 감옥 | prison | noun
+15622 | 수도 | capital city | noun
+15641 | 비하다 | to compare (에 비해: compared with) | verb
+15709 | 갖추다 | to have, to be equipped with | verb
+15812 | 숨기다 | to hide | verb
+16492 | 쓰러지다 | to fall; to collapse; to break down | verb
+16756 | 상관 | connection; concern (상관없이) | noun
+17755 | 계약 | contract; agreement | noun
+18380 | 고통 | pain | noun
+23965 | 과정 | process | noun
+24041 | 은 | silver | noun
+24647 | 죄 | guilt; sin | noun
+24799 | 장난 | joke, prank; playing around | noun
+24959 | 곱다 | to be lovely, fine | adjective
+25066 | 인물 | person, figure, character | noun
+25581 | 곡 | piece of music, song | noun
+25948 | 주민 | resident | noun
+28387 | 달리 | unlike, differently | adverb
+28997 | 진심 | sincerity, true feelings | noun
+30195 | 어머 | oh my! (women) | interjection
+30305 | 관련 | relation, connection | noun
+34923 | 구멍 | hole | noun
+36856 | 국회 | National Assembly, parliament | noun
+38264 | 꽤 | quite, rather | adverb
+49496 | 당연하다 | to be natural, only right | adjective
+53785 | 떠오르다 | to rise; to come to mind | verb
+60089 | 개인 | each person; individual | noun
+61013 | 내놓다 | to put out, to offer | verb
+62097 | 재산 | asset; property | noun
+62156 | 사내 | man, guy | noun
+62259 | 검다 | to be black | adjective
+62399 | 가능성 | possibility; chance; likelihood | noun
+62401 | 자료 | material, data | noun
+62408 | 회장 | chairman, president | noun
+62416 | 지구 | Earth | noun
+62461 | 업무 | work, duties | noun
+62470 | 발표 | announcement; presentation; release | noun
+62791 | 딴 | other, different | determiner
+62881 | 양 | amount, quantity | noun
+64133 | 쇼 | show | noun
+64966 | 심각하다 | to be serious; grave | adjective
+66232 | 맞다 | to be hit by, to meet with; to welcome | verb
+66308 | 피부 | skin | noun
+66313 | 취하다 | to get drunk | verb
+67837 | 온갖 | all kinds of | determiner
+67864 | 요새 | these days, lately | noun
+68602 | 따라오다 | to follow, to come along | verb
+69467 | 목표 | target; goal | noun
+69821 | 잔뜩 | to the full, a lot | adverb
+70860 | 미치다 | to reach, to have (an effect) | verb
+70890 | 정치 | politics | noun
+71291 | 아마도 | maybe; likely | adverb
+71351 | 아이 | oh! (annoyed, pleading) | interjection
+72148 | 충분히 | enough; sufficiently; fully | adverb
+73234 | 확실하다 | to be certain; sure; confident | adjective
+73235 | 확실히 | certainly; surely | adverb
+73236 | 확인 | checking, confirmation | noun
+75786 | 정말로 | really; truly | adverb
+76110 | 작전 | strategy; (military) operation | noun
+83167 | 소문 | rumor; hearsay | noun
+88324 | 놀랍다 | to be amazing; surprising; astounding | adjective
+89815 | 치우다 | to move; to clean | verb
+91771 | 주제 | subject; theme | noun
+14134 | 영상 | video, image | noun
+14497 | 버티다 | to hold out, to endure | verb
+14500 | 벌어지다 | to widen, to open up (a gap) | verb
+14590 | 어쨌든 | anyway; anyhow; at any rate | adverb
+14802 | 동료 | coworker; colleague | noun
+15034 | 드러나다 | to be exposed; to come into view | verb
+15078 | 들이다 | to let in; to spend (effort, money) | verb
+15742 | 물질 | matter, substance | noun
+15767 | 수준 | level, standard | noun
+15850 | 반응 | reaction; response | noun
+16162 | 앞두다 | to have ahead (을 앞두고: with … coming up) | verb
+16206 | 상관없다 | to have nothing to do with; not to matter | adjective
+17290 | 가리다 | to tell apart, to be choosy | verb
+17830 | 쥐다 | to grip, to hold tightly | verb
+23401 | 공사 | construction | noun
+24445 | 아끼다 | to save, to be sparing with; to cherish | verb
+24815 | 장면 | scene | noun
+25022 | 저지르다 | to commit (a mistake, a crime) | verb
+25706 | 부대 | (military) unit | noun
+25973 | 주장 | claim, assertion | noun
+26727 | 위기 | crisis; emergency | noun
+28108 | 뚫다 | to pierce, to bore through | verb
+28814 | 마찬가지 | the same, no different | noun
+29010 | 진행 | progress | noun
+32482 | 기관 | institution, organisation | noun
+32491 | 기능 | function; role | noun
+37238 | 차량 | traffic; vehicle | noun
+38086 | 기운 | energy, strength | noun
+50270 | 대상 | target, subject | noun
+55995 | 모델 | model | noun
+56016 | 몰래 | secretly; in secret | adverb
+60627 | 내내 | throughout, all along | adverb
+62252 | 가득하다 | to be full; brimful; abundant; widespread | adjective
+62261 | 게다가 | besides, on top of that | adverb
+62308 | 닿다 | to attach; to touch; to reach | verb
+62320 | 없애다 | to eliminate; to get rid of | verb
+62327 | 넘치다 | to overflow; to brim; to spill | verb
+62349 | 빌다 | to pray, to wish; to beg | verb
+62370 | 비키다 | to get out of the way | verb
+62412 | 전국 | the whole country | noun
+62457 | 숲 | forest | noun
+62811 | 그룹 | group; party | noun
+64728 | 밟다 | to step on; to bully; to pace | verb
+65109 | 맨 | the very (first, end) | determiner
+65121 | 시설 | facility; installation | noun
+67851 | 외 | besides, except | noun
+67880 | 발전 | development; advancement; progress | noun
+69019 | 운 | luck | noun
+70825 | 적어도 | at least | adverb
+70895 | 정확히 | accurately | adverb
+71028 | 분명 | clearly, surely | adverb
+71144 | 수많다 | to be numerous; abundant | adjective
+71330 | 아무래도 | probably, any way you look at it | adverb
+71354 | 아이고 | oh dear!, ouch! | interjection
+72174 | 큰일 | serious matter, big trouble | noun
+81118 | 퍼지다 | to spread | verb
+85144 | 해내다 | to manage to do, to pull off | verb
+85311 | 솔직히 | frankly; honestly | adverb
+87661 | 현실 | reality | noun
+87746 | 훔치다 | to steal; to rob | verb
+89241 | 흔들리다 | to shake, to sway | verb
+89919 | 없어지다 | to be gone; to disappear; to be lost | verb
+91749 | 조건 | condition | noun
+14099 | 영원히 | eternally; everlastingly | adverb
+14108 | 실제 | reality; actual | noun
+14109 | 영혼 | soul, spirit | noun
+14112 | 실제로 | actually | adverb
+14261 | 대가 | price (to pay), reward | noun
+14392 | 도망치다 | to run away | verb
+14925 | 두렵다 | to be fearful; scared; afraid | adjective
+15326 | 무리 | too much, unreasonable | noun
+15669 | 사정 | circumstances; pleading | noun
+15676 | 산업 | industry | noun
+15853 | 거치다 | to go through, to pass via | verb
+15940 | 게 | crab | noun
+15941 | 망치다 | to ruin, to mess up | verb
+15946 | 승리 | victory | noun
+16060 | 알아내다 | to find out | verb
+16121 | 면접 | (job) interview | noun
+16301 | 걸치다 | to put on loosely; to stretch over | verb
+16346 | 날리다 | to fly (a kite); to be blown about | verb
+16551 | 거칠다 | to be rough | adjective
+21113 | 분야 | field; sphere | noun
+22037 | 오히려 | rather, on the contrary | adverb
+23869 | 뇌 | brain | noun
+24543 | 구조 | structure | noun
+24594 | 임무 | mission; duty; assignment | noun
+24755 | 자 | ruler (for measuring) | noun
+24780 | 자세 | posture; pose; attitude | noun
+24880 | 이어지다 | to be connected; to continue | verb
+24930 | 처리 | handling; treatment | noun
+25360 | 공식 | official; formula | noun
+26317 | 부서 | department; division | noun
+26702 | 울리다 | to make (someone) cry; to ring, to sound | verb
+26729 | 위로 | comfort, consolation | noun
+27766 | 지니다 | to have, to carry (within) | verb
+27824 | 출신 | (coming) from, origin | noun
+28003 | 고객 | customer; guest; patron | noun
+28431 | 내부 | inside; interior | noun
+31752 | 정상 | normality; normalcy | noun
+32559 | 깨닫다 | to realize; to perceive; to find out | verb
+37054 | 규모 | size; scale; scope | noun
+37314 | 권력 | power | noun
+47813 | 도둑 | thief | noun
+49068 | 성장 | growth; development | noun
+49225 | 세월 | time, the years | noun
+56676 | 및 | besides; as well as | adverb
+57569 | 바보 | fool, idiot | noun
+59689 | 부리다 | to show, to act with (욕심을 부리다) | verb
+60172 | 태우다 | to burn | verb
+60816 | 빚다 | to shape (dough, clay); to brew | verb
+61091 | 기준 | standard; basis; criterion | noun
+61388 | 놓이다 | to be placed; to be at ease (마음이 놓이다) | verb
+61508 | 떨어뜨리다 | to drop | verb
+61612 | 살짝 | lightly, slightly; quietly | adverb
+62330 | 지치다 | to be worn out | verb
+62371 | 도망가다 | to run away | verb
+62452 | 보호 | protection | noun
+62468 | 에너지 | energy; power | noun
+62483 | 기대 | expectation | noun
+62491 | 곁 | side (close to someone) | noun
+62590 | 인구 | population | noun
+62833 | 늘어나다 | to increase; to swell | verb
+64206 | 속다 | to be deceived; to be fooled | verb
+64366 | 견디다 | to bear, to endure | verb
+65171 | 썩다 | to rot, to go bad | verb
+66310 | 충격 | impact; shock | noun
+66640 | 뼈 | bone; frame; synopsis | noun
+67895 | 살펴보다 | to examine; to check; to search | verb
+68438 | 유럽 | Europe | noun
+69495 | 우승 | victory; championship | noun
+69623 | 아가 | baby | noun
+70268 | 원인 | cause; reason | noun
+70784 | 일반 | general, ordinary | noun
+70795 | 자격 | qualification; right (to) | noun
+70841 | 전통 | tradition; heritage | noun
+71284 | 쏟아지다 | to pour (out, down) | verb
+71342 | 평화 | peace | noun
+71545 | 질 | quality | noun
+71741 | 이론 | theory | noun
+72131 | 촬영 | filming, shooting | noun
+72463 | 한참 | a good while | noun
+73116 | 암 | cancer; tumor | noun
+73220 | 현대 | modern times | noun
+73864 | 다가오다 | to approach; to come near | verb
+75464 | 제도 | institution; system | noun
+82641 | 틈 | gap, crack; spare moment | noun
+85550 | 피해자 | victim; sufferer | noun
+88047 | 평가 | estimation | noun
+92501 | 상사 | superior, boss | noun
+92537 | 최대한 | as much as possible | noun
+14423 | 때 | dirt; taint | noun
+14517 | 보안 | security | noun
+14733 | 도로 | back, again | adverb
+14793 | 돌아다니다 | to wander; to stroll; to spread | verb
+15075 | 따라서 | therefore, accordingly | adverb
+15125 | 업체 | company, business | noun
+15175 | 언론 | press; journalism | noun
+15467 | 밤새 | overnight | noun
+15707 | 마약 | drugs, narcotics | noun
+15722 | 묻다 | to bury | verb
+15732 | 개다 | to clear up (weather) | verb
+15735 | 물러나다 | to step aside; to step back | verb
+15820 | 바탕 | basis, foundation | noun
+15833 | 박히다 | to be hammered; to be rammed | verb
+15882 | 밝혀지다 | to come to light, to be revealed | verb
+15888 | 건설 | construction; establishment | noun
+15976 | 맺다 | to form (ties), to conclude (a contract) | verb
+16207 | 각자 | to each; to separately | noun
+16289 | 건드리다 | to touch, to provoke | verb
+16336 | 가정 | assumption, supposition | noun
+16718 | 쓸다 | to sweep | verb
+16737 | 살아남다 | to survive; to persist | verb
+21176 | 불법 | illegality; unlawfulness | noun
+21886 | 관객 | audience | noun
+23416 | 개다 | to fold (clothes, bedding) | verb
+24080 | 의식 | consciousness, awareness | noun
+24555 | 붙잡다 | to hold; to grasp; to grab | verb
+24575 | 조각 | piece; slice | noun
+24625 | 입장 | position, standpoint | noun
+24897 | 잘나다 | to be good-looking; to be full of oneself | verb
+24978 | 재판 | trial | noun
+25011 | 인류 | mankind; human race; humanity | noun
+25159 | 일부러 | on purpose, specially | adverb
+25658 | 붙잡히다 | to be held; to be grasped | verb
+25688 | 경쟁 | competition | noun
+25696 | 부담 | burden; obligation | noun
+25965 | 주의 | caution; attention; warning | noun
+26316 | 부상 | injury | noun
+26686 | 운명 | fate; destiny | noun
+26711 | 워낙 | so, by nature | adverb
+27718 | 골 | goal (in a match) | noun
+27781 | 추가 | adding; addition | noun
+27942 | 지원 | support, backing | noun
+28130 | 치르다 | to pay; to go through (an exam, an event) | verb
+28313 | 녹다 | to melt; to thaw; to be unfrozen | verb
+28326 | 놔두다 | to leave (as it is) | verb
+28426 | 내버리다 | to throw out, to abandon | verb
+28943 | 지켜보다 | to observe; to monitor | verb
+31806 | 제작 | production | noun
+35641 | 근무 | work, duty (hours) | noun
+36547 | 금 | gold | noun
+36867 | 권리 | right; authority; power | noun
+36872 | 귀신 | ghost | noun
+38049 | 기존 | existing already | noun
+41644 | 눈치 | sense for what others think, tact | noun
+48653 | 덜 | less | adverb
+49264 | 키스 | kiss | noun
+49299 | 이미지 | image | noun
+49911 | 마침내 | finally; after all; at last | adverb
+54767 | 몹시 | much; extremely | adverb
+55132 | 무조건 | being unconditional | noun
+56324 | 바 | thing, what … (아는 바) | counter
+58158 | 들어서다 | to step into; to be built | verb
+61105 | 따라가다 | to follow, to go after | verb
+61338 | 늘리다 | to increase, to extend | verb
+61563 | 사항 | item, matter | noun
+61734 | 상상 | imagination | noun
+62049 | 상하다 | to go bad; to be hurt (feelings) | verb
+62092 | 소년 | boy | noun
+62099 | 종교 | religion | noun
+62260 | 겁 | fear | noun
+62280 | 꾸미다 | to decorate; to make up | verb
+62333 | 쏟다 | to pour out, to spill | verb
+62482 | 이익 | profit, benefit | noun
+62538 | 배경 | background; backing | noun
+63597 | 소녀 | girl | noun
+64101 | 세금 | tax | noun
+64348 | 세력 | power, influence, forces | noun
+64780 | 몰리다 | to flock, to crowd; to be driven | verb
+65336 | 수정 | correction, revision | noun
+65510 | 수사 | (criminal) investigation | noun
+66316 | 나타내다 | to show, to express | verb
+66323 | 담기다 | to be in, to be contained | verb
+67413 | 뭘 | it’s nothing (reply to thanks) | interjection
+67468 | 덮다 | to cover; to fill up; to close | verb
+69143 | 운영 | operation; management | noun
+69527 | 웬 | what (sort of), some … or other | determiner
+70087 | 잠들다 | to fall asleep; to sink into a sleep | verb
+70833 | 전문가 | expert; specialist | noun
+70849 | 절대로 | ever | adverb
+71166 | 이동 | movement; migration | noun
+71304 | 파도 | wave; social movement | noun
+71308 | 파일 | file | noun
+71310 | 판매 | sale; selling | noun
+71314 | 팬 | fan | noun
+71364 | 찌르다 | to pierce; to poke; to prick; to put | verb
+71473 | 코너 | corner; department | noun
+71477 | 털 | hair; feather; wool; fluff | noun
+71478 | 털다 | to shake off; to rob | verb
+71479 | 통신 | communication; correspondence | noun
+71577 | 집중 | concentration | noun
+71586 | 어둠 | darkness; dark | noun
+71698 | 일정 | program; schedule; itinerary | noun
+72179 | 태양 | sun; hope | noun
+72470 | 해결 | solution; settlement | noun
+73226 | 혹은 | or | adverb
+73374 | 장애 | disability; obstacle | noun
+73456 | 입장 | entry, admission | noun
+75777 | 정 | affection, attachment | noun
+76864 | 지옥 | hell; nightmare | noun
+76867 | 지원 | applying (for a job, school) | noun
+79012 | 측 | side, party | counter
+80651 | 파트너 | partner | noun
+83163 | 비용 | cost; expense | noun
+83171 | 알려지다 | to become known; to be well known | verb
+83173 | 임금 | wage; pay | noun
+83747 | 품 | bosom, arms | noun
+84860 | 폭력 | violence | noun
+85217 | 하 | low (grade) | noun
+85711 | 형님 | older brother; big brother | noun
+85871 | 깨지다 | to be broken; to be smashed | verb
+86382 | 형태 | form; shape; type | noun
+86425 | 해 | harm | noun
+87164 | 현상 | phenomenon | noun
+87599 | 화재 | fire | noun
+88045 | 펼치다 | to open; to spread out; to unfold | verb
+89819 | 찾아내다 | to find; to spot; to find out | verb
+89864 | 주요 | being key | noun
+90321 | 지나치다 | to be excessive | adjective
+91246 | 신입 | new (employee, student) | noun
+91875 | 즉 | that is, in other words | adverb
+91887 | 심지어 | even | adverb
+13960 | 시도 | try; attempt | noun
+13965 | 시선 | eyes; gaze | noun
+13985 | 시합 | match, game | noun
+14006 | 담당 | being in charge | noun
+14008 | 연기 | postponement | noun
+14024 | 연주 | (musical) performance | noun
+14085 | 실리다 | to be loaded; to appear in print | verb
+14095 | 영웅 | hero | noun
+14123 | 영 | (not) at all | adverb
+14145 | 예산 | budget | noun
+14254 | 당분간 | for the time being | noun
+14447 | 벌 | bee | noun
+14450 | 벌 | punishment; penalty | noun
+14459 | 법원 | court of law | noun
+14614 | 마련 | preparing, arranging | noun
+14630 | 말리다 | to dry (something) | verb
+14647 | 꽉 | tightly; completely (full) | adverb
+14657 | 끊기다 | to be cut off | verb
+14738 | 덕 | virtue; thanks to | noun
+14747 | 아예 | (not) at all, altogether | adverb
+14759 | 독립 | independence | noun
+14763 | 아이디어 | idea | noun
+15298 | 소화 | digestion | noun
+15631 | 비우다 | to empty; to vacate; to step out | verb
+15640 | 비치다 | to shine; to be reflected, to show | verb
+15642 | 빛나다 | to shine; to twinkle; to look better | verb
+15678 | 살아가다 | to live; to make a living | verb
+15697 | 강의 | lecture | noun
+15713 | 문서 | document | noun
+15816 | 바치다 | to devote, to offer up | verb
+15974 | 매번 | every time | noun
+16188 | 갑작스럽다 | to be sudden; unexpected; abrupt | adjective
+16218 | 상당히 | considerably, quite | adverb
+16223 | 갈등 | conflict | noun
+16280 | 거두다 | to gather in, to reap | verb
+16587 | 생산 | production | noun
+21161 | 불리다 | to be called; to soak | verb
+21874 | 오염 | pollution; contamination; corruption | noun
+22165 | 외부 | outside; being external; exterior | noun
+22629 | 고생 | hardship, trouble | noun
+24546 | 구역 | zone; district; section | noun
+24591 | 조명 | lighting; focus | noun
+24641 | 종종 | occasionally | adverb
+24748 | 잇다 | to connect, to carry on | verb
+24791 | 장관 | minister (government) | noun
+24909 | 재능 | talent | noun
+25004 | 저리 | that way, over there | adverb
+25069 | 적히다 | to be written; to be listed | verb
+25311 | 공주 | princess | noun
+25719 | 결코 | never, by no means | adverb
+25956 | 주식 | share; stock | noun
+26619 | 요구 | request; demand | noun
+26624 | 욕 | swearing; insult | noun
+26627 | 용 | dragon | noun
+26690 | 개인적 | personal | noun
+26708 | 움직임 | movement; motion | noun
+26728 | 위대하다 | to be great | adjective
+27223 | 과 | department, section; lesson | noun
+27822 | 지시 | instructions, order | noun
+28363 | 단계 | stage, step | noun
+28405 | 낮추다 | to shorten; to reduce; to lower | verb
+28428 | 내보내다 | to let out, to send out | verb
+28938 | 지진 | earthquake | noun
+30837 | 괜히 | for no reason, in vain | adverb
+31723 | 접근 | access; approach | noun
+31797 | 제안 | suggestion | noun
+32553 | 깔다 | to spread out, to lay | verb
+32566 | 깨어나다 | to wake up, to come round | verb
+32577 | 꼬리 | tail; trace; last of a group | noun
+36846 | 낡다 | to be old, worn out | verb
+36859 | 군사 | military; soldier | noun
+36860 | 굳다 | to harden, to set | verb
+36923 | 구조 | rescue | noun
+37198 | 쫓다 | to chase; to drive away | verb
+37202 | 쭉 | straight on; all along | adverb
+37217 | 급히 | urgently; hastily; steeply | adverb
+37948 | 기도 | prayer | noun
+40784 | 놀리다 | to tease | verb
+40796 | 날개 | wing | noun
+50534 | 따지다 | to argue the point; to weigh up | verb
+52762 | 띠다 | to have (a colour, an air of) | verb
+57186 | 반장 | class president; team leader | noun
+57407 | 믿음 | belief; conviction; faith | noun
+58275 | 날아가다 | to fly; to fly away; to move fast | verb
+58302 | 그림자 | shadow; silhouette; reflection | noun
+59131 | 번역 | translation | noun
+59656 | 보고서 | report | noun
+59933 | 각종 | all kinds of | noun
+61115 | 맞서다 | to stand up to, to face | verb
+61300 | 달리다 | to hang; to depend on | verb
+61339 | 높아지다 | to get higher; to rise | verb
+62343 | 달아나다 | to escape; to run away | verb
+62448 | 기본 | basics | noun
+62465 | 최초 | the first ever | noun
+62484 | 최대 | the largest; the most; maximum | noun
+62486 | 한쪽 | one side; one part | noun
+62863 | 설마 | surely not, no way | adverb
+62907 | 노동자 | worker; working people | noun
+63506 | 터뜨리다 | to pop; to burst; to spark | verb
+64037 | 세계적 | worldwide; global; being worldwide | noun
+64742 | 민족 | people, ethnic group | noun
+65328 | 신고 | report (to the authorities), declaration | noun
+65843 | 부동산 | real estate; estate agent | noun
+66233 | 맞다 | to be hit, to be beaten | verb
+66305 | 농사 | farming; rearing up | noun
+66569 | 알아듣다 | to understand (what one hears) | verb
+66637 | 빠지다 | to fall out; to come off; to be missing | verb
+67132 | 어차피 | anyway, in any case | adverb
+67478 | 연기 | smoke | noun
+67479 | 연기 | acting; performance | noun
+67839 | 온몸 | whole body | noun
+69641 | 위원회 | committee; commission | noun
+70522 | 예상 | forecast; expectation | noun
+70775 | 인터뷰 | interview | noun
+70798 | 자동 | automatic operation; being automatic | noun
+70832 | 전문 | speciality; professional | noun
+71274 | 뻗다 | to stretch out, to extend | verb
+71325 | 지붕 | roof | noun
+71336 | 평범하다 | to be ordinary; usual; common | adjective
+71499 | 안타깝다 | to be a pity, heartbreaking | adjective
+71699 | 장사 | business | noun
+71808 | 창고 | warehouse; storage | noun
+72164 | 커다랗다 | to be huge; enormous | adjective
+72432 | 한동안 | for a while | noun
+72466 | 함부로 | carelessly, without permission | adverb
+73529 | 자막 | subtitles; caption | noun
+79047 | 쥐 | mouse; rat | noun
+79399 | 주먹 | fist | noun
+81615 | 투자 | investment | noun
+81630 | 투표 | vote; ballot; poll | noun
+83177 | 어려움 | difficulties; trouble; hardship | noun
+83755 | 품다 | to hold in one’s arms; to harbour | verb
+84275 | 하느님 | god | noun
+84870 | 폭발 | outburst; explosion; outbreak | noun
+84885 | 한마디 | a word, a few words | noun
+85002 | 해치다 | to damage; to ruin; to spoil | verb
+85119 | 행운 | luck; fortune | noun
+85177 | 행위 | act; action; conduct | noun
+86389 | 형편 | circumstances, (financial) situation | noun
+87313 | 확 | suddenly, with force | adverb
+89249 | 흔적 | trace; mark | noun
+90954 | 마디 | joint; word, phrase | noun
+91524 | 강도 | robber; mugger; robbery | noun
+91689 | 화면 | picture; image | noun
+92538 | 최소한 | at least, minimum | noun
+13997 | 신기하다 | to be amazing, curious | adjective
+14064 | 신분 | status, identity | noun
+14072 | 신제품 | new product | noun
+14084 | 영업 | business, sales | noun
+14104 | 실은 | actually, to tell the truth | adverb
+14184 | 예의 | courtesy; manners | noun
+14354 | 대책 | measures, countermeasure | noun
+14358 | 대충 | roughly, sloppily | adverb
+14397 | 도저히 | (cannot) possibly | adverb
+14413 | 꽂다 | to stick in, to plug in | verb
+14460 | 뜯다 | to tear open, to pluck | verb
+14468 | 띄다 | to be noticeable (눈에 띄다) | verb
+14481 | 별일 | something particular, anything unusual | noun
+14687 | 아쉽다 | to be a pity; to feel the lack of | adjective
+14813 | 동의 | agreement, consent | noun
+14902 | 되게 | very; really | adverb
+14928 | 두르다 | to wrap round, to put on | verb
+15182 | 떼 | crowd, flock; tantrum | noun
+15195 | 엉망 | a mess | noun
+15199 | 엎드리다 | to lie face down | verb
+15213 | 여인 | woman; lady | noun
+15299 | 가만 | still, as it is | adverb
+15308 | 못되다 | to be nasty, mean | adjective
+15404 | 갇히다 | to be locked up; to be shut up | verb
+15597 | 속이다 | to deceive; to lie | verb
+15610 | 솜씨 | skill; dexterity | noun
+15644 | 빠져나가다 | to get out; to escape | verb
+15662 | 사상 | thought, ideology | noun
+15727 | 묻히다 | to be covered; to be hidden | verb
+15863 | 사망 | death; passing away; being killed | noun
+15959 | 시기 | time, period | noun
+15966 | 결론 | conclusion; decision | noun
+15970 | 매달리다 | to hang on, to cling to | verb
+16010 | 안정 | stability; equilibrium | noun
+16128 | 명예 | honour | noun
+16187 | 감히 | dare to | adverb
+16230 | 앞서 | earlier, ahead | adverb
+16333 | 난리 | chaos, uproar | noun
+16442 | 심사 | examination; evaluation; screening | noun
+16454 | 상담 | consultation; counseling | noun
+16469 | 심판 | referee; judgement | noun
+16556 | 날카롭다 | to be sharp; pointed | adjective
+16700 | 쓰이다 | to be used | verb
+16746 | 살피다 | to examine; to check; to search | verb
+18308 | 과제 | task; assignment | noun
+18669 | 곳곳 | everywhere, here and there | noun
+21155 | 불구하다 | despite (에도 불구하고) | verb
+22703 | 공동 | collaboration | noun
+23370 | 다만 | only, however | adverb
+23910 | 다행히 | luckily; with luck | adverb
+24066 | 의무 | duty; responsibility; obligation | noun
+24503 | 구석 | corner | noun
+24571 | 일종 | a kind of | noun
+24885 | 창 | window | noun
+24938 | 천국 | heaven | noun
+25282 | 공포 | fear | noun
+25534 | 고대 | ancient times; ancient era | noun
+26792 | 분노 | rage; fury | noun
+27791 | 지도자 | leader; head | noun
+27792 | 최종 | final | noun
+27833 | 지식 | knowledge | noun
+28370 | 단단하다 | to be hard; firm | adjective
+28582 | 농부 | farmer | noun
+28821 | 소비자 | consumer | noun
+30620 | 경제적 | economic; economical; being economic | noun
+31700 | 절 | paragraph; clause; verse | noun
+31768 | 정치인 | politician | noun
+31789 | 제법 | quite, rather (better than expected) | adverb
+31794 | 제시 | presenting, suggesting | noun
+31928 | 임신 | pregnancy | noun
+37051 | 귀하다 | to be precious, rare; noble | adjective
+37055 | 규정 | regulation; rule; stipulation | noun
+37163 | 근거 | basis, grounds | noun
+37237 | 차라리 | rather, (would) sooner | adverb
+37409 | 굳이 | going out of one’s way to | adverb
+41324 | 낯설다 | to be unknown; unfamiliar; unacquainted | adjective
+41619 | 눈앞 | before one’s eyes | noun
+42326 | 너무나 | too; excessively | adverb
+46603 | 도중 | in the middle of, on the way | noun
+48796 | 독 | poison | noun
+49252 | 소재 | material; subject matter | noun
+49309 | 통증 | pain; ache | noun
+50956 | 드러내다 | to expose; to reveal | verb
+56218 | 물리다 | to be bitten | verb
+56568 | 발견 | discovery; detection | noun
+57558 | 바위 | rock; boulder | noun
+59098 | 벌레 | insect, bug | noun
+59246 | 미소 | smile | noun
+59392 | 보고 | report | noun
+59682 | 보험 | insurance | noun
+59900 | 가정 | home, family | noun
+60318 | 뿌리 | root | noun
+60673 | 불빛 | light (of a lamp, fire) | noun
+60894 | 비록 | even though; although | adverb
+61316 | 사촌 | cousin | noun
+62053 | 세기 | century | noun
+62077 | 따르다 | to pour | verb
+62090 | 벌어지다 | to happen, to take place | verb
+62325 | 앓다 | to be ill with | verb
+62387 | 문학 | literature | noun
+62409 | 통일 | unification | noun
+62473 | 일반적 | general, usual | noun
+62642 | 이르다 | to reach, to arrive at | verb
+62746 | 대중 | the public, the masses | noun
+62832 | 담그다 | to soak; to make (kimchi) | verb
+62902 | 달라지다 | to become different | verb
+63509 | 펼쳐지다 | to unfold, to be spread out | verb
+64284 | 셔츠 | shirt | noun
+64740 | 무역 | trade; commerce | noun
+65068 | 스타일 | style | noun
+65201 | 수상 | prime minister | noun
+65315 | 식물 | plant | noun
+65320 | 스님 | Buddhist monk | noun
+65399 | 수백 | hundreds of; hundreds | number
+65409 | 수십 | dozens of; dozens | number

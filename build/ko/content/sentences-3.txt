@@ -1,0 +1,391 @@
+# number of the word in the learners’ dictionary, and of the example | the example | English, written for this course
+14614.10a | 환경을 보호할 대책 마련이 필요합니다. | We need to prepare measures to protect the environment.
+81615.12 | 회사는 신제품 개발 및 연구에 대한 투자를 늘리고 있다. | The company is increasing its investment in research and new products.
+64742.10b | 우리나라를 위기에서 구한 민족 영웅에 대한 것이었어요. | It was about a national hero who saved our country from a crisis.
+28938.9 | 갑작스러운 지진으로 인해 많은 건물이 무너졌다. | Many buildings collapsed in a sudden earthquake.
+66323.29a | 김 대리 표정에 짜증이 가득 담겼더라. | Assistant manager Kim’s face was full of irritation.
+24885.11a | 왜 이리 창이 심하게 흔들리지? | Why is the window shaking so hard?
+15205.8b-2 | 작은 생명이라도 모든 생명은 귀하게 여길게요. | I’ll treat every life as precious, even a small one.
+36867.12 | 민주주의 국가에서는 투표를 통해 국민의 권리를 행사한다. | In a democracy, people exercise their rights by voting.
+15404.8b | 그러기 전에 건물 안에 갇힌 사람들부터 구해야죠. | Before that, we have to rescue the people trapped in the building.
+62491.21b | 곁에 두고 없어졌다고 그 난리를 친 거야? | You had it right by your side and made such a fuss about losing it?
+14006.15 | 저희 부서의 예산 담당이 잠깐 자리를 비웠습니다. | The person in charge of our department’s budget is away from the desk for a moment.
+14759.6 | 부모님으로부터 독립하려면 경제적 독립부터 이루어야 한다. | To become independent of your parents, you first need financial independence.
+25678.15a-1 | 너 볼의 살이 쪽 빠졌어. | Your cheeks have got really thin.
+89249.9b | 그러게, 사람이 걸어간 흔적도 없이 눈이 쌓여 있네. | You’re right, the snow has piled up without a trace of anyone walking on it.
+18308.7 | 역사는 항상 새로운 단계의 과제를 우리에게 제시한다. | History always sets us tasks of a new stage.
+69495.8 | 선수들 간의 우승 경쟁이 치열했다. | The players competed fiercely for the championship.
+14460.9b-2 | 얼른 편지를 뜯어 봐. | Open the letter quickly.
+14500.8b-1 | 창문 사이에 벌어진 틈이 있어. | There’s a gap that has opened between the windows.
+49068.9b | 제 성장 과정은 다음과 같습니다. | The story of how I grew up is as follows.
+66373.9b | 누구를 상대로 하느냐에 따라 다르지. | It depends on who you’re up against.
+91771.9b | 환경 문제를 주제로 다룬다고 들었어. | I heard it deals with environmental problems as its theme.
+15640.7 | 조명이 비치자 어두웠던 무대가 환하게 드러났다. | When the lights shone, the dark stage appeared brightly.
+24503.7 | 나는 방 한쪽 구석에 책을 잔뜩 쌓아 놓았다. | I piled up a lot of books in a corner of my room.
+14358.11b | 네, 간단한 짐만 대충 챙기고 돌아올게요. | Yes, I’ll just roughly pack a few things and come back.
+15199.9a | 주사 맞게 엎드리세요. | Lie face down for your injection.
+25706.8b | 군대에 있을 때 같은 부대에 있었거든요. | We were in the same unit when we were in the army.
+25973.10b-1 | 네 글엔 주장만 있고 근거가 없어. | Your essay has only claims and no evidence.
+26702.7b | 그래, 울리지 말고 잘 데리고 놀아라. | All right, play nicely with him and don’t make him cry.
+37238.11a | 명절을 맞아 도로 위에 차량들이 많습니다. | It’s the holidays, so there are many vehicles on the road.
+49252.8a | 생산에 필요한 소재는 어디에서 구하고 있습니까? | Where do you get the materials you need for production?
+67121.5b-1 | 어쩌면 그게 더 좋을 수도 있어. | Maybe that could be even better.
+16556.14 | 국회 의원들은 장관 후보에게 날카로운 질문을 쏟아 냈다. | The lawmakers poured out sharp questions to the candidate for minister.
+66262.6 | 선생님께서 이번 학기는 시험 대신 보고서로 성적을 평가하겠다고 하셨다. | The teacher said she would grade us this term by a report instead of an exam.
+73374.8 | 열심히 일하지 않는 동료는 회사 발전에 장애가 되고 있다. | A colleague who doesn’t work hard is an obstacle to the company’s growth.
+13994.6 | 우리 몸에는 수많은 신경이 있다. | There are countless nerves in our body.
+28582.7 | 늙은 농부가 소를 끌고 밭을 갈고 있다. | An old farmer is ploughing the field with a cow.
+37198.6 | 경찰들은 도망치는 범인을 쫓고 있다. | The police are chasing the criminal who is running away.
+62468.27a | 이 커다란 기계를 돌리기 위해서는 엄청난 에너지가 필요하겠다. | It must take a huge amount of energy to run this big machine.
+71478.21a-2 | 은행을 턴 강도들이 붙잡혔대. | They say the robbers who robbed the bank were caught.
+13965.8 | 그녀는 놀라서 나의 시선을 피했다. | She was startled and avoided my gaze.
+28431.10b | 밖에서 보기에는 좁아 보여도 실제 내부는 넓습니다. | It looks narrow from outside, but the inside is actually spacious.
+30305.9a | 지난번 사건과 이번 사건에 관련이 있다고 보십니까? | Do you think the last case and this one are connected?
+62482.15b | 원래 뭐든 하나씩 배워 두면 너한테 이익이야. | Whatever you learn, one thing at a time, it’s to your benefit.
+18669.9a | 집안 곳곳에서 좋은 향기가 나. | There’s a nice smell in every corner of the house.
+15326.2 | 내 형편에 자동차를 사는 것은 무리였다. | In my situation, buying a car was too much.
+67839.9 | 고기를 구웠더니 온몸에 고기 냄새가 배었다. | I grilled meat, and my whole body smells of it.
+89864.7 | 국가가 관리하는 주요 시설로는 공항과 발전소 등이 있다. | Main facilities run by the state include airports and power stations.
+14132.5b | 우리 실험 삼아 바깥 풍경 좀 찍어 볼까? | Shall we film the scenery outside as an experiment?
+14618.13a-1 | 선생님, 마이크를 좀 가까이 대고 크게 말씀해 주세요. | Sir, please hold the microphone closer and speak up.
+15697.12b | 제가 잘 몰랐던 분야라 강의 내용을 이해하기가 어려웠어요. | It was a field I didn’t know well, so the lecture was hard to understand.
+29010.20a | 지금까지의 작업 진행 상황을 보고하세요. | Report on the progress of the work so far.
+31752.11b-1 | 명절에도 평소처럼 정상 영업을 하는 식당이 하나 있어. | There’s one restaurant that does normal business even on holidays.
+46603.16a | 식사 도중에 어딜 가는 게냐. | Where are you going in the middle of a meal?
+60673.17b | 불빛이 새어 나가지 않도록 하려고. | So that the light won’t get out.
+62832.9b | 일단 미역을 물에 담가 놓고 불려야 돼. | First you have to soak the seaweed in water.
+71330.6a | 아무래도 요새 몸이 너무 안 좋은 게 이상해. | It really is strange that I’ve been feeling so unwell lately.
+83163.53 | 나는 이사 비용으로 삼십만 원을 썼다. | I spent three hundred thousand won on the cost of moving.
+23910.6 | 친구가 교통사고를 당했지만 다행히 많이 다치지는 않았다. | My friend had a traffic accident but luckily wasn’t badly hurt.
+31723.7 | 경찰은 사건 현장의 주변으로 사람들의 접근을 막았다. | The police kept people from approaching the scene.
+62642.6 | 어머니는 택시가 집 앞에 이르고서야 집을 나서셨다. | Mother left the house only when the taxi had reached our door.
+27718.8b | 그래, 혼자 수비수를 제치고 골로 향하는 모습이 대단했어. | Yes, it was amazing how he got past the defender alone and headed for goal.
+62052.13b | 지금 조사를 벌이고 있으니 조금 있으면 알게 될 겁니다. | They’re investigating now, so we’ll know soon.
+62260.5 | 나는 겁이 많아서 공포 영화를 못 본다. | I get scared easily, so I can’t watch horror films.
+75464.12b | 응, 제도가 생각의 변화 속도를 따라가지 못하고 있는 거지. | Yes, the system can’t keep up with how fast ideas change.
+62833.17 | 아버지 사업이 크게 성공을 한 덕에 재산이 많이 늘어났다. | Father’s business did very well, so our wealth grew a lot.
+13997.8b | 참 신기한 일도 다 있네. | What a strange thing to happen.
+14008.6b | 모레로 연기가 될 것 같아. | I think it will be postponed until the day after tomorrow.
+14085.8b-1 | 짐이 차에 너무 많이 실렸어요. | Too much luggage has been loaded in the car.
+14123.8b | 공부에는 영 취미가 없어서요. | I have no interest in studying at all.
+14385.6a-2 | 도대체 이게 얼마 만이니? | How long has it been, for heaven’s sake?
+14902.3b-2 | 거기 떡볶이 되게 맛있지? | The tteokbokki there is really good, isn’t it?
+15735.7a | 모닥불에서 연기가 너무 나니까 조금 물러나 있어. | There’s a lot of smoke from the bonfire, so stand back a little.
+15823.7b-2 | 내가 다시 박아 볼게. | Let me hammer it in again.
+16128.15b-2 | 가문의 명예를 더욱 높일 수 있도록 노력하겠습니다. | I’ll do my best to raise the honour of our family.
+16246.9b | 저기 하얀 선으로 표시된 공간에 주차하시면 됩니다. | You can park in the space marked with a white line there.
+16346.8b-2 | 내일 학교 운동장에 날리러 가자. | Let’s go and fly it at the school field tomorrow.
+16454.9b | 선생님께 상담을 하는 게 어떠니? | How about getting advice from your teacher?
+16718.9b | 제가 나가서 쓸고 올게요. | I’ll go out and sweep.
+22165.11a | 건물 외부로 나가는 길이 어디죠? | Where is the way to the outside of the building?
+24555.8a | 오토바이에서 떨어지지 않도록 꽉 붙잡아. | Hold on tight so you don’t fall off the motorbike.
+24959.8b-2 | 누구 집 딸인지 참 곱네요. | I don’t know whose daughter she is, but she’s lovely.
+25360.10a | 정부의 공식 입장은 언제 발표되나요? | When will the government’s official position be announced?
+25673.6b-1 | 본인이 알아서 할 일이지. | That’s for the person himself to deal with.
+28359.9a | 공연이 잘 끝나서 다행이야. | I’m glad the performance ended well.
+28562.11b | 열 시를 넘기면 안 돼. | It mustn’t go past ten o’clock.
+31928.16a | 여보, 저 병원에서 임신이래요. | Honey, the hospital says I’m pregnant.
+41324.8a | 둘이 서로 낯선 사이이니? | Are the two of you strangers to each other?
+49497.8b | 그럼, 자기 전에 당연히 해야지. | Of course you should do it before you go to bed.
+59098.10a-2 | 벌레에 물린 거 같아. | I think I’ve been bitten by an insect.
+62053.10a | 다음 달이면 새로운 세기가 시작돼. | A new century begins next month.
+62308.12b | 옷이 벽에 닿지 않게 조심했어야지. | You should have been careful not to let your clothes touch the wall.
+62322.12a | 담배 물고 무슨 생각을 해? | What are you thinking about with a cigarette in your mouth?
+62330.5a | 요즘은 조금만 일을 해도 지쳐. | These days I get worn out if I work even a little.
+62473.20b | 일반적인 감기이니 걱정 마세요. | It’s an ordinary cold, so don’t worry.
+62863.3a | 사귀자는 말, 설마 진심은 아니지? | Surely you weren’t serious when you asked me out?
+65409.13b-1 | 수십 명은 온 것 같네요. | It looks as if dozens of people came.
+66569.8a | 이제까지 제가 한 설명을 알아들었나요? | Did you understand the explanation I’ve given so far?
+69580.6a | 제발 목숨만은 살려 주세요. | Please, just spare my life.
+71304.11b-2 | 가서 파도 타고 놀면 재미있겠다. | It would be fun to go and play in the waves.
+71310.14b | 보험 판매 일을 하세요. | She sells insurance.
+71477.10a | 양의 털은 깎아서 어디에 쓰시게요? | What do you use the wool for after you shear the sheep?
+71499.17b-2 | 그것 참 안타까운 일이야. | That’s really a pity.
+74135.9b | 그럼 활동이 편한 옷으로 갈아입어. | Then change into clothes that are easy to move in.
+76110.8b | 선수들이 작전대로 잘한 덕분이라고 생각해요. | I think it’s because the players did well, just as planned.
+76864.8b-2 | 지옥이 두렵지도 않은가 봐. | It seems they’re not even afraid of hell.
+83173.11a | 사원들이 회사 측에 임금을 올려 달라고 요구했다면서요? | I heard the employees asked the company to raise their wages.
+83747.9b | 그럼 품을 좀 늘려 드릴게요. | Then I’ll let the chest out a little.
+83755.11a | 아기를 품고 어디에 가세요? | Where are you going with the baby in your arms?
+85711.4a | 형님, 아버지랑 어머니 요즘 어떠세요? | Brother, how are Father and Mother these days?
+15610.16 | 사내는 장사 솜씨가 좋아서 금세 손님이 늘었다. | The man was good at business, so he soon had more customers.
+62327.11 | 선생님은 오랜만에 만난 우리들에게 넘치도록 술을 따라 주셨다. | We hadn’t met for a long time, and the teacher filled our glasses to overflowing.
+65302.15 | 지금은 씨를 뿌려야 하는 시절이다. | Now is the season for sowing seeds.
+14630.12a | 나는 머리를 빨리 못 말리겠어. | I can’t dry my hair quickly.
+16223.23a | 해외에서 근무하는 문제에 대해서는 아직 갈등 중인가? | Are you still torn over whether to work abroad?
+28326.6 | 나는 좋아하는 아이의 책상 위에 몰래 초콜릿을 놔두었다. | I secretly left chocolate on the desk of the child I liked.
+28426.6 | 나는 냉장고 안에 있던 상한 음식들을 모두 내버렸다. | I threw out all the food in the fridge that had gone bad.
+63509.12b-1 | 짐이 많을 때는 자동으로 펼쳐지는 우산이 편리해. | An umbrella that opens automatically is handy when you’re carrying a lot.
+14134.8b | 영상 편지 어때? | How about a video letter?
+14184.8b-2 | 오히려 예의를 잘 지키시던 걸요. | On the contrary, he had very good manners.
+14254.3b-2 | 당분간은 연락하지 마. | Don’t contact me for the time being.
+15175.8b | 언론의 힘이 너무 강해서 그럴 거야. | It’s probably because the power of the press is so strong.
+15767.18b-1 | 음악을 좋아하는 데 수준이 어디 있어. | There’s no such thing as levels when it comes to liking music.
+16756.6a | 이 문제가 저와 무슨 상관이 있나요? | What does this problem have to do with me?
+17830.5b | 주먹을 불끈 쥐고 시작해 보자. | Let’s clench our fists and begin.
+21886.11a-2 | 최다 관객 수를 기록했대요. | They say it set a record for the largest audience.
+24978.11b | 곧 중요한 재판이 있어서 법원에 가 봐야 해. | I have an important trial soon, so I have to go to court.
+25581.9a-1 | 이 곡은 뭐야? | What’s this piece of music?
+31700.8a | 이 책에서 일 절은 어떤 내용인가요? | What’s the first section of this book about?
+32493.8b-2 | 엎드려서 기어 가야지. | You have to lie down and crawl.
+36860.10b-2 | 오늘 아침에 보니까 땅이 다 굳었던데요. | I looked this morning, and the ground had all hardened.
+62261.4b-2 | 게다가 가격도 싸니까 정말 마음에 들어. | Besides, it’s cheap too, so I really like it.
+62280.13a | 여보, 이사 가면 집을 어떻게 꾸밀까? | Honey, how shall we decorate the house when we move?
+62484.30a-3 | 이게 최대인 거야? | Is this the maximum?
+62538.11b-2 | 배경이 아주 아름답다. | The background is very beautiful.
+62802.12a | 달걀 삶는 법 좀 알려 주세요. | Please tell me how to boil eggs.
+65320.8b-2 | 저는 그저 스님의 말씀을 따르는 것뿐입니다. | I’m only following the words of the monk.
+66122.10a | 엄마, 신이 작아서 발에 꽉 껴요. | Mum, my shoes are too small and pinch my feet.
+66308.16a | 저 배우 피부 너무 좋지 않니? | Doesn’t that actor have really good skin?
+66312.30b | 엄마 돼지가 새끼들에게 젖을 먹이는 거야. | The mother pig is feeding her babies milk.
+67479.9b-2 | 배우들이 연기를 너무 못해서 안 봐. | I don’t watch it because the actors’ acting is so bad.
+69527.7a | 이게 웬 밤이야? | Where did these chestnuts come from?
+71284.8a-2 | 커피가 다 쏟아졌잖아. | The coffee has all spilled.
+71473.8b | 저 앞 코너를 돌면 바로 시청이에요. | Turn that corner in front and it’s the city hall.
+71575.10a | 더럽게 왜 손으로 음식을 집어 먹어? | Why do you pick up food with your hands? That’s dirty.
+71586.16b-2 | 얼른 불을 켜서 이 어둠을 밝히자고. | Let’s quickly turn on the light and brighten this darkness.
+72463.9b-2 | 한참을 기다려야 되겠는걸. | I’m afraid you’ll have to wait for quite a while.
+74893.10a | 엄마, 이 잎에 작은 알들이 있어요. | Mum, there are little eggs on this leaf.
+80651.11b-1 | 오래된 파트너인가 봐. | They must be old partners.
+84885.9a | 내가 한마디 하겠는데. | Let me say a word.
+88045.9a-1 | 자, 다들 교과서 펼치고, 수업 시작하자. | All right, everyone, open your textbooks and let’s start class.
+58302.8 | 햇빛에 비친 나무의 검은 그림자가 마치 사람 모습처럼 생겼다. | The black shadow of the tree in the sunlight looked just like a person.
+91246.6 | 올해는 회사 사정이 어려워서 신입 직원을 뽑지 않기로 했다. | The company is having a hard year, so they decided not to hire new staff.
+91689.16 | 새 텔레비전은 기존의 텔레비전에 비해 화면이 선명하고 깨끗했다. | The screen of the new television was clearer than the old one.
+14447.4 | 벌이 꽃 위에 앉았다. | A bee landed on the flower.
+14481.4 | 참 별일이 다 있지. | What a strange thing to happen.
+21176.5 | 지하철에서 물건을 파는 행위는 불법이다. | Selling things on the underground is illegal.
+23370.1 | 내게 소중한 사람은 다만 어머니뿐이다. | The only person precious to me is my mother.
+31789.1 | 오늘 날씨가 제법 춥다. | It’s quite cold today.
+49925.7 | 형이 동생을 막 때리자 동생은 울음을 터트렸다. | When the older brother hit him wildly, the younger one burst into tears.
+62349.6 | 언제 어디서나 건강하게 지내시기를 빌겠습니다. | I’ll pray for your good health, whenever and wherever you are.
+66316.46b-2 | 예상과는 전혀 다른 결과를 나타냈더라. | It showed results quite different from what we expected.
+67851.5 | 그 외에는 다른 방법이 없었다. | Other than that, there was no way.
+73235.6 | 열심히 공부했더니 확실히 효과가 있었다. | I studied hard, and it certainly had an effect.
+15125.8b | 결혼 정보 업체에라도 연락해 보는 게 어때? | How about at least contacting a matchmaking firm?
+15195.8b | 지금 내 기분 엉망이니까 말 시키지 마. | I’m in a terrible mood, so don’t talk to me.
+15299.9b-1 | 가만 계세요. | Keep still.
+15816.8b | 네, 이 노래를 돌아가신 저희 어머님께 바칩니다. | Yes, I dedicate this song to my late mother.
+16230.8a | 그렇게 앞서 걷지 말고 좀 같이 갑시다. | Don’t walk so far ahead, let’s go together.
+23416.11a | 방에서 나오기 전에 이불을 잘 개어 놓아라. | Fold your quilt neatly before you leave your room.
+25069.10b-2 | 여기 종이에 적힌 전화번호로 연락을 해 보세요. | Try calling the number written on this paper.
+25956.8a | 내가 산 주식 가격이 점점 떨어지고 있어. | The price of the shares I bought keeps falling.
+28387.10b | 응, 평소와는 달리 말도 없고 웃지도 않네. | Yes, unlike usual, she isn’t talking or smiling.
+28943.9a | 짐 옮기는 걸 지켜보지만 말고 좀 도와줘. | Don’t just watch me move the luggage, help me.
+32577.13b | 우리 강아지가 꼬리를 다쳐서 동물 병원에 다녀왔어. | Our puppy hurt its tail, so we went to the vet.
+37217.4a | 나 돈이 급히 필요한데, 빌려줄 수 있어? | I need some money urgently. Could you lend me some?
+60172.9a | 쓰레기 버릴 데가 없는데 그냥 태워 버릴까? | There’s nowhere to throw the rubbish. Shall we just burn it?
+61388.4b-1 | 네가 그렇게 말해 주니까 조금 마음이 놓여. | Hearing you say that puts my mind at ease a little.
+62881.11a-2 | 혼자 먹기에는 양이 너무 많은 거 같아요. | I think it’s too much for one person to eat.
+65068.8b | 너는 스타일에 변함이 없어서 머리 했는지도 모르겠어. | Your style never changes, so I couldn’t tell you’d had your hair done.
+67132.8b-2 | 어차피 오늘 집에 가서 빨아야 할 옷이었어. | They were clothes I had to wash at home today anyway.
+69019.10b | 모든 준비가 끝났으니 그 다음은 운에 맡기겠습니다. | Everything is ready, so I’ll leave the rest to luck.
+69623.11b-2 | 동생은 아가니까. | Because your brother is a baby.
+70860.9a | 부모님의 기대에 미치지 못한 것 같아서 죄송합니다. | I’m sorry that I don’t seem to have lived up to my parents’ hopes.
+71028.4a | 내가 분명 책상에다 안경을 뒀는데 어디 갔지? | I clearly left my glasses on the desk. Where did they go?
+71166.14a | 다리를 다친 후로는 짧은 이동도 쉽지가 않구나. | Since I hurt my leg, moving even a short way isn’t easy.
+71354.4a-1 | 아이고, 허리야. | Ow, my back!
+72174.8b-1 | 개인의 감정으로 큰일을 망칠 수는 없잖아. | You can’t ruin something important because of your own feelings.
+85311.10b | 솔직히 말하면 너한테 안 어울리는 것 같아. | To be honest, I don’t think it suits you.
+55132.15 | 그들은 우리에게 아무런 요구 사항이 없는 무조건의 계약을 제안했다. | They offered us an unconditional contract with no demands.
+57407.19 | 믿음을 가진 자만이 구원을 받을 수 있다. | Only those who have faith can be saved.
+61508.16 | 사건 현장에서 범인이 떨어뜨리고 간 안경이 발견되었다. | Glasses the criminal had dropped were found at the scene.
+15298.10b | 소화도 시킬 겸 산책이나 할까? | Shall we go for a walk to help our digestion?
+22703.17b-2 | 주방은 여섯 명이 공동으로 사용합니다. | Six people share the kitchen.
+32546.6b-2 | 마늘 껍질 좀 까거라. | Peel some garlic, will you?
+66640.9a | 계단에서 넘어지는 바람에 뼈가 부러졌어요. | I fell on the stairs and broke a bone.
+25948.8 | 환경 문제는 지역 주민의 참여로 해결할 수 있다. | Environmental problems can be solved if local residents take part.
+66232.7 | 어머니는 내 친구들을 반갑게 맞아 주셨다. | Mother welcomed my friends warmly.
+14747.4b | 그렇게 빨리 식을 거면 아예 시작을 하지 말았어야지. | If your feelings were going to cool so fast, you shouldn’t have started at all.
+15090.12a | 이렇게 오래된 미술 작품들의 가치는 어떻게 매기나요? | How do you set the value of such old works of art?
+16121.17a | 이 회사에서는 영어로 면접을 본대. | They say this company holds its interviews in English.
+16280.16b | 밖에서 빨래 좀 거두어 와라. | Bring in the washing from outside.
+24938.13b | 정말 이곳이야말로 과일 천국이구나! | This place really is a paradise of fruit!
+25311.15b | 우리 공주, 잘 다녀와. | Have a good day, my princess.
+25521.12a | 우리 저기에 있는 총 쏘는 게임을 해 볼까? | Shall we try that game where you shoot a gun?
+26624.8b | 응, 욕 나올 것 같으니까 말 시키지 마. | I feel like swearing, so don’t talk to me.
+28405.9b | 네, 앞을 똑바로 보시고 오른쪽 어깨를 좀 낮추세요. | Yes, look straight ahead and lower your right shoulder a little.
+54767.8b | 네, 몹시 긴장하긴 했지만 할 말은 다 했어요. | Yes, I was extremely nervous, but I said everything I had to say.
+57186.16b-2 | 엄마가 우리 동네 반장이시거든. | My mother is the head of our neighbourhood group.
+61091.12a | 차를 사려고 하는데 어떤 기준으로 선택해야 할지 모르겠어. | I want to buy a car, but I don’t know what standard to choose by.
+62791.8b | 딴 이야기 하지 말고 묻는 말에 대답이나 해. | Don’t talk about something else, just answer the question.
+64740.8a | 우리 시와 무역 거래가 가장 많은 지역은 어디입니까? | Which region does our city trade with most?
+65843.27b | 근처 부동산에 한번 가 보세요. | Try going to an estate agent nearby.
+70895.9b | 정확히 두 시간 후에 공원 정문 앞에 모이자. | Let’s meet in front of the main gate of the park in exactly two hours.
+82137.19b | 그럼 내가 빛을 약간 죽일게. | Then I’ll tone down the light a little.
+84860.11a-1 | 아무리 화가 나도 폭력을 써서는 안 되는 거야. | However angry you are, you must not use violence.
+84870.16a-2 | 너 완전히 인기 폭발이구나? | Your popularity has really exploded, hasn’t it?
+75777.17 | 부모님께서는 내게 온갖 정을 쏟으며 나를 키워 주셨다. | My parents raised me with all their affection.
+16301.8b-2 | 달이 구름 위에 걸쳐서 더 낭만적이네. | The moon is resting on the clouds, which makes it more romantic.
+37409.8b-2 | 굳이 변명하지 않겠습니다. | I won’t go out of my way to make excuses.
+50270.14b-2 | 김 선배는 모든 후배들의 존경의 대상이지. | Kim is an object of respect for all the younger students.
+58158.9b | 어쩐지 집에 들어서자마자 고기 냄새가 나더라. | No wonder I smelled meat as soon as I stepped into the house.
+70795.8b | 저는 아이의 보호자 자격으로 오게 되었습니다. | I’ve come in my capacity as the child’s guardian.
+14064.21 | 조선 시대에는 신분에 따라 직업이 결정됐다. | In the Joseon period, your job was decided by your social status.
+15467.1 | 밤새 안녕하셨습니까? | Did you sleep well last night?
+25696.7 | 해외로 유학을 가는 것은 경제적인 부담이 된다. | Going abroad to study is a financial burden.
+42326.8 | 아기를 안은 어머니의 모습이 너무나 행복해 보였다. | The mother with her baby in her arms looked so very happy.
+49299.7 | 여러분이 생각하는 한국에 대한 이미지를 써 보세요. | Write about the image you have of Korea.
+66305.12 | 올해는 비가 자주 내리지 않아서 농사를 망쳤다. | It didn’t rain often this year, so the farming was ruined.
+75623.11 | 정부는 경제 발전을 위한 새로운 정책을 발표하였다. | The government announced a new policy for economic growth.
+14793.8 | 나는 쉬는 날에는 거리를 돌아다니면서 여기저기를 구경한다. | On my days off I wander around the streets and look at things here and there.
+15820.16b | 역시 바탕이 좋으니 뭘 입어도 멋지구나. | You have good looks to start with, so anything looks good on you.
+16551.8b | 나무가 거칠어서 손을 다칠 수도 있으니까 장갑을 끼고 해. | The wood is rough and you could hurt your hands, so wear gloves.
+24641.5 | 나는 종종 집 앞 공원으로 산책을 나간다. | I often go for a walk in the park in front of my house.
+41619.10a | 여러분의 눈앞에 보이는 것이 바로 우리나라에서 가장 긴 다리입니다. | What you see before your eyes is the longest bridge in our country.
+41644.16b | 어제 남자 친구랑 싸운 눈치 같던데요. | I had the sense that she’d fought with her boyfriend yesterday.
+60816.16a | 엄마, 이번 추석에 송편 빚을 거예요? | Mum, are you going to make songpyeon this Chuseok?
+66563.15b | 여러 가지 세금을 월급에서 떼어 가잖아. | Various taxes are taken out of your salary.
+71577.23a | 네가 자꾸 떠드니까 집중이 안 되잖아. | You keep making noise, so I can’t concentrate.
+91749.17b | 그냥 조건 없이 도와주면 안 돼? | Can’t you just help me without conditions?
+16218.16 | 우리가 계획한 대로 여행을 하기 위해서는 돈이 상당히 필요했다. | To travel as we’d planned, we needed quite a lot of money.
+85144.17b-2 | 나는 네가 잘 해낼 것이라고 믿어! | I believe you’ll pull it off!
+16162.9b | 시험을 앞두고 밀린 공부를 하는 것 같아. | I think she’s catching up on her studies ahead of the exam.
+31806.12a | 음반 제작 과정에서 가장 힘들었던 점은 무엇인가요? | What was the hardest part of making the album?
+70784.3b-1 | 손해 보기 싫은 사람 마음은 다 일반이지. | Everyone is the same; nobody wants to lose out.
+14413.17 | 아이는 주사 바늘을 꽂기도 전에 울음을 터뜨렸다. | The child burst into tears before the needle even went in.
+15213.6 | 한 여인이 그녀의 남편과 함께 우리 집에 찾아왔다. | A woman came to our house with her husband.
+15644.8 | 이렇게 꽉 막힌 도로에서 빠져나가기는 어려울 것 같다. | It looks hard to get out of such a jammed road.
+24286.25 | 한 대학생이 술에 취해 지나가는 사람과 싸움이 붙었다. | A drunk student got into a fight with a passer-by.
+27223.6 | 김 대리는 새로 옮긴 과에서 새 업무를 배웠다. | Assistant manager Kim learned new work in his new section.
+29559.15 | 첫 아이가 태어나면 나와 남편도 드디어 부모가 된다. | When our first child is born, my husband and I will finally be parents.
+30837.6 | 이럴 줄 알았으면 안 오는 건데 괜히 왔어요. | If I’d known it would be like this I wouldn’t have come. I came for nothing.
+37237.1 | 밥을 혼자 먹느니 차라리 안 먹는 게 낫겠어. | I’d rather not eat than eat alone.
+49496.7 | 청소년 시기에는 이성에 관심이 많은 것이 당연하다. | It’s only natural for teenagers to be interested in the opposite sex.
+91093.8 | 우리 형은 어릴 적부터 맘이 넓어서 인기가 많다. | My older brother has been popular since he was small, because he has a big heart.
+71274.9b | 너무 무성하게 뻗어 있어서 다듬으려고. | The branches have spread too thickly, so I’m going to trim them.
+13966.17a | 컴퓨터 시스템에 문제가 생기면 바로 연락을 주세요. | If there’s a problem with the computer system, contact me at once.
+15678.4 | 동물들은 매일 서로 먹고 먹히며 살아간다. | Animals live by eating and being eaten every day.
+15722.30b | 아니야, 그 일은 벌써 다 가슴에 묻었어. | No, I’ve already buried it all in my heart.
+15888.26b | 도시 건설 계획에 이상이 생긴 것이 분명해. | Something must have gone wrong with the plan to build the city.
+32482.21b | 교육 관련 연구를 담당하던 기관에서 일하시던 분입니다. | He used to work at an institution in charge of research on education.
+40784.9a | 네 동생은 그냥 집에다 계속 놀릴 거니? | Are you going to keep leaving your brother idle at home?
+50534.17b-2 | 따지고 보면 내 잘못도 있는 것 같아. | If I really think it through, I’m partly to blame too.
+61339.5 | 폭풍으로 파도가 높아져 배가 심하게 흔들렸다. | The waves got higher in the storm, and the ship rocked hard.
+66263.4 | 영화는 이제 시각 예술의 대표가 되었다. | Film has now come to represent the visual arts.
+85548.17 | 이번 사고로 많은 인명 피해가 있었다. | Many people were harmed in this accident.
+15979.16a | 저는 새로 공사 현장 지휘를 맡게 된 현장 감독입니다. | I’m the new site supervisor for this construction project.
+15182.8a | 거리에 사람들이 떼로 나와 북적거리네. | The streets are crowded with swarms of people.
+15662.8b | 올해 적설량이 사상 최고라고 하더라. | They say this year’s snowfall is the heaviest in history.
+15853.7b | 걷다가 돌부리에 거치지 않도록 조심하렴. | Be careful not to trip on a stone as you walk.
+16746.8b | 허둥대지 말고 천천히 살피렴. | Don’t rush about, look carefully.
+24080.8b-2 | 급식을 잘못 먹고 몇몇 학생들이 의식을 잃었지 뭐야. | Some students lost consciousness after eating the school meal.
+25965.10a | 빗길에는 주의 운전을 하시길 바랍니다. | Please drive with care on wet roads.
+32514.13a | 회장님께서는 기업들이 사회적 책임을 다하고 있다고 보십니까? | Mr Chairman, do you think companies are meeting their social responsibility?
+55273.10b | 네, 지휘관의 명령을 기다리고 있습니다. | Yes, we’re waiting for the commander’s orders.
+62412.16b | 우리나라 전국 방방곡곡을 여행했어. | I travelled to every corner of the country.
+62496.16b-2 | 난 낙엽만 지면 기분이 이상해. | I feel strange whenever the leaves fall.
+64780.8b | 사람들이 많아 복도 끝으로 몰려서 얼굴을 못 봤어. | There were so many people that I was pushed to the end of the corridor and couldn’t see his face.
+72241.13b-1 | 아직 양 팀 모두 아무런 득점도 얻지 못했어. | Neither team has scored yet.
+14813.5 | 외국어 문장을 동의의 한국어 문장으로 바꾸는 일은 쉽지 않다. | It isn’t easy to turn a foreign sentence into a Korean one of the same meaning.
+21874.9 | 쓰레기가 함부로 버려져 땅의 오염 상태가 심각한 수준이다. | Rubbish is dumped everywhere, so the pollution of the soil is serious.
+31701.7 | 대통령이 국민들의 절대 지지를 받으려면 국민들의 입장에 서야 한다. | To get the people’s absolute support, a president must stand in their place.
+64366.39 | 이 정도 돈이면 열흘은 견딜 수 있을 것 같았다. | I thought I could get by for ten days on this much money.
+71047.7 | 날이 흐리기는 했지만 구름 사이로 아침 해가 분명히 보였다. | It was cloudy, but the morning sun could clearly be seen between the clouds.
+73283.37 | 화가는 한국의 아름다운 풍경을 그림에 담았다. | The artist captured the beautiful scenery of Korea in the painting.
+91875.5 | 우리 집에서 아버지의 말씀은 즉 법이다. | In our house, Father’s word is, in other words, the law.
+14099.7 | 난 너와의 만남을 영원히 잊지 않을 거야. | I’ll never forget meeting you, forever.
+24815.19b-2 | 난 특히 마지막 장면이 이해가 잘 안 가더라. | I didn’t really understand the last scene in particular.
+65201.8 | 수상은 신하들을 모두 모아 놓고 회의를 시작했다. | The prime minister gathered all the officials and began the meeting.
+87313.6 | 부엌에 가니 맛있는 음식 냄새가 확 풍긴다. | When I went into the kitchen, the smell of good food hit me.
+15308.9 | 형은 나를 괴롭히며 못되게 굴었다. | My older brother was mean and bullied me.
+15833.6 | 형은 벽에 박힌 못을 빼냈다. | My older brother pulled out the nail stuck in the wall.
+14024.9a | 오늘 음악회의 피아노 연주는 정말 최고였어요. | The piano performance at today’s concert was the best.
+14468.8a-2 | 한계점이 눈에 띄어. | The limits are plain to see.
+15676.9a | 형, 일차 산업에는 어떤 게 있어? | What kinds of primary industries are there?
+32553.7b-2 | 각자 가져온 침낭을 깔고 자도록 해요. | Everyone, please spread out the sleeping bag you brought and sleep on it.
+62902.10b | 응, 너무 달라져서 나는 처음에는 몰라봤다니까. | Yes, you’d changed so much that at first I didn’t recognise you.
+66283.11a | 자, 이번 대회에서 너의 요리 실력을 마음껏 펼쳐 봐. | Now, show everyone your cooking skill in this contest.
+69143.13b | 아니, 학원 운영이 생각보다 쉽지 않네. | Running a private school isn’t as easy as I thought.
+69641.11b | 방송 위원회의 심의가 필요할 것 같습니다. | I think it needs a review by the broadcasting committee.
+71364.8a | 아까부터 왜 자꾸 옆구리를 찌르고 난리야! | Why do you keep poking me in the side?
+76331.16a | 부모님의 희생을 보면 진정한 사랑이 뭔지 알 것 같아. | When I see my parents’ sacrifices, I think I know what true love is.
+15742.3 | 이 이론은 정신과 물질의 주종 관계에 대해서 이야기하고 있다. | This theory talks about how mind and matter are related.
+85871.16 | 언니는 약속이 깨져서 하루 종일 집에만 있었다. | My older sister’s plans fell through, so she stayed home all day.
+14261.14 | 임금이란 노동과 교환해서 갖는 대가이다. | Wages are the price you get in exchange for your labour.
+14626.6 | 아이들이 종이로 꽃을 만들려고 정성을 다해서 종이를 만다. | The children are carefully rolling paper to make flowers.
+24838.6b | 응, 그런데 자기는 절대로 거짓말을 한 적이 없다고 이러던데. | Yes, but he goes on like this, saying he never told a lie.
+62090.6 | 마을에 잔치가 벌어져서 곳곳에 흥겨운 음악 소리가 들린다. | There’s a feast in the village, and cheerful music comes from everywhere.
+85002.25b-1 | 어떻게 사람이 사람을 해칠 수가 있지? | How can one person harm another?
+15732.11b | 오랜만에 맑게 갠 하늘을 보니까 기분이 상쾌하네요. | It’s refreshing to see the sky clear up after so long.
+16060.10b | 내비게이션으로 여기 위치를 알아낼 수 있을 거야. | You can find out where this is with the navigation.
+25066.8b-2 | 수많은 인물이 거쳐간 자리라고 할 수 있지요. | You could say it’s a seat many great figures have held.
+48653.8b | 아무래도 버스는 정류장마다 서기 때문에 덜 빠르겠지요. | A bus stops at every stop, so it must be less fast.
+62409.28b-2 | 아직까지 춤 동작이 통일이 안 되나 보네. | It looks as if the dance moves still aren’t in unison.
+67895.9a | 계약서에 잘못되거나 빠진 부분은 없는지 한번 살펴보세요. | Look the contract over in case something is wrong or missing.
+70775.9a | 김 기자, 이번 인터뷰에서는 누굴 취재할 예정인가? | Reporter Kim, who are you going to talk to for this interview?
+86382.11b | 화면이 크고 자판이 없는 형태의 전화기가 유행이에요. | Phones in the form with a big screen and no keys are in fashion.
+26708.16 | 오랜 노력 끝에 환자의 마음에도 움직임이 일기 시작했다. | After long efforts, there was at last a movement in the patient’s heart.
+28108.22 | 햇빛이 구름을 뚫고 쏟아지고 있다. | The sunlight is breaking through the clouds.
+64533.18 | 아이들이 너무 덥다며 우리 집에도 에어컨을 달자고 했다. | The children said it was too hot and asked us to put in an air conditioner.
+15976.8b-3 | 풀잎 끝에 물방울이 맺었어. | Drops of water formed on the tips of the grass.
+62590.20a | 농촌 인구가 감소하고 있다면서요? | I heard the population of farming villages is falling?
+65171.8b | 고여 있는 물은 썩는 법이지. | Standing water always goes bad.
+27766.6 | 그 군인은 어머니의 사진을 보물인 것처럼 몸에 소중하게 지녔다. | The soldier carried a photo of his mother on him like a treasure.
+47458.7 | 뜨거운 물에 팔을 덴 아이를 데리고 어머니는 병원으로 달려갔다. | The mother rushed to hospital with a child who had burnt his arm in hot water.
+59246.12 | 유민 씨, 당신은 미소가 참 아름다워요. | Yumin, you have a really beautiful smile.
+59900.10 | 가족들이 모두 건강해야 가정이 평화롭고 행복하다. | A home is peaceful and happy when the whole family is healthy.
+62465.14-1 | 교통사고를 최초로 목격하셨다고요? | You were the first to see the traffic accident?
+62746.37b | 그냥 만화나 대중 잡지를 보며 시간 보내요. | I just pass the time reading comics or popular magazines.
+37314.19 | 독재자는 권력을 유지하기 위해 군대를 계속 키웠다. | The dictator kept building up the army to hold on to power.
+42812.7 | 햇살이 좋아 이불 빨래를 해서 옥상에 널었다. | It was sunny, so I washed the quilts and hung them out on the roof.
+38086.9b | 이까짓 것, 기운 좀 써서 들어 보지 뭐. | It’s nothing; I’ll use some strength and lift it.
+60894.8b | 비록 메달을 따지는 못했지만 좋은 성과를 거두어 기쁩니다. | Although I didn’t win a medal, I’m happy with the good result.
+61300.8b | 그럼 자전거 앞에 장바구니가 달려 있는 게 좋겠네. | Then it would be good to have a basket attached to the front of the bike.
+71485.9a | 내 평생에 그 아이처럼 똑똑한 아이는 처음 보네. | I’ve never seen a child so clever in all my life.
+14423.17 | 아기의 웃음을 보고 있으면 마음의 때가 다 사라지는 느낌이다. | When I see a baby smile, I feel the dirt in my heart disappear.
+14445.10a | 이 화장품은 수분을 보충하는 기능이 뛰어나. | This cosmetic is excellent at keeping skin moist.
+15882.8a | 길 양옆에 밝혀진 전등이 정말 예쁘네. | The lights lit up on both sides of the road are really pretty.
+24780.18a | 무슨 일을 하려면 적극적인 자세로 임해야지. | If you want to do something, you should take an active attitude.
+16336.6 | 경찰은 그가 범인이라는 가정하에 수사를 진행했다. | The police investigated on the assumption that he was the culprit.
+26205.1-1 | 오, 맙소사! | Oh, my goodness!
+26711.6 | 지수는 워낙 바빠서 고향에도 잘 안 내려온다. | Jisu is so very busy that she rarely comes back to her home town.
+32559.18 | 나는 그녀를 볼 때마다 내 가슴이 뛰는 것을 깨달았다. | I realised that my heart beats whenever I see her.
+55480.7 | 학교 안에 지수가 모 대기업 사장의 딸이라는 소문이 퍼졌다. | A rumour spread at school that Jisu is the daughter of the president of a certain big company.
+62448.12-2 | 어른을 만나면 인사를 하는 게 기본 아냐? | Isn’t it basic to greet your elders when you meet them?
+72129.6 | 주차장에는 총 오십 대의 자동차가 세워져 있었다. | There were fifty cars in total in the car park.
+14397.9b | 응, 양이 너무 많아서 도저히 다 먹을 수가 없었어. | Yes, there was so much that I just couldn’t eat it all.
+24546.13b | 저곳은 주차 금지 구역이니 다른 곳을 좀 더 찾아보죠. | That’s a no-parking zone, so let’s look somewhere else.
+40796.25b | 응, 선풍기가 넘어지면서 날개에 금이 갔어. | Yes, the fan fell over and one of its blades cracked.
+62325.11b | 뭘 잘못 먹었는지 요 며칠 계속 배를 앓아서 그래. | I must have eaten something bad; I’ve had a stomach ache for days.
+14928.7 | 엄마는 요리를 하실 때에는 항상 앞치마를 허리에 두르신다. | When Mum cooks, she always ties an apron around her waist.
+15893.14 | 김 대리는 회의에서 문제를 해결하는 효과적인 방식을 제안했다. | Assistant manager Kim suggested an effective way to solve the problem.
+16442.12 | 이 회사는 세 단계 심사를 거쳐 신입 사원을 선발한다. | This company picks new employees through three stages of screening.
+29728.10 | 우리는 배낭 하나만 메고 세계 각 나라를 돌아다녔다. | We travelled around each country of the world with just a backpack.
+65328.9 | 우리는 태어난 아이의 이름을 짓자마자 출생 신고를 했다. | We registered the birth as soon as we named the baby.
+62320.18b | 술기운 없애는 데에는 해장국이 최고지. | Haejangguk is the best thing for getting rid of a hangover.
+73220.6 | 현대의 과학 기술로도 풀지 못하는 불가사의한 일이 많이 있다. | There are many mysteries that even modern science can’t solve.
+17971.4 | 그는 집에서 키우는 개들을 이끌고 밖에 다니는 것을 좋아한다. | He likes to lead his dogs around outside.
+24748.14 | 나는 너무나 당황스러워서 말을 잇지 못했다. | I was so flustered that I couldn’t go on speaking.
+14497.24b | 상대편의 거센 공격에도 잘 버티고 있네! | They’re holding out well against the other side’s strong attacks!
+26316.6 | 그는 지난해 어깨 부상으로 경기에 출전하지 못하였다. | He couldn’t play last year because of a shoulder injury.
+27824.19b | 네, 장군 출신이셔서 그런지 굉장히 엄격하세요. | Yes, he’s very strict, maybe because he used to be a general.
+58495.12 | 그의 행동은 내 예상을 완전히 벗어난 것이었다. | What he did was completely outside what I’d expected.
+62316.27b-2 | 그럼 오늘 하루만 신세 좀 지겠습니다. | Then I’ll be in your debt just for today.
+85550.8 | 최근 들어 뺑소니 사고의 피해자가 급격하게 늘고 있다. | The number of hit-and-run victims has been rising sharply lately.
+22152.6 | 농민들은 농산물 시장의 완전 개방에 반대했다. | The farmers were against completely opening the market for farm products.
+71314.13b-2 | 내가 축구 열성 팬인 거 어떻게 알았니? | How did you know I’m a big football fan?
+64348.25 | 집권 세력이 자신들의 이익만 챙겨 문제가 되고 있다. | The group in power is a problem because it only looks after its own interests.
+14517.6 | 비밀문서를 다룰 때는 보안에 유의해야 한다. | You must pay attention to security when you handle secret documents.
+90954.13 | 나는 다섯 손가락의 마디를 구부려 주먹을 꽉 쥐었다. | I bent the joints of my five fingers and made a tight fist.
+76867.11a | 토론 동아리에 들어가고 싶은데 지원 마감이 언제예요? | I want to join the debating club. When is the deadline to apply?
+65336.11 | 최 작가는 감독의 시나리오 수정 요구를 들어주지 않았다. | The writer Choi didn’t accept the director’s request to revise the script.
+17290.13b | 아기가 낯을 안 가려서 낯선 사람한테도 잘 안기고 그래요. | The baby isn’t shy with people, so she lets even strangers hold her.
+62401.25b | 통계 자료를 분석하고 그래프만 그리면 거의 끝납니다. | If you analyse the data and just draw the graph, it’s nearly done.
+15974.7 | 지수는 건망증이 심해서 매번 물건을 어디에 두었는지 잊어버린다. | Jisu is very forgetful and forgets where she put things every time.
+16469.6 | 이 사건의 주동자들은 훗날 역사의 심판을 받을 것이다. | The leaders of this affair will one day be judged by history.
+86425.8 | 농부는 밭에서 농작물에 해를 입히는 해충을 잡았다. | The farmer caught the insects that harm the crops in the field.
+15942.7 | 장군은 망한 제국을 다시 일으키겠다고 굳게 마음먹었다. | The general firmly decided to raise up the ruined empire again.
+22629.14a | 갖은 고생 끝에 이제 우리도 먹고살 만해진 것 같아. | After all kinds of hardship, I think we can finally make a living.
+15709.18 | 웃어른을 대할 때에는 예절을 잘 갖추어야 한다. | When you deal with your elders, you must show proper manners.
+64133.18b | 방송국에서 인기 가수들이 출연하는 특집 쇼를 한다니까 보러 가자. | They’re putting on a special show with popular singers, so let’s go and see it.
+36859.9 | 국방부는 효율적인 군대를 만들기 위해 군사 조직을 개편하기로 결정했다. | The ministry decided to reorganise the military to make it more efficient.
+71479.7 | 봉화는 위급한 상황을 빠르게 전달하는 통신 수단이었다. | Beacon fires were a means of communication for sending urgent news quickly.
+16269.7 | 간은 인체에 들어온 독성 물질을 해독하는 작용을 한다. | The liver breaks down poisons that enter the body.
+24897.13 | 나는 잘난 형 때문에 항상 열등감에 시달려야 했다. | I always felt inferior because of my brilliant older brother.
+73529.11 | 이 드라마는 청각 장애인들을 배려하여 인물들의 대사를 자막으로도 내보낸다. | This drama shows the lines as subtitles for people who are hard of hearing.
+37054.10 | 이재민을 돕기 위한 모금 운동이 전국적인 규모로 확대되고 있다. | The fund-raising to help the victims is growing to a nationwide scale.
+36923.6 | 캄캄한 산속에서 구조를 요청하는 조난자의 불빛이 깜빡거렸다. | In the dark mountains, the light of someone asking for rescue was flickering.
+59933.14b | 새우, 오징어 등 각종 해물이 들어간 해물 볶음밥이야! | It’s fried rice with all kinds of seafood, like shrimp and squid!
+62314.18 | 고삐가 풀린 망아지들은 제멋대로 목장 주변을 날뛰기 시작했다. | The young horses, let loose, began to run wild around the ranch.
+73456.7 | 시험장에는 수험생을 제외한 학부모님들의 입장이 금지됐다. | Parents were not allowed to enter the exam hall.

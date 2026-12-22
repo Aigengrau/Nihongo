@@ -1,0 +1,31 @@
+# id: eApp6t83AI8
+# lv: T3
+# title: Giving blood
+# topic: giving blood
+
+{1:헌혈하러} {2:왔어요}.
+I{2:'ve come} {1:to give blood}.
+
+{1:이번이} {2:다섯 번째} {3:헌혈이에요}.
+{1:This is} my {2:fifth} {3:time giving blood}.
+
+{1:물을 마시고} {2:전자 문진이랑} {3:검사를 한 다음에} {4:헌혈을 했어요}.
+{1:I drank some water}, {3:did} {2:the questionnaire on a screen and} {3:a check}, {3:then} {4:gave blood}.
+
+{1:한국에서는} {2:헌혈을 하면} {3:기념품을} {4:줘요}.
+{1:In Korea}, {2:when you give blood} they {4:give} you {3:a gift}.
+
+{1:올리브영} {2:상품권을} {3:골랐어요}.
+I {3:chose} {1:an Olive Young} {2:voucher}.
+
+{1:음료수랑} {2:과자}도 {3:주셨어요}.
+They {3:gave} me {1:a drink and} {2:snacks} too.
+
+{1:헌혈 후에는} {2:충분히} {3:쉬어야 해요}.
+{1:After giving blood} you {3:have to rest} {2:well}.
+
+{1:여러분 나라에서는} {2:헌혈을} {3:어떻게 해요}?
+{3:How do} you {2:give blood} {1:in your country}?
+
+{1:한국이랑} {2:비슷해요}?
+{2:Is it like} {1:in Korea}?

@@ -1,0 +1,22 @@
+# id: ZJPzESivbic
+# lv: T1
+# title: I've caught a cold
+# topic: being ill
+
+{1:여러분}, {2:저} {3:감기 걸렸어요}.
+{1:Everyone}, {2:I}{3:'ve caught a cold}.
+
+{1:저는} {2:감기에 걸리면} {3:목부터} {4:아파요}.
+{2:When} {1:I} {2:catch a cold}, {3:my throat} {4:hurts} {3:first}.
+
+{1:콧물이 나고} {2:코가} {3:막혀요}.
+I {1:get a runny nose} and {2:my nose} {3:gets blocked}.
+
+{1:저는} {2:감기에 걸리면} {3:바로} {4:병원에} {5:가요}.
+{2:When} {1:I} {2:catch a cold}, {1:I} {5:go} {4:to the doctor} {3:straight away}.
+
+{1:그리고} {2:약을 먹고} {3:푹 쉬어요}.
+{1:And} I {2:take medicine} and {3:get plenty of rest}.
+
+{1:여러분은} {2:감기에 걸리면} {3:어떻게 해요}?
+{3:What do} {1:you} {3:do} {2:when you catch a cold}?

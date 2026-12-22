@@ -70,7 +70,9 @@ export async function subscription({ create = false } = {}) {
     sub = null;
   }
   if (!sub && create) {
-    sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: keyBytes() });
+    // On a first visit the worker may still be installing, and push needs it active.
+    const ready = reg.active ? reg : await Promise.race([navigator.serviceWorker.ready, new Promise((r) => setTimeout(() => r(reg), 20000))]);
+    sub = await ready.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: keyBytes() });
   }
   return sub;
 }

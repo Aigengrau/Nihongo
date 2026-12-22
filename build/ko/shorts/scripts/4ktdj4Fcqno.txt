@@ -1,0 +1,37 @@
+# id: 4ktdj4Fcqno
+# lv: T2
+# title: Studying at a café
+# topic: cafés
+
+{1:카페에} {2:도착해서} {3:주문했어요}.
+I {2:got to} {1:the café} and {3:ordered}.
+
+{1:저는} {2:아이스 라떼하고} {3:프렌치토스트를} {4:주문했어요}.
+{1:I} {4:ordered} {2:an iced latte and} {3:French toast}.
+
+{1:지난번에} {2:이 카페에} {3:한 번} {4:왔어요}.
+I {4:came} {2:to this café} {3:once} {1:before}.
+
+{1:그런데} {2:분위기도} {3:너무} {4:귀엽고}
+{1:And} {2:the place} {4:was} {3:so} {4:cute}
+
+{1:커피도} {2:맛있어서} {3:한 번 더} {4:왔어요}.
+and {1:the coffee} {2:was good}, so I {4:came} {3:again}.
+
+{1:이 카페는} {2:일본식} {3:카페인데} {4:정말} {5:귀엽죠}.
+{1:This} is a {2:Japanese-style} {3:café}, {4:really} {5:cute, isn't it}?
+
+{1:프렌치토스트는} {2:부드럽고} {3:달아서} {4:정말} {5:맛있었어요}.
+{1:The French toast} was {2:soft} and {3:sweet}, {4:really} {5:good}.
+
+{1:사실} 저는 {2:도서관에서} {3:공부하는 것보다}
+{1:Actually}, {3:rather than studying} {2:in a library},
+
+{1:카페에서} {2:공부하는 걸} {3:더} {4:좋아해요}.
+I {4:like} {2:studying} {1:in cafés} {3:better}.
+
+{1:너무} {2:조용하면} {3:조금} {4:불편해요}.
+{2:When it's} {1:too} {2:quiet} I feel {3:a bit} {4:uncomfortable}.
+
+{1:여러분은} {2:어때요}? {3:저하고} {4:비슷해요}? {5:아니면} {6:달라요}?
+{2:What about} {1:you}? {4:Like} {3:me}? {5:Or} {6:different}?

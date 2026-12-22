@@ -1,13 +1,14 @@
 # Nihongo
 
-An offline language-learning app for your phone, with four languages in it:
+An offline language-learning app for your phone, with five languages in it:
 
 - **Japanese** — kana → JLPT N5–N1 → business keigo
 - **Arabic** — the alphabet → A1–C1 Standard Arabic → the spoken dialects
 - **Spanish** — the sounds → A1–C1 → how Spain, Mexico, Colombia and Argentina differ
 - **Chinese** (Mandarin) — pinyin and tones → HSK 1–6 → from Beijing to Taipei
+- **Korean** — Hangul → six TOPIK levels → from Seoul to Busan and Jeju
 
-All four use the same screens, the same scheduler and the same games. Switch under
+All five use the same screens, the same scheduler and the same games. Switch under
 Settings → Language, or with the button at the top of Today. Each language keeps
 its own words, reviews, streak, reminders and settings; switching loses nothing.
 
@@ -220,6 +221,40 @@ makers' own Chinese captions with a new translation; about 35 of their 304 lines
 its maker, and the highlight moves through it at an even pace rather than word for word. Nobody who speaks Chinese natively has read it
 all through yet.
 
+### Korean
+
+Standard Seoul Korean, the same structure again, in six levels made to match the TOPIK exam's:
+
+| | |
+|---|---|
+| **Hangul** | Every letter, how they stack into blocks, the seven sounds a block can close with, and twelve rules for what happens where two blocks meet (국물 is said 궁물). |
+| **Words** | 5,198 words, each with its meaning, how it is said, the characters it comes from, its ending forms and example sentences. 612 of them play a person's recording; the rest use the phone's Korean voice. |
+| **Word roots** | 396 syllables and endings that build words — 학 (學) in 학교, 학생, 방학 — and the family of each. |
+| **Grammar** | 159 points, taught and practised the same way. |
+| **Reading and Listen** | 18 graded stories written for the app, plus sentence practice. |
+| **Watch** | 43 videos with a human-written Korean caption track, 34 of them with English too. They play with YouTube's own captions. |
+| **Shorts** | 21 YouTube Shorts, T1 to T6, with colour-linked Korean and English subtitles: vlogs, little animated dialogues, two quick recipes, a talk and two weather reports. |
+| **Endings drill** | 1,365 verbs, describing words and nouns in 61 forms: 듣다 → 들어요, 춥다 → 추운, 책이 but 학교가. |
+| **Beyond the levels** | Six tracks: travel, what people really say, Busan, Jeolla, Chungcheong, Jeju, the North and online, the two sets of numbers, work, and news and media. |
+
+A word that is said differently from its spelling shows how, in Hangul, on every answer and
+word card. Settings → Sound hints puts the same over running text.
+
+**How far the Korean was checked.** There is no open, machine-readable list of TOPIK's words
+level by level, so the levels were made from the official learners' dictionary (beginner,
+intermediate, advanced), each split in two by topic and by how common a word is. The word
+list, grammar, stories and tracks were written for this app and run through its own
+dictionary, which finds wrong spellings and endings but is no native speaker. About half of the
+example sentences come from Tatoeba: the 2,655 first chosen were read by eye and 157 turned
+down, and the few that took their place were not all read again. Most of the rest are the
+learners' dictionary's own examples, with an English written for this app. The Shorts' subtitles
+were written from each video's speech track and matched back against it; 31 of their 294
+lines, in the 16 Shorts that show Korean in the picture, were compared with that text, and 5
+were changed (two misheard words, three small differences of wording). The other five show
+no Korean on screen, so their lines rest on the speech track alone. Few people
+have recorded single Korean words under a free licence, which is why only one word in
+eight has a person's voice. Nobody who speaks Korean natively has read it all through yet.
+
 ### In all of them
 
 **Everywhere** — tap any word, anywhere in the app, and a sheet tells
@@ -257,6 +292,13 @@ next begins, and in which of its readings a character has here (长 is *cháng*,
 a sentence by how common the words are, puts numbers, doubled words and split words
 (见了面) together by rule, and then settles the readings from the words around.
 43,121 entries, 1.3 MB gzipped.
+
+Korean puts spaces between phrases, not words: 학교에서는 is *school + at + as for*, and a verb
+carries everything that is said about it in its ending — 드시겠어요 is *eat + respectful + would +
+polite*. Its lookup (`app/js/lang/ko/dict.js`) tries every way of taking a stretch apart against
+the ways each stem can bend, and weighs them by how common the words are and by the words
+next to it, which is how 배 turns out to be a ship, a pear or a belly. 48,465 entries, 1.3 MB
+gzipped.
 
 About the Japanese side:
 
@@ -428,6 +470,16 @@ npm run build:shorts:zh   # build/zh/shorts/scripts/ → the Shorts feed
 npm run test:zh           # is it whole?
 ```
 
+**Korean.** Everything written by hand is in `build/ko/content/`.
+
+```bash
+npm run build:ko          # dictionary, then app/data/ko/  (needs build/cache/, see build/ko/STATUS.md)
+npm run build:videos:ko   # content/videos.txt → the Watch list
+npm run fetch:shorts:ko   # timing tracks and captions for build/ko/shorts/catalog.json
+npm run build:shorts:ko   # build/ko/shorts/scripts/ → the Shorts feed
+npm run test:ko           # is it whole?
+```
+
 **Japanese.**
 
 Only needed if you want fresher upstream data. `app/data/` is already built.
@@ -569,6 +621,7 @@ build/               build-time only, never shipped
   ar/                everything that builds app/data/ar (content/ is written by hand)
   es/                the same for app/data/es
   zh/                the same for app/data/zh
+  ko/                the same for app/data/ko
   lib/               shared build helpers
   test/              SRS tests and a Playwright pass over every screen
 serve.mjs            zero-dependency local server
@@ -579,7 +632,7 @@ serve.mjs            zero-dependency local server
 ```bash
 npm test            # scheduler, deinflection, tokenizer, grammar syllabus, reminder schedule,
                     # dialect marking on real text, Web Push crypto vs RFC 8291, the relay's per-phone logic,
-                    # and the Arabic, Spanish and Chinese data and word lookup
+                    # and the Arabic, Spanish, Chinese and Korean data and word lookup
 npm run test:e2e    # every screen in a headless phone browser
 node build/test/layout.mjs        # no screen wider than the phone, at 412/360/320px, before and after a swipe
 node build/test/quiz.mjs          # kana/kanji quiz: no repeats, strikes, best runs; kanji in review; dialect colour
@@ -595,6 +648,7 @@ node build/test/hurry.mjs         # tapping away before a screen has loaded neve
 node build/test/arabic.mjs        # every Arabic screen, and that the languages never mix
 node build/test/spanish.mjs       # the same for Spanish
 node build/test/chinese.mjs       # and for Chinese
+node build/test/korean.mjs        # and for Korean
 node build/test/upgrade.mjs      # upgrade from the real previous commit, mixed-build safety
 node build/test/notify-ui.mjs     # reminders: settings, scheduling, delivery, the worker's own path
 ```

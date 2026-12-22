@@ -1,0 +1,40 @@
+# id: jaAVT4k0PRg
+# lv: T3
+# title: Today and yesterday
+# topic: going out with friends
+
+{1:저는} {2:오늘} {3:친구들을} {4:만날 거예요}.
+{1:I}{4:'m going to meet} {3:friends} {2:today}.
+
+{1:우리는} {2:같이} {3:식당에 가서} {4:저녁을} {5:먹고} {6:술}도 {7:조금} {8:마실 거예요}.
+{1:We}{8:'re going to} {3:go to a restaurant} {2:together}, {5:have} {4:dinner} and {8:have} {7:a few} {6:drinks} too.
+
+{1:우리는} {2:5시 반에} {3:식당 앞에서} {4:만날 거예요}.
+{1:We}{4:'re meeting} {3:in front of the restaurant} {2:at half past five}.
+
+{1:지금} {2:출발해요}.
+I{2:'m leaving} {1:now}.
+
+{1:어제는} {2:친구들하고} {3:정말} {4:재미있게} {5:놀았어요}.
+{1:Yesterday} I {3:really} {5:had} {4:a great time} {2:with my friends}.
+
+{1:우리는} {2:먼저} {3:맥주를} {4:한 잔} {5:마셨어요}.
+{2:First} {1:we} {5:had} {4:a glass of} {3:beer}.
+
+{1:친구의} {2:아이들은} {3:옆에서} {4:그림을} {5:그렸어요}.
+{1:My friend's} {2:kids} {5:drew} {4:pictures} {3:next to us}.
+
+{1:그림을} {2:그려서} {3:저한테} {4:선물로} {5:줬어요}.
+They {2:drew} {1:a picture} and {5:gave} it {3:to me} {4:as a present}.
+
+{1:너무} {2:귀여웠어요}.
+It was {1:so} {2:cute}.
+
+{1:그다음에} {2:우리는} {3:한국 식당에} {4:가서} {5:고기를} {6:먹었어요}.
+{1:After that} {2:we} {4:went} {3:to a Korean restaurant} and {6:had} {5:meat}.
+
+{1:맛은} {2:나쁘지 않았어요}.
+{1:The food} {2:wasn't bad}.
+
+{1:우리가} {2:밥을 다 먹고} {3:나왔을 때} {4:사람들이} {5:춤을 추고 있었어요}.
+{3:When} {1:we} {3:came out} {2:after eating}, {4:people} {5:were dancing}.

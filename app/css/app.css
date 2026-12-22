@@ -227,6 +227,8 @@ p { margin: 0; }
 .lv-B2 { --lv: var(--n2); } .lv-C1 { --lv: var(--n1); }
 .lv-HSK1 { --lv: var(--n5); } .lv-HSK2 { --lv: var(--n4); } .lv-HSK3 { --lv: var(--n3); }
 .lv-HSK4 { --lv: var(--n2); } .lv-HSK5 { --lv: var(--n1); } .lv-HSK6 { --lv: var(--indigo); }
+.lv-T1 { --lv: var(--n5); } .lv-T2 { --lv: var(--n4); } .lv-T3 { --lv: var(--n3); }
+.lv-T4 { --lv: var(--n2); } .lv-T5 { --lv: var(--n1); } .lv-T6 { --lv: var(--indigo); }
 .lv-chip {
   display: inline-block; padding: 1px 8px; border-radius: 999px;
   font-size: 11px; font-weight: 700; letter-spacing: .04em;
@@ -536,6 +538,8 @@ rt {
 .seg { display: flex; gap: 4px; padding: 4px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; }
 .seg button { flex: 1; min-height: 38px; border-radius: 9px; font-size: 13.5px; font-weight: 620; color: var(--text-dim); }
 .seg button[aria-pressed="true"] { background: var(--card-hi); color: var(--text); }
+/* More choices than one row of a phone holds. */
+.seg-wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); }
 
 .switch { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: var(--tap); }
 .switch input { width: 50px; height: 30px; appearance: none; background: var(--card-hi);
@@ -733,17 +737,17 @@ rt {
    than the word it marked. Light-theme shades are darker to stay readable. */
 :root {
   --reg-casual: #9aa6ff; --reg-kansai: #f5b544; --reg-north: #5cc8ff;
-  --reg-south: #3ecf8e; --reg-west: #ff8a5c;
+  --reg-south: #3ecf8e; --reg-west: #ff8a5c; --reg-net: #f28ac1;
 }
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
     --reg-casual: #4f46e5; --reg-kansai: #b45309; --reg-north: #0369a1;
-    --reg-south: #047857; --reg-west: #c2410c;
+    --reg-south: #047857; --reg-west: #c2410c; --reg-net: #be185d;
   }
 }
 :root[data-theme="light"] {
   --reg-casual: #4f46e5; --reg-kansai: #b45309; --reg-north: #0369a1;
-  --reg-south: #047857; --reg-west: #c2410c;
+  --reg-south: #047857; --reg-west: #c2410c; --reg-net: #be185d;
 }
 .reg-casual, [data-reg="casual"] { --reg: var(--reg-casual); }
 .reg-kansai, [data-reg="kansai"] { --reg: var(--reg-kansai); }
@@ -757,6 +761,12 @@ rt {
 .reg-mexico, [data-reg="mexico"] { --reg: var(--reg-casual); }
 .reg-colombia, [data-reg="colombia"] { --reg: var(--reg-north); }
 .reg-argentina, [data-reg="argentina"] { --reg: var(--reg-west); }
+.reg-north, [data-reg="north"] { --reg: var(--reg-casual); }
+.reg-south, [data-reg="south"], .reg-jeolla, [data-reg="jeolla"] { --reg: var(--reg-south); }
+.reg-taiwan, [data-reg="taiwan"], .reg-gyeongsang, [data-reg="gyeongsang"] { --reg: var(--reg-kansai); }
+.reg-chungcheong, [data-reg="chungcheong"] { --reg: var(--reg-west); }
+.reg-jeju, [data-reg="jeju"] { --reg: var(--reg-north); }
+.reg-net, [data-reg="net"] { --reg: var(--reg-net); }
 .reg-nagoya, .reg-hiroshima, [data-reg="nagoya"], [data-reg="hiroshima"] { --reg: var(--reg-west); }
 
 /* The legend dot, for Settings, the word sheet and the marked-forms list. */
@@ -890,3 +900,33 @@ b[dir="rtl"], span[dir="rtl"], button [dir="rtl"] { unicode-bidi: isolate; }
 [data-lang="zh"] .letter-big { font-family: var(--ui); font-size: 58px; line-height: 1.3; }
 [data-lang="zh"] .ar-extra b { font-size: 17px; }
 .in-prose { font-weight: 650; color: var(--text); }
+
+/* ---------- Korean ----------
+   Hangul is cut into words by spaces, so a line breaks between words, never
+   inside one; and the sound hints are Hangul too, small over the few blocks
+   that need one. */
+:root[data-lang="ko"] {
+  --jp: "Noto Sans KR", "Noto Sans CJK KR", "Source Han Sans K", "Apple SD Gothic Neo",
+        "Malgun Gothic", system-ui, sans-serif;
+}
+[data-lang="ko"] :lang(ko) { word-break: keep-all; overflow-wrap: anywhere; }
+[data-lang="ko"] .tile-ico { font-size: 13px; font-weight: 650; line-height: 1.2; letter-spacing: -0.03em; }
+[data-lang="ko"] .empty-mark { font-size: 32px; }
+[data-lang="ko"] rt { font-size: .5em; }
+[data-lang="ko"] .jp-lg rt { font-size: .4em; }
+[data-lang="ko"] .jp-lg { line-height: 1.5; }
+[data-lang="ko"] .jp-md { line-height: 1.75; }
+[data-lang="ko"] .jp-sm { font-size: 17px; line-height: 1.75; }
+[data-lang="ko"] .jp-sm rt { font-size: 10px; }
+[data-lang="ko"] .wrow-jp { font-size: 20px; line-height: 1.5; }
+[data-lang="ko"] .wrow-jp rt { font-size: 10.5px; }
+[data-lang="ko"] :lang(ko-Latn) { font-family: var(--ui); }
+[data-lang="ko"] .jp-md:lang(ko-Latn) { font-size: clamp(16px, 4.6vw, 21px); line-height: 1.5; }
+[data-lang="ko"] .jp-sm:lang(ko-Latn) { font-size: 14.5px; line-height: 1.5; }
+[data-lang="ko"] .kana-cell .r { font-size: 11px; line-height: 1.25; overflow-wrap: anywhere; }
+[data-lang="ko"] .letter-big { font-size: 64px; line-height: 1.3; }
+[data-lang="ko"] .ar-extra b { font-size: 15.5px; }
+
+/* 배 is a ship, a pear and a belly: the question says which one is meant. */
+.word-hint { display: block; margin-top: 4px; font: 500 14px/1.3 var(--ui); letter-spacing: 0; color: var(--text-faint); }
+.word-hint::before { content: "("; } .word-hint::after { content: ")"; }

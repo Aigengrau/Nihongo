@@ -1,0 +1,465 @@
+# number of the word in the learners’ dictionary, and of the example | the example | English, written for this course
+31674.17 | 할머니께서는 냉장고에서 꺼낸 반찬 그릇을 식탁에 올리셨다. | Grandmother took the side-dish bowls out of the fridge and put them on the table.
+56361.7 | 얼굴에 화장품을 바를 때는 중앙에서 바깥쪽으로 바른다. | When you put make-up on your face, spread it from the middle to the outside.
+26908.3b | 일 미터 팔십이 좀 넘어요. | I’m a little over one metre eighty.
+66947.10a | 왜 아까부터 자꾸 뒤쪽을 쳐다봐? | Why do you keep looking at the back?
+73458.8 | 대부분의 극장은 평일 오전에는 입장권을 할인해서 팔고 있다. | Most cinemas sell admission tickets at a discount on weekday mornings.
+43863.8a | 여긴 안전하니 긴장을 풀고 푹 쉬세요. | It’s safe here, so let go of your nerves and have a good rest.
+67372.4b | 저번에 설렁탕도 맛있더니 냉면도 역시 맛있네. | The seolleongtang was good last time, and as expected the cold noodles are good too.
+70752.8 | 영화를 중간부터 보기 시작했더니 이전 내용을 몰라서 재미가 없다. | I started watching the film halfway, so I don’t know what happened before and it’s no fun.
+22146.6 | 올해는 하늘색 와이셔츠가 유행이다. | Sky-blue shirts are in fashion this year.
+87910.1 | 학생들은 예순 정도 운동장에 모였다. | About sixty students gathered on the playground.
+17310.3b | 첫째는 건강, 둘째는 행복, 셋째는 사랑이 아닐까? | First comes health, second happiness and third love, don’t you think?
+48330.8b-2 | 조카 돌잔치가 있어서 친척들이 다 모이기로 했어. | It’s my nephew’s first birthday party, so all the relatives are getting together.
+72056.9a | 대회 첫날인데 우리 팀이 잘할 수 있을까? | It’s the first day of the tournament. Will our team do well?
+66306.26 | 졸업하는 선배들에게 후배들이 꽃다발을 전달하였다. | The younger students gave bouquets to the graduating seniors.
+65866.7 | 어머니는 속옷을 따로 모아 손으로 빠신다. | Mother puts the underwear aside and washes it by hand.
+18366.10b | 된장찌개에 고추가 많이 들어갔는지 너무 매워서 땀이 나요. | There must be a lot of chilli in the soybean paste stew. It’s so spicy I’m sweating.
+30117.17b-2 | 너무 꽉 끼는 청바지를 입어서 답답해. | I’m wearing jeans that are too tight, so I feel squeezed.
+72136.17a | 오늘 저녁에 한강에서 불꽃 축제가 열린답니다. | They say there’s a fireworks festival on the Han River this evening.
+26017.6 | 우리 동네의 중국집은 자장면을 맛있게 하기로 유명하다. | The Chinese restaurant in our neighbourhood is famous for its good jajangmyeon.
+37042.11b | 응, 부인이 바깥일을 하고 남편이 집안일을 돌본다고 하더라. | Yes, they say the wife works outside and the husband looks after the housework.
+58821.5 | 우리는 교통사고로 병원에 입원한 친구의 병문안을 갔다. | We went to visit a friend who was in hospital after a traffic accident.
+66638.5 | 나는 빨래를 마친 후 설거지와 방청소를 했다. | After I finished the laundry, I did the dishes and cleaned the room.
+14135.8a | 내일 고속버스 표 예매했어? | Did you book the express bus tickets for tomorrow?
+21130.8b | 딸이니까 분홍색 장난감은 어때? | It’s a girl, so how about a pink toy?
+26872.11a | 실례지만 혹시 지금 몇 시입니까? | Excuse me, but do you know what time it is?
+55854.8a | 목도리를 어떻게 매야 할지 모르겠어. | I don’t know how to tie this scarf.
+60205.8a | 우리 그냥 간단히 분식이나 먹을까? | Shall we just have some simple snack food?
+61250.15a | 빵집에는 왜 들르려는 거야? | Why do you want to stop by the bakery?
+62501.13a-1 | 너 고개 좀 들어 봐. | Raise your head a little.
+64729.17a | 휴지가 물에 다 젖었네. | The tissues got all wet.
+70759.6b-2 | 삼겹살 오 인분 주세요. | Five portions of pork belly, please.
+13977.11b | 연극 제목이 뭔데? | What’s the title of the play?
+16080.12b | 글쎄, 내가 한번 알아보고 말해 줄게. | Well, let me find out and tell you.
+31329.8b | 봉투의 겉 한 쪽에 붙이면 됩니다. | You can stick it on the outside of the envelope.
+48583.13a-2 | 돈가스는 다 튀겼어요. | The pork cutlets are all fried.
+49257.10a-2 | 소포를 배달해 드리려고 하는데 댁에 계신가요? | I’d like to deliver a parcel. Are you at home?
+55441.9a | 명절은 즐겁게 보내셨어요? | Did you have a nice holiday?
+57585.7a | 손님은 다리가 날씬하셔서 반바지가 잘 어울려요. | You have slim legs, so shorts look good on you.
+62096.8b | 거울 속 자신을 모습을 잘 봐. | Look closely at yourself in the mirror.
+62514.11b | 에어컨을 좀 틀렴. | Turn the air conditioner on, please.
+62675.10b | 옷장 두 번째 서랍을 열어 보렴. | Open the second drawer of the wardrobe.
+71134.20b | 그래, 이때만 해도 우리가 참 어렸지. | Yes, we were really young at that time.
+71329.10b-2 | 엘리베이터가 있어서 편리해. | It’s convenient because there’s a lift.
+71366.8a | 차린 음식은 별로 없지만 맛있게 드세요. | I haven’t prepared much, but please enjoy your meal.
+72134.14b | 가을이 되니 갑자기 추억에 빠지게 되는군. | Now that it’s autumn, I suddenly find myself lost in memories.
+56220.7 | 미술관 입구에 걸린 그림 주위에 많은 사람들이 모여 있었다. | Many people had gathered around the painting at the entrance of the art museum.
+64543.12 | 기차역에서는 우리가 탈 기차의 도착을 알리는 안내 방송이 나왔다. | At the station there was an announcement that our train was arriving.
+26024.12 | 이곳은 경치가 아름답기로 유명해서 수많은 관광객들이 찾아온다. | This place is famous for its beautiful scenery, so a great many tourists come.
+61076.34a | 수염 좀 깨끗이 깎으셔야겠어요. | You should shave more cleanly.
+62908.7 | 어머니는 아이를 가슴에 꼭 안았다. | The mother held the child tightly to her chest.
+68745.1 | 할아버지는 올해 연세가 일흔이라고 하셨다. | Grandfather said he is seventy this year.
+14871.9b | 새로 생긴 한식집에 가서 갈비탕을 먹고 왔어. | I went to a new Korean restaurant and had short rib soup.
+15172.8a | 떡국 잘 끓이는 방법 좀 알려 줘. | Tell me how to make good rice-cake soup.
+15968.8b | 자꾸 결석하면 좋은 성적을 받기 어려울 거야. | If you keep missing class, it will be hard to get good grades.
+17236.22b | 병원에 가서 자세히 검사를 받아 보도록 해. | Go to the hospital and get a thorough check-up.
+27742.8b-2 | 우리가 조금만 놀아 줬는데도 아이들이 무척 즐거워하더라. | We only played with them a little, but the children enjoyed it a lot.
+31843.9b-2 | 햄버거, 치킨, 피자 같은 음식이 인기가 많더라고. | Food like hamburgers, fried chicken and pizza is popular.
+35967.8a | 지방으로 출장을 갈 때에 교통비를 지급하나요? | Do you pay travel expenses for business trips out of town?
+54342.7b | 오후 두 시에 도착하니까 터미널로 마중 나와. | I arrive at two in the afternoon, so come and meet me at the terminal.
+61415.12a | 학교 주변에 영어 학원 아는 데 있어? | Do you know an English school near our school?
+67850.3b | 아, 왜냐하면요, 저녁에 애인이랑 데이트 약속이 있거든요. | Oh, because I have a date with my boyfriend this evening.
+73246.10b | 저 앞 사거리에서 횡단보도를 건너면 오른쪽에 있습니다. | Cross at the crossing at that junction, and it’s on your right.
+65101.7a | 이 막대의 길이가 몇 센티미터인가요? | How many centimetres long is this stick?
+84034.8a | 시험 합격하면 한턱 쏴. | If you pass the exam, treat us to dinner.
+58195.6 | 꽃 가게에는 다양한 종류의 꽃이 있습니다. | The flower shop has many kinds of flowers.
+73252.5 | 지난 휴일에 나는 친구들을 만나서 놀았다. | On my last day off I met my friends and had fun.
+16472.7 | 나는 찌개에 물을 넣어서 싱겁게 먹었다. | I added water to the stew and ate it less salty.
+28352.8b-2 | 나 지금 다이어트 중이어서 이제 그만 먹어야 해. | I’m on a diet, so I have to stop eating now.
+62599.8a | 사무실에서 불이 나 사무실 물건의 일부가 타 버렸어. | There was a fire in the office, and some of our things were burnt.
+65218.7 | 스파게티 소스는 주로 크림이나 토마토로 만든다. | Spaghetti sauce is mostly made with cream or tomatoes.
+71457.23a | 오늘은 일요일인데도 기계를 돌리시네요? | It’s Sunday, but you’re running the machines?
+72154.9b | 오늘은 일찍 퇴근하고 병원에 가서 치료하는 게 좋겠군요. | You’d better leave work early today and get treated at the hospital.
+63164.18b-2 | 아직 고민 중이라서 선택을 미루고 있어. | I’m still thinking, so I’m putting off my choice.
+65046.15b | 듣던 대로 날씨 변화가 굉장히 심하구나. | Just as I heard, the weather changes a lot here.
+70599.23b | 네, 예약 담당 직원을 연결해 드리겠습니다. | Yes, I’ll connect you to the person in charge of reservations.
+26699.10 | 택시 운전사가 친절하게 할머니의 짐을 옮겨 주었다. | The taxi driver kindly carried the grandmother’s bags.
+58151.7 | 우리 학교는 남학생 수가 여학생 수보다 많다. | There are more male students than female students at our school.
+59753.18 | 볶음밥을 만들 때는 단단한 재료를 먼저 넣고 볶아야 한다. | When you make fried rice, put in the hard ingredients first and fry them.
+60216.9 | 이사 준비를 하다 보니 연휴가 다 지나갔다. | I was getting ready to move, and the whole holiday went by.
+62302.27 | 수술은 잘되었지만 회복이 늦어 어머니는 아직 병원에 입원 중이시다. | The operation went well, but recovery is slow, so Mother is still in hospital.
+87597.6 | 누나는 외출 준비를 하며 얼굴에 화장하기 시작했다. | My older sister started putting on make-up as she got ready to go out.
+87954.7 | 종업원의 불친절한 태도에 손님은 크게 화냈다. | The customer got very angry at the rude waiter.
+22128.12b | 요즘 단풍이 예쁘다고 해서 가까운 산으로 관광을 가려고 해요. | They say the autumn leaves are pretty now, so I want to go sightseeing in the mountains nearby.
+56330.18a | 우릴 언제까지 바깥에 세워 둘 거야? | How long are you going to leave us standing outside?
+63619.10b | 그쪽이 남쪽인데 남쪽 방향으로 창문을 내야 해가 오래 드니까요. | That side is south, so a window facing south will get the sun for longer.
+66568.10a | 선생님, 제 자리에서 칠판에 쓰인 글씨가 잘 안 보여요. | Teacher, I can’t see the writing on the board from my seat.
+71113.17a-2 | 옷에 음료수를 흘렸어요. | I spilled a drink on my clothes.
+14075.8 | 나는 이번 학기 장학금을 신청했다. | I applied for a scholarship this term.
+14379.9a | 내일 공연에 친구를 데려와도 돼? | May I bring a friend to the show tomorrow?
+15309.10b-2 | 내 눈엔 못생겨 보이는데. | It looks ugly to me.
+15656.13b | 나 지금 사귀는 사람 있어. | I’m seeing someone now.
+16445.7b | 계속 집에서 혼자 있어서 심심했어요. | I was bored because I was home alone the whole time.
+26683.10a-1 | 왜 운동복을 입고 있어? | Why are you wearing sports clothes?
+29758.8b-2 | 이제 친구들을 좀 찾아봐야겠어. | I should go and look for my friends now.
+29970.39a-2 | 가방이 너무 무거워서 어깨가 아파요. | My bag was so heavy that my shoulders hurt.
+30212.21b | 중학교에서 영어를 가르치고 있습니다. | I teach English at a middle school.
+32042.23b | 집이 가까우니까 그냥 걸어가. | It’s close to home, so just walk.
+41635.10b-1 | 그럼 이 껌을 씹어 보세요. | Then try chewing this gum.
+46143.9a | 돈이 모자라면 언제든지 내가 빌려줄게. | If you’re short of money, I’ll lend you some any time.
+47410.9a-1 | 덕분에 집에 편하게 왔네요. | Thanks to you, I got home comfortably.
+48802.8a | 이번 주말에 등산하러 같이 갈래요? | Would you like to go hiking together this weekend?
+55470.12b-2 | 명함 좀 받을 수 있을까요? | Could I have your business card?
+58524.6b-2 | 베개를 다른 걸로 바꿔 봐. | Try changing your pillow.
+59509.10b-2 | 세상 부러울 것이 없지. | I have nothing in the world to envy.
+60096.18b-2 | 저는 운동에는 정말 관심이 없다니까요! | I’m telling you, I really have no interest in sports!
+60633.1b-1 | 글쎄요, 아직은 잘 모르겠어요. | Well, I’m not sure yet.
+62262.11b | 응, 친구가 도와줘서 겨우 끝냈어. | Yes, I barely finished it because a friend helped me.
+62354.12b | 가벼운 감기였는지 금방 나았어. | It must have been a light cold. I got better quickly.
+62520.10a | 이 책 주인이 누구지? | Who is the owner of this book?
+64301.9b | 아는 분의 소개로 시작하게 되었습니다. | I started it when someone I know introduced me.
+64948.12b-1 | 실패는 성공의 어머니라고 하잖아. | They say failure is the mother of success.
+65066.8a | 너 완전히 스타가 됐더라. | You’ve become a real star.
+65174.6b-1 | 길거리에 쓰레기통을 아무리 찾아도 없더라고. | I couldn’t find a bin on the street, however hard I looked.
+65973.8a | 아가씨, 올해 나이가 몇 살이에요? | Miss, how old are you this year?
+67506.9a | 이번 연말은 어떻게 보낼 계획이야? | How are you planning to spend the end of the year?
+68235.9a | 너 오토바이 탈 줄 알아? | Do you know how to ride a motorbike?
+68406.13b | 먼저 영수증을 보여 주시겠습니까? | Would you show me the receipt first?
+70751.9b | 그래서 난 지하철을 이용해. | So I use the underground.
+70793.10b | 응, 지난주에 잎이 나기 시작했어. | Yes, the leaves started to come out last week.
+71111.6b | 음, 네가 얼마나 슬펐을지 알겠어. | Hmm, I can imagine how sad you were.
+71200.19b | 화장실 안에 휴지 자판기가 있어. | There’s a tissue vending machine in the toilet.
+71295.12a | 무슨 통장이 이렇게나 많아? | Why do you have so many bank books?
+71505.18b | 그럼 저기 앞쪽으로 가서 볼래? | Then shall we go to the front and watch?
+71700.13a | 올 여름은 계속 장마야. | It’s been the rainy season all summer.
+71729.34a | 네 휴가 기간은 얼마나 돼? | How long is your holiday?
+71996.10a | 모레 이사하는데 도대체 이삿짐은 언제 쌀 거니? | We’re moving the day after tomorrow. When on earth are you going to pack?
+72140.12b-2 | 아직 집에서 출발도 못 했어. | I haven’t even left home yet.
+73063.18b-2 | 이 안쪽에서 보여 드릴게요. | I’ll show you in here, on the inside.
+73228.8b | 화가가 시를 짓기도 하거든요. | Painters write poems too sometimes.
+73268.8b | 네, 소에게 먹일 풀을 베러 가는 길이에요. | Yes, I’m on my way to cut grass for the cows.
+73863.8b | 응, 친한 친구에게 얻었어. | Yes, I got it from a close friend.
+74826.10a | 센터에 선 선수는 누구야? | Who’s the player at centre?
+83726.8b | 학생증을 보여 주셔야 합니다. | You have to show your student card.
+87573.8a | 홍차 한 잔 줄까? | Shall I give you a cup of black tea?
+88410.10a | 휴게실에서 잠깐 이야기할 수 있어? | Can we talk in the lounge for a moment?
+90335.8b-2 | 벌써 세탁을 다 해 버렸는걸. | I’ve already done all the washing.
+93377.8a | 그 식당에 순두부찌개가 있어요? | Do they have soft tofu stew at that restaurant?
+93500.8b-1 | 그럼 눈 감고 쉰까지 세. | Then close your eyes and count to fifty.
+46806.8 | 이 강은 다리를 건너야만 건너편에 갈 수 있다. | You can only get to the other side by crossing the bridge.
+58809.10b-2 | 나는 테니스보다 배드민턴을 더 좋아해. | I like badminton more than tennis.
+70707.10b | 나는 어떤 감이든 다 좋아해. | I like any kind of persimmon.
+14544.8b | 그럼 나와 같이 복습을 해 보자. | Then let’s review together.
+15318.6b | 이건 할머니가 제일 좋아하는 무궁화라는 꽃이란다. | This is a flower called the rose of Sharon, Grandmother’s favourite.
+15431.8a-2 | 어느 미용실에서 했어? | Which hair salon did you go to?
+15529.8a-1 | 어제 너무 운동을 무리해서 했나 봐. | I think I exercised too hard yesterday.
+15782.8b-2 | 그럼 오늘 점심에는 만두를 먹으러 갈까? | Then shall we go and eat dumplings for lunch today?
+18856.12b-2 | 카메라가 고장이 나서 하나도 못 찍었어. | My camera broke, so I couldn’t take a single picture.
+23113.12a | 공무원 시험 왜 보려고 하는 거야? | Why do you want to take the civil service exam?
+24991.16b | 난 익숙하지 않은 곳이 불편해. | I feel uncomfortable in places I’m not used to.
+25365.8b-2 | 체육관에 가서 치자. | Let’s go to the gym and play there.
+25387.8b | 응, 이제 초등학생이야. | Yes, she’s a primary school student now.
+25943.14a | 손님, 주문을 받겠습니다. | May I take your order?
+26500.8b | 넌 참 부지런하구나. | You’re really hard-working.
+28143.9b | 응, 내가 그린 그림을 선생님께서 칭찬하셨거든. | Yes, the teacher praised the picture I drew.
+28637.3a | 난 이번 영어 시험에서 점수가 구십이었어. | I got ninety in this English exam.
+28949.8b | 지하도로 건너가면 되잖아. | You can cross through the underpass.
+37141.8a | 선생님, 제 짝이 아직 안 왔어요. | Teacher, my partner isn’t here yet.
+37744.4b | 정말 깜짝 놀랐겠다. | You must have been really startled.
+49056.9b-2 | 정말 보내기가 섭섭하다. | I’m really sad to see you go.
+49270.9a | 네가 탁구를 즐겨 하는 이유가 뭐야? | Why do you like playing table tennis?
+52121.8b | 내일 저녁이나 또는 모레 저녁에 보자. | Let’s meet tomorrow evening or the evening after.
+52954.8b | 그래도 만일을 생각해서 가져가는 게 좋겠어. | Still, you’d better take it just in case.
+56622.8b-2 | 벌써 미용사가 됐구나. | So you’ve already become a hairdresser.
+58173.10b | 네, 이거 하나만 더 실으면 됩니다. | Yes, we only have to load this one.
+60621.11a | 프로그램은 다 나왔지? | The programme is all out, isn’t it?
+62102.9a-2 | 좀 줄여 주시겠어요? | Could you shorten it a little?
+62870.8a | 필요한 서류가 무엇입니까? | What documents do I need?
+65102.10b | 내가 손수건을 가지고 있으니까 그걸로 닦아. | I have a handkerchief, so wipe it with that.
+70247.11a | 남자 친구가 유학생이라면서? | I heard your boyfriend is an international student?
+70757.8b | 이후의 일은 그 때 가서 걱정하자. | Let’s worry about what comes after when the time comes.
+70823.11a | 내 나이에 적당한 취미 생활 없을까? | Is there a hobby that’s suitable for my age?
+70865.10b | 약속 시간에 늦었으니까 육교로 길을 건너자. | We’re late, so let’s take the footbridge across the road.
+71723.18a | 옆집에서 피아노 소리가 너무 크게 들려. | The piano next door is too loud.
+72407.9b | 난 학교 앞에 있는 하숙집에 살아. | I live in a boarding house in front of the school.
+72476.10b | 햇빛이 너무 강해서. | Because the sunlight is too strong.
+76695.8a-2 | 주황색으로 잘 익었네. | It’s ripened to a nice orange colour.
+78928.8b | 난 짬뽕으로 할게. | I’ll have the jjamppong.
+87065.9a | 이 은행에서 환전도 할 수 있나요? | Can I change money at this bank too?
+87901.8a | 선생님, 어디 편찮으세요? | Sir, are you feeling unwell?
+90896.7b | 다음날 만날 일이 생기면 그때 줘. | If we meet the next day, give it to me then.
+91769.8a | 일 안 하고 주부로 지내니까 어때? | How is it, not working and being a homemaker?
+48241.8 | 어머니는 끓는 물에 된장을 가득 풀어 된장찌개를 끓이고 계셨다. | Mother was making a stew, stirring plenty of soybean paste into boiling water.
+64544.6 | 밖에서 들리는 사람 소리에 동생과 나는 동시에 서로를 바라봤다. | Hearing a voice outside, my brother and I looked at each other at the same time.
+67240.9 | 치과 의사들은 음식을 먹은 후에 항상 양치질을 하라고 말한다. | Dentists say you should always brush your teeth after eating.
+15599.6 | 이제 손녀가 생기셨으니 할아버지가 되셨네요. | You have a granddaughter now, so you’ve become a grandfather.
+24034.9 | 동생은 고등학교 입학을 앞두고 교복을 새로 맞추었다. | My younger brother had a new school uniform made before starting high school.
+35087.1 | 백에서 삼십을 빼면 칠십이다. | A hundred minus thirty is seventy.
+58149.4 | 야, 경치가 정말 좋구나. | Wow, the view is really beautiful.
+58609.2-2 | 그러니까 밥 먹고 공부를 하자. | So let’s eat and then study.
+60236.6 | 그동안 연락이 없어서 궁금했어요. | I hadn’t heard from you all this time, so I was wondering.
+65559.6 | 인천은 서울보다 서쪽에 있다. | Incheon is to the west of Seoul.
+14115.8a | 나 어제 영화 보러 갔다가 영화배우도 봤어. | I went to the cinema yesterday and even saw a film star.
+15973.8b | 어머니, 뭐라고 하셔도 제 결심에는 변함이 없어요. | Mother, whatever you say, my decision won’t change.
+20052.10a-1 | 고모, 오랜만이에요. | Aunt, it’s been a long time.
+29774.13a | 너 여기 와서 돼지고기 좀 잘게 썰어라. | Come here and slice the pork into small pieces.
+30185.39a | 이번 수학여행 장소는 학생들이 직접 정한다면서? | I heard the students choose the place for the school trip themselves?
+36674.10b | 나도 그날 병원에 가느라 수업에 못 갔어. | I couldn’t go to class that day either, because I went to the hospital.
+38146.10a | 너는 평소에 귀걸이는 잘 안 하고 다니는구나. | You don’t usually wear earrings.
+38277.8b | 저기 꽃집에 가서 장미를 좀 사 가자. | Let’s buy some roses at that flower shop.
+54831.11a | 무가 오래되어서 하나도 못 먹게 생겼지 뭐야. | The radish is so old that we can’t eat any of it.
+55525.8b | 지금 집에 안 계신데 메모를 남겨 드릴까요? | They’re not at home now. Shall I take a message?
+57319.8a | 지도가 있는데 길 잃을 걱정을 왜 해? | You have a map, so why worry about getting lost?
+58720.14b-2 | 아까 그렇게 많이 먹더니 배탈이 난 모양이야. | You ate so much earlier that you must have an upset stomach.
+60628.14b-2 | 그래서 남녀 관계가 매우 어려운 건가 봐. | Maybe that’s why relationships between men and women are so hard.
+62094.8b | 그래, 지금 쌀 씻고 있으니까 조금만 기다려. | Yes, I’m washing the rice now, so wait a little.
+62348.13b | 됐어, 너 지금 돈 많다고 자랑하는 거니? | That’s enough. Are you showing off how much money you have?
+65318.9b-2 | 나도 내일 아침에 먹을 식빵을 좀 사야겠다. | I should buy some sliced bread for tomorrow’s breakfast too.
+68785.8a | 제가 그렇게 원하던 대학에 입학하다니 너무 기뻐요. | I’m so happy to be entering the university I wanted so much.
+69531.12a | 이제 날씨가 추우니까 두꺼운 이불을 꺼내 줄게. | It’s cold now, so I’ll get out a thick quilt for you.
+70754.8b-2 | 가르쳐 주신 대로 이틀에 한 번씩 줬어요. | I watered it once every two days, as you told me.
+73239.8b-2 | 언제든 환영입니다. | You’re welcome any time.
+73915.19b | 응, 공부가 안돼서 밖에서 잠깐 쉬고 있어. | Yes, studying isn’t going well, so I’m taking a little break outside.
+82769.13b | 탕수육도 시키자. | Let’s order sweet and sour pork too.
+84807.9a | 항공권을 예약해야 하는데, 몇 시 비행기로 할까? | I have to book a plane ticket. What time shall we fly?
+18293.8a | 과장에게 가장 필요한 자질은 뭐죠? | What is the quality a section chief needs most?
+28375.12a | 이 셔츠의 단추가 떨어졌어요. | A button came off this shirt.
+29772.24b | 응, 도저히 기침을 참기 힘드네. | Yes, I just can’t hold back my cough.
+53830.9b | 얼른 씻고 깨끗한 옷으로 갈아입어. | Wash quickly and change into clean clothes.
+62455.15b | 여기에 등을 좀 기대고 쉬어. | Lean your back here and rest.
+62472.19a | 그래서 결국 주인공은 어떻게 됐어? | So what happened to the main character in the end?
+63641.10b-2 | 시에서 운영하는 노인 대학에 다니셔. | She goes to a college for the elderly run by the city.
+63794.10b-1 | 보통 최신 가요를 틀어 주더라. | They usually play the latest pop songs.
+64368.19b | 저기 우리 쪽으로 걸어오고 있잖아. | Look, they’re walking towards us over there.
+65976.9b | 사내 아나운서가 한다고 하더군. | They say an in-house announcer will do it.
+70503.14b | 나이가 몇인데 어린아이처럼 떼를 쓰니? | How old are you, to be whining like a small child?
+71153.13b-2 | 너도 머지않아 이모가 되겠구나. | You’ll be an aunt soon too.
+84696.9b-2 | 포장해서 드려야 하지 않을까? | Shouldn’t we wrap it before we give it?
+89458.9b | 나는 허리가 굵어서 이런 치마는 안 어울려. | I have a thick waist, so this kind of skirt doesn’t suit me.
+91699.8b-2 | 이젠 제법 바람도 선선하게 불어. | The breeze is quite cool now.
+38812.16 | 옛 사진을 보니 어릴 때의 즐거웠던 기억이 떠오른다. | Looking at old photos brings back happy memories of my childhood.
+48061.15 | 어머니는 결혼식에 입고 가시려고 한복을 맞추셨다. | Mother had a hanbok made to wear to the wedding.
+58797.16 | 그 직원은 지금 배달을 나가고 없다. | That employee is out on a delivery now.
+62242.11 | 할아버지는 시골에서 돼지를 이백 마리나 기르신다. | Grandfather raises as many as two hundred pigs in the country.
+63501.7 | 졸면서 운전을 하면 사고의 위험이 있습니다. | If you doze while driving, you may have an accident.
+64703.11 | 오빠는 결혼한 뒤에도 계속 부모님을 모셨다. | My older brother went on living with our parents and looking after them after he married.
+65342.6 | 결혼식 날의 신부는 그 누구보다도 아름다웠다. | On the day of the wedding the bride was more beautiful than anyone.
+74177.9 | 학생들은 책상을 옆으로 밀어 줄을 맞췄다. | The students pushed the desks aside and lined them up.
+93507.1 | 우리 할머니께서는 아흔이 넘은 나이에도 건강하시다. | Grandmother is over ninety but still healthy.
+14284.8b | 앨범에 있는 엄마 옛날 사진들을 보니까 재미있지 뭐니. | It’s fun to look at Mum’s old photos in the album.
+14582.8a | 이 가게는 삼계탕으로 유명해서 사람들이 줄을 서는 곳이야. | This place is famous for its ginseng chicken soup, so people queue up.
+27365.47a | 선생님, 드릴 말씀이 있습니다. | Teacher, I have something to tell you.
+28946.8a | 백 원짜리 열 개를 지폐로 교환해 주세요. | Please change these ten hundred-won coins into a note.
+65811.23b | 잠깐만, 시간표 좀 보고 올게. | Wait, let me look at the timetable.
+84661.8b | 내 책상 위 필통에 찾아 보면 있을 거야. | Look in the pencil case on my desk and you’ll find it.
+86978.10b | 우리 아파트에 무료로 사용할 수 있는 헬스클럽이 있어. | There’s a gym in our apartment building that you can use for free.
+16107.9a | 회의 내용을 정리한 파일은 메일로 보냈어요. | I sent the file with the meeting notes by email.
+18273.19b | 다행히 학교에 기숙사가 있어서 거기에서 지내려고. | Luckily the school has a dormitory, so I’m going to stay there.
+37216.8a | 날씨가 푹푹 찐다. | It’s steaming hot.
+45290.12b-2 | 높이가 무려 오십 미터나 된다고 하네요. | They say it’s fifty metres high.
+54982.7a-2 | 한껏 멋을 냈더라. | She was dressed up very stylishly.
+57325.9a | 어머, 아기가 노래에 맞춰 박수를 치네? | Oh, the baby is clapping along to the song.
+60877.9b | 내가 떠나면 홀로 남을 애들이 불쌍해서요. | I feel sorry for the children who’ll be left alone when I’m gone.
+63693.9a | 방송국에서 일하다 보면 어려운 점은 없나요? | Is there anything difficult about working at a broadcasting station?
+67175.3b | 몇억은 되지 않을까? | Wouldn’t it be several hundred million?
+69671.10b-2 | 좀 더 벽 위쪽으로 올려 달자. | Let’s hang it higher up on the wall.
+70666.8a | 어머니께 방이 춥지 않으시냐고 여쭈워 보아라. | Ask your mother if her room isn’t cold.
+32548.10 | 어두운 색을 좋아하신다면 까만색 자동차를 선택해 보세요. | If you like dark colours, choose a black car.
+38579.8 | 국수를 좋아하는 동생은 여름이면 냉면을 즐겨 먹는다. | My sister loves noodles and often eats cold noodles in summer.
+70704.9 | 국에 간장을 너무 많이 넣었는지 국이 짰다. | The soup was salty; I must have put in too much soy sauce.
+80833.17 | 인터넷으로 주문한 상품이 삼 일만에 택배로 도착하였다. | The thing I ordered online came by courier in just three days.
+15614.6 | 갑자기 좋은 수가 떠올랐다. | Suddenly I had a good idea.
+17727.17b | 다시 한국어 공부를 계속하는 게 어때요? | How about going on with your Korean studies?
+27849.9b | 네, 출퇴근을 하는 데에만 네 시간이 걸려서 정말 힘들어요. | Yes, commuting alone takes four hours, so it’s really tiring.
+36276.1-2 | 그러므로 오늘 소풍은 내일로 연기되었다. | Therefore today’s picnic was put off until tomorrow.
+61519.12a | 저 오늘 가족 모임이 있어서 조금 일찍 가 보겠습니다. | I have a family gathering today, so I’ll leave a little early.
+62521.7 | 막내가 초등학교를 졸업하고 중학생이 되었다. | The youngest finished primary school and became a middle school student.
+65331.18a | 제가 저희 신랑 사진 보여 드릴게요. | I’ll show you a photo of my husband.
+65380.13 | 이 술집은 새벽까지 영업을 한다. | This pub is open until dawn.
+71333.8 | 나는 구두보다는 발이 편안한 운동화를 즐겨 신는다. | I like wearing trainers, which are more comfortable than dress shoes.
+71459.12b | 두세 시간 정도면 다 할 수 있을 것 같아요. | I think I can do it all in two or three hours.
+72522.12a-2 | 저는 오늘 여러분께 이 관광지를 안내할 관광 가이드입니다. | I’m the tour guide who will show you around today.
+17216.10b | 얼른 약국에 가서 감기약 좀 지어 와야겠다. | I’d better go to the pharmacy and get some cold medicine.
+17220.9b | 얼른 따뜻한 물로 머리를 감는 게 좋겠다. | You’d better wash your hair with warm water right away.
+30057.10a | 여기 검정으로 칠한 부분은 뭘 그린 거니? | What’s this part you painted black?
+32788.12a | 노트 한 장만 찢어 줄 수 있니? | Could you tear me out a page of your notebook?
+56271.8a | 한국의 엄마들은 출산을 하면 왜 미역국을 먹어요? | Why do Korean mothers eat seaweed soup after giving birth?
+64562.24b-2 | 대화로 해결합시다. | Let’s settle it by talking.
+66655.9b | 자, 그럼 여기 사진기 앞에 서 보렴. | Now, stand here in front of the camera.
+71101.9b | 그래, 식구들 깨지 않게 조용히 준비하고 나가거라. | Yes, get ready quietly so you don’t wake the family.
+71217.3a | 여보, 저기 보이는 저곳 좀 잠깐 들려요. | Honey, let’s drop by that place over there for a moment.
+72120.11a | 세계 청소년 축구 대회에서 저희가 우승을 했습니다. | We won the world youth football tournament.
+72176.9b | 네, 삼 킬로그램이 훌쩍 넘는 건강한 아기예요. | Yes, it’s a healthy baby, well over three kilograms.
+78697.12a | 엄마, 책들이 늘어나서 새 책장을 하나 사야겠어요. | Mum, I have more books now, so I need a new bookcase.
+87067.8b-2 | 그래서 나는 일부러 돈을 좀 환전해 놓았어. | So I changed some money on purpose.
+40293.11 | 등산을 할 때에는 산에 쓰레기를 버리지 말아야 한다. | You must not leave rubbish on the mountain when you go hiking.
+44821.10 | 아버지는 서너 달 동안 시골에 내려가 계시기로 하셨다. | Father decided to stay in the country for three or four months.
+55877.6 | 언니는 주말마다 근처의 동네 목욕탕에서 목욕을 하곤 했다. | My older sister used to go to the local bathhouse every weekend.
+62384.44 | 아버지는 대학에 다니면서 경제를 전공하였다. | Father studied economics at university.
+62490.14 | 할머니는 글자를 모르셔서 내가 편지를 보내도 읽지 못하신다. | Grandmother can’t read, so she can’t read my letters.
+64484.26 | 언니는 자주 옷 가게에 들러 옷 구경을 한다. | My older sister often goes to clothes shops to look around.
+66267.7 | 오늘 이 돈 가져가서 빌려준 사람에게 돌려주도록 해. | Take this money today and give it back to the person who lent it.
+70244.7 | 지수는 대학을 졸업하고 독일의 대학원으로 유학을 갔다. | After university, Jisu went to Germany to study at graduate school.
+80136.8 | 테니스를 좋아하시는 아버지는 주말이 되면 테니스장에서 연습을 하신다. | Father likes tennis and practises at the tennis court at weekends.
+71116.9a | 한국은 서비스 산업이 발달해 있죠? | The service industry is well developed in Korea, isn’t it?
+73229.9b-1 | 최대한 화려한 의상을 입어. | Wear something as showy as you can.
+17882.7 | 아이는 땅에 떨어뜨린 아이스크림을 가리키며 울었다. | The child cried, pointing at the ice cream that had fallen on the ground.
+31671.13a | 몇 학년이야? | What year are you in?
+31735.8 | 나는 다 쓴 편지를 접어 편지 봉투에 넣었다. | I folded the letter I had written and put it in an envelope.
+62085.6 | 군인들은 모두 어깨에 총을 메고 있었다. | The soldiers all had guns over their shoulders.
+62984.7 | 나는 고기를 먹을 때 꼭 상추에 싸 먹는다. | When I eat meat, I always wrap it in lettuce.
+65293.9 | 그녀는 남편에게 시골로 이사해 시어머니와 함께 살자고 했다. | She suggested to her husband that they move to the country and live with her mother-in-law.
+66587.16b-2 | 글씨 크기를 조금 더 키우는 게 좋겠어. | It would be better to make the letters a little bigger.
+67856.12 | 나는 영어 시험을 잘 보려고 열심히 단어를 외웠다. | I memorised words hard so I’d do well in the English exam.
+83170.9 | 나는 계속 배가 아파 병원에 가서 치료를 받았다. | My stomach kept hurting, so I went to the hospital and got treated.
+84364.9 | 명절에 시골에 가서 할머님께 절을 올렸다. | On the holiday I went to the country and bowed to my grandmother.
+91770.6 | 주사가 아픈지 아기는 크게 울음을 터뜨렸다. | The injection must have hurt; the baby burst out crying.
+58277.33 | 이 작품에는 작가의 독특한 느낌이 잘 나타나 있다. | The writer’s own special touch shows clearly in this work.
+67841.25b | 지난 주에 대구에서 올라온 싱싱한 거예요. | They’re fresh ones that came up from Daegu last week.
+14021.8b | 저는 유명한 연예인이 되고 싶어요. | I want to be a famous entertainer.
+14505.8a | 네 혓바닥이 왜 보라색으로 변했니? | Why has your tongue turned purple?
+15128.8a | 엉덩이 좀 들어 봐, 걸레질하게. | Lift your bottom a little so I can wipe the floor.
+15728.9b | 지난번 외상값도 아직 안 갚았잖아요! | You haven’t even paid back what you owed last time!
+24772.9b | 내 앞에서 네 여자 친구 자랑 좀 그만해라. | Stop showing off about your girlfriend in front of me.
+24966.8a | 콧물과 재채기가 나는 것 말고 다른 증상은 없나요? | Do you have any symptoms besides a runny nose and sneezing?
+32543.13b-2 | 김치찌개 백반 하나 주세요. | One kimchi stew with rice, please.
+49253.10b | 이번 대회의 우승은 소중한 경험이 될 것이라고 생각합니다. | I think winning this tournament will be a precious experience.
+62390.28a | 사람을 구한다는 광고를 보고 왔는데요. | I came because I saw the ad saying you’re looking for people.
+64127.8b | 그럼 소화제를 먹어 봐. | Then try taking some digestive medicine.
+65326.8b | 마지막으로 요리를 먹기 직전에 식초를 넣어 맛을 내세요. | At the end, just before eating, add vinegar for taste.
+65903.13b | 신분증하고 도장만 주시면 됩니다. | I just need your ID card and your seal.
+66942.10b | 서양 건축사를 공부하고 왔습니다. | I studied the history of Western architecture.
+69306.8b-2 | 운전기사 아저씨께 여쭈어 봐. | Ask the driver.
+69454.11a | 배가 출출한데 우동이나 끓여 먹을까? | I’m a bit hungry. Shall we make some udon?
+70922.9a | 오랜만에 가족이 다 모였는데 윷놀이 한 판 할까요? | The whole family is together for once. Shall we play a round of yunnori?
+71812.8a | 엄마, 담임 선생님을 왜 찾아갔어요? | Mum, why did you go to see my teacher?
+73267.8a | 밀가루로 풀을 쑤어서 어디에 쓰게? | Why are you making glue out of flour?
+83964.9a | 이 하숙방은 하숙비가 얼마예요? | How much is the rent for this room in the boarding house?
+91751.9b | 네, 날씨도 조금씩 추워지기 시작했어요. | Yes, the weather has started to get cold little by little.
+30204.17 | 밤에 땅이 식으면 그 위의 공기도 식어 안개가 생긴다. | When the ground cools at night, the air above it cools too and fog forms.
+31739.8 | 다음 정거장에 내려서 오 분만 걸으면 우리 집이 나온다. | Get off at the next stop and walk for five minutes to reach our house.
+38858.15 | 가을이 되자 녹색의 나뭇잎이 빨갛게 노랗게 예쁘게 물이 들었다. | In autumn the green leaves turned a pretty red and yellow.
+62404.26b | 기능 면에서는 차이가 없고 디자인만 다릅니다. | There’s no difference in function, only in design.
+65855.9b | 그래서 집안 분위기가 그렇게 들떠 있었구나. | So that’s why the mood at home was so excited.
+71480.10b | 그러게 내가 튼튼한 밧줄로 가져오라고 했잖아. | That’s why I told you to bring a strong rope.
+18359.9 | 비빔밥이 싱거워서 고추장을 더 넣어서 비벼 먹었다. | The bibimbap was bland, so I mixed in more chilli paste.
+24873.6 | 과일 가게에 있는 노란 참외들이 먹음직스러워 보인다. | The yellow melons at the fruit shop look delicious.
+48746.30b-2 | 정말 성적이 높이 올랐구나. | Your grades have gone up really high.
+65057.11 | 친구는 목에 따뜻해 보이는 스카프를 두르고 있었다. | My friend was wearing a warm-looking scarf around the neck.
+65116.8 | 선생님께서는 질문에 대해 자세히 설명을 해 주셨다. | The teacher explained the question in detail.
+70994.4 | 나는 삼촌 댁의 주소를 몰라서 여기저기 물어 겨우 찾았다. | I didn’t know my uncle’s address, so I asked here and there and barely found it.
+71112.6 | 나는 점심을 짜게 먹었는지 목이 말라서 계속 음료를 마셨다. | My lunch must have been salty; I was thirsty and kept drinking.
+75781.5 | 지저분한 방을 본 언니가 나에게 정리를 시켰다. | My older sister saw my messy room and made me tidy it.
+82138.6 | 스웨터를 세탁기에 넣고 돌렸더니 크기가 확 줄었다. | I put my sweater in the washing machine and it shrank a lot.
+15748.8a | 빙판길을 내려오다가 그만 미끄러져 넘어지고 말았어. | I slipped and fell coming down the icy road.
+28147.5b | 응, 카레 가루를 발라서 구운 거야. | Yes, it’s grilled with curry powder on it.
+28771.20b | 난 그림 그리는 데에 소질이 있어서 그런지 미술이 좋아. | I have a talent for drawing, so I like art.
+60099.11b | 국내에서 구하기 힘든 책이면 외국 인터넷 서점을 이용해 봐. | If it’s hard to find in the country, try a foreign online bookshop.
+62095.8a | 책을 산더미처럼 쌓아 놓고 뭐 해? | Why have you piled your books up like a mountain?
+62497.15 | 그녀의 손가락은 희고 가늘어 무척 아름다워 보였다. | Her fingers were white and thin and looked very beautiful.
+66104.8b | 오늘 날씨가 쌀쌀하니까 옷을 든든하게 입으렴. | It’s chilly today, so dress warmly.
+66279.10a-2 | 지금 신호등이 빨간불이야. | The traffic light is red now.
+67661.12a | 네 앞으로 엽서가 한 통 왔더구나. | A postcard came for you.
+69897.18a-1 | 큰아버지 칠순 잔치 초대장을 받았어. | I got an invitation to my uncle’s seventieth birthday party.
+72124.9b | 지금 일 분 일 초가 아까우니까 말 시키지 마. | Every minute and every second counts now, so don’t talk to me.
+74073.10a-1 | 나 이제 봉급 중 일부를 저금하려고. | I’m going to save part of my salary from now on.
+82873.5 | 나는 수술을 받고 완전히 회복하여 퇴원을 했다. | I had an operation, recovered completely and left hospital.
+84806.8b-2 | 저가 항공으로 비행기 좌석을 예매했더니 싸게 여행할 수 있었어. | I booked with a low-cost airline and could travel cheaply.
+64563.23 | 경기 순서는 주사위를 던져 정하도록 합시다. | Let’s throw dice to decide the order of the game.
+60409.11b | 대충 물만 묻히지 말고 비누로 깨끗이 닦아야지. | Don’t just wet your hands, wash them clean with soap.
+62113.8b-2 | 일등을 하면 상으로 냉장고를 준다니까 도전해 봐. | They say first prize is a fridge, so give it a try.
+72177.8b | 지금도 시속 백 킬로미터가 넘게 달리고 있어요. | We’re still going over a hundred kilometres an hour.
+72181.15b | 태풍의 영향으로 당분간은 계속 비가 내릴 거랍니다. | They say it will keep raining for a while because of the typhoon.
+72482.13b-2 | 네 인생에서 가장 큰 행사인데 당연히 가야지. | It’s the biggest event of your life, so of course I’ll go.
+29777.27a | 선생님, 글을 쓰시다가 막히면 어떻게 하십니까? | When you’re writing and you get stuck, what do you do?
+58123.1 | 다섯에 여덟을 곱하면 사십이다. | Five times eight is forty.
+70762.8 | 무기력증을 고치는 데는 인삼이 좋다. | Ginseng is good for getting your energy back.
+72156.6 | 형은 언제나 모든 여학생들에게 친절을 베풀어서 인기가 좋았다. | My older brother was popular because he was always kind to all the girls.
+75767.18 | 나는 지수에게 장미 한 송이를 전했다. | I gave Jisu a rose.
+15754.9a | 어제 막걸리와 파전을 같이 먹었는데 매우 맛있었어. | I had makgeolli and green onion pancake yesterday, and it was delicious.
+31509.11b | 안 쓰는 건 줄 알고 휴지통에 버렸는데. | I thought you weren’t using it, so I threw it in the bin.
+37628.18b-2 | 꾸준히 편지 교환도 하고 가끔 전화도 해. | We keep exchanging letters, and sometimes we phone too.
+66281.10a | 유민아, 신혼여행은 어떻게 할지 계획은 다 세웠어? | Yumin, have you planned your honeymoon?
+66584.6b-2 | 옥수수 커 가는 소리가 들리는 것 같다니까. | It feels as if you can hear the corn growing.
+70222.10b | 난 아이들을 좋아해서 유치원 교사가 되고 싶어. | I like children, so I want to be a kindergarten teacher.
+62323.11a | 아까 나하고 인사 나눈 아이 이름이 생각나지가 않네. | I can’t remember the name of the child who said hello to me earlier.
+72119.9a | 이 잘생긴 청년은 대체 누군가? | Who is this handsome young man?
+74134.9b-2 | 분명히 엄마가 화를 낼 텐데. | Mum is sure to get angry.
+14547.5 | 오늘 수학 시간에는 지난 주에 배운 수학 공식을 복습했다. | In maths today we reviewed the formula we learned last week.
+15765.6 | 맛있는 음식이 나오자 아이들은 경쟁하듯 수저를 들고 밥을 먹었다. | When the delicious food came, the children picked up their spoons as if in a race.
+15967.6 | 지수는 몸이 아파서 학교에 결석을 했다. | Jisu was ill and missed school.
+29233.6 | 선생님께서는 학생들에게 성적표를 각각 나눠 주셨다. | The teacher gave each of the students their report card.
+63828.4 | 추석이 되면 우리 가족은 둘러앉아 함께 송편을 빚는다. | At Chuseok our family sits together and makes songpyeon.
+28144.6 | 할머니께서는 손수 면을 만들어 칼국수를 끓여 주셨다. | Grandmother made the noodles herself and cooked us kalguksu.
+62359.11-2 | 상대가 공격해 올 때는 긴장하고 있으라고 했잖아. | I told you to stay tense when the other side attacks.
+64358.10 | 까만 머리카락을 날리며 들판에서 어린아이들이 놀고 있었다. | Children were playing in the field, their black hair flying in the wind.
+19229.8b | 회사와 집이 너무 멀어서 통학 문제를 고민하고 있었어요. | The office is so far from home that I was worrying about the commute.
+38103.11a | 오늘 일기 예보를 들으니 낮 기온이 많이 오른대요. | The forecast says the daytime temperature will go up a lot.
+38196.9b-2 | 기차표를 사려는 사람들도 끝없이 늘어서 있어서 정말 복잡하네. | There’s an endless queue of people buying train tickets, so it’s really crowded.
+60489.14a | 저기 달력에 크게 동그라미 친 날은 무슨 날이야? | What’s the day with the big circle on the calendar?
+66572.17b-2 | 손끝이랑 발이 다 얼었어. | My fingertips and feet are frozen.
+70184.6 | 나는 세배를 하고 부모님께 세뱃돈을 받았다. | I made my New Year’s bow and got New Year’s money from my parents.
+78393.8 | 나는 새로 이사한 집으로 회사 동료들을 초대해서 집들이를 했다. | I invited my colleagues to my new home and had a housewarming party.
+82874.5b | 의사 선생님이 다음 주면 병원에서 퇴원해도 괜찮다고 하셨어. | The doctor said I can leave hospital next week.
+38317.8a | 아이를 무조건 귀여워하면 아이가 어리광만 늘어요. | If you only ever dote on a child, they just get spoilt.
+71298.10b-2 | 단골 손님들을 위해서 특별히 만든 거예요. | It’s made specially for our regular customers.
+15757.9 | 바닥에 왁스를 발라 매우 미끄러우니 조심해서 걸으세요. | The floor has been waxed and is very slippery, so walk carefully.
+70776.8 | 어린아이 셋이서 인형을 가지고 소꿉놀이를 하고 있다. | Three small children are playing house with dolls.
+87590.7 | 지수는 얼굴에 화장만 하면 다른 사람처럼 변했다. | Jisu looked like a different person with make-up on.
+14151.6 | 공부를 잘하기 위해서는 예습과 복습을 철저히 해야 한다. | To do well in your studies, you must prepare for class and review.
+59468.15 | 그녀는 물을 주려고 선반 위에 있던 화분을 아래쪽에 내려놓았다. | She put the flowerpot down from the shelf to water it.
+67234.11 | 부러진 안경다리의 양쪽을 접착제로 붙였다. | I glued both sides of the broken glasses.
+70750.14 | 나는 현금보다는 편리한 카드 이용을 더 선호한다. | I prefer using a card, which is handier than cash.
+71117.10b | 타고난 목소리가 예쁘니 좋은 음악가가 될 수 있을 거다. | You were born with a beautiful voice, so you could be a good musician.
+62247.8b | 그래서 설거지할 때는 고무장갑을 끼는 것이 좋지. | That’s why it’s good to wear rubber gloves when you do the dishes.
+84488.9b | 프라이팬이 없어서 부침개를 하긴 힘들 것 같아. | We have no frying pan, so it’ll be hard to make pancakes.
+16150.8 | 지수가 꽃으로 목걸이를 만들어서 엄마의 목에 걸어 주었다. | Jisu made a necklace of flowers and put it around Mum’s neck.
+69947.11 | 우리 팀은 캠핑 장소로 넓은 공원으로 위치를 잡았다. | Our team chose a spot in a big park as the place to camp.
+70722.6 | 동생은 처음 가 본 여행지에서 새로운 친구들을 사귀었다. | My brother made new friends in a place he was visiting for the first time.
+61003.9 | 우리 집은 일요일마다 빨래할 옷을 모아 한꺼번에 세탁기에 넣는다. | Every Sunday we collect the clothes to wash and put them in the washing machine together.
+62415.18 | 그는 회사에 나가는 날을 빼고는 모두 자유 시간이었다. | Apart from the days he went to the office, it was all free time.
+62476.6 | 우리 아이는 도무지 스스로 공부하지 않는다. | Our child never studies on his own.
+72139.9b | 오랜만에 출근도 안 하니 집에서 실컷 잠이나 자려고요. | For once I don’t have to go to work, so I’m going to sleep as much as I like.
+72160.12b | 항상 칭찬만 받을 수는 없으니 너무 실망하지 마세요. | You can’t get only praise all the time, so don’t be too disappointed.
+91379.3 | 약사는 이 약을 하루에 세 번 먹으라고 알려 주었다. | The pharmacist told me to take this medicine three times a day.
+72239.21a-1 | 제가 엘리베이터 버튼을 대신 눌러 드릴게요. | I’ll press the lift button for you.
+22045.10 | 그녀는 올여름 휴가를 미국에서 보내기로 결심하고 항공권 예매를 서둘렀다. | She decided to spend her summer holiday in America and hurried to book a flight.
+62391.12 | 아버지는 벽 전체를 모두 노란색 페인트로 칠하였다. | Father painted the whole wall yellow.
+68485.2 | 그녀는 남편이 벗어 놓은 양복 재킷을 옷걸이에 걸어 정리했다. | She hung the suit jacket her husband had taken off on a hanger.
+59737.7 | 정 부장은 우리 회사의 인사 업무를 책임지고 있다. | Department head Jeong is in charge of personnel at our company.
+61089.7 | 정부는 학교에서의 체벌을 법으로 금지하였다. | The government banned physical punishment in schools by law.
+72138.7 | 갑자기 건물이 흔들리자 사람들은 급하게 비상 출구로 달려갔다. | When the building suddenly shook, people ran to the emergency exit.
+73070.7 | 손님들이 우르르 몰려들어서 현관이 북적거렸다. | Guests came pouring in, so the front door was crowded.
+14369.13b | 아니, 오히려 아까 전보다 비가 더욱 많이 내리고 있어. | No, it’s raining even more than before.
+70877.13b | 집이 정말 넓어서 정문에서 한참을 걸어 들어가야 현관문이 나와. | The house is so big that you have to walk a long way from the main gate to the front door.
+71296.10b-2 | 팀장님이 퇴근 시간에 회의를 소집했지 뭐야. | The team leader called a meeting just when it was time to go home.
+65346.25 | 오늘은 다음 학기 강의 신청이 있는 날이다. | Today is the day to sign up for next term’s courses.
+58433.8 | 올해는 배추가 풍작이라서 배추 가격이 조금 내려갈 전망이다. | There’s a good crop of Chinese cabbage this year, so the price should go down a little.
+62365.9 | 주소를 쓰지 않아 어머니 앞으로 부친 편지가 나에게 되돌아왔다. | I posted a letter to my mother without the address, so it came back to me.
+74072.7 | 어머니는 아들에게 저축을 가르치려고 용돈의 일부를 저금을 하도록 하셨다. | To teach her son to save, the mother had him put away part of his pocket money.
+70459.10 | 지수는 투명한 유리 접시에 사과와 오렌지를 담았다. | Jisu put apples and oranges on a clear glass plate.
+82781.6 | 경기장에 입장하는 한국 선수단의 가슴에는 태극기가 있었다. | The Korean team entering the stadium had the Taegeukgi on their chests.
+28417.7 | 나는 소화가 잘 안 돼 내과에 가서 진찰을 받았다. | I had trouble with my digestion, so I went to an internal medicine clinic.
+26903.7 | 그는 칫솔에 치약을 듬뿍 묻혀 양치질을 했다. | He put plenty of toothpaste on his toothbrush and brushed his teeth.
+26911.22a | 여기 아파트 앞까지 왔는데 몇 동 몇 호인가요? | I’m here in front of the apartments. Which building and number is it?
+82383.8 | 아내는 방금 만든 노릇노릇한 튀김을 반찬으로 내왔다. | My wife brought out golden fried food that she had just made.
+15838.1 | 겨울 방학 기간에 스키장에서 스키 강습이 이루어질 예정이다. | There’ll be ski lessons at the ski resort during the winter holidays.
+45169.9 | 연못에 빠뜨린 반지가 깊이 가라앉아 버렸는지 찾기가 힘들다. | The ring I dropped in the pond seems to have sunk deep, so it’s hard to find.
+78999.8 | 천문학을 전공한 유민은 기상청에 취직했다. | Yumin, who studied astronomy, got a job at the weather service.
+85586.6 | 이 건물은 한옥으로, 목재와 흙으로 지은 건물에 기와를 얹었다. | This building is a hanok, made of wood and earth with a tiled roof.
+63549.6 | 아이가 어느덧 혼자 머리를 감고 세수할 만큼 자랐다. | The child is already big enough to wash his hair and face by himself.
+72472.7 | 어머니는 해마다 겨울이 되면 근처 양로원에 연탄을 보내신다. | Every year in winter, Mother sends coal briquettes to a nearby home for the elderly.
+71234.23b-1 | 이번 달 가게 외상 장부를 적고 있단다. | I’m writing down what customers owe us this month.
+64375.6 | 우리 연구소는 암 치료제 개발에 노력하고 있다. | Our lab is working hard to develop a cancer treatment.
+71620.7 | 전국적으로 기온이 영하로 내려가면서 도로 곳곳이 얼어붙었다. | Temperatures fell below zero across the country, and roads froze here and there.
+51531.10a | 마늘 껍질을 까고 있으니까 손끝이 아려요. | My fingertips sting from peeling garlic.
+49916.6 | 나는 마트 안을 돌며 여행갈 때 필요한 생필품들을 골랐다. | I went round the supermarket and picked out what I needed for the trip.
+22394.6 | 우리는 오전에 경주에 도착하여 석굴암과 불국사를 관광했다. | We arrived in Gyeongju in the morning and visited Seokguram and Bulguksa.
+29776.31 | 선수들이 입장하자 관중들의 함성 소리가 경기장 전체를 흔들었다. | When the players came in, the cheers of the crowd shook the whole stadium.
+59230.6 | 언니는 월급을 받으면 생활비를 제외한 나머지를 모두 저축했다. | When my older sister gets paid, she saves all the rest after living costs.
+15901.12 | 수입 물품의 가격이 원산지 가격의 배에 달하는 것으로 밝혀졌다. | The price of imported goods turned out to be twice the original price.
+69465.13 | 이번 평가의 목적은 학생들의 학습 내용 이해도를 파악하는 것이다. | The purpose of this test is to see how well students understand what they learned.
+74181.24 | 처음에는 약했던 불이 금방 여기저기에 붙어 대형 화재가 발생했다. | The fire, weak at first, soon caught here and there and became a big one.
+15458.6 | 빗자루로 바닥을 쓸다가 깨진 병 조각에 발바닥을 베었다. | I cut the sole of my foot on a piece of broken bottle while sweeping the floor.
+36255.22 | 그는 친구가 보여 준 숙제를 그대로 베껴서 숙제를 냈다. | He copied the homework his friend showed him just as it was and handed it in.
+66577.15b-2 | 줄다리기는 한때 올림픽 정식 종목이었던 어엿한 스포츠라고. | Tug-of-war is a proper sport that was once an official Olympic event.
+62312.8 | 군인들은 우렁찬 함성을 지르며 씩씩하게 훈련을 받고 있었다. | The soldiers were training hard, letting out loud shouts.
+71104.2 | 어느덧 육십을 바라보시는 어머니의 머리에 부쩍 흰머리가 많아졌다. | Mother is nearly sixty now, and her hair has turned much whiter.
+55219.6 | 전시회를 보러 간 지수는 표를 사기 위해 매표소에 갔다. | Jisu went to see the exhibition and went to the ticket office to buy a ticket.
+71483.9a | 새로 출시한 신제품이 날개 돋친 듯이 팔리고 있어! | The new product we’ve just launched is selling like hot cakes!
+73328.4 | 잡채를 오랫동안 놔두었더니 당면이 불어서 도저히 먹을 수가 없었다. | I left the japchae for so long that the noodles swelled up and I just couldn’t eat it.
+79758.13 | 지수는 결석한 친구의 대리 출석을 하다가 교수님께 혼이 났다. | Jisu answered the register for an absent friend and was told off by the professor.
+61274.20a | 온갖 비리만 저지르던 무능한 신문사 사장이 드디어 어제 해임됐대. | They say the incompetent president of the newspaper was finally dismissed yesterday.
+72433.11 | 연설자는 연설을 시작하기 앞서 한두 마디 인사말을 했다. | Before starting, the speaker said a word or two of greeting.
+61846.4 | 삼거리에서 승용차 간의 충돌로 인한 교통사고가 발생하여 길이 혼잡하다. | There was a crash between two cars at the three-way junction, so the road is jammed.

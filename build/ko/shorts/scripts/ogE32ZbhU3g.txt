@@ -1,0 +1,25 @@
+# id: ogE32ZbhU3g
+# lv: T2
+# title: The bathhouse
+# topic: Korean bathhouses
+
+{1:한국의} {2:목욕탕} {3:알아요}?
+{3:Do you know} {1:Korean} {2:bathhouses}?
+
+{1:저는} {2:보통} {3:엄마랑 같이} {4:목욕탕에} {5:가요}.
+{1:I} {2:usually} {5:go} {4:to the bathhouse} {3:with my mum}.
+
+{1:목욕 바구니를} {2:챙겨서} {3:가요}.
+I {2:pack} {1:a bath basket} and {3:go}.
+
+{1:저는} {2:목욕탕을} {3:정말} {4:좋아해요}.
+{1:I} {3:really} {4:love} {2:the bathhouse}.
+
+{1:목욕탕에} {2:다녀오면} {3:스트레스가} {4:풀려요}.
+{2:After a trip} {1:to the bathhouse} my {3:stress} {4:melts away}.
+
+{1:목욕 끝나고} {2:엄마랑} {3:영화관에서} {4:영화}도 {5:봤어요}.
+{1:After the bath} I {5:watched} {4:a film} {3:at the cinema} {2:with my mum}, too.
+
+{1:여러분은} {2:목욕탕에} {3:가 본 적 있어요}?
+{3:Have} {1:you} {3:ever been} {2:to a bathhouse}?

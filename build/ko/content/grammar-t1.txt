@@ -1,0 +1,239 @@
+# @ id | pattern | meaning        then: detail, F: how to build it, N: note, R: related, X: Korean | English | the part to blank
+@ ieyo | 이에요 / 예요 | am, is, are (after a noun)
+Says who or what something is. It is stuck straight onto the noun, and there is no word for “a” or “the”.
+F: noun ending in a consonant + 이에요 · noun ending in a vowel + 예요
+N: A final consonant slides into 이: 책이에요 is said 채기에요.
+N: More formal: 입니다 after any noun. To a friend: 이야 / 야.
+R: anieyo, imnida
+X: 저는 학생이에요. | I am a student. | 이에요
+X: 이건 뭐예요? | What is this? | 예요
+X: 우리 언니는 의사예요. | My sister is a doctor. | 예요
+@ anieyo | 이/가 아니에요 | is not (a noun)
+The “no” of 이에요. The thing it is not takes 이 or 가, and 아니에요 is written apart.
+F: noun ending in a consonant + 이 아니에요 · noun ending in a vowel + 가 아니에요
+N: On its own 아니에요 means “no, it isn’t”, and also “not at all” when someone thanks you.
+R: ieyo
+X: 저는 선생님이 아니에요. | I am not a teacher. | 이 아니에요
+X: 이건 제 가방이 아니에요. | This is not my bag. | 아니에요
+X: 여기는 학교가 아니에요. | This is not a school. | 가 아니에요
+@ eun-neun | 은 / 는 | as for … (the topic)
+Marks what the sentence is about. It also sets one thing against another: this one yes, that one no.
+F: noun ending in a consonant + 은 · noun ending in a vowel + 는
+N: 저는 is “I, for my part”. In talk 는 often shrinks: 저는 → 전, 이것은 → 이건.
+R: i-ga, eul-reul
+X: 저는 미국 사람이에요. | I am American. | 는
+X: 오늘은 시간이 없어요. | I have no time today. | 은
+X: 커피는 좋아하지만 차는 안 좋아해요. | I like coffee, but not tea. | 차는
+@ i-ga | 이 / 가 | marks who or what (the subject)
+Marks the one that does it or is like that, often as new information: who came? — a friend did.
+F: noun ending in a consonant + 이 · noun ending in a vowel + 가
+N: Four words change before 가: 저 → 제가, 나 → 내가, 너 → 네가, 누구 → 누가.
+R: eun-neun, isseoyo
+X: 날씨가 좋아요. | The weather is nice. | 가
+X: 누가 왔어요? | Who came? | 누가
+X: 이 집은 김밥이 맛있어요. | The gimbap here is good. | 이 맛있어요
+@ isseoyo | 이/가 있어요 · 없어요 | there is, I have · there isn’t, I don’t have
+One verb covers both “there is” and “I have”. Its opposite is its own word: 없어요, said 업써요.
+F: thing + 이/가 + 있어요 / 없어요
+N: For people you look up to: 계세요 is here, 안 계세요 isn’t; what they have is 있으세요.
+R: i-ga, e-place
+X: 동생이 있어요? | Do you have a younger brother or sister? | 있어요
+X: 지금 돈이 없어요. | I have no money now. | 없어요
+X: 냉장고에 우유가 있어요. | There is milk in the fridge. | 있어요
+@ eul-reul | 을 / 를 | marks what is acted on (the object)
+Marks the thing you eat, see, buy or want. In quick talk it is often left out.
+F: noun ending in a consonant + 을 · noun ending in a vowel + 를
+N: 좋아하다 “to like” takes 을/를, but 좋다 “to be good, to please” takes 이/가: 커피를 좋아해요 = 커피가 좋아요.
+R: i-ga, yo-present
+X: 저는 커피를 마셔요. | I drink coffee. | 를
+X: 매일 신문을 읽어요. | I read the newspaper every day. | 을
+X: 무슨 음식을 좋아해요? | What food do you like? | 을
+@ yo-present | -아요 / -어요 / -해요 | polite present: do, does, am doing
+The everyday polite ending. It covers habits, right now and the near future, and with a rising voice it is a question.
+F: last vowel ㅏ or ㅗ + 아요 · any other vowel + 어요 · 하다 → 해요
+N: Vowels melt together: 가아요 → 가요, 오아요 → 와요, 마시어요 → 마셔요, 배우어요 → 배워요.
+N: There is no change for I, you, she or they.
+R: seumnida, yo-past
+X: 어디에 가요? | Where are you going? | 가요
+X: 저는 한국어를 배워요. | I am learning Korean. | 배워요
+X: 언니는 은행에서 일해요. | My sister works at a bank. | 일해요
+@ an | 안 + verb | do not, am not
+Stands right before the verb or adjective. With 하다 verbs made from a noun it goes in the middle: 공부 안 해요.
+F: 안 + verb · noun + 안 하다
+N: Two verbs have their own opposites: 있다 → 없다, 알다 → 모르다.
+R: ji-anta, mot
+X: 저는 고기를 안 먹어요. | I don’t eat meat. | 안
+X: 오늘은 안 추워요. | It isn’t cold today. | 안
+X: 주말에는 일 안 해요. | I don’t work at weekends. | 안 해요
+@ e-place | 에 | to, at, in (a place)
+Where something is, or where you are heading. It goes with 있다, 없다, 가다, 오다, 살다.
+F: place + 에
+N: If something is done there, use 에서 instead: 집에 있어요, but 집에서 쉬어요.
+R: eseo, e-time
+X: 학교에 가요. | I am going to school. | 에
+X: 화장실은 이 층에 있어요. | The toilet is on the second floor. | 층에
+X: 지금 집에 없어요. | I’m not at home now. | 집에
+@ e-time | 에 | at, on, in (a time)
+The same little word marks when: hours, days, months, seasons.
+F: time + 에
+N: Not used after 오늘, 어제, 내일, 지금, 언제, 매일.
+R: e-place, buteo-kkaji
+X: 일곱 시에 일어나요. | I get up at seven. | 에
+X: 토요일에 만나요. | Let’s meet on Saturday. | 에
+X: 여름에 한국에 갔어요. | I went to Korea in the summer. | 여름에
+@ eseo | 에서 | at, in (where you do it) · from
+Marks the place an action happens in, or the place something starts from.
+F: place + 에서
+N: 여기에서 and 어디에서 are usually said 여기서, 어디서.
+R: e-place, buteo-kkaji
+X: 도서관에서 공부해요. | I study at the library. | 에서
+X: 어디에서 왔어요? | Where are you from? | 에서
+X: 식당에서 점심을 먹었어요. | I had lunch at a restaurant. | 에서
+@ yo-past | -았어요 / -었어요 / -했어요 | polite past: did, was
+Take the 아요 / 어요 form and put ㅆ under its last vowel, then 어요: 가요 → 갔어요, 먹어요 → 먹었어요.
+F: ㅏ, ㅗ + 았어요 · other vowels + 었어요 · 하다 → 했어요 · 이다 → 이었어요 / 였어요
+N: ㅆ under a vowel jumps to the 어: 갔어요 is said 가써요.
+R: yo-present, eul-geoyeyo
+X: 어제 친구를 만났어요. | I met a friend yesterday. | 만났어요
+X: 점심 먹었어요? | Have you had lunch? | 먹었어요
+X: 영화가 재미있었어요. | The film was fun. | 재미있었어요
+@ eul-geoyeyo | -(으)ㄹ 거예요 | will, am going to · probably will
+A plan of your own, or a good guess about someone else.
+F: stem ending in a vowel + ㄹ 거예요 · stem ending in a consonant + 을 거예요
+N: 거예요 is said 꺼예요 here. It is written 거, not 꺼.
+R: eulgeyo, yo-past
+X: 내일 뭐 할 거예요? | What are you going to do tomorrow? | 할 거예요
+X: 저는 집에 있을 거예요. | I’m going to be at home. | 있을 거예요
+X: 내일은 비가 올 거예요. | It will probably rain tomorrow. | 올 거예요
+@ go-sipda | -고 싶어요 | I want to …
+Goes on the plain stem of a verb, whatever it ends in.
+F: verb stem + 고 싶어요
+N: For someone else’s wish say -고 싶어 해요: 동생은 가고 싶어 해요.
+R: eulgeyo, eul-kkayo
+X: 물을 마시고 싶어요. | I want to drink some water. | 싶어요
+X: 뭐 먹고 싶어요? | What do you want to eat? | 먹고 싶어요
+X: 한국에 가고 싶어요. | I want to go to Korea. | 가고 싶어요
+@ juseyo | 주세요 · -아/어 주세요 | please give me · please do … for me
+After a noun it asks for a thing; after a verb in its 아 / 어 form it asks for a favour.
+F: noun + 주세요 · verb (아 / 어 form) + 주세요
+N: 좀 “a little” before it makes it softer: 물 좀 주세요.
+R: euseyo, eul-geoyeyo
+X: 커피 한 잔 주세요. | A cup of coffee, please. | 주세요
+X: 여기에서 기다려 주세요. | Please wait here. | 기다려 주세요
+X: 사진 좀 찍어 주세요. | Please take a photo for me. | 찍어 주세요
+@ euseyo | -(으)세요 | please do · (respectful) does
+Tells someone politely to do something, and also talks about a person you respect.
+F: stem ending in a vowel + 세요 · stem ending in a consonant + 으세요
+N: Some verbs have a respectful word of their own: 먹다 → 드세요, 자다 → 주무세요, 있다 → 계세요.
+R: ji-maseyo, juseyo
+X: 여기 앉으세요. | Please sit here. | 앉으세요
+X: 오른쪽으로 가세요. | Go to the right. | 가세요
+X: 어머니는 뭐 하세요? | What does your mother do? | 하세요
+@ ji-maseyo | -지 마세요 | please don’t
+F: verb stem + 지 마세요
+N: To a friend: -지 마. On signs: -지 마십시오.
+The “no” of -(으)세요. The stem stays as it is.
+R: euseyo, eumyeon-an-dwaeyo
+X: 걱정하지 마세요. | Don’t worry. | 걱정하지 마세요
+X: 여기서 사진을 찍지 마세요. | Please don’t take photos here. | 찍지 마세요
+X: 늦지 마세요. | Please don’t be late. | 늦지 마세요
+@ hago | 하고 · 와/과 · (이)랑 | and, with (between nouns)
+Three ways to join nouns. 하고 suits everything you say, 와 / 과 is for writing and speeches, (이)랑 is for friends.
+F: noun + 하고 · vowel + 와, consonant + 과 · vowel + 랑, consonant + 이랑
+N: With 같이 “together” it means “with”: 친구하고 같이.
+R: do, go-and
+X: 빵하고 우유를 샀어요. | I bought bread and milk. | 하고
+X: 친구랑 같이 갔어요. | I went with a friend. | 랑
+X: 사과와 배를 주세요. | Apples and pears, please. | 와
+@ do | 도 | also, too · not … either
+Sits on the noun and pushes out 은 / 는, 이 / 가 and 을 / 를.
+F: noun + 도
+N: After 에 and 에서 it is simply added: 집에도, 집에서도.
+R: eun-neun, man
+X: 저도 가고 싶어요. | I want to go too. | 도
+X: 물도 주세요. | Water too, please. | 도
+X: 오늘도 바빠요. | I’m busy today as well. | 오늘도
+@ man | 만 | only, just
+F: noun + 만
+N: It can stand with 은 / 을 after it, but usually stands alone: 저만 알아요.
+R: do, bakke
+Nothing but this. It takes the place of the other little words.
+X: 하나만 주세요. | Just one, please. | 만
+X: 저는 물만 마셔요. | I only drink water. | 만
+X: 일요일에만 쉬어요. | I only rest on Sundays. | 에만
+@ buteo-kkaji | 부터 … 까지 · 에서 … 까지 | from … to, until
+부터 starts a time, 에서 starts a place; 까지 ends both.
+F: time + 부터 · place + 에서 · time or place + 까지
+R: e-time, eseo
+X: 아홉 시부터 여섯 시까지 일해요. | I work from nine to six. | 부터
+X: 집에서 회사까지 한 시간 걸려요. | It takes an hour from home to the office. | 까지
+X: 내일까지 해야 해요. | I have to do it by tomorrow. | 까지
+@ euro | (으)로 | by, with (a tool) · towards
+What you use, what you travel by, and which way you go.
+F: vowel or ㄹ + 로 · other consonants + 으로
+N: 지하철로, 서울로: after ㄹ there is no 으.
+R: e-place
+X: 지하철로 가요. | I go by underground. | 로
+X: 왼쪽으로 가세요. | Go left. | 으로
+X: 한국어로 말해 주세요. | Please say it in Korean. | 로
+@ go-and | -고 | and, and then (between actions)
+Joins two verbs or adjectives, as a list or one after the other. Only the last one shows past or polite.
+F: stem + 고
+R: hago, aseo-then
+X: 저녁을 먹고 텔레비전을 봐요. | I have dinner and then watch television. | 먹고
+X: 이 식당은 싸고 맛있어요. | This restaurant is cheap and good. | 싸고
+X: 숙제하고 잤어요. | I did my homework and went to bed. | 숙제하고
+@ jiman | -지만 | but, although
+F: stem + 지만 · past stem + 지만
+Sets the second half against the first.
+N: To start a sentence with “but”, say 하지만 or 그런데.
+R: neunde, go-and
+X: 한국어는 어렵지만 재미있어요. | Korean is hard but fun. | 어렵지만
+X: 비싸지만 맛있어요. | It’s expensive but good. | 비싸지만
+X: 갔지만 문이 닫혀 있었어요. | I went, but it was closed. | 갔지만
+@ mot | 못 + verb | cannot, could not
+Something in the way: no time, no skill, not allowed. It stands where 안 stands.
+F: 못 + verb · noun + 못 하다
+N: 못 changes its sound: 못 가요 → 몯까요, 못 먹어요 → 몬머거요, 못 해요 → 모태요.
+R: an, eul-su-itda
+X: 저는 매운 음식을 못 먹어요. | I can’t eat spicy food. | 못
+X: 어제 잠을 못 잤어요. | I couldn’t sleep last night. | 못
+X: 수영 못 해요. | I can’t swim. | 못 해요
+@ native-numbers | 하나 · 둘 → 한 · 두 + counter | counting things
+Korean numbers count things, people, hours and age. Five of them get shorter before the counting word: 한, 두, 세, 네, 스무.
+F: thing + 한 / 두 / 세 / 네 … + 개, 명, 잔, 권, 시, 살
+N: Minutes, money, dates and floors use the Chinese numbers instead: 삼 분, 천 원.
+R: sino-numbers
+X: 물 두 병 주세요. | Two bottles of water, please. | 두 병
+X: 지금 세 시예요. | It’s three o’clock now. | 세 시
+X: 학생이 네 명 있어요. | There are four students. | 네 명
+@ sino-numbers | 일 · 이 · 삼 … | numbers for money, dates, minutes, floors
+The set that came from Chinese. Big numbers go by ten thousand: 만 is 10,000, 십만 is 100,000.
+F: 일 이 삼 사 오 육 칠 팔 구 십 · 백 100 · 천 1,000 · 만 10,000
+N: June is 유월 and October is 시월, without the final sound.
+R: native-numbers
+X: 이거 오천 원이에요. | This is five thousand won. | 오천 원
+X: 제 생일은 삼월 십오 일이에요. | My birthday is the fifteenth of March. | 십오 일
+X: 저는 팔 층에 살아요. | I live on the eighth floor. | 팔 층
+@ i-geu-jeo | 이 · 그 · 저 | this · that · that over there
+이 is by me, 그 is by you or already talked about, 저 is away from both of us.
+F: 이 / 그 / 저 + noun · 이것 → 이거, 그것 → 그거, 저것 → 저거 · 여기, 거기, 저기
+R: eun-neun
+X: 이 책은 재미있어요. | This book is fun. | 이 책
+X: 그 사람을 알아요? | Do you know that person? | 그 사람
+X: 저 건물이 뭐예요? | What is that building over there? | 저 건물
+@ ui | 의 · 제 · 내 | ’s, of · my
+의 links owner and owned, and is said 에. In talk it is usually dropped: 친구 집 “a friend’s house”.
+F: noun + (의) + noun · 저의 → 제 · 나의 → 내 · 너의 → 네
+N: Koreans say 우리 “our” for family, home and country: 우리 엄마.
+R: eun-neun
+X: 이건 제 전화번호예요. | This is my phone number. | 제
+X: 내 친구는 서울에 살아요. | My friend lives in Seoul. | 내
+X: 한국의 겨울은 추워요. | Korea’s winter is cold. | 의
+@ eul-kkayo | -(으)ㄹ까요? | shall we …? · do you think …?
+Asks “shall we?” about the two of you, and “I wonder, do you think” about anything else.
+F: stem ending in a vowel + ㄹ까요 · stem ending in a consonant + 을까요
+R: eupsida, eulgeyo
+X: 같이 점심 먹을까요? | Shall we have lunch together? | 먹을까요
+X: 몇 시에 만날까요? | What time shall we meet? | 만날까요
+X: 내일 비가 올까요? | Do you think it will rain tomorrow? | 올까요

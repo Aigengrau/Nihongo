@@ -101,7 +101,7 @@ export async function feed({ view, setChrome, signal }) {
     store.setting('shortsOpts', {}),
   ]);
   const seen = new Set(seenArr || []);
-  const o = { en: true, furi: !!L.marks.inText, speed: 1, linePause: false, autoNext: false, levels: [], ...(opts || {}) };
+  const o = { en: true, furi: !!L.marks.inText && L.marks.start !== 'never', speed: 1, linePause: false, autoNext: false, levels: [], ...(opts || {}) };
   const saveOpts = () => store.setSetting('shortsOpts', o);
   const [, , known] = await Promise.all([dict.ready(), loadFurigana(), knownWords()]);
   if (signal?.aborted) return;

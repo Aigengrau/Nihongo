@@ -1,0 +1,394 @@
+# word(, second word) | sentence | English — written for level T1, so that it says something with easy words.
+가운데 | 책상 가운데에 꽃이 있어요. | There are flowers in the middle of the desk.
+거실 | 동생은 거실에서 텔레비전을 봐요. | My younger brother is watching TV in the living room.
+천 | 이 빵은 천 원이에요. | This bread is a thousand won.
+구두 | 오늘은 구두를 신었어요. | I’m wearing dress shoes today.
+갈아타다 | 다음 역에서 지하철을 갈아타세요. | Change trains at the next station.
+인사하다 | 선생님께 인사하세요. | Say hello to the teacher.
+계시다 | 할머니는 지금 집에 계세요. | Grandmother is at home now.
+김밥 | 점심에 김밥을 먹었어요. | I had gimbap for lunch.
+방학 | 방학에 제주도에 갈 거예요. | I’m going to Jeju Island in the school holidays.
+제주도 | 제주도는 바다가 정말 예뻐요. | The sea on Jeju Island is really beautiful.
+떡볶이 | 떡볶이는 맵지만 맛있어요. | Tteokbokki is spicy but delicious.
+아주머니 | 아주머니, 여기 물 좀 주세요. | Excuse me, ma’am, could we have some water here?
+지하철역 | 지하철역이 어디예요? | Where is the underground station?
+동안 | 한 시간 동안 걸었어요. | I walked for an hour.
+아니요 | 아니요, 저는 학생이 아니에요. | No, I’m not a student.
+콜라 | 콜라 한 병 주세요. | A bottle of cola, please.
+귤 | 귤이 아주 달아요. | The tangerines are very sweet.
+낮 | 낮에는 덥고 밤에는 추워요. | It’s hot in the daytime and cold at night.
+그런데 | 그런데 이름이 뭐예요? | By the way, what’s your name?
+그렇지만 | 비싸요. 그렇지만 맛있어요. | It’s expensive. But it’s delicious.
+커피숍 | 친구를 커피숍에서 만났어요. | I met a friend at a coffee shop.
+스물 | 제 동생은 스물한 살이에요. | My younger sister is twenty-one.
+씨 | 민수 씨, 안녕하세요? | Hello, Minsu.
+돼지 | 시골집에 돼지가 세 마리 있어요. | There are three pigs at the house in the country.
+오월 | 오월에는 꽃이 많이 피어요. | Many flowers bloom in May.
+비슷하다 | 저는 형하고 얼굴이 비슷해요. | My older brother and I look alike.
+바지 | 이 바지는 너무 길어요. | These trousers are too long.
+저렇다 | 우리 아버지도 저래요. | My father is like that too.
+날짜 | 여행 날짜가 언제예요? | What is the date of the trip?
+안녕히 | 안녕히 주무세요. | Good night. (Sleep well.)
+그러면 | 그러면 내일 만나요. | Then let’s meet tomorrow.
+인사 | 우리는 매일 아침 인사를 해요. | We say hello every morning.
+젓가락 | 젓가락으로 라면을 먹어요. | I eat ramen with chopsticks.
+일월 | 한국은 일월에 아주 추워요. | It is very cold in Korea in January.
+녹차 | 저는 커피보다 녹차가 좋아요. | I like green tea better than coffee.
+배#31454 | 사과와 배를 샀어요. | I bought apples and pears.
+팔#32794 | 운동을 해서 팔이 아파요. | My arms hurt because I exercised.
+치마 | 언니가 예쁜 치마를 입었어요. | My older sister is wearing a pretty skirt.
+반갑다 | 만나서 반갑습니다. | I’m glad to meet you.
+비빔밥 | 비빔밥 하나 주세요. | One bibimbap, please.
+저쪽 | 화장실은 저쪽이에요. | The toilet is over there.
+준비 | 여행 준비를 했어요. | I got ready for the trip.
+여보세요 | 여보세요, 누구세요? | Hello, who is it?
+운동화 | 운동화를 신고 산에 가요. | I put on trainers and go up the mountain.
+장 | 영화 표 두 장 주세요. | Two cinema tickets, please.
+입 | 입이 아파서 말을 못 해요. | My mouth hurts, so I can’t talk.
+호랑이 | 동물원에서 호랑이를 봤어요. | I saw a tiger at the zoo.
+십이월 | 십이월에는 눈이 와요. | It snows in December.
+소 | 할아버지 집에는 소가 있어요. | There are cows at my grandfather’s house.
+지난번 | 지난번에는 버스를 타고 갔어요. | Last time I went by bus.
+불고기 | 저녁에 불고기를 만들 거예요. | I’m going to make bulgogi for dinner.
+구월 | 구월에 학교가 시작돼요. | School starts in September.
+팔#31598 | 저는 팔 층에 살아요. | I live on the eighth floor.
+구 | 구 번 버스를 타세요. | Take the number nine bus.
+포도 | 여름에는 포도가 맛있어요. | Grapes are delicious in summer.
+시원하다 | 바람이 시원해요. | The breeze is cool.
+친절하다 | 그 가게 아저씨는 친절해요. | The man in that shop is kind.
+외국인 | 이 식당에는 외국인이 많아요. | There are many foreigners in this restaurant.
+모레 | 모레 시험이 있어요. | I have an exam the day after tomorrow.
+사월 | 사월에는 날씨가 따뜻해요. | The weather is warm in April.
+구경하다 | 어제 시장을 구경했어요. | I had a look around the market yesterday.
+구름 | 하늘에 구름이 없어요. | There are no clouds in the sky.
+휴대폰 | 휴대폰을 집에 두고 왔어요. | I left my mobile phone at home.
+데이트 | 오늘 저녁에 데이트가 있어요. | I have a date this evening.
+십일월 | 제 생일은 십일월이에요. | My birthday is in November.
+삼월 | 삼월에 봄이 와요. | Spring comes in March.
+배우 | 저 배우는 정말 멋있어요. | That actor is really cool.
+이따가 | 이따가 전화할게요. | I’ll call you a little later.
+그리고 | 빵하고 우유 그리고 사과를 샀어요. | I bought bread, milk and apples.
+대학교 | 형은 대학교에서 공부해요. | My older brother studies at university.
+맛없다 | 이 커피는 맛없어요. | This coffee tastes bad.
+만 | 만 원 있어요? | Do you have ten thousand won?
+편하다 | 이 의자는 아주 편해요. | This chair is very comfortable.
+제일 | 저는 여름을 제일 좋아해요. | I like summer the most.
+떡 | 생일에 떡을 먹었어요. | We ate rice cake on my birthday.
+닭 | 아침에 닭이 울어요. | The rooster crows in the morning.
+태권도 | 동생은 태권도를 배워요. | My younger brother is learning taekwondo.
+카페 | 카페에서 책을 읽어요. | I read a book in a café.
+공책 | 공책에 이름을 쓰세요. | Write your name in the notebook.
+백화점 | 백화점에서 옷을 샀어요. | I bought clothes at the department store.
+농구 | 친구들과 농구를 해요. | I play basketball with my friends.
+냉면 | 더울 때는 냉면이 좋아요. | Cold noodles are good when it’s hot.
+귀 | 귀가 아파서 병원에 갔어요. | My ear hurt, so I went to the hospital.
+양말 | 양말을 신으세요. | Put your socks on.
+월 | 오늘은 몇 월 며칠이에요? | What’s the date today?
+초콜릿 | 초콜릿을 너무 많이 먹었어요. | I ate too much chocolate.
+유월 | 유월부터 비가 많이 와요. | It rains a lot from June.
+이월 | 이월은 짧아요. | February is short.
+칠월 | 칠월에 바다에 갈 거예요. | I’m going to the sea in July.
+장갑 | 밖이 추워요. 장갑을 끼세요. | It’s cold outside. Put on your gloves.
+시월 | 시월에는 하늘이 높아요. | In October the sky is high and clear.
+서점 | 서점에서 한국어 책을 샀어요. | I bought a Korean book at the bookshop.
+주문하다 | 저는 커피를 주문했어요. | I ordered a coffee.
+시끄럽다 | 밖이 너무 시끄러워요. | It’s too noisy outside.
+채소 | 채소를 많이 드세요. | Eat lots of vegetables.
+병 | 할아버지는 병이 나서 병원에 계세요. | Grandfather is ill and in hospital.
+영 | 우리 팀이 이 대 영으로 이겼어요. | Our team won two–zero.
+팔월 | 팔월은 일 년 중에서 제일 더워요. | August is the hottest month of the year.
+어른 | 어른에게는 두 손으로 드리세요. | Give things to adults with both hands.
+기자 | 제 친구는 기자예요. | My friend is a journalist.
+운동선수 | 저 사람은 유명한 운동선수예요. | That person is a famous athlete.
+부산 | 부산은 바다 옆에 있어요. | Busan is by the sea.
+이#69529 | 자기 전에 이를 닦으세요. | Brush your teeth before you go to bed.
+목욕하다 | 저녁을 먹고 목욕했어요. | I had dinner and took a bath.
+안녕하세요 | 안녕하세요? 저는 민수예요. | Hello, I’m Minsu.
+감사합니다 | 도와주셔서 감사합니다. | Thank you for helping me.
+후 | 수업 후에 친구를 만날 거예요. | I’m going to meet a friend after class.
+씨#58145 | 지수 씨는 회사원이에요. | Jisu works for a company.
+그럼 | 그럼 내일 다시 올게요. | Then I’ll come again tomorrow.
+어서 | 어서 오세요. | Welcome. (Come on in.)
+이렇다 | 제 방은 이래요. | My room is like this.
+놓다 | 가방을 여기에 놓으세요. | Put your bag here.
+가깝다 | 집이 회사에서 가까워요. | My home is near the office.
+교통 | 여기는 교통이 편해요. | It’s easy to get around from here.
+내리다 | 다음 역에서 내리세요. | Get off at the next station.
+손님 | 오늘은 손님이 많아요. | There are many customers today.
+이사하다 | 지난주에 서울로 이사했어요. | I moved to Seoul last week.
+물건 | 이 가게에는 좋은 물건이 많아요. | There are many good things in this shop.
+교실 | 교실에 학생이 열 명 있어요. | There are ten students in the classroom.
+아줌마 | 아줌마, 이거 얼마예요? | Ma’am, how much is this?
+소고기 | 저는 소고기를 안 먹어요. | I don’t eat beef.
+라면 | 밤에 라면을 먹었어요. | I ate ramen at night.
+수고 | 수고하셨습니다. | Thank you for your hard work.
+과자 | 아이가 과자를 먹어요. | The child is eating biscuits.
+부부 | 저 부부는 매일 같이 걸어요. | That couple walk together every day.
+그렇다 | 네, 그래요. | Yes, that’s right.
+더럽다 | 신발이 더러워요. | The shoes are dirty.
+이분 | 이분은 우리 선생님이세요. | This is our teacher.
+# for words of T2 and above that neither Tatoeba nor the dictionary has a good sentence for
+나흘 | 비가 나흘 동안 왔어요. | It rained for four days.
+코끼리 | 코끼리는 코가 길어요. | Elephants have long trunks.
+당기다 | 문을 당기세요. | Pull the door.
+원피스 | 이 원피스는 얼마예요? | How much is this dress?
+이마 | 아이가 이마가 뜨거워요. | The child’s forehead is hot.
+똑똑하다 | 그 아이는 정말 똑똑해요. | That child is really clever.
+열흘 | 열흘 후에 돌아올게요. | I’ll be back in ten days.
+시다 | 이 김치는 너무 셔요. | This kimchi is too sour.
+출입국 | 여권을 가지고 출입국 사무소에 갔어요. | I took my passport to the immigration office.
+전기 | 갑자기 전기가 나갔어요. | Suddenly the electricity went out.
+양식 | 오늘 저녁은 양식을 먹을까요? | Shall we have Western food this evening?
+한식#85570 | 저는 양식보다 한식이 좋아요. | I like Korean food better than Western food.
+무게 | 이 가방은 무게가 얼마나 돼요? | How much does this bag weigh?
+국제 | 국제 전화는 비싸요. | International calls are expensive.
+아무#71327 | 아무 문제도 없어요. | There is no problem at all.
+듣기 | 저는 듣기가 제일 어려워요. | For me, listening is the hardest.
+읽기, 쓰기 | 읽기는 쉬운데 쓰기는 어려워요. | Reading is easy, but writing is hard.
+거절 | 친구의 부탁이라서 거절을 못 했어요. | It was a friend asking, so I couldn’t refuse.
+짜증 | 너무 더워서 짜증이 나요. | It’s so hot that I’m getting irritated.
+크기 | 두 가방은 크기가 같아요. | The two bags are the same size.
+사이즈 | 더 큰 사이즈 있어요? | Do you have a bigger size?
+블라우스 | 하얀 블라우스를 샀어요. | I bought a white blouse.
+사이다 | 콜라 말고 사이다 주세요. | Not cola, a lemon-lime soda, please.
+오이 | 냉면에 오이를 넣었어요. | I put cucumber in the cold noodles.
+일식 | 점심에 일식을 먹었어요. | I had Japanese food for lunch.
+냄비 | 냄비에 물을 넣고 끓이세요. | Put water in the pot and boil it.
+드시다 | 아침을 드셨어요? | Have you had breakfast?
+세탁소 | 양복을 세탁소에 맡겼어요. | I left my suit at the dry cleaner’s.
+선풍기 | 더워서 선풍기를 켰어요. | It was hot, so I turned on the fan.
+전철 | 전철이 버스보다 빨라요. | The train is faster than the bus.
+남산 | 남산에서 서울을 봤어요. | I looked at Seoul from Namsan.
+남대문, 동대문 | 남대문 시장과 동대문 시장에 갔어요. | I went to Namdaemun Market and Dongdaemun Market.
+대전 | 대전은 서울과 부산 사이에 있어요. | Daejeon is between Seoul and Busan.
+광주 | 광주에 친구가 살아요. | A friend of mine lives in Gwangju.
+울산 | 울산에는 큰 공장이 많아요. | There are many big factories in Ulsan.
+몽골 | 몽골에서 말을 탔어요. | I rode a horse in Mongolia.
+인도#70010 | 인도 음식은 좀 매워요. | Indian food is a bit spicy.
+인도네시아, 말레이시아 | 인도네시아와 말레이시아를 여행했어요. | I travelled in Indonesia and Malaysia.
+돌아가시다 | 할아버지는 작년에 돌아가셨어요. | My grandfather passed away last year.
+지우개 | 지우개 좀 빌려주세요. | Please lend me your eraser.
+받아쓰다 | 선생님 말씀을 잘 듣고 받아쓰세요. | Listen carefully to the teacher and write it down.
+설날 | 설날에는 떡국을 먹어요. | We eat rice-cake soup at Lunar New Year.
+크리스마스 | 크리스마스에 뭐 할 거예요? | What are you going to do at Christmas?
+이날 | 우리는 이날 처음 만났어요. | We met for the first time on this day.
+미리 | 표를 미리 사세요. | Buy the tickets in advance.
+반드시 | 약속은 반드시 지켜야 해요. | You must keep your promises without fail.
+백만 | 이 도시에는 백만 명이 살아요. | A million people live in this city.
+천만 | 서울에는 천만 명쯤 살아요. | About ten million people live in Seoul.
+비교하다 | 두 가게의 가격을 비교했어요. | I compared the prices of the two shops.
+능력 | 그 사람은 능력이 있어요. | That person has ability.
+온 | 온 가족이 모였어요. | The whole family got together.
+위로 | 친구의 말이 큰 위로가 됐어요. | My friend’s words were a great comfort.
+따라서 | 비가 많이 왔다. 따라서 경기는 취소되었다. | It rained heavily. Therefore the match was cancelled.
+상상 | 그런 일은 상상도 못 했어요. | I couldn’t even imagine such a thing.
+뭘 | 뭘 그렇게 봐요? | What are you looking at like that?
+하#85217 | 하, 드디어 끝났다. | Ha, it’s finally over.
+지나치다 | 지나친 운동은 몸에 안 좋아요. | Too much exercise is bad for you.
+전문#70832 | 이 식당은 냉면 전문이에요. | This restaurant’s speciality is cold noodles.
+창고 | 물건은 창고에 있어요. | The goods are in the storeroom.
+안정 | 의사가 안정이 필요하다고 했어요. | The doctor said I need rest.
+불구하다 | 비가 오는데도 불구하고 사람들이 많이 왔어요. | Many people came in spite of the rain.
+분노 | 그 뉴스를 듣고 분노를 느꼈다. | I felt anger when I heard the news.
+소비자 | 소비자는 싸고 좋은 물건을 찾는다. | Consumers look for things that are cheap and good.
+살인 | 어제 본 영화는 살인 사건 이야기였어요. | The film I saw yesterday was about a murder case.
+마약 | 공항에서 마약을 찾는 개를 봤어요. | I saw a dog at the airport that looks for drugs.
+아시아 | 한국은 아시아에 있어요. | Korea is in Asia.
+상대방 | 상대방의 말을 끝까지 들으세요. | Listen to the other person to the end.
+경비#25700 | 여행 경비가 얼마나 들었어요? | How much did the trip cost?
+불만, 불평 | 불만이 있으면 불평만 하지 말고 말해 보세요. | If you’re dissatisfied, don’t just complain, tell me.
+손자 | 할머니는 손자와 놀고 있어요. | Grandmother is playing with her grandson.
+수천 | 수천 명이 모였다. | Thousands of people gathered.
+수만 | 수만 명이 경기장에 왔다. | Tens of thousands of people came to the stadium.
+양심 | 양심이 있으면 사과하세요. | If you have a conscience, apologise.
+대략 | 대략 한 시간쯤 걸려요. | It takes roughly an hour.
+계곡 | 여름에 계곡에서 놀았어요. | In summer we had fun in the valley stream.
+놀이터 | 아이들이 놀이터에서 놀고 있어요. | The children are playing in the playground.
+사막 | 사막에는 비가 거의 안 와요. | It hardly ever rains in the desert.
+성과 | 열심히 했더니 좋은 성과가 있었어요. | I worked hard and got good results.
+수출 | 올해는 자동차 수출이 늘었다. | Car exports have grown this year.
+입사 | 저는 작년에 이 회사에 입사했어요. | I joined this company last year.
+인재 | 우리 회사는 젊은 인재를 찾고 있습니다. | Our company is looking for young talent.
+박#57517 | 이 박 삼 일로 부산에 갔어요. | I went to Busan for three days and two nights.
+대한민국 | 대한민국의 수도는 서울입니다. | The capital of the Republic of Korea is Seoul.
+물가#91196 | 아이들이 물가에서 놀아요. | The children are playing by the water.
+부정 | 그 사람은 사실을 부정했어요. | That person denied the fact.
+시체 | 경찰이 강에서 시체를 발견했다. | The police found a body in the river.
+자체 | 생각 자체는 나쁘지 않아요. | The idea itself isn’t bad.
+예수 | 크리스마스는 예수가 태어난 날이다. | Christmas is the day Jesus was born.
+장#73817 | 장이 안 좋아서 병원에 갔어요. | I have bowel trouble, so I went to the doctor.
+원고 | 내일까지 원고를 보내 주세요. | Please send me the manuscript by tomorrow.
+테러 | 그 도시에서 테러가 일어났다. | There was a terror attack in that city.
+고작 | 하루 종일 일했는데 고작 만 원 벌었어요. | I worked all day and earned a mere ten thousand won.
+들판 | 들판에 노란 꽃이 가득해요. | The field is full of yellow flowers.
+지점#71489 | 여기가 사고가 난 지점이에요. | This is the spot where the accident happened.
+조사#75306 | 한국어 조사는 정말 어려워요. | Korean particles are really difficult.
+협회 | 축구 협회가 새 감독을 뽑았다. | The football association chose a new manager.
+등급 | 이 소고기는 등급이 높아요. | This beef is a high grade.
+영화제 | 부산에서 영화제가 열려요. | There is a film festival in Busan.
+덩치 | 형은 덩치가 커요. | My older brother is big and heavily built.
+산소#61840 | 높은 산에는 산소가 적어요. | There is little oxygen on high mountains.
+커플 | 카페에 커플이 많아요. | There are many couples in the café.
+역대 | 이번 영화가 역대 최고예요. | This film is the best of all time.
+고용 | 정부는 고용을 늘리려고 한다. | The government is trying to increase employment.
+종#24632 | 종을 치면 수업이 끝나요. | When the bell rings, class is over.
+집회 | 주말에 광장에서 집회가 있었다. | There was a rally in the square at the weekend.
+감정적 | 너무 감정적으로 말하지 마세요. | Don’t speak so emotionally.
+경사 | 이 길은 경사가 심해요. | This road is very steep.
+내면 | 외모보다 내면이 더 중요해요. | What’s inside matters more than looks.
+도끼 | 할아버지가 도끼로 나무를 하셨다. | Grandfather cut wood with an axe.
+생애 | 생애 처음으로 비행기를 탔다. | I took a plane for the first time in my life.
+신라 | 경주는 신라의 수도였다. | Gyeongju was the capital of Silla.
+지사 | 우리 회사는 미국에 지사가 있어요. | Our company has a branch in America.
+판매량 | 여름에는 에어컨 판매량이 늘어난다. | Sales of air conditioners go up in summer.
+시상식 | 시상식에서 상을 받았어요. | I got a prize at the awards ceremony.
+시속 | 시속 백 킬로미터로 달렸다. | We drove at a hundred kilometres an hour.
+문구 | 카드에 짧은 문구를 썼다. | I wrote a short phrase on the card.
+권투 | 동생은 권투를 배운다. | My younger brother is learning boxing.
+끼니 | 바빠서 끼니를 걸렀어요. | I was so busy that I skipped a meal.
+멍하니 | 멍하니 창밖을 바라보았다. | I stared blankly out of the window.
+사후 | 화가는 사후에 유명해졌다. | The painter became famous after his death.
+시범 | 선생님이 먼저 시범을 보여 주셨다. | The teacher first showed us how to do it.
+원시 | 원시 시대 사람들은 동굴에서 살았다. | People in primitive times lived in caves.
+일원 | 나는 이 팀의 일원으로 일하고 있다. | I’m a member of this team too.
+자국#73908 | 선수들은 자국의 국기를 들고 있었다. | The players were holding the flags of their own countries.
+전형적 | 이건 전형적인 실수예요. | This is a typical mistake.
+학업 | 일 때문에 학업을 그만두었다. | I gave up my studies because of work.
+노사 | 노사가 드디어 합의했다. | Labour and management have finally agreed.
+무리#15325 | 사슴 무리가 길을 건넜다. | A herd of deer crossed the road.
+지지 | 많은 사람들이 그 후보를 지지한다. | Many people support that candidate.
+단번에 | 시험에 단번에 붙었어요. | I passed the exam at the first go.
+명상 | 매일 아침 명상을 해요. | I meditate every morning.
+물자 | 물자가 부족했다. | Supplies were short.
+북#59995 | 아이가 북을 치고 있어요. | The child is beating a drum.
+쑤시다 | 비가 오면 무릎이 쑤셔요. | My knees ache when it rains.
+원격 | 요즘은 원격으로 일하는 사람이 많다. | Many people work remotely these days.
+어미#70523 | 한국어 동사는 어미가 많다. | Korean verbs have many endings.
+자발적 | 학생들이 자발적으로 청소를 했다. | The students cleaned up of their own accord.
+재배 | 제주도에서는 귤을 재배한다. | They grow tangerines on Jeju Island.
+퀴즈 | 퀴즈를 하나 낼게요. | I’ll give you a quiz question.
+소장#81645 | 소장은 아주 길다. | The small intestine is very long.
+민속 | 민속 박물관에 가 봤어요? | Have you been to the folk museum?
+기기 | 전자 기기를 꺼 주세요. | Please switch off your electronic devices.
+구축 | 새로운 시스템을 구축했다. | We built a new system.
+기량 | 선수는 경기에서 기량을 다 보여 주었다. | The player showed all his skill in the match.
+독점 | 한 회사가 시장을 독점하고 있다. | One company has a monopoly on the market.
+소홀히 | 건강을 소홀히 하지 마세요. | Don’t neglect your health.
+들통 | 결국 거짓말이 들통이 났다. | The lie was found out.
+비단 | 이것은 비단 우리만의 문제가 아니다. | This is not merely our problem.
+빈부 | 빈부 격차가 커지고 있다. | The gap between rich and poor is growing.
+맞서다 | 우리 팀은 강한 팀에 맞서 잘 싸웠다. | Our team stood up well to a strong team.
+띠다 | 하늘이 붉은빛을 띠고 있다. | The sky has a reddish tint.
+드러내다 | 그는 자기 생각을 잘 드러내지 않는다. | He doesn’t often show what he thinks.
+규정 | 학교 규정을 지켜야 합니다. | You must follow the school rules.
+보상 | 회사는 피해자들에게 보상을 약속했다. | The company promised the victims compensation.
+널리 | 이 노래는 세계에 널리 알려져 있다. | This song is widely known around the world.
+밀리다#91205 | 길이 밀려서 늦었어요. | I was late because the traffic was backed up.
+뜨다#53949 | 국을 그릇에 떠 주세요. | Please ladle the soup into a bowl.
+당국 | 당국은 사고의 원인을 조사하고 있다. | The authorities are investigating the cause of the accident.
+영장 | 경찰은 영장을 가지고 집에 들어갔다. | The police entered the house with a warrant.
+일삼다 | 그는 거짓말을 일삼는다. | He makes a habit of lying.
+돌이키다 | 돌이켜 보면 그때가 제일 행복했다. | Looking back, I was happiest then.
+성#49057 | 이름과 나이, 성을 쓰세요. | Write your name, age and sex.
+헤치다 | 우리는 풀을 헤치고 앞으로 나아갔다. | We pushed through the grass and went on.
+공식적 | 정부가 공식적으로 발표했어요. | The government announced it officially.
+헐다 | 낡은 집을 헐고 새 집을 지었다. | They tore down the old house and built a new one.
+꺾이다 | 바람에 나뭇가지가 꺾였어요. | A branch was broken by the wind.
+재단 | 그 재단은 가난한 학생들을 돕는다. | That foundation helps poor students.
+물리다#56251 | 매일 라면만 먹으니까 물려요. | I eat ramen every day, so I’m fed up with it.
+끌어들이다 | 나를 그 일에 끌어들이지 마. | Don’t drag me into that.
+단서 | 경찰이 중요한 단서를 찾았다. | The police found an important clue.
+합동 | 두 학교가 합동으로 공연을 했다. | The two schools gave a joint performance.
+톡톡히 | 이번에 톡톡히 망신을 당했다. | This time I was thoroughly embarrassed.
+경과 | 수술 후 경과가 좋습니다. | She has been making good progress since the operation.
+모질다 | 그렇게 모진 말은 하지 마세요. | Don’t say such harsh things.
+행세 | 그는 부자 행세를 하고 다녔다. | He went around posing as a rich man.
+인지 | 그는 문제를 인지하지 못했다. | He wasn’t aware of the problem.
+본#60104 | 본 제품은 한국에서 만들었습니다. | This product was made in Korea.
+망#91110 | 전국에 철도 망이 있다. | There is a railway network across the country.
+다시다 | 아이가 케이크를 보고 입맛을 다셨다. | The child smacked her lips at the cake.
+경비#29827 | 우리 아파트는 밤에도 경비를 선다. | Our building has guards even at night.
+란 | 이름 란에 이름을 쓰세요. | Write your name in the name column.
+트다 | 겨울에는 입술이 잘 터요. | Lips chap easily in winter.
+때#74123 | 어릴 때 부산에 살았어요. | I lived in Busan when I was little.
+수#15617 | 학생 수가 많이 늘었어요. | The number of students has gone up a lot.
+정도#70876 | 한 시간 정도 걸려요. | It takes about an hour.
+속#71278 | 가방 속에 뭐가 있어요? | What is inside the bag?
+들다#57293 | 가방이 무거워서 못 들겠어요. | The bag is so heavy that I can’t lift it.
+꼭#48064 | 내일은 꼭 오세요. | Be sure to come tomorrow.
+그만 | 이제 그만 먹을래요. | I’ll stop eating now, that’s enough.
+타다#91122 | 고기가 다 탔어요. | The meat is all burnt.
+길이 | 다리의 길이가 얼마나 돼요? | What is the length of the bridge?
+차다#37233 | 형은 항상 시계를 차요. | My brother always wears a watch.
+매달 | 매달 책을 두 권씩 읽어요. | I read two books every month.
+튀기다 | 닭을 기름에 튀겨요. | I deep-fry the chicken in oil.
+수영복 | 바다에 가려고 수영복을 샀어요. | I bought a swimsuit to go to the sea.
+수도#64647 | 수도에서 물이 안 나와요. | No water is coming out of the tap.
+대다 | 손을 대지 마세요. | Please don’t touch it.
+인하다 | 비로 인해 경기가 취소됐어요. | The match was cancelled due to rain.
+쪽#71582 | 책 십 쪽을 펴세요. | Open your books at page ten.
+원#26713 | 종이에 원을 그려 보세요. | Draw a circle on the paper.
+대로#90416 | 대로에는 차가 많아요. | There are many cars on the main road.
+과정#23965 | 결과보다 과정이 더 중요해요. | The process matters more than the result.
+배다 | 옷에 고기 냄새가 뱄어요. | The smell of meat has soaked into my clothes.
+간#16203 | 국이 좀 싱거워서 간을 더 했어요. | The soup was a bit bland, so I added more seasoning.
+자#24755 | 자로 길이를 재 보세요. | Measure the length with a ruler.
+새다#16231 | 천장에서 물이 새요. | Water is leaking from the ceiling.
+관리#30355 | 건강 관리를 잘해야 해요. | You have to look after your health well.
+발전#67880 | 과학의 발전으로 생활이 편해졌어요. | Life has become easier with the development of science.
+빠지다#66637 | 요즘 머리가 많이 빠져요. | My hair falls out a lot these days.
+도로#14733 | 책을 도로 제자리에 놓으세요. | Put the book back in its place.
+공포#25282 | 아이는 공포에 떨고 있었어요. | The child was shaking with fear.
+게#15940 | 바닷가에서 작은 게를 잡았어요. | I caught a small crab on the beach.
+따르다#62077 | 컵에 물을 따라 주세요. | Please pour some water into the cup.
+시기#15959 | 지금은 아주 중요한 시기예요. | Now is a very important time.
+신세 | 그동안 신세를 많이 졌습니다. | I am much indebted to you for everything.
+봉사 | 주말마다 봉사 활동을 해요. | I do volunteer service every weekend.
+통#71293 | 물을 큰 통에 담았어요. | I put the water in a big container.
+들리다#49874 | 상자가 무거워서 잘 안 들려요. | The box is so heavy that it can hardly be lifted.
+인도#25013 | 자전거는 인도로 다니면 안 돼요. | Bicycles must not go on the pavement.
+대기#90413 | 환자들이 대기 중입니다. | The patients are waiting.
+사기 | 할머니가 사기를 당하셨어요. | My grandmother was the victim of fraud.
+계기 | 이 책을 계기로 한국에 관심이 생겼어요. | This book gave me the chance to get interested in Korea.
+의사#24079 | 저는 그만둘 의사가 없습니다. | I have no intention of quitting.
+정작 | 초대한 사람이 정작 안 왔어요. | The very person who invited us didn’t actually come.
+연#67624 | 이 공장은 연 만 대의 차를 만든다. | This factory makes ten thousand cars a year.
+전달 | 선물은 제가 전달을 할게요. | I’ll take care of passing on the present.
+대체 | 대체 무슨 일이에요? | What on earth is going on?
+의원#24095 | 국회 의원을 새로 뽑았어요. | We elected new members of parliament.
+부하 | 김 부장은 부하 직원에게 친절하다. | Mr Kim, the department head, is kind to his subordinates.
+장#73814 | 이 책은 모두 열 장으로 되어 있다. | This book is made up of ten chapters.
+어미#71194 | 어미 새가 새끼에게 먹이를 준다. | The mother bird feeds her young.
+협정 | 두 나라가 협정을 맺었다. | The two countries signed an agreement.
+수색 | 경찰이 산을 수색하기 시작했다. | The police began a search of the mountain.
+다지다 | 마늘을 잘게 다져 넣으세요. | Mince the garlic finely and put it in.
+교정 | 선생님이 발음 교정을 해 주셨어요. | The teacher gave me some correction on my pronunciation.
+개정 | 국회에서 법 개정을 논의했다. | Parliament discussed a revision of the law.
+솜 | 겨울 이불에는 솜이 들어 있어요. | There is cotton inside winter quilts.
+뚝뚝 | 눈물이 뚝뚝 떨어졌어요. | Tears fell drop by drop.
+삼각형 | 삼각형은 세 개의 각이 있다. | A triangle has three angles.
+절도 | 그는 절도 혐의로 체포됐다. | He was arrested on suspicion of theft.
+배상 | 회사는 피해자에게 배상을 했다. | The company paid compensation to the victims.
+개월 | 한국에 온 지 육 개월이 됐어요. | It has been six months since I came to Korea.
+멀리 | 집이 회사에서 멀리 있어요. | My home is far from the office.
+출근하다 | 아버지는 아침 일곱 시에 출근하세요. | My father leaves for work at seven in the morning.
+아르바이트 | 주말에 카페에서 아르바이트를 해요. | At weekends I do a part-time job at a café.
+저#71216 | 저, 길 좀 물어봐도 돼요? | Um, may I ask you the way?
+씨#65937 | 이 수박은 씨가 없어요. | This watermelon has no seeds.
+그대 | 그대를 처음 본 날을 기억해요. | I remember the day I first saw you.
+세월 | 세월이 정말 빨라요. | Time really flies.
+내놓다 | 쓰레기를 집 앞에 내놓았어요. | I put the rubbish out in front of the house.
+정치인 | 그 정치인은 거짓말을 많이 해요. | That politician tells a lot of lies.
+오해 | 그건 오해예요. | That is a misunderstanding.
+애쓰다 | 그는 울지 않으려고 애썼다. | He tried hard not to cry.
+도망 | 도둑이 도망을 갔어요. | The thief made his escape.
+어지럽다 | 갑자기 일어나면 어지러워요. | I get dizzy if I stand up suddenly.
+어색하다 | 처음 만난 자리라서 좀 어색했어요. | It was our first meeting, so it was a little awkward.
+중독 | 그는 게임 중독이에요. | He has a gaming addiction.
+이기적 | 그 사람은 너무 이기적이에요. | That person is too selfish.
+우울증 | 겨울이 되면 우울증이 심해져요. | My depression gets worse in winter.
+날로 | 환경 문제가 날로 심각해지고 있다. | Environmental problems are getting more serious day by day.
+유 | 그는 무에서 유를 만들었다. | He made something out of nothing.
+석 | 이사한 지 석 달이 됐어요. | It has been three months since I moved.
+관념 | 그는 시간 관념이 없다. | He has no notion of time.
+성능 | 이 카메라는 작지만 성능이 뛰어나다. | This camera is small, but its performance is excellent.

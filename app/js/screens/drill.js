@@ -42,7 +42,8 @@ function asCard(x, kind) {
   return {
     key: `vocab:${x.id}`,
     front: x.w,
-    plain: wordPlain(x),
+    // Two words may look the same (배, a ship and a pear): then the question says which.
+    plain: wordPlain(x) + (x.h ? `<span class="word-hint">${esc(x.h)}</span>` : ''),
     full: wordHTML(x),
     reading: x.r,
     speak: { w: x.w, r: x.r || x.w },

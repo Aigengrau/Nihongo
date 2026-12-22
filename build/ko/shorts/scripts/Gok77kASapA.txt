@@ -1,0 +1,61 @@
+# id: Gok77kASapA
+# lv: T4
+# title: Spicy egg and rice soup
+# topic: cooking
+
+{1:칼 없이} {2:가위만을 이용해서} {3:5분 만에} {4:만들 수 있는} {5:얼큰 계란국밥} {6:레시피} {7:알려 줄게}.
+{7:Here's} {6:a recipe} for {5:spicy egg and rice soup} you {4:can make} {3:in five minutes} {2:with only scissors}, {1:no knife}.
+
+{1:시작}.
+{1:Let's go}.
+
+{1:먼저} {2:냄비에} {3:식용유를} {4:살짝만} {5:둘러 준 다음}
+{1:First}, {5:pour} {4:just a little} {3:oil} {2:into the pot},
+
+{1:가위로} {2:대파를} {3:송송 썰어서} {4:넣어 줘}.
+{3:snip} {2:a spring onion} {1:with scissors} {3:into thin rings} and {4:put it in}.
+
+{1:이거} {2:내가} {3:퇴근하고} {4:자주 해 먹는 거라} {5:무조건 믿고 따라 하면 된단다}.
+{1:This} is something {2:I} {4:make all the time} {3:after work}, so {5:just trust me and follow along}.
+
+{1:그리고} {2:고춧가루와} {3:다진 마늘을} {4:넣고} {5:약불에서} {6:천천히} {7:볶아 줄 거야}.
+{1:Then} {4:add} {2:chilli powder and} {3:crushed garlic} and {7:fry} them {6:slowly} {5:over a low heat}.
+
+{1:형}, {2:더 볶다간} {3:탈 것 같은데요}.
+{1:Bro}, {2:fry it any more} and {3:it'll burn}.
+
+{1:지금이야}.
+{1:Now!}
+
+{1:물을} {2:부어 준 다음} {3:표고버섯} {4:세 개 정도를} {5:잘라서} {6:넣어 줘}.
+{2:Pour in} {1:water}, then {5:cut up} {4:about three} {3:shiitake mushrooms} and {6:add them}.
+
+{1:그리고} {2:소고기 다시다와} {3:국간장}, {4:불리지 않은} {5:마른 당면을} {6:넣고} {7:끓여 줄 거야}.
+{1:Then} {6:add} {2:beef stock powder}, {3:soup soy sauce} and {5:dry glass noodles}, {4:not soaked}, and {7:let it boil}.
+
+{1:형}, {2:이러면} {3:당면이} {4:안 익는 거 아닌가요}?
+{1:Bro}, {4:won't} {3:the noodles} {4:stay hard} {2:like this}?
+
+{1:이걸} {2:또 언제} {3:불리고 있니}.
+{2:Who has time} {3:to soak} {1:them}?
+
+{1:5분만} {2:끓여 주면} {3:꼬들꼬들하게} {4:잘 익는단다}.
+{2:Boil} them {1:for just five minutes} and they {4:cook} {3:nicely chewy}.
+
+{1:마지막으로} {2:계란 세 개를} {3:풀어서} {4:부어 준 다음}
+{1:Finally}, {3:beat} {2:three eggs} and {4:pour them in},
+
+{1:취향껏} {2:청양고추와} {3:후추} {4:뿌려 주면} {5:얼큰 계란국밥} {6:끝}.
+{4:sprinkle on} {2:hot green chilli and} {3:pepper} {1:to taste}, and {6:that's} your {5:spicy egg and rice soup}.
+
+{1:이건} {2:몇 인분인가요}?
+{2:How many people} {1:is this} {2:for}?
+
+{1:여기에} {2:밥 한 공기} {3:말아서} {4:소주 한 병이랑} {5:같이 먹으면}
+{3:Put} {2:a bowl of rice} {1:in it} and {5:have it with} {4:a bottle of soju},
+
+{1:혼자서} {2:배부르게} {3:먹기} {4:딱 좋단다}.
+and it's {4:just right} {1:for one} {3:to eat} {2:their fill}.
+
+{1:뚝딱}.
+{1:Done!}

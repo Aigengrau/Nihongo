@@ -1,0 +1,12 @@
+Where the Korean build's raw files come from. They go to build/cache/raw/ko/ (git-ignored).
+
+krdict/*.xml         https://raw.githubusercontent.com/spellcheck-ko/korean-dict-nikl-krdict/HEAD/ (a copy of the
+                     official export of https://krdict.korean.go.kr)                                                CC BY-SA 2.0 KR
+                     The text only. The dictionary's voice recordings and pictures are not under that licence: never copy or play them.
+                     fetch/krdict.py turns the files into build/cache/ko/krdict.jsonl
+wikt-ko.jsonl.gz     https://kaikki.org/dictionary/Korean/kaikki.org-dictionary-Korean.jsonl.gz                      CC BY-SA 4.0
+small_ko.msgpack.gz  https://raw.githubusercontent.com/rspeer/wordfreq/master/wordfreq/data/small_ko.msgpack.gz      CC BY-SA 4.0
+os2018_ko_50k.txt    https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/ko/ko_50k.txt   CC BY-SA 4.0
+kor_sentences.tsv.bz2, kor-eng_links.tsv.bz2   https://downloads.tatoeba.org/exports/per_language/kor/               CC BY 2.0 FR
+                     (the English side is raw/ar/eng_sentences.tsv.bz2, shared with Arabic) -> fetch/tatoeba.py
+commons.json         fetch/commons.py                                                                                each file its own, CC BY-SA or freer

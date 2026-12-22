@@ -1,0 +1,74 @@
+@ ko-noisy-neighbour | 윗집 사람 | T3 | Neighbours
+밤마다 윗집에서 이상한 소리가 들렸다. | Every night a strange noise came from the flat upstairs.
+쿵, 쿵, 쿵. 열한 시만 되면 소리가 시작됐다. | Thump, thump, thump. It started at eleven on the dot.
+나는 시험공부를 해야 해서 화가 났다. | I had to study for an exam, so I was angry.
+그래서 메모를 써서 윗집 문에 붙였다. | So I wrote a note and stuck it on the door upstairs.
+“밤에는 조용히 해 주시면 고맙겠습니다.” | “I would be grateful if you could be quiet at night.”
+다음 날 아침, 우리 집 문 앞에 작은 상자가 있었다. | The next morning there was a small box in front of my door.
+상자 안에는 떡과 편지가 들어 있었다. | In the box were rice cakes and a letter.
+“죄송합니다. 다리를 다쳐서 밤에 걷기 연습을 하고 있었어요.” | “I’m sorry. I hurt my leg, and I was practising walking at night.”
+나는 갑자기 부끄러워졌다. | I suddenly felt ashamed.
+그날 저녁에 과일을 사 가지고 윗집에 올라갔다. | That evening I bought some fruit and went upstairs.
+이제 우리는 저녁마다 공원에서 같이 걷는다. | Now we walk together in the park every evening.
+밤에는 아주 조용하다. | The nights are very quiet.
+@ ko-same-suitcase | 바뀐 가방 | T3 | Travel
+부산에 도착하자마자 나는 가방을 찾아서 호텔로 갔다. | As soon as I arrived in Busan I collected my suitcase and went to the hotel.
+그런데 가방을 열어 보고 깜짝 놀랐다. | But when I opened it I got a shock.
+안에는 내 옷 대신 아기 옷과 장난감이 가득했다. | Instead of my clothes it was full of baby clothes and toys.
+다른 사람의 가방을 잘못 가져온 것이었다. | I had taken someone else’s suitcase by mistake.
+가방에 전화번호가 있어서 바로 전화를 걸었다. | There was a phone number on it, so I called at once.
+“여보세요? 제가 가방을 잘못 가지고 온 것 같아요.” | “Hello? I think I’ve taken your suitcase by mistake.”
+“정말요? 아기가 인형이 없어서 계속 울고 있어요!” | “Really? The baby has been crying and crying without her doll!”
+나는 택시를 타고 그 사람이 있는 곳으로 갔다. | I took a taxi to where they were.
+아기는 인형을 보자마자 울음을 그쳤다. | The baby stopped crying the moment she saw the doll.
+아기 엄마는 고맙다고 하면서 저녁을 사 주셨다. | The baby’s mother thanked me and bought me dinner.
+그 후로 나는 내 가방에 빨간 리본을 달고 다닌다. | Since then I have travelled with a red ribbon on my suitcase.
+@ ko-kimchi-day | 김장하는 날 | T3 | Food
+십일월이 되면 할머니 댁에 온 가족이 모인다. | In November the whole family gathers at my grandmother’s house.
+겨울 동안 먹을 김치를 함께 담그는 날이다. | It is the day we make the kimchi we will eat all winter.
+이렇게 많은 김치를 한꺼번에 담그는 것을 ‘김장’이라고 한다. | Making so much kimchi all at once is called “gimjang”.
+올해는 배추를 백 포기나 샀다. | This year we bought a hundred cabbages.
+나는 배추를 씻는 일을 맡았는데 물이 너무 차가웠다. | My job was washing the cabbages, but the water was terribly cold.
+삼촌은 무를 썰고, 어머니와 이모는 양념을 만드셨다. | My uncle sliced radishes, and my mother and aunt made the seasoning.
+할머니는 소금을 얼마나 넣는지 절대로 재지 않으신다. | My grandmother never measures how much salt she puts in.
+“할머니, 얼마나 넣어야 해요?” 하고 내가 물었다. | “Grandma, how much should I put in?” I asked.
+“맛있을 만큼 넣으면 돼.” | “As much as makes it taste good.”
+일이 끝난 후에 우리는 갓 담근 김치와 삶은 고기를 먹었다. | When the work was done we ate fresh kimchi with boiled pork.
+허리는 아팠지만 그 맛은 잊을 수가 없다. | My back hurt, but I can’t forget that taste.
+@ ko-lift-interview | 엘리베이터 면접 | T4 | Work
+지훈이는 가고 싶던 회사의 면접을 앞두고 있었다. | Jihun was about to have an interview at the company he had always wanted to join.
+늦을까 봐 한 시간이나 일찍 집을 나섰다. | Afraid of being late, he left home a whole hour early.
+그런데 엘리베이터가 칠 층에서 갑자기 멈춰 버렸다. | But the lift suddenly stopped at the seventh floor.
+안에는 지훈이와 청소 도구를 든 아주머니 한 분뿐이었다. | Inside were only Jihun and a woman carrying cleaning things.
+아주머니는 얼굴이 하얘지더니 숨을 잘 쉬지 못했다. | The woman turned pale and had trouble breathing.
+지훈이는 비상 버튼을 누르고 아주머니 옆에 앉았다. | Jihun pressed the emergency button and sat down beside her.
+“천천히 숨을 쉬세요. 제가 재미있는 얘기를 해 드릴게요.” | “Breathe slowly. I’ll tell you something funny.”
+그는 자기가 실수했던 이야기를 하나씩 들려주었다. | He told her, one after another, stories of his own mistakes.
+이십 분 후에 문이 열렸을 때 아주머니는 웃고 있었다. | When the door opened twenty minutes later, she was laughing.
+면접실에 들어간 지훈이는 깜짝 놀랐다. | When Jihun walked into the interview room he was astonished.
+그 아주머니가 사장 자리에 앉아 있었기 때문이다. | It was because that same woman was sitting in the president’s seat.
+“저는 매달 하루씩 청소를 해요. 면접은 아까 끝났습니다.” | “I spend one day a month cleaning. Your interview is already over.”
+@ ko-phone-free | 휴대폰 없는 하루 | T4 | Modern life
+나는 하루에 여섯 시간이나 휴대폰을 본다는 사실을 알게 되었다. | I found out that I look at my phone for six whole hours a day.
+그래서 일요일 하루만이라도 휴대폰 없이 지내 보기로 했다. | So I decided to try living without it, if only for one Sunday.
+아침에 눈을 뜨자마자 손이 저절로 휴대폰을 찾았다. | The moment I opened my eyes my hand went looking for it by itself.
+할 수 없이 일어나서 창문을 열었더니 새소리가 들렸다. | I had no choice but to get up, and when I opened the window I heard birds.
+지도가 없어서 길을 잃을 뻔했지만 사람들에게 물어보았다. | Without a map I almost got lost, but I asked people.
+한 할아버지는 길뿐만 아니라 맛있는 국숫집도 알려 주셨다. | One old man told me not only the way but also a good noodle place.
+음식 사진을 찍는 대신 천천히 맛을 보았다. | Instead of taking a photo of the food I tasted it slowly.
+오후에는 오래전에 사 두고 읽지 않은 책을 다 읽었다. | In the afternoon I finished a book I had bought long ago and never read.
+밤이 되어 휴대폰을 켜 보니 메시지가 쉰 개나 와 있었다. | At night I turned my phone on, and there were fifty messages.
+그런데 그중에 급한 것은 하나도 없었다. | But not one of them was urgent.
+다음 주 일요일에도 휴대폰을 꺼 두려고 한다. | I’m planning to leave it off next Sunday as well.
+@ ko-haenyeo | 바다의 할머니 | T4 | People
+제주도에는 바닷속에 들어가 일하는 여자들이 있다. | On Jeju Island there are women who work under the sea.
+사람들은 그들을 ‘해녀’라고 부른다. | People call them “haenyeo”, sea women.
+해녀들은 산소통도 없이 깊은 바다로 들어간다. | They go down into deep water without even an oxygen tank.
+올해 일흔여덟인 순자 할머니도 그중 한 분이다. | Sunja, who is seventy-eight this year, is one of them.
+“열다섯 살 때부터 했으니까 벌써 육십 년이 넘었지.” | “I started at fifteen, so it’s already been more than sixty years.”
+물 위로 올라올 때 해녀들은 휘파람 같은 소리를 낸다. | When they come up, the sea women make a sound like a whistle.
+오래 참았던 숨을 내쉬는 소리이다. | It is the sound of letting out a long-held breath.
+“욕심을 부리면 안 돼. 숨이 남아 있을 때 올라와야지.” | “You mustn’t be greedy. You have to come up while you still have breath.”
+전복이 눈앞에 보여도 숨이 모자라면 포기해야 한다. | Even if an abalone is right in front of you, you must give it up if you are short of breath.
+젊은 해녀가 점점 줄어들어서 할머니는 걱정이 많다. | There are fewer and fewer young sea women, and she worries a great deal.
+그래도 내일 날씨가 좋으면 또 바다에 나갈 거라고 하셨다. | Even so, she said that if the weather is good tomorrow she will go out to sea again.

@@ -1,0 +1,750 @@
+# word|meaning|part (none = noun) — TOPIK 1 in teaching order
+## Greetings
+0 | 안녕하세요 | hello; how are you? (polite) | phrase
+17298 | 안녕 | hi; bye (to a friend) | interjection
+17294 | 네 | yes; I see | interjection
+73966 | 예 | yes (formal) | interjection
+17189 | 아니요 | no | interjection
+0 | 감사합니다 | thank you (formal) | phrase
+20041 | 고맙다 | to be thankful; thanks | adjective
+91763 | 죄송하다 | to be sorry (respectful) | adjective
+67883 | 미안하다 | to be sorry | adjective
+60097 | 괜찮다 | to be OK; fine; no problem | adjective
+28415 | 안녕히 | well, in peace (안녕히 가세요: goodbye) | adverb
+17866 | 여보세요 | hello (on the phone); excuse me | interjection
+70861 | 반갑다 | to be glad (to meet) | adjective
+71692 | 이름 | name | noun
+58145 | 씨 | Mr., Ms. (after a name) | counter
+17170 | 처음 | the first time; at first | noun
+67026 | 어서 | quickly; please, go ahead | adverb
+72137 | 축하 | congratulations | noun
+15619 | 수고 | hard work, trouble (taken for someone) | noun
+## People
+60931 | 나 | I, me | pronoun
+44506 | 저 | I, me (humble) | pronoun
+17182 | 우리 | we, us; our | pronoun
+64390 | 너 | you (to a friend) | pronoun
+71231 | 저희 | we; our (humble) | pronoun
+61180 | 너희 | you all (to friends) | pronoun
+41385 | 내 | I (before 가); my | pronoun
+75821 | 제 | I (before 가); my (humble) | pronoun
+36246 | 그녀 | she, her (written) | pronoun
+28028 | 여러분 | everyone, all of you | pronoun
+62078 | 누구 | who | pronoun
+58161 | 사람 | person; people | noun
+27780 | 분 | person (respectful) | counter
+70812 | 명 | (counts people) | counter
+29742 | 친구 | friend | noun
+60865 | 남자 | man | noun
+27369 | 여자 | woman | noun
+62843 | 아이 | child | noun
+73967 | 애 | kid, child | noun
+20235 | 아기 | baby | noun
+72574 | 어른 | adult, grown-up | noun
+28394 | 남 | other people, someone else | noun
+71279 | 손님 | guest; customer | noun
+71152 | 이분 | this person (respectful) | pronoun
+## Family
+44487 | 가족 | family | noun
+62272 | 부모님 | parents | noun
+71343 | 아버지 | father | noun
+74361 | 어머니 | mother | noun
+26148 | 아빠 | dad | noun
+67098 | 엄마 | mom | noun
+20240 | 아들 | son | noun
+30210 | 딸 | daughter | noun
+20286 | 형 | older brother (of a man) | noun
+68006 | 오빠 | older brother (of a woman) | noun
+32205 | 누나 | older sister (of a man) | noun
+31971 | 언니 | older sister (of a woman) | noun
+70748 | 동생 | younger brother or sister | noun
+73223 | 형제 | brothers; brothers and sisters | noun
+74121 | 할아버지 | grandfather | noun
+27375 | 할머니 | grandmother | noun
+31919 | 남편 | husband | noun
+30196 | 아내 | wife | noun
+32206 | 부부 | married couple | noun
+26237 | 아저씨 | sir, mister; middle-aged man | noun
+89820 | 아주머니 | ma’am; middle-aged woman | noun
+72485 | 아줌마 | ma’am, middle-aged woman (blunter) | noun
+## This and that
+71687 | 이 | this | determiner
+43883 | 그 | that (near you, or already mentioned) | determiner
+71215 | 저 | that (over there) | determiner
+44878 | 이것 | this, this thing | pronoun
+31953 | 그것 | that, that thing; it | pronoun
+31952 | 저것 | that thing over there | pronoun
+71128 | 이거 | this (spoken) | pronoun
+62251 | 그거 | that; it (spoken) | pronoun
+29739 | 저거 | that over there (spoken) | pronoun
+62835 | 것 | thing; (the one, the fact) that … | counter
+62331 | 거 | thing; (the one) that … (spoken) | counter
+17199 | 무엇 | what | pronoun
+84991 | 뭐 | what (spoken); something | pronoun
+66237 | 무슨 | what (kind of) | determiner
+17185 | 어떤 | what kind of; some, a certain | determiner
+62822 | 어느 | which | determiner
+64530 | 다른 | other, another | determiner
+17863 | 여기 | here | pronoun
+62258 | 거기 | there | pronoun
+71218 | 저기 | over there | pronoun
+60319 | 어디 | where | pronoun
+71694 | 이쪽 | this way; this side | pronoun
+17206 | 그쪽 | that way; that side; you | pronoun
+75761 | 저쪽 | over there; that side | pronoun
+18661 | 곳 | place, spot | noun
+## Be, have, do
+68797 | 있다 | to be there is; to have; to be (somewhere) | adjective
+89917 | 없다 | to be there is not; not to have | adjective
+26878 | 아니다 | to be not to be | adjective
+73277 | 하다 | to do | verb
+89858 | 되다 | to become; to be all right, to work | verb
+62076 | 같다 | to be the same; to seem (것 같다) | adjective
+27500 | 가다 | to go | verb
+69514 | 오다 | to come | verb
+61190 | 보다 | to see; to look at; to watch | verb
+58272 | 먹다 | to eat | verb
+64682 | 마시다 | to drink | verb
+69511 | 자다 | to sleep | verb
+71696 | 일어나다 | to get up; to happen | verb
+71463 | 앉다 | to sit down | verb
+68756 | 서다 | to stand; to stop | verb
+69579 | 살다 | to live | verb
+89445 | 알다 | to know | verb
+29712 | 모르다 | not to know | verb
+66591 | 만나다 | to meet | verb
+62103 | 말하다 | to speak, to say | verb
+17179 | 이야기하다 | to talk, to tell | verb
+74104 | 듣다 | to listen; to hear | verb
+68752 | 읽다 | to read | verb
+65172 | 쓰다 | to write | verb
+71285 | 쓰다 | to use | verb
+65173 | 쓰다 | to wear (on the head or face) | verb
+82136 | 주다 | to give | verb
+66636 | 받다 | to receive, to get | verb
+49419 | 사다 | to buy | verb
+71482 | 팔다 | to sell | verb
+62088 | 배우다 | to learn | verb
+62255 | 가르치다 | to teach; to tell (how, where) | verb
+23394 | 공부하다 | to study | verb
+57309 | 일하다 | to work | verb
+71280 | 쉬다 | to rest, to take a break | verb
+88353 | 놀다 | to play, to hang out | verb
+27929 | 좋아하다 | to like | verb
+64963 | 싫어하다 | to dislike | verb
+62743 | 사랑하다 | to love | verb
+62264 | 기다리다 | to wait | verb
+57320 | 찾다 | to look for; to find | verb
+66567 | 시작하다 | to start | verb
+34734 | 끝나다 | to end, to be over | verb
+66574 | 열다 | to open | verb
+57289 | 닫다 | to close | verb
+17160 | 타다 | to ride, to take (a bus), to get on | verb
+73353 | 내리다 | to get off; to go down, to fall (rain) | verb
+29667 | 걷다 | to walk | verb
+67877 | 들어가다 | to go in | verb
+74105 | 들어오다 | to come in | verb
+71456 | 나가다 | to go out | verb
+62233 | 나오다 | to come out; to appear | verb
+29702 | 다니다 | to go regularly (to work, to school) | verb
+60317 | 만들다 | to make | verb
+17174 | 입다 | to put on, to wear (clothes) | verb
+17192 | 신다 | to put on, to wear (shoes, socks) | verb
+58494 | 벗다 | to take off (clothes) | verb
+17191 | 씻다 | to wash | verb
+71461 | 웃다 | to laugh, to smile | verb
+69523 | 울다 | to cry | verb
+69471 | 묻다 | to ask | verb
+85938 | 대답하다 | to answer | verb
+66376 | 생각하다 | to think | verb
+57304 | 부르다 | to call; to sing | verb
+17203 | 돕다 | to help | verb
+70847 | 전화하다 | to phone | verb
+69522 | 운동하다 | to exercise, to work out | verb
+9471 | 요리하다 | to cook | verb
+32790 | 청소하다 | to clean (a room) | verb
+30209 | 여행하다 | to travel | verb
+17314 | 결혼하다 | to marry, to get married | verb
+69570 | 원하다 | to want | verb
+89906 | 내다 | to pay; to hand in; to put out | verb
+64509 | 넣다 | to put in | verb
+89534 | 놓다 | to put, to set down | verb
+65234 | 가지다 | to have; to take, to hold | verb
+53818 | 가져오다 | to bring | verb
+53811 | 가져가다 | to take along, to take away | verb
+17198 | 바꾸다 | to change; to exchange | verb
+70067 | 잊다 | to forget | verb
+66375 | 보내다 | to send; to spend (time) | verb
+17173 | 지내다 | to be, to get along; to spend time | verb
+17749 | 계시다 | to be, to stay (respectful) | verb
+61168 | 드리다 | to give (humble) | verb
+## What it is like
+79033 | 좋다 | to be good; to be liked | adjective
+26816 | 나쁘다 | to be bad | adjective
+57271 | 싫다 | to be unpleasant; not to like | adjective
+66586 | 크다 | to be big; tall | adjective
+69513 | 작다 | to be small; short | adjective
+69295 | 많다 | to be many, much; there are a lot | adjective
+62051 | 적다 | to be few, little | adjective
+26808 | 길다 | to be long | adjective
+71363 | 짧다 | to be short (in length) | adjective
+64523 | 높다 | to be high | adjective
+58155 | 낮다 | to be low | adjective
+17884 | 새 | new | determiner
+89697 | 예쁘다 | to be pretty | adjective
+38323 | 귀엽다 | to be cute | adjective
+71290 | 아름답다 | to be beautiful | adjective
+15989 | 멋있다 | to be cool, stylish, great | adjective
+70811 | 맛있다 | to be delicious | adjective
+29721 | 맛없다 | to taste bad | adjective
+71212 | 재미있다 | to be fun, interesting | adjective
+57315 | 재미없다 | to be boring | adjective
+66314 | 쉽다 | to be easy | adjective
+62232 | 어렵다 | to be difficult | adjective
+29718 | 싸다 | to be cheap | adjective
+66318 | 비싸다 | to be expensive | adjective
+44484 | 덥다 | to be hot (weather) | adjective
+72146 | 춥다 | to be cold (weather) | adjective
+57297 | 따뜻하다 | to be warm | adjective
+71281 | 시원하다 | to be cool, refreshing | adjective
+66027 | 뜨겁다 | to be hot (to the touch) | adjective
+71730 | 차갑다 | to be cold (to the touch) | adjective
+65200 | 가깝다 | to be near | adjective
+26833 | 멀다 | to be far | adjective
+68755 | 빠르다 | to be fast | adjective
+23143 | 느리다 | to be slow | adjective
+66248 | 바쁘다 | to be busy | adjective
+62239 | 아프다 | to hurt; to be ill | adjective
+29316 | 배고프다 | to be hungry | adjective
+26311 | 부르다 | to be full (배가 부르다) | adjective
+60291 | 피곤하다 | to be tired | adjective
+91737 | 힘들다 | to be hard, tiring | adjective
+40078 | 기쁘다 | to be glad, happy | adjective
+72481 | 행복하다 | to be happy | adjective
+65103 | 슬프다 | to be sad | adjective
+55637 | 무섭다 | to be scary; to be scared | adjective
+26824 | 다르다 | to be different | adjective
+65864 | 비슷하다 | to be similar | adjective
+60323 | 깨끗하다 | to be clean | adjective
+47384 | 더럽다 | to be dirty | adjective
+58167 | 조용하다 | to be quiet | adjective
+15961 | 시끄럽다 | to be noisy | adjective
+58159 | 무겁다 | to be heavy | adjective
+26788 | 가볍다 | to be light (not heavy) | adjective
+75773 | 젊다 | to be young | adjective
+91873 | 중요하다 | to be important | adjective
+46945 | 필요하다 | to be needed; to need | adjective
+72157 | 친절하다 | to be kind, friendly | adjective
+29716 | 유명하다 | to be famous | adjective
+17317 | 건강하다 | to be healthy | adjective
+71334 | 편하다 | to be comfortable, easy | adjective
+70801 | 똑같다 | to be exactly the same | adjective
+74131 | 맵다 | to be spicy | adjective
+71578 | 짜다 | to be salty | adjective
+62741 | 달다 | to be sweet | adjective
+70482 | 어떻다 | to be how (어때요? how is it?) | adjective
+71157 | 이렇다 | to be like this | adjective
+61178 | 그렇다 | to be so, to be like that | adjective
+71226 | 저렇다 | to be like that (over there) | adjective
+## Little words
+71372 | 안 | not | adverb
+17254 | 못 | cannot, not (able to) | adverb
+58939 | 잘 | well; often | adverb
+70073 | 잘하다 | to do well, to be good at | verb
+91168 | 못하다 | cannot do, to be bad at | verb
+72484 | 아주 | very | adverb
+28183 | 너무 | too; so, very | adverb
+61510 | 매우 | very (written) | adverb
+61174 | 정말 | really; truth | adverb
+71539 | 진짜 | really; the real thing | adverb
+71761 | 참 | really, truly | adverb
+75798 | 좀 | a little; please (softens a request) | adverb
+61177 | 조금 | a little | adverb
+66030 | 많이 | a lot, much | adverb
+26829 | 더 | more | adverb
+58176 | 다 | all, everything | adverb
+28135 | 모두 | all, everyone | adverb
+51887 | 또 | again; also | adverb
+62539 | 다시 | again | adverb
+26799 | 같이 | together | adverb
+72465 | 함께 | together (a little more formal) | adverb
+57305 | 빨리 | quickly, fast | adverb
+26902 | 천천히 | slowly | adverb
+26226 | 일찍 | early | adverb
+71199 | 자주 | often | adverb
+65204 | 가끔 | sometimes | adverb
+83162 | 항상 | always | adverb
+65572 | 보통 | usually; ordinary | adverb
+71254 | 아직 | still; (not) yet | adverb
+58977 | 벌써 | already | adverb
+26802 | 곧 | soon | adverb
+54840 | 먼저 | first, before the others | adverb
+30208 | 혼자 | alone, by oneself | adverb
+92032 | 제일 | the most; number one | adverb
+26795 | 가장 | the most (written) | adverb
+60090 | 거의 | almost | adverb
+71248 | 아마 | probably, maybe | adverb
+67848 | 왜 | why | adverb
+0 | 어떻게 | how | adverb
+0 | 이렇게 | like this, this way | adverb
+0 | 그렇게 | like that, so | adverb
+17856 | 언제 | when | adverb
+67316 | 얼마나 | how much, how (long, far …) | adverb
+62240 | 그리고 | and; and then | adverb
+70717 | 그런데 | but, by the way | adverb
+61169 | 그래서 | so, that is why | adverb
+58276 | 그러면 | then, if so | adverb
+60346 | 그럼 | then, in that case | adverb
+72412 | 하지만 | but, however | adverb
+70718 | 그렇지만 | but, even so | adverb
+70813 | 모든 | every, all | determiner
+17300 | 여러 | several, many | determiner
+## Numbers
+20283 | 하나 | one | number
+34869 | 둘 | two | number
+29602 | 셋 | three | number
+34873 | 넷 | four | number
+58111 | 다섯 | five | number
+29614 | 여섯 | six | number
+70778 | 일곱 | seven | number
+17284 | 여덟 | eight | number
+29609 | 아홉 | nine | number
+67805 | 열 | ten | number
+93505 | 스물 | twenty | number
+31570 | 서른 | thirty | number
+73278 | 한 | one (before a counter) | determiner
+71458 | 두 | two (before a counter) | determiner
+17194 | 세 | three (before a counter) | determiner
+64556 | 네 | four (before a counter) | determiner
+17822 | 스무 | twenty (before a counter) | determiner
+31523 | 일 | one (Chinese set) | number
+71125 | 이 | two (Chinese set) | number
+61854 | 삼 | three (Chinese set) | number
+58114 | 사 | four (Chinese set) | number
+31635 | 오 | five (Chinese set) | number
+70820 | 육 | six (Chinese set) | number
+71470 | 칠 | seven (Chinese set) | number
+31598 | 팔 | eight (Chinese set) | number
+34882 | 구 | nine (Chinese set) | number
+28847 | 십 | ten (Chinese set) | number
+31648 | 이십 | twenty (Chinese set) | number
+61994 | 삼십 | thirty (Chinese set) | number
+36019 | 백 | hundred | number
+17167 | 천 | thousand | number
+64558 | 만 | ten thousand | number
+21845 | 영 | zero | noun
+66235 | 몇 | how many; a few | number
+29750 | 얼마 | how much (money) | noun
+22784 | 개 | (counts things) | counter
+62537 | 권 | (counts books) | counter
+51771 | 마리 | (counts animals) | counter
+29607 | 장 | (counts sheets, tickets, photos) | counter
+17371 | 잔 | cup, glass (of) | noun
+62777 | 병 | bottle | noun
+26846 | 번 | time (once, twice); number | counter
+59074 | 번째 | (the first, second …) | counter
+67887 | 살 | years old | counter
+20264 | 층 | floor, storey | noun
+31457 | 번호 | number (of a phone, a room) | noun
+65425 | 숫자 | number, digit | noun
+## Time
+62841 | 시간 | time; hour | noun
+65108 | 시 | o’clock | counter
+70891 | 분 | minute | counter
+57623 | 반 | half | noun
+62522 | 지금 | now | noun
+68206 | 오늘 | today | noun
+30194 | 내일 | tomorrow | noun
+67075 | 어제 | yesterday | noun
+16134 | 모레 | the day after tomorrow | noun
+62254 | 날 | day | noun
+58104 | 매일 | every day | noun
+27368 | 아침 | morning; breakfast | noun
+70868 | 점심 | lunch; noon | noun
+71220 | 저녁 | evening; dinner | noun
+74178 | 밤 | night | noun
+64497 | 낮 | daytime | noun
+20246 | 오전 | morning, a.m. | noun
+67457 | 오후 | afternoon, p.m. | noun
+19548 | 주말 | weekend | noun
+26897 | 주 | week | noun
+30189 | 일주일 | one week | noun
+70069 | 월요일 | Monday | noun
+73231 | 화요일 | Tuesday | noun
+28236 | 수요일 | Wednesday | noun
+55874 | 목요일 | Thursday | noun
+17289 | 금요일 | Friday | noun
+30214 | 토요일 | Saturday | noun
+30198 | 일요일 | Sunday | noun
+67865 | 요일 | day of the week | noun
+69602 | 월 | month (of the year) | noun
+89863 | 일 | day (of the month) | counter
+62266 | 달 | month; moon | noun
+17304 | 개월 | (counts months) | counter
+26823 | 년 | year | counter
+67842 | 올해 | this year | noun
+30184 | 작년 | last year | noun
+64517 | 내년 | next year | noun
+58105 | 지난주 | last week | noun
+26900 | 지난달 | last month | noun
+29737 | 이번 | this (time, week …) | noun
+64531 | 다음 | next | noun
+71316 | 지난번 | last time | noun
+63220 | 생일 | birthday | noun
+60486 | 나이 | age | noun
+58157 | 날짜 | date | noun
+74123 | 때 | time, moment (when) | noun
+17301 | 전 | before, ago | noun
+62885 | 후 | after, later | noun
+24813 | 이따가 | a little later | adverb
+57833 | 방금 | just now | adverb
+20250 | 요즘 | these days | noun
+70749 | 동안 | during, for (a time) | noun
+26894 | 일월 | January | noun
+26893 | 이월 | February | noun
+61884 | 삼월 | March | noun
+20228 | 사월 | April | noun
+62516 | 오월 | May | noun
+70633 | 유월 | June | noun
+30186 | 칠월 | July | noun
+30188 | 팔월 | August | noun
+20190 | 구월 | September | noun
+65299 | 시월 | October | noun
+57272 | 십일월 | November | noun
+27764 | 십이월 | December | noun
+## Weather and seasons
+60630 | 날씨 | weather | noun
+20219 | 봄 | spring | noun
+67701 | 여름 | summer | noun
+32204 | 가을 | autumn, fall | noun
+64367 | 겨울 | winter | noun
+36681 | 비 | rain | noun
+20198 | 눈 | snow | noun
+85627 | 바람 | wind | noun
+64487 | 구름 | cloud | noun
+20311 | 하늘 | sky | noun
+72468 | 해 | sun | noun
+66031 | 맑다 | to be clear, sunny | adjective
+89184 | 흐리다 | to be cloudy | adjective
+71103 | 우산 | umbrella | noun
+## Places
+71358 | 집 | house, home | noun
+73276 | 학교 | school | noun
+64472 | 교실 | classroom | noun
+66319 | 대학교 | university | noun
+31668 | 회사 | company, office | noun
+61202 | 사무실 | office | noun
+62271 | 병원 | hospital, doctor’s | noun
+28647 | 약국 | pharmacy | noun
+71109 | 은행 | bank | noun
+31486 | 우체국 | post office | noun
+17193 | 시장 | market | noun
+17287 | 가게 | shop, store | noun
+26844 | 백화점 | department store | noun
+82055 | 편의점 | convenience store | noun
+62509 | 슈퍼마켓 | supermarket | noun
+24163 | 서점 | bookshop | noun
+40295 | 도서관 | library | noun
+36693 | 식당 | restaurant | noun
+72162 | 카페 | café | noun
+83150 | 커피숍 | coffee shop | noun
+31667 | 극장 | theatre; cinema | noun
+14113 | 영화관 | cinema | noun
+31849 | 공원 | park | noun
+30215 | 호텔 | hotel | noun
+25620 | 공항 | airport | noun
+70724 | 역 | station | noun
+77822 | 지하철역 | underground station | noun
+62519 | 정류장 | (bus) stop | noun
+30211 | 화장실 | toilet, bathroom | noun
+29724 | 방 | room | noun
+62273 | 부엌 | kitchen | noun
+66304 | 거실 | living room | noun
+28029 | 건물 | building | noun
+29610 | 아파트 | flat, apartment | noun
+59251 | 길 | street, road; way | noun
+20187 | 거리 | street | noun
+70743 | 도시 | city | noun
+62488 | 시골 | countryside | noun
+29699 | 나라 | country | noun
+70029 | 한국 | Korea | noun
+69792 | 서울 | Seoul | noun
+68895 | 부산 | Busan | noun
+31808 | 제주도 | Jeju Island | noun
+69738 | 미국 | the United States | noun
+70057 | 중국 | China | noun
+70019 | 일본 | Japan | noun
+70054 | 영국 | Britain, the UK | noun
+70001 | 프랑스 | France | noun
+68334 | 독일 | Germany | noun
+68121 | 외국 | foreign country, abroad | noun
+26210 | 외국인 | foreigner | noun
+62444 | 세계 | the world | noun
+27364 | 고향 | hometown | noun
+20954 | 산 | mountain | noun
+26497 | 바다 | sea | noun
+30203 | 강 | river | noun
+73225 | 호수 | lake | noun
+## Where
+88648 | 앞 | front; in front | noun
+67477 | 뒤 | back; behind | noun
+20243 | 옆 | side; next to | noun
+71462 | 위 | top; on, above | noun
+71288 | 아래 | bottom; under, below | noun
+66592 | 밑 | underneath, below | noun
+74890 | 안 | inside | noun
+17878 | 밖 | outside | noun
+61187 | 사이 | between; gap | noun
+44486 | 가운데 | middle, centre | noun
+17252 | 오른쪽 | right (side) | noun
+30191 | 왼쪽 | left (side) | noun
+62061 | 근처 | nearby; neighbourhood | noun
+## Getting around
+62525 | 차 | car | noun
+70799 | 자동차 | car | noun
+36678 | 버스 | bus | noun
+18772 | 택시 | taxi | noun
+71490 | 지하철 | underground, subway | noun
+60632 | 기차 | train | noun
+15679 | 비행기 | plane | noun
+29729 | 배 | boat, ship | noun
+62517 | 자전거 | bicycle | noun
+71353 | 표 | ticket | noun
+64469 | 교통 | traffic, transport | noun
+15437 | 갈아타다 | to change (trains, buses) | verb
+70745 | 도착하다 | to arrive | verb
+72141 | 출발하다 | to leave, to set off | verb
+69313 | 운전하다 | to drive | verb
+53853 | 건너다 | to cross | verb
+## Food
+71114 | 음식 | food | noun
+62683 | 밥 | cooked rice; meal | noun
+36778 | 국 | soup | noun
+28818 | 김치 | kimchi | noun
+26848 | 불고기 | bulgogi, marinated grilled beef | noun
+71066 | 비빔밥 | bibimbap, rice with vegetables | noun
+32777 | 냉면 | cold noodles | noun
+62270 | 라면 | instant noodles, ramyeon | noun
+58106 | 김밥 | gimbap, rice rolled in seaweed | noun
+15180 | 떡볶이 | tteokbokki, spicy rice cakes | noun
+20199 | 떡 | rice cake | noun
+23402 | 빵 | bread | noun
+31685 | 고기 | meat | noun
+92071 | 소고기 | beef | noun
+89811 | 돼지고기 | pork | noun
+62268 | 닭고기 | chicken (meat) | noun
+26850 | 생선 | fish (as food) | noun
+15355 | 계란 | egg | noun
+18264 | 과일 | fruit | noun
+66371 | 사과 | apple | noun
+31454 | 배 | pear | noun
+62808 | 포도 | grapes | noun
+70787 | 딸기 | strawberry | noun
+31451 | 바나나 | banana | noun
+29555 | 수박 | watermelon | noun
+37057 | 귤 | tangerine | noun
+68091 | 오렌지 | orange | noun
+72036 | 채소 | vegetables | noun
+90066 | 야채 | vegetables | noun
+17596 | 물 | water | noun
+26890 | 우유 | milk | noun
+26899 | 주스 | juice | noun
+27372 | 커피 | coffee | noun
+61117 | 차 | tea | noun
+28579 | 녹차 | green tea | noun
+30216 | 맥주 | beer | noun
+65157 | 술 | alcohol | noun
+81672 | 소주 | soju | noun
+17238 | 콜라 | cola | noun
+62507 | 설탕 | sugar | noun
+61167 | 소금 | salt | noun
+26886 | 아이스크림 | ice cream | noun
+83235 | 케이크 | cake | noun
+18286 | 과자 | snack, biscuits | noun
+72128 | 초콜릿 | chocolate | noun
+57299 | 메뉴 | menu | noun
+66228 | 맛 | taste | noun
+65154 | 숟가락 | spoon | noun
+77501 | 젓가락 | chopsticks | noun
+32792 | 컵 | cup | noun
+29596 | 식사 | meal | noun
+91768 | 주문하다 | to order (food) | verb
+## Things
+71468 | 책 | book | noun
+15252 | 공책 | notebook | noun
+67785 | 연필 | pencil | noun
+59469 | 볼펜 | ballpoint pen | noun
+75802 | 종이 | paper | noun
+18259 | 가방 | bag | noun
+31502 | 지갑 | wallet, purse | noun
+17204 | 돈 | money | noun
+26888 | 열쇠 | key | noun
+30190 | 시계 | watch, clock | noun
+31484 | 안경 | glasses | noun
+20260 | 전화 | phone; phone call | noun
+88425 | 휴대폰 | mobile phone | noun
+58153 | 전화번호 | phone number | noun
+72167 | 컴퓨터 | computer | noun
+27373 | 텔레비전 | television | noun
+57332 | 카메라 | camera | noun
+28030 | 사진 | photo | noun
+43832 | 문 | door | noun
+71809 | 창문 | window | noun
+72039 | 책상 | desk | noun
+71121 | 의자 | chair | noun
+36702 | 침대 | bed | noun
+31524 | 냉장고 | fridge | noun
+36685 | 선물 | present, gift | noun
+62838 | 꽃 | flower | noun
+32750 | 나무 | tree; wood | noun
+24147 | 편지 | letter | noun
+65337 | 신문 | newspaper | noun
+61329 | 사전 | dictionary | noun
+70992 | 여권 | passport | noun
+66247 | 물건 | thing, object; goods | noun
+29590 | 쓰레기 | rubbish, garbage | noun
+## Clothes and colours
+30159 | 옷 | clothes | noun
+66249 | 바지 | trousers, pants | noun
+57331 | 치마 | skirt | noun
+82674 | 티셔츠 | T-shirt | noun
+30213 | 신발 | shoes | noun
+26805 | 구두 | dress shoes | noun
+22460 | 운동화 | trainers, sneakers | noun
+62513 | 양말 | socks | noun
+69297 | 모자 | hat, cap | noun
+24764 | 장갑 | gloves | noun
+20231 | 색 | colour | noun
+57307 | 색깔 | colour | noun
+26849 | 빨간색 | red | noun
+71305 | 파란색 | blue | noun
+17234 | 노란색 | yellow | noun
+83994 | 하얀색 | white | noun
+31663 | 검은색 | black | noun
+62883 | 흰색 | white | noun
+71070 | 빨갛다 | to be red | adjective
+71306 | 파랗다 | to be blue | adjective
+73274 | 하얗다 | to be white | adjective
+## Body and health
+74138 | 몸 | body | noun
+66234 | 머리 | head; hair | noun
+17183 | 얼굴 | face | noun
+72704 | 눈 | eye | noun
+46814 | 코 | nose | noun
+62276 | 입 | mouth | noun
+60201 | 귀 | ear | noun
+89861 | 목 | neck; throat | noun
+17608 | 손 | hand | noun
+67886 | 발 | foot | noun
+62840 | 다리 | leg | noun
+32794 | 팔 | arm | noun
+20211 | 배 | stomach, belly | noun
+69529 | 이 | tooth, teeth | noun
+28635 | 감기 | a cold | noun
+67807 | 열 | fever; heat | noun
+72379 | 약 | medicine | noun
+62694 | 병 | illness | noun
+20256 | 의사 | doctor | noun
+31450 | 간호사 | nurse | noun
+20269 | 키 | height (of a person) | noun
+## Animals
+70747 | 동물 | animal | noun
+64115 | 개 | dog | noun
+15689 | 강아지 | puppy; doggy | noun
+18779 | 고양이 | cat | noun
+30197 | 새 | bird | noun
+64289 | 소 | cow | noun
+62269 | 돼지 | pig | noun
+30202 | 닭 | chicken, hen | noun
+56181 | 물고기 | fish (alive) | noun
+74128 | 호랑이 | tiger | noun
+## School and work
+31670 | 학생 | student, pupil | noun
+66320 | 대학생 | university student | noun
+62818 | 선생님 | teacher; sir, ma’am | noun
+64597 | 수업 | class, lesson | noun
+20233 | 시험 | exam, test | noun
+65226 | 숙제 | homework | noun
+63663 | 질문 | question | noun
+36672 | 공부 | study, studying | noun
+26910 | 한국어 | Korean (language) | noun
+91525 | 한글 | Hangul, the Korean alphabet | noun
+28241 | 영어 | English | noun
+17285 | 중국어 | Chinese (language) | noun
+29647 | 일본어 | Japanese (language) | noun
+27260 | 말 | word, words; speech, language | noun
+57287 | 단어 | word | noun
+66246 | 문제 | problem; question (in a test) | noun
+20207 | 방학 | school holidays | noun
+91895 | 일 | work; matter, thing | noun
+83178 | 직업 | job, occupation | noun
+88134 | 회사원 | office worker | noun
+62256 | 가수 | singer | noun
+58204 | 배우 | actor, actress | noun
+61280 | 기자 | journalist | noun
+25949 | 경찰 | police | noun
+26621 | 요리사 | cook, chef | noun
+62241 | 군인 | soldier | noun
+68810 | 운동선수 | athlete | noun
+73244 | 회의 | meeting | noun
+73251 | 휴가 | holiday, time off | noun
+## Free time
+69521 | 운동 | exercise, sport | noun
+36700 | 축구 | football, soccer | noun
+62512 | 야구 | baseball | noun
+28323 | 농구 | basketball | noun
+64611 | 수영 | swimming | noun
+58168 | 태권도 | taekwondo | noun
+71115 | 음악 | music | noun
+20195 | 노래 | song | noun
+29542 | 춤 | dance | noun
+71624 | 영화 | film | noun
+61389 | 드라마 | TV drama, series | noun
+57276 | 게임 | game | noun
+29687 | 그림 | picture, painting | noun
+72149 | 취미 | hobby | noun
+28026 | 여행 | trip, travel | noun
+58107 | 쇼핑 | shopping | noun
+30199 | 요리 | cooking; dish | noun
+62506 | 산책 | walk, stroll | noun
+26907 | 파티 | party | noun
+28165 | 콘서트 | concert | noun
+19496 | 공 | ball | noun
+31505 | 피아노 | piano | noun
+66649 | 사랑 | love | noun
+20911 | 마음 | heart, mind, feelings | noun
+20192 | 기분 | mood, feeling | noun
+58162 | 생각 | thought, idea | noun
+60321 | 이야기 | story; talk | noun
+74194 | 얘기 | story; talk (spoken) | noun
+36695 | 약속 | promise; appointment, plans | noun
+64542 | 도움 | help | noun
+90778 | 주소 | address | noun
+20178 | 값 | price | noun
+62450 | 가격 | price | noun
+62386 | 이유 | reason | noun
+86434 | 준비 | preparation | noun
+66311 | 인사 | greeting | noun
+71550 | 질문하다 | to ask a question | verb
+67535 | 연습하다 | to practise | verb
+86437 | 준비하다 | to prepare, to get ready | verb
+17178 | 인사하다 | to greet | verb
+84999 | 소개하다 | to introduce | verb
+17163 | 초대하다 | to invite | verb
+63664 | 축하하다 | to congratulate | verb
+62355 | 구경하다 | to look around, to watch | verb
+61811 | 산책하다 | to take a walk | verb
+64613 | 수영하다 | to swim | verb
+64513 | 노래하다 | to sing | verb
+17161 | 추다 | to dance (춤을 추다) | verb
+63320 | 찍다 | to take (a photo); to stamp | verb
+62299 | 샤워하다 | to take a shower | verb
+55878 | 목욕하다 | to have a bath | verb
+61181 | 늦다 | to be late | verb
+68753 | 잃어버리다 | to lose | verb
+17824 | 빌리다 | to borrow; to lend (빌려주다) | verb
+72168 | 켜다 | to turn on | verb
+73443 | 끄다 | to turn off | verb
+14381 | 데이트 | date | noun
+90688 | 데이트하다 | to go on a date | verb
+71139 | 이사하다 | to move house | verb

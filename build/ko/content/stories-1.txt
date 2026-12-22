@@ -1,0 +1,76 @@
+@ ko-my-family | 우리 가족 | T1 | Family
+안녕하세요? 제 이름은 유진이에요. | Hello. My name is Yujin.
+저는 서울에 살아요. | I live in Seoul.
+우리 가족은 네 명이에요. | There are four people in my family.
+아버지는 회사원이에요. | My father works for a company.
+어머니는 학교 선생님이에요. | My mother is a schoolteacher.
+오빠는 대학생이에요. | My older brother is a university student.
+오빠는 운동을 아주 좋아해요. | My brother likes sport very much.
+우리 집에는 고양이도 한 마리 있어요. | We have a cat at home too.
+고양이 이름은 나비예요. | The cat’s name is Nabi.
+나비는 매일 자요. | Nabi sleeps every day.
+주말에 우리는 같이 점심을 먹어요. | At the weekend we have lunch together.
+저는 우리 가족을 정말 사랑해요. | I really love my family.
+@ ko-market | 과일 가게에서 | T1 | Shopping
+오늘은 토요일이에요. | Today is Saturday.
+저는 아침에 시장에 갔어요. | I went to the market in the morning.
+시장에는 사람이 많았어요. | There were a lot of people at the market.
+“아주머니, 이 사과 얼마예요?” | “Excuse me, how much are these apples?”
+“세 개에 오천 원이에요.” | “Three for five thousand won.”
+“조금 비싸요. 이 바나나는 얼마예요?” | “That’s a little expensive. How much are these bananas?”
+“바나나는 삼천 원이에요. 아주 맛있어요.” | “The bananas are three thousand won. They’re very good.”
+“그럼 바나나를 주세요.” | “Then I’ll have the bananas, please.”
+아주머니가 바나나하고 사과 한 개를 주셨어요. | The woman gave me the bananas and one apple.
+“저는 사과를 안 샀어요.” | “I didn’t buy an apple.”
+“이건 선물이에요. 또 오세요!” | “It’s a present. Come again!”
+저는 기분이 아주 좋았어요. | I felt very happy.
+@ ko-where-glasses | 안경이 어디에 있어요? | T1 | At home
+할아버지가 안경을 찾아요. | Grandfather is looking for his glasses.
+책상 위에 없어요. | They aren’t on the desk.
+가방 안에도 없어요. | They aren’t in the bag either.
+“할머니, 제 안경 봤어요?” | “Dear, have you seen my glasses?”
+“아니요, 못 봤어요. 방에 있어요?” | “No, I haven’t. Are they in the bedroom?”
+할아버지는 방에 가요. 방에도 없어요. | Grandfather goes to the bedroom. They aren’t there either.
+“침대 아래를 보세요.” | “Look under the bed.”
+침대 아래에 고양이가 있어요. 안경은 없어요. | There is a cat under the bed. No glasses.
+그때 손자가 학교에서 왔어요. | Just then their grandson came home from school.
+“할아버지, 안경은 머리 위에 있어요!” | “Grandpa, your glasses are on top of your head!”
+할머니가 웃었어요. 할아버지도 웃었어요. | Grandmother laughed. Grandfather laughed too.
+@ ko-bad-morning | 이상한 아침 | T2 | A bad morning
+오늘 아침에 저는 늦게 일어났어요. | This morning I got up late.
+시계를 보니까 벌써 여덟 시 반이었어요. | When I looked at the clock it was already half past eight.
+회사는 아홉 시에 시작해요. | Work starts at nine.
+그래서 세수만 하고 빨리 집에서 나왔어요. | So I just washed my face and hurried out of the house.
+버스를 타려고 했는데 지갑이 없었어요. | I was going to take the bus, but I didn’t have my wallet.
+다시 집에 가서 지갑을 가지고 왔어요. | I went back home and got my wallet.
+길에는 차도 없고 사람도 별로 없었어요. | There were no cars on the road, and hardly any people.
+회사 앞에 도착했지만 문이 닫혀 있었어요. | I got to the office, but the door was closed.
+저는 과장님께 전화했어요. | I called my manager.
+“과장님, 문이 안 열려요. 어떻게 해야 해요?” | “The door won’t open. What should I do?”
+“지금 회사예요? 오늘은 일요일이에요.” | “Are you at the office now? It’s Sunday today.”
+저는 근처 카페에서 커피를 마시고 천천히 집에 왔어요. | I had a coffee at a café nearby and went slowly home.
+@ ko-birthday-soup | 처음 끓인 미역국 | T2 | Family
+한국 사람들은 생일에 미역국을 먹어요. | Koreans eat seaweed soup on their birthday.
+내일은 어머니 생신이에요. | Tomorrow is my mother’s birthday.
+그래서 제가 미역국을 만들기로 했어요. | So I decided to make the seaweed soup.
+저는 요리를 한 번도 해 본 적이 없어요. | I have never cooked before.
+먼저 미역을 물에 넣었어요. | First I put the seaweed in water.
+조금 후에 보니까 미역이 아주 많아졌어요! | When I looked a little later, there was a huge amount of it!
+냄비가 작아서 큰 냄비로 바꿨어요. | The pot was too small, so I changed to a big one.
+고기도 넣고 소금도 넣고 한 시간쯤 끓였어요. | I added meat and salt, and boiled it for about an hour.
+다음 날 아침에 어머니가 국을 드셨어요. | The next morning my mother ate the soup.
+“좀 짜지만 세상에서 제일 맛있네.” | “It’s a little salty, but it’s the best in the world.”
+우리 가족은 사흘 동안 미역국만 먹었어요. | My family ate nothing but seaweed soup for three days.
+@ ko-subway-help | 지하철에서 | T2 | Getting around
+마이클 씨는 한국에 온 지 일주일 됐어요. | Michael has been in Korea for a week.
+오늘 친구를 만나러 홍대에 가려고 해요. | Today he is going to Hongdae to meet a friend.
+지하철역은 아주 크고 복잡했어요. | The underground station was very big and complicated.
+마이클 씨는 옆에 있는 할머니께 물었어요. | Michael asked the old woman next to him.
+“실례합니다. 홍대에 가려면 몇 호선을 타야 해요?” | “Excuse me. Which line do I take for Hongdae?”
+“이 호선을 타세요. 나도 그쪽으로 가요.” | “Take line two. I’m going that way too.”
+두 사람은 지하철에서 이야기를 많이 했어요. | The two of them talked a lot on the train.
+“한국말을 정말 잘하네요. 어디서 배웠어요?” | “Your Korean is really good. Where did you learn it?”
+“드라마를 보면서 배웠어요.” | “I learned it by watching dramas.”
+그런데 이야기하다가 홍대를 지나 버렸어요. | But they talked so much that they went right past Hongdae.
+“아이고, 나도 내려야 하는데!” | “Oh dear, I had to get off too!”
+두 사람은 같이 웃으면서 반대쪽 지하철을 탔어요. | They laughed together and took the train going back.

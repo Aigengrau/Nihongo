@@ -1,0 +1,22 @@
+# id: lFoVJRPr4zk
+# lv: A2
+# title: Today we're cooking
+# topic: food
+
+{1:Heute} {2:wird} {3:gekocht}. {4:Zuerst} {5:schneide} {6:ich} {7:das Gemüse},
+{1:Today} {2:there's} {3:cooking to do}. {4:First} {6:I} {5:cut} {7:the vegetables},
+
+{1:dann} {2:schäle} {3:ich} {4:die Karotten}.
+{1:then} {3:I} {2:peel} {4:the carrots}.
+
+{1:In der Pfanne} {2:brate} {3:ich} {4:das Fleisch}. {5:Ich} {6:rühre} {7:immer wieder} {6:um}.
+{3:I} {2:fry} {4:the meat} {1:in the pan}. {5:I} {6:stir} it {7:again and again}.
+
+{1:Danach} {2:würze} {3:ich} {4:alles} {5:mit Kräutern} {6:und} {7:Limette}.
+{1:After that} {3:I} {2:season} {4:everything} {5:with herbs} {6:and} {7:lime}.
+
+{1:Wenn} {2:das Essen} {3:fertig ist}, {4:kann ich} {5:es} {6:auf einem Teller} {7:servieren}.
+{1:When} {2:the food} {3:is ready}, {4:I can} {7:serve} {5:it} {6:on a plate}.
+
+{1:Was} {2:kochst} {3:du} {4:am liebsten}? {5:Schreib's} {6:mal} {7:in die Kommentare}.
+{1:What} do {3:you} {4:like} {2:cooking} {4:best}? {6:Go on}, {5:write it} {7:in the comments}.

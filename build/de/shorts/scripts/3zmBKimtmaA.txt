@@ -1,0 +1,34 @@
+# id: 3zmBKimtmaA
+# lv: A1
+# title: How are you getting home?
+# topic: travel
+
+{1:So}, {2:hier}. {3:Hier ist} Yaras {4:Fahrradladen}.
+{1:So}, {2:here}. {3:Here is} Yara's {4:bicycle shop}.
+
+Äh, {1:und} {2:wie} {3:kommt} {4:ihr} {5:jetzt} {6:nach Hause}? {7:Fahrt ihr} {8:nicht} {9:mit dem Bus}?
+Er, {1:and} {2:how} are {4:you} {3:getting} {6:home} {5:now}? {8:Aren't} {7:you going} {9:by bus}?
+
+{1:Wir fahren} {2:mit der U-Bahn} {3:bis zur Uni}. {4:Den Rest} {5:gehen} {6:wir} {7:dann} {8:zu Fuß}.
+{1:We take} {2:the underground} {3:to the university}. {7:Then} {6:we} {5:go} {4:the rest} {8:on foot}.
+
+{1:Oder} {2:fahren wir} {3:mit der Straßenbahn}? {4:Straßenbahn}.
+{1:Or} {2:shall we go} {3:by tram}? {4:Tram}.
+
+{1:Okay}. {2:Also}, {3:die nächste Haltestelle} {4:ist} {5:direkt} {6:hinter der Kreuzung},
+{1:Okay}. {2:So}, {3:the next stop} {4:is} {5:right} {6:after the crossing},
+
+{1:die nächste Straße} {2:links}, {3:und} {4:dann}…
+{1:the next street} {2:on the left}, {3:and} {4:then}…
+
+Emma, {1:du musst} {2:dich} {3:jetzt} {2:verabschieden}. {4:Muss ich}? {5:Tschüss}, Emma.
+Emma, {1:you have to} {2:say goodbye} {3:now}. {4:Do I have to}? {5:Bye}, Emma.
+
+{1:Es war} {2:hoffentlich} {3:schön} {4:bei mir}. {5:Kommst du} {6:bald} {7:wieder}?
+{2:I hope} {1:it was} {3:nice} {4:at my place}. {5:Will you come} {7:again} {6:soon}?
+
+{1:Ja}, {2:bei dir} {3:ist es} {4:immer} {5:cool}. {6:Okay}. {7:Sehen wir uns} {8:wieder}?
+{1:Yes}, {3:it's} {4:always} {5:cool} {2:at your place}. {6:Okay}. {7:Will we see each other} {8:again}?
+
+{1:Ich} {2:weiß} es {4:nicht}. {5:Viel Glück}. {6:Danke}. {7:Tschüss}.
+{1:I} {4:don't} {2:know}. {5:Good luck}. {6:Thanks}. {7:Bye}.

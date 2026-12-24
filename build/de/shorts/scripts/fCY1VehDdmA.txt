@@ -1,0 +1,58 @@
+# id: fCY1VehDdmA
+# lv: A2
+# title: Theatre, music and no band
+# topic: free time
+
+{1:Gehst} {2:du} {3:gerne} {4:ins Theater}? {5:Eigentlich} {6:schon}, {7:aber} {8:ich habe} {9:kaum Zeit}.
+Do {2:you} {3:like} {1:going} {4:to the theatre}? {5:Actually} {6:yes}, {7:but} {8:I have} {9:hardly any time}.
+
+{1:Oh}. {2:Entschuldigung}, {3:ich habe} {4:nur} {3:wiederholt}. {5:Ach so}.
+{1:Oh}. {2:Sorry}, {3:I was} {4:only} {3:revising}. {5:Oh, I see}.
+
+{1:Das Thema} {2:der Lektion} {3:ist} {4:Theater}? {5:Kunst} {6:und} {7:Kultur}.
+{1:The topic} {2:of the lesson} {3:is} {4:theatre}? {5:Art} {6:and} {7:culture}.
+
+{1:Es geht um} {2:Literatur}, {3:Theater} {4:und} {5:Malerei}.
+{1:It's about} {2:literature}, {3:theatre} {4:and} {5:painting}.
+
+{1:Es geht} {2:aber} {3:auch} {1:um} {4:Gedichte} {5:und} {6:Romane}. {7:Cool}. {8:Na ja}.
+{2:But} {1:it's} {3:also} {1:about} {4:poems} {5:and} {6:novels}. {7:Cool}. {8:Well}.
+
+{1:Du interessierst dich} {2:nicht} {3:für Kultur}?
+{1:You're} {2:not} {1:interested} {3:in culture}?
+
+{1:Ich gehe} {2:ganz gerne} {3:ins Kino}, {4:aber} {5:Theater} {6:finde ich} {7:ziemlich} {8:langweilig}.
+{1:I} {2:quite like} {1:going} {3:to the cinema}, {4:but} {6:I find} {5:theatre} {7:pretty} {8:boring}.
+
+{1:Was mit Musik}? {2:Du interessierst dich} {3:auch} {4:für Musik}? {5:Ja}, {6:total}.
+{1:Something with music}? {2:You're interested} {4:in music} {3:too}? {5:Yes}, {6:totally}.
+
+{1:Bist du} {2:schon mal} {3:auf einem Festival} {1:gewesen}?
+{1:Have you} {2:ever} {1:been} {3:to a festival}?
+
+{1:Nein}. {2:Aber} {3:ich möchte} {4:nächsten Sommer} {5:unbedingt} {6:auf ein Open-Air-Festival} {7:gehen}.
+{1:No}. {2:But} {4:next summer} {3:I} {5:really} {3:want} {7:to go} {6:to an open-air festival}.
+
+{1:Die Band} {2:hat abgesagt}. {3:Was jetzt}?
+{1:The band} {2:has cancelled}. {3:What now}?
+
+{1:Unsere Gäste} {2:kommen} {3:schon} {4:in ein paar Stunden}.
+{1:Our guests} {2:are coming} {4:in just a few hours}{3: already}.
+
+{1:Ja}, {2:ich weiß}, {3:aber} {4:der Sänger} {5:ist krank}. {6:Welche} {7:Band}?
+{1:Yes}, {2:I know}, {3:but} {4:the singer} {5:is ill}. {6:What} {7:band}?
+
+{1:Das Restaurant} {2:hat} doch {3:zehnjähriges Jubiläum}
+{1:The restaurant} {2:is having} its {3:tenth anniversary}
+
+{1:und} {2:wir haben} {3:dafür} {4:eine Band} {2:bestellt}.
+{1:and} {2:we've booked} {4:a band} {3:for it}.
+
+{1:Jetzt} {2:haben wir} {3:kein Programm}?
+{1:Now} {2:we have} {3:no programme}?
+
+{1:So kurzfristig} {2:finden} {3:wir} {4:keinen} {5:Ersatz}.
+{1:At such short notice} {3:we} {4:won't} {2:find} {5:a replacement}.
+
+{1:Oh, nein}. {2:Nein}, {3:auf keinen Fall}. Nico? {4:Komm schon}.
+{1:Oh, no}. {2:No}, {3:no way}. Nico? {4:Come on}.

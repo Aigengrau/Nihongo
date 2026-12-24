@@ -1,0 +1,141 @@
+## Verbs
+abbauen | to dismantle; to reduce; to mine | v
+abbrechen | to break off; to stop | v
+abhängen | to depend; to hang out | v
+ablenken | to distract | v
+abschaffen | to abolish; to get rid of | v
+abschließen | to lock; to complete | v
+abstimmen | to vote; to coordinate | v
+anerkennen | to recognise; to acknowledge | v
+angeben | to state; to show off | v
+angreifen | to attack | v
+anklagen | to accuse; to charge | v
+ankündigen | to announce | v
+anpassen | to adapt; to adjust | v
+sich anstrengen | to make an effort | v
+anwenden | to apply; to use | v
+auffallen | to stand out; to be noticed | v
+auffordern | to ask; to call on | v
+aufgeben | to give up; to post | v
+aufheben | to pick up; to keep; to lift | v
+aufklären | to clear up; to inform | v
+auflösen | to dissolve; to break up | v
+aufnehmen | to record; to take in | v
+auftreten | to appear; to perform; to occur | v
+aufwachsen | to grow up | v
+ausbilden | to train | v
+ausdrücken | to express | v
+sich auseinandersetzen | to deal with; to have it out | v
+ausführen | to carry out; to explain | v
+ausgleichen | to balance; to compensate | v
+aushalten | to bear; to stand | v
+auslösen | to trigger; to set off | v
+ausreichen | to be sufficient | v
+ausschließen | to exclude; to rule out | v
+sich äußern | to express oneself; to comment | v
+ausüben | to practise (a profession); to exert | v
+auswirken | to affect; to have an effect | v
+beabsichtigen | to intend | v
+beachten | to observe; to pay attention to | v
+beauftragen | to commission; to instruct | v
+bedauern | to regret; to feel sorry for | v
+bedienen | to serve; to operate | v
+bedrohen | to threaten | v
+beeindrucken | to impress | v
+beeinflussen | to influence | v
+beenden | to finish; to end | v
+befehlen | to order; to command | v
+befreien | to free; to liberate | v
+befürchten | to fear | v
+begehen | to commit (a crime) | v
+begreifen | to grasp; to understand | v
+begrenzen | to limit | v
+begründen | to give reasons for; to justify | v
+beherrschen | to master; to control | v
+beitragen | to contribute | v
+belasten | to burden; to strain | v
+beleidigen | to insult; to offend | v
+belohnen | to reward | v
+sich bemühen | to make an effort; to try hard | v
+benötigen | to need; to require | v
+beobachten | to observe; to watch | v
+berücksichtigen | to take into account | v
+berühren | to touch | v
+beschädigen | to damage | v
+beschleunigen | to speed up; to accelerate | v
+beschränken | to limit; to restrict | v
+beseitigen | to remove; to eliminate | v
+besitzen | to own; to possess | v
+besorgen | to get; to buy | v
+bestehen auf | to insist on | phr
+beteiligen | to involve; to give a share | v
+sich beteiligen | to take part; to join in | v
+betonen | to stress; to emphasise | v
+betrachten | to look at; to consider | v
+betreffen | to concern; to affect | v
+betreiben | to run; to operate; to pursue | v
+betrügen | to cheat; to deceive | v
+beurteilen | to judge; to assess | v
+bevorzugen | to prefer | v
+bewältigen | to cope with; to manage | v
+bewundern | to admire | v
+bezeichnen | to call; to describe | v
+sich beziehen | to refer to | v
+bezweifeln | to doubt | v
+darstellen | to represent; to depict | v
+durchführen | to carry out | v
+sich durchsetzen | to assert oneself; to win through | v
+einführen | to introduce; to import | v
+eingehen | to go into; to arrive; to die (plant) | v
+einschränken | to restrict; to cut down | v
+einsetzen | to use; to insert; to begin | v
+sich einsetzen | to stand up for; to support | v
+einsehen | to realise; to see | v
+einwandern | to immigrate | v
+entsprechen | to correspond to; to match | v
+enthalten | to contain | v
+sich entschließen | to decide; to make up one’s mind | v
+entwerfen | to design; to draft | v
+erfordern | to require; to call for | v
+ergänzen | to complete; to add | v
+sich ergeben | to result; to surrender | v
+erhöhen | to increase; to raise | v
+erklingen | to ring out; to be heard | v
+erleichtern | to make easier; to relieve | v
+ermöglichen | to make possible; to enable | v
+ernähren | to feed; to nourish | v
+ernennen | to appoint | v
+eröffnen | to open; to inaugurate | v
+erobern | to conquer | v
+erschöpfen | to exhaust | v
+ersetzen | to replace | v
+ertragen | to bear; to endure | v
+erwähnen | to mention | v
+erweitern | to extend; to expand | v
+erwerben | to acquire | v
+erzeugen | to produce; to generate | v
+feststellen | to notice; to establish | v
+flüstern | to whisper | v
+forschen | to do research | v
+führen | to lead; to guide | v
+gelingen | to succeed; to turn out well | v
+gelten | to be valid; to be considered | v
+genehmigen | to approve; to authorise | v
+gestalten | to design; to shape | v
+gestehen | to confess; to admit | v
+gründen | to found; to set up | v
+herausfinden | to find out | v
+herstellen | to manufacture; to produce | v
+hervorheben | to emphasise; to highlight | v
+hindern | to hinder; to prevent | v
+hinweisen | to point out | v
+hinzufügen | to add | v
+investieren | to invest | v
+kritisieren | to criticise | v
+leisten | to achieve; to perform | v
+sich leisten | to afford; to treat oneself to | v
+nachdenken | to think; to reflect | v
+nachgeben | to give in | v
+nachweisen | to prove; to detect | v
+sich nähern | to approach | v
+nutzen | to use; to be useful | v

@@ -1,0 +1,174 @@
+# @ id | title | level | topic      then: German | English
+@ my-day | Mein Tag | A1 | Daily life
+Ich heiße Lena und wohne in Leipzig. | My name is Lena and I live in Leipzig.
+Ich bin Ärztin und arbeite im Krankenhaus. | I am a doctor and work in a hospital.
+Jeden Tag stehe ich um sechs Uhr auf. | Every day I get up at six.
+Ich trinke Kaffee und esse Brot mit Käse. | I drink coffee and eat bread with cheese.
+Um sieben Uhr fahre ich mit dem Bus zur Arbeit. | At seven I take the bus to work.
+Im Krankenhaus spreche ich mit vielen Menschen. | At the hospital I talk to many people.
+Am Abend bin ich sehr müde. | In the evening I am very tired.
+Mein Mann kocht und ich lese ein Buch. | My husband cooks and I read a book.
+Um elf Uhr gehe ich ins Bett. | At eleven I go to bed.
+Mein Leben ist nicht leicht, aber ich mag es. | My life is not easy, but I like it.
+@ the-cat | Omas Katze | A1 | Family
+Meine Oma hat eine schwarze Katze. | My grandma has a black cat.
+Die Katze heißt Montag. | The cat is called Monday.
+Sie ist sehr groß und sehr alt. | She is very big and very old.
+Montag schläft den ganzen Tag auf dem Stuhl in der Küche. | Monday sleeps all day on the chair in the kitchen.
+Heute ist der Stuhl leer. | Today the chair is empty.
+Wo ist die Katze? Oma sucht im Zimmer, im Bad und im Garten. | Where is the cat? Grandma looks in the room, in the bathroom and in the garden.
+Sie ist nicht da. Oma ist traurig. | She is not there. Grandma is sad.
+Am Abend kommt der Nachbar. | In the evening the neighbour comes.
+„Guten Abend“, sagt er. „Ist das Ihre Katze? Sie sitzt in meinem Auto.“ | “Good evening,” he says. “Is this your cat? She is sitting in my car.”
+Oma lacht. „Montag möchte Urlaub machen!“ | Grandma laughs. “Monday wants to go on holiday!”
+@ at-the-cafe | Im Café | A1 | Food
+Paul sitzt allein in einem kleinen Café. | Paul is sitting alone in a small café.
+„Guten Tag, was möchten Sie?“, fragt die Kellnerin. | “Hello, what would you like?” asks the waitress.
+„Einen Tee, bitte. Und haben Sie Kuchen?“ | “A tea, please. And do you have cake?”
+„Ja, wir haben Apfelkuchen.“ | “Yes, we have apple cake.”
+„Sehr gut. Ein Stück, bitte.“ | “Very good. One piece, please.”
+Der Tee ist heiß und der Kuchen ist groß. | The tea is hot and the cake is big.
+Dann kommt eine Frau. „Ist hier noch frei?“ | Then a woman comes. “Is this seat free?”
+„Ja, bitte“, sagt Paul. | “Yes, please,” says Paul.
+Sie heißt Nora und kommt aus Hamburg. | Her name is Nora and she is from Hamburg.
+Sie sprechen eine Stunde. Der Tee ist jetzt kalt. | They talk for an hour. The tea is cold now.
+Aber das ist Paul egal. | But Paul doesn’t mind.
+@ lost-keys | Der Schlüssel | A2 | Daily life
+Gestern war kein guter Tag. | Yesterday was not a good day.
+Am Morgen habe ich den Wecker nicht gehört. | In the morning I didn’t hear the alarm clock.
+Ich bin schnell aufgestanden und habe nichts gegessen. | I got up quickly and ate nothing.
+Dann habe ich meinen Schlüssel gesucht. | Then I looked for my key.
+Er lag nicht auf dem Tisch und nicht in der Tasche. | It was not on the table and not in the bag.
+Ich habe unter dem Bett und hinter dem Sofa gesucht. | I looked under the bed and behind the sofa.
+Nach zwanzig Minuten habe ich meine Freundin angerufen. | After twenty minutes I called my girlfriend.
+„Hast du meinen Schlüssel gesehen?“, habe ich gefragt. | “Have you seen my key?” I asked.
+„Hast du schon im Kühlschrank nachgesehen?“ | “Have you looked in the fridge?”
+Ich habe gelacht, aber ich bin in die Küche gegangen. | I laughed, but I went into the kitchen.
+Der Schlüssel lag neben der Milch. | The key was next to the milk.
+@ the-market | Der Hut vom Flohmarkt | A2 | Shopping
+Am Samstag sind wir auf den Flohmarkt gegangen. | On Saturday we went to the flea market.
+Ein alter Mann hat dort Hüte verkauft. | An old man was selling hats there.
+Mir hat ein grüner Hut gefallen. | I liked a green hat.
+„Was kostet der?“, habe ich gefragt. | “How much is this one?” I asked.
+„Dreißig Euro“, hat der Mann gesagt. | “Thirty euros,” the man said.
+„Das ist mir zu teuer. Zwanzig?“ | “That’s too expensive for me. Twenty?”
+„Der Hut hat meinem Bruder gehört. Er war Schauspieler.“ | “The hat belonged to my brother. He was an actor.”
+Der Mann hat den Hut lange angesehen. | The man looked at the hat for a long time.
+„Also gut, zwanzig. Aber Sie müssen ihn auch tragen!“ | “All right, twenty. But you have to wear it!”
+Seitdem trage ich den Hut jeden Tag. | Since then I have worn the hat every day.
+Und wenn mich jemand fragt, sage ich: Er hat früher Theater gespielt. | And when someone asks me, I say: he used to be on the stage.
+@ first-day | Der erste Tag im Deutschkurs | A2 | Learning
+Heute hat mein Deutschkurs begonnen. | My German course began today.
+Im Kurs sind zwölf Leute aus neun Ländern. | There are twelve people from nine countries in the course.
+Unsere Lehrerin heißt Frau Sommer und spricht sehr langsam. | Our teacher is called Ms Sommer and speaks very slowly.
+Zuerst mussten wir uns vorstellen. | First we had to introduce ourselves.
+Ich war nervös und habe alles vergessen. | I was nervous and forgot everything.
+Statt „Ich bin Koch“ habe ich „Ich bin Kuchen“ gesagt. | Instead of “I am a cook” I said “I am a cake”.
+Alle haben gelacht, und ich auch. | Everybody laughed, and so did I.
+In der Pause hat mir ein Mann aus Brasilien einen Kaffee gebracht. | In the break a man from Brazil brought me a coffee.
+„Für den Kuchen“, hat er gesagt. | “For the cake,” he said.
+Ich glaube, wir werden Freunde. | I think we are going to be friends.
+@ the-train | Der letzte Zug | B1 | Travel
+Als ich am Bahnhof ankam, war der letzte Zug schon weg. | When I got to the station, the last train had already gone.
+Es regnete, und mein Handy hatte keinen Strom mehr. | It was raining, and my phone had no power left.
+Außer mir war nur eine alte Dame da, die auf einer Bank saß. | Apart from me there was only an old lady, sitting on a bench.
+„Den Zug haben Sie wohl auch verpasst“, sagte sie. | “I suppose you missed the train too,” she said.
+Ich nickte und setzte mich neben sie. | I nodded and sat down beside her.
+Sie holte Brot, Käse und zwei Äpfel aus ihrer Tasche und gab mir die Hälfte. | She took bread, cheese and two apples out of her bag and gave me half.
+Dann erzählte sie mir, wie sie an diesem Bahnhof ihren Mann kennengelernt hatte. | Then she told me how she had met her husband at this station.
+Auch damals war der Zug schon abgefahren. | That time, too, the train had already left.
+Wir redeten, bis es hell wurde. | We talked until it got light.
+Als der erste Zug kam, stand sie nicht auf. | When the first train came, she did not get up.
+„Fahren Sie nicht mit?“, fragte ich. | “Aren’t you coming?” I asked.
+„Nein, ich wohne gegenüber“, sagte sie. „Ich verpasse nur gern den letzten Zug.“ | “No, I live across the road,” she said. “I just like missing the last train.”
+@ the-recipe | Omas Kartoffelsalat | B1 | Food
+In meiner Familie gibt es zwei Meinungen über Kartoffelsalat. | In my family there are two opinions about potato salad.
+Mein Vater kommt aus dem Norden und macht ihn mit Mayonnaise. | My father is from the north and makes it with mayonnaise.
+Meine Mutter kommt aus dem Süden und nimmt Brühe und Essig. | My mother is from the south and uses stock and vinegar.
+Jedes Jahr an Weihnachten streiten sie sich darüber. | They argue about it every year at Christmas.
+Letztes Jahr schlug meine Oma vor, dass beide einen Salat machen sollten. | Last year my grandma suggested that both should make a salad.
+Wir Kinder sollten entscheiden, welcher besser schmeckte. | We children were to decide which one tasted better.
+Es war ganz still, während wir probierten. | It was very quiet while we tasted.
+Schließlich sagte mein kleiner Bruder: „Ich mag am liebsten den von Oma.“ | In the end my little brother said: “I like Grandma’s best.”
+Oma hatte nämlich heimlich einen dritten gemacht. | Grandma, you see, had secretly made a third.
+Was darin war, hat sie bis heute niemandem verraten. | What was in it she has told nobody to this day.
+@ the-letter | Der Brief im Buch | B1 | Mystery
+Vor einem Jahr kaufte ich in einem kleinen Laden ein altes Buch. | A year ago I bought an old book in a small shop.
+Zu Hause fiel ein Brief heraus, der nie geöffnet worden war. | At home a letter fell out of it that had never been opened.
+Auf dem Umschlag stand nur ein Name: Klara. | There was only a name on the envelope: Klara.
+Ich wusste nicht, ob ich ihn lesen durfte. | I did not know whether I was allowed to read it.
+Also ging ich in den Laden zurück und fragte, wem das Buch gehört hatte. | So I went back to the shop and asked who the book had belonged to.
+Der Verkäufer gab mir eine Adresse am anderen Ende der Stadt. | The shop assistant gave me an address at the other end of town.
+Eine Frau, die über achtzig war, öffnete die Tür. | A woman who was over eighty opened the door.
+Als sie den Umschlag sah, musste sie sich setzen. | When she saw the envelope she had to sit down.
+„Er hat also doch geschrieben“, sagte sie leise. | “So he did write after all,” she said quietly.
+Sie las den Brief zweimal, dann lächelte sie. | She read the letter twice, then she smiled.
+Was darin stand, hat sie mir nicht gesagt, und ich habe nicht gefragt. | She did not tell me what it said, and I did not ask.
+@ the-interview | Das Vorstellungsgespräch | B2 | Work
+Hätte ich gewusst, dass der Aufzug kaputt war, wäre ich früher losgegangen. | Had I known that the lift was broken, I would have set off earlier.
+So kam ich völlig außer Atem im siebten Stock an. | As it was, I arrived on the seventh floor completely out of breath.
+Drei Leute saßen mir gegenüber und blätterten in meinen Unterlagen. | Three people sat opposite me, leafing through my papers.
+„Wo sehen Sie sich in fünf Jahren?“, fragte der Älteste. | “Where do you see yourself in five years?” asked the oldest.
+Ich hatte die Antwort auswendig gelernt, doch mir fiel kein Wort mehr ein. | I had learned the answer by heart, but not a word of it came to me.
+„Ehrlich gesagt im Erdgeschoss“, sagte ich, „falls der Aufzug bis dahin nicht repariert wird.“ | “To be honest, on the ground floor,” I said, “if the lift isn’t repaired by then.”
+Einen Moment lang herrschte Stille, als ob jemand das Radio ausgeschaltet hätte. | For a moment there was silence, as if someone had switched off the radio.
+Dann begann die Frau in der Mitte zu lachen. | Then the woman in the middle began to laugh.
+Es stellte sich heraus, dass sie sich seit Monaten über den Aufzug beschwerte. | It turned out that she had been complaining about the lift for months.
+Die Stelle habe ich bekommen. | I got the job.
+Meine erste Aufgabe bestand darin, den Aufzug reparieren zu lassen. | My first task was to have the lift repaired.
+@ the-village | Das Dorf, das umziehen musste | B2 | Society
+Das Dorf, in dem meine Großeltern lebten, gibt es nicht mehr. | The village my grandparents lived in no longer exists.
+Unter den Häusern lag Kohle, und die Kohle war mehr wert als die Häuser. | There was coal under the houses, and the coal was worth more than the houses.
+Zwar bekamen alle Bewohner ein neues Haus, aber niemand hatte sie gefragt. | All the inhabitants did get a new house, but nobody had asked them.
+Das neue Dorf trägt denselben Namen, und sogar die Straßen heißen gleich. | The new village has the same name, and even the streets are called the same.
+Trotzdem verlief sich mein Großvater dort immer wieder. | All the same, my grandfather kept getting lost there.
+Er suchte die Kirche, die abgerissen worden war, und die Bäume, die man gefällt hatte. | He was looking for the church, which had been pulled down, and the trees that had been felled.
+Heute ist die Grube geschlossen und wird langsam mit Wasser gefüllt. | Today the pit is closed and is slowly being filled with water.
+In zwanzig Jahren soll dort ein See entstehen, an dem man Urlaub machen kann. | In twenty years there is to be a lake there where people can spend their holidays.
+Mein Großvater hätte darüber wahrscheinlich nur den Kopf geschüttelt. | My grandfather would probably just have shaken his head at it.
+Ich aber werde hinfahren und genau dort schwimmen, wo einmal seine Küche war. | But I will go there and swim exactly where his kitchen once was.
+@ the-translator | Wörter, die fehlen | B2 | Language
+Wer übersetzt, merkt schnell, dass jede Sprache Lücken hat. | Anyone who translates soon notices that every language has gaps.
+Das deutsche Wort „Feierabend“ zum Beispiel bereitet mir seit Jahren Schwierigkeiten. | The German word “Feierabend”, for example, has been giving me trouble for years.
+Es bezeichnet weder eine Feier noch unbedingt den Abend. | It means neither a celebration nor necessarily the evening.
+Gemeint ist die Zeit, in der niemand mehr etwas von einem will. | What is meant is the time when nobody wants anything from you any more.
+Auf Englisch müsste ich dafür einen ganzen Satz schreiben. | In English I would have to write a whole sentence for it.
+Umgekehrt gibt es im Deutschen kein richtiges Wort für „fair“, weshalb man es einfach übernommen hat. | The other way round, German has no real word for “fair”, which is why it was simply taken over.
+Manchmal frage ich mich, ob Menschen nur fühlen, wofür sie Wörter haben. | Sometimes I wonder whether people only feel what they have words for.
+Meine Tochter hält das für Unsinn. | My daughter thinks that is nonsense.
+„Ich kannte das Gefühl schon“, sagte sie, „mir hat nur der Name gefehlt.“ | “I already knew the feeling,” she said, “I was only missing the name.”
+Vielleicht ist das die beste Beschreibung meines Berufs. | Perhaps that is the best description of my profession.
+@ the-clockmaker | Der Uhrmacher | C1 | Literary
+In der Gasse hinter dem Rathaus lebte ein Uhrmacher, von dem es hieß, er habe noch nie eine Uhr gestellt. | In the lane behind the town hall there lived a clockmaker of whom it was said that he had never set a clock.
+Er repariere sie lediglich, pflegte er zu sagen; die Zeit einzustellen sei Sache ihrer Besitzer. | He merely repaired them, he used to say; setting the time was up to their owners.
+So kam es, dass in seiner Werkstatt an die hundert Uhren hingen, von denen jede eine andere Stunde schlug. | And so it was that some hundred clocks hung in his workshop, each striking a different hour.
+Wer eintrat, dem war, als betrete er einen Wald voller Vögel. | Anyone who entered felt as if they were stepping into a wood full of birds.
+Eines Abends erschien ein in Schwarz gekleideter Herr und verlangte, man möge ihm sagen, wie spät es wirklich sei. | One evening a gentleman dressed in black appeared and demanded to be told what time it really was.
+Der Alte legte die Lupe beiseite und musterte ihn lange. | The old man put his magnifying glass aside and studied him for a long while.
+„Wirklich?“, wiederholte er. „Das kommt darauf an, worauf Sie warten.“ | “Really?” he repeated. “That depends on what you are waiting for.”
+Der Fremde schwieg, und für die Dauer eines Atemzugs verstummten sämtliche Uhren. | The stranger was silent, and for the length of a breath all the clocks fell quiet.
+Dann verneigte er sich, setzte den Hut auf und ging, ohne eine Antwort bekommen zu haben. | Then he bowed, put on his hat and left without having had an answer.
+Am nächsten Morgen, so erzählt man sich, hätten alle Uhren dieselbe Stunde gezeigt. | The next morning, so the story goes, all the clocks showed the same hour.
+Der Uhrmacher aber habe gelächelt und sie eine nach der anderen verstellt. | But the clockmaker, they say, smiled and put them wrong, one after the other.
+@ on-punctuality | Lob der Verspätung | C1 | Essay
+Den Deutschen wird nachgesagt, sie seien pünktlich. | The Germans are said to be punctual.
+Wer regelmäßig mit der Bahn fährt, kann darüber allenfalls müde lächeln. | Anyone who regularly takes the train can at best give a tired smile at that.
+Gleichwohl hält sich der Ruf, und zwar nicht zuletzt deshalb, weil wir ihn selbst so gern pflegen. | The reputation persists nonetheless, not least because we are so fond of keeping it up ourselves.
+Dabei wäre es an der Zeit, die Verspätung zu verteidigen. | And yet it is about time somebody defended being late.
+Nicht die Rücksichtslosigkeit dessen, der andere warten lässt, wohlgemerkt, sondern die geschenkte Viertelstunde. | Not the inconsiderateness of those who keep others waiting, mind you, but the quarter of an hour received as a gift.
+Eine Zeit, die in keinem Kalender steht, gehört einem ganz allein. | Time that is in no calendar belongs to you alone.
+Man liest die letzten Seiten eines Romans, beobachtet Tauben oder denkt, was selten genug vorkommt, an nichts. | You read the last pages of a novel, watch pigeons or, which is rare enough, think of nothing.
+Je dichter unsere Tage geplant sind, desto kostbarer werden solche Lücken. | The more tightly our days are planned, the more precious such gaps become.
+Insofern leistet die Bahn, wenn auch unfreiwillig, einen Beitrag zur seelischen Gesundheit. | In that respect the railway makes a contribution, if an involuntary one, to our mental health.
+Es sei denn, man hat einen Anschluss zu erreichen. | Unless, that is, you have a connection to catch.
+@ the-river | Was der Fluss behielt | C1 | Literary
+Im Sommer, als der Fluss so niedrig stand wie seit Menschengedenken nicht, tauchten die Steine auf. | In the summer when the river stood lower than in living memory, the stones appeared.
+In einige waren Jahreszahlen gehauen, die an frühere Dürren erinnerten. | Into some of them years had been carved, recalling earlier droughts.
+„Wenn du mich siehst, dann weine“, stand auf dem ältesten. | “If you see me, weep,” said the oldest.
+Die Leute aus der Stadt kamen in Scharen, um sie zu fotografieren. | People came from the town in droves to photograph them.
+Meine Tante, die ihr Leben lang am Ufer gewohnt hatte, blieb im Haus und schloss die Läden. | My aunt, who had lived on the bank all her life, stayed in the house and closed the shutters.
+Auf meine Frage, warum sie nicht mitkomme, antwortete sie erst nach einer Weile. | When I asked why she would not come along, she answered only after a while.
+Was der Fluss hergebe, das wolle er auch wiederhaben, meinte sie. | What the river gave up it would also want back, she said.
+Damals hielt ich das für Aberglauben. | At the time I took it for superstition.
+Im darauffolgenden Frühjahr stieg das Wasser bis an die Schwelle ihrer Haustür, verharrte dort eine Nacht und zog sich zurück. | The following spring the water rose to the threshold of her front door, stayed there for a night and withdrew.
+Seither lese auch ich die Zahlen auf den Steinen nicht mehr laut. | Since then I, too, no longer read the numbers on the stones aloud.

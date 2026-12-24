@@ -1,0 +1,196 @@
+## Time and order
+Frühling | spring | n
+Sommer | summer | n
+Herbst | autumn; fall | n
+Winter | winter | n
+Jahreszeit | season | n
+Datum | date | n
+Kalender | calendar | n
+Termin | appointment; date | n
+Moment | moment | n
+Augenblick | moment; instant | n
+Sekunde | second | n
+Viertel | quarter; district | n
+Weihnachten | Christmas | n
+Ostern | Easter | n
+Feiertag | public holiday | n
+früh | early | adj
+spät | late | adj
+pünktlich | on time; punctual | adj
+zuerst | first; at first | adv
+danach | after that; afterwards | adv
+zuletzt | last; finally | adv
+endlich | at last; finally | adv
+plötzlich | suddenly; sudden | adv
+gerade | just now; straight | adv
+sofort | at once; immediately | adv
+gleich | in a moment; same; equal | adv
+vorher | before; beforehand | adv
+nachher | afterwards; later | adv
+damals | then; in those days | adv
+früher | earlier; in the past | adv
+übermorgen | the day after tomorrow | adv
+vorgestern | the day before yesterday | adv
+täglich | daily; every day | adj
+einmal | once | adv
+zweimal | twice | adv
+meistens | mostly; usually | adv
+selten | rarely; rare | adv
+erst | only; not until; first | adv
+seit | since; for (up to now) | prep
+bis | until; to; by | prep
+während | during | prep
+gegen | against; around (a time) | prep
+durch | through; by | prep
+erste | first | adj
+letzte | last | adj
+nächste | next | adj
+dritte | third | adj
+## Where
+oben | up; upstairs; at the top | adv
+unten | down; downstairs; at the bottom | adv
+vorne | at the front | adv
+hinten | at the back | adv
+drinnen | inside; indoors | adv
+draußen | outside; outdoors | adv
+überall | everywhere | adv
+irgendwo | somewhere | adv
+nirgends | nowhere | adv
+zurück | back | adv
+weg | away; gone | adv
+gegenüber | opposite; across from | prep
+nah | near; close | adj
+Nähe | closeness; vicinity | n
+Mitte | middle; centre | n
+Seite | side; page | n
+Norden | north | n
+Süden | south | n
+Osten | east | n
+Westen | west | n
+Ausland | abroad; foreign countries | n
+## People and work
+Mensch | person; human being | n
+Erwachsener | adult; grown-up | n
+Jugendlicher | teenager; young person | n
+Cousin | cousin (male) | n
+Cousine | cousin (female) | n
+Enkel | grandchild; grandson | n
+Ehemann | husband | n
+Ehefrau | wife | n
+Paar | couple; pair | n
+Hochzeit | wedding | n
+heiraten | to marry; to get married | v
+ledig | single; unmarried | adj
+geschieden | divorced | adj
+Alter | age | n
+Adresse | address | n
+Kollege | colleague; co-worker | n
+Kollegin | colleague (a woman) | n
+Chef | boss | n
+Firma | company; firm | n
+Fabrik | factory | n
+Verkäufer | shop assistant; salesman | n
+Polizist | policeman; police officer | n
+Polizei | police | n
+Ingenieur | engineer | n
+Koch | cook; chef | n
+Bäcker | baker | n
+Friseur | hairdresser; barber | n
+Krankenschwester | nurse | n
+Anwalt | lawyer | n
+Künstler | artist | n
+Sänger | singer | n
+Schauspieler | actor | n
+Mechaniker | mechanic | n
+Bauer | farmer | n
+verdienen | to earn; to deserve | v
+Pause | break; pause | n
+Stelle | job; position; place | n
+arbeitslos | unemployed | adj
+Universität | university | n
+studieren | to study (at university) | v
+Prüfung | exam; test | n
+Test | test | n
+Note | mark; grade; (musical) note | n
+Fehler | mistake; error | n
+Aufgabe | task; exercise | n
+Hausaufgabe | homework | n
+üben | to practise | v
+bestehen | to pass (an exam); to exist | v
+lehren | to teach | v
+unterrichten | to teach (a class) | v
+Unterricht | lessons; teaching | n
+Beispiel | example | n
+Wörterbuch | dictionary | n
+Text | text | n
+buchstabieren | to spell | v
+übersetzen | to translate | v
+wiederholen | to repeat; to revise | v
+bedeuten | to mean | v
+## Body and health
+Körper | body | n
+Gesicht | face | n
+Zahn | tooth | n
+Hals | neck; throat | n
+Rücken | back | n
+Bauch | belly; stomach | n
+Brust | chest; breast | n
+Herz | heart | n
+Finger | finger | n
+Knie | knee | n
+Haut | skin | n
+Blut | blood | n
+Schmerz | pain | n
+Kopfschmerzen | headache | n
+Fieber | fever; temperature | n
+Husten | cough | n
+Schnupfen | cold; runny nose | n
+Grippe | flu | n
+Medikament | medicine; drug | n
+Tablette | tablet; pill | n
+Rezept | recipe; prescription | n
+Praxis | (doctor’s) surgery; practice | n
+Zahnarzt | dentist | n
+Patient | patient | n
+Krankheit | illness; disease | n
+Gesundheit | health; bless you! | n
+Unfall | accident | n
+Hilfe | help | n
+wehtun | to hurt | v
+sich fühlen | to feel | v
+fallen | to fall | v
+sterben | to die | v
+schwanger | pregnant | adj
+tot | dead | adj
+stark | strong | adj
+schwach | weak | adj
+dick | fat; thick | adj
+dünn | thin | adj
+schlank | slim | adj
+blond | blond; fair | adj
+## Clothes
+Kleidung | clothes; clothing | n
+Rock | skirt | n
+Bluse | blouse | n
+Pullover | jumper; sweater | n
+Anzug | suit | n
+Stiefel | boot | n
+Socke | sock | n
+Handschuh | glove | n
+Schal | scarf | n
+Mütze | (woolly) hat; cap | n
+Gürtel | belt | n
+Knopf | button | n
+Größe | size; height | n
+tragen | to carry; to wear | v
+anziehen | to put on; to attract | v
+ausziehen | to take off; to move out | v
+anprobieren | to try on | v
+passen | to fit; to suit | v
+umtauschen | to exchange | v
+eng | tight; narrow | adj
+Regenschirm | umbrella | n
+Uhrzeit | time (of day) | n
+Ring | ring | n
+Geschenk | present; gift | n
+schenken | to give (as a present) | v

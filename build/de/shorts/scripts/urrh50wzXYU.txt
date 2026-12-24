@@ -1,0 +1,31 @@
+# id: urrh50wzXYU
+# lv: B2
+# title: What is the Bundesrat?
+# topic: politics
+
+{1:Heute} {2:geht es um} {3:den Bundesrat}. {4:Der Bundesrat} {5:vertritt} {6:die 16 Bundesländer} {7:Deutschlands}.
+{1:Today} {2:is about} {3:the Bundesrat}. {4:The Bundesrat} {5:represents} {7:Germany's} {6:16 federal states}.
+
+{1:Dazu gehören} {2:zum Beispiel} {3:Bayern} {4:oder} {5:Hessen}.
+{1:Among them are}, {2:for example}, {3:Bavaria} {4:or} {5:Hesse}.
+
+{1:Dort} {2:sitzen} {3:die Vertreter} {4:aller Landesregierungen},
+{1:There} {2:sit} {3:the representatives} {4:of all the state governments}
+
+{1:um} {2:die Interessen} {3:ihrer Länder} {4:auf Bundesebene} {1:zu vertreten}.
+{1:to represent} {2:the interests} {3:of their states} {4:at federal level}.
+
+{1:Der Bundesrat} {2:wirkt} {3:bei vielen Gesetzen} {2:mit}.
+{1:The Bundesrat} {2:has a part} {3:in many laws}.
+
+{1:Bestimmte Gesetze} {2:können} {3:nur} {4:mit Zustimmung} {5:des Bundesrates} {6:in Kraft treten}.
+{1:Certain laws} {2:can} {3:only} {6:come into force} {4:with the consent} {5:of the Bundesrat}.
+
+{1:Das bedeutet}, {2:der Bundesrat} {3:sorgt dafür}, {4:dass} {5:nicht} {6:die Bundesregierung} {7:allein} {8:entscheidet},
+{1:That means} {2:the Bundesrat} {3:makes sure} {4:that} {6:the federal government} {5:doesn't} {8:decide} {7:alone},
+
+{1:sondern} {2:dass} {3:auch} {4:die Länder} {5:mitreden} {6:können}.
+{1:but} {2:that} {4:the states} {6:can} {5:have a say} {3:too}.
+
+{1:Der Bundesrat} {2:ist} {3:die Stimme} {4:der vielen Gebiete} {5:Deutschlands}.
+{1:The Bundesrat} {2:is} {3:the voice} {4:of the many regions} {5:of Germany}.

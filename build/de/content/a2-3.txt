@@ -1,0 +1,278 @@
+## What things are like
+schlimm | bad; terrible | adj
+toll | great; fantastic | adj
+super | super; great | adj
+wunderbar | wonderful | adj
+furchtbar | terrible; awful | adj
+langweilig | boring | adj
+lustig | funny; merry | adj
+freundlich | friendly | adj
+höflich | polite | adj
+böse | evil; angry; bad | adj
+ruhig | calm; quiet | adj
+nervös | nervous | adj
+zufrieden | satisfied; content | adj
+froh | glad; happy | adj
+fleißig | hard-working | adj
+faul | lazy; rotten | adj
+klug | clever; smart | adj
+dumm | stupid; silly | adj
+reich | rich | adj
+arm | poor | adj
+bekannt | well known; familiar | adj
+berühmt | famous | adj
+fremd | strange; foreign | adj
+möglich | possible | adj
+unmöglich | impossible | adj
+nötig | necessary | adj
+sicher | sure; safe; certain | adj
+gefährlich | dangerous | adj
+kaputt | broken; exhausted | adj
+schmutzig | dirty | adj
+trocken | dry | adj
+nass | wet | adj
+hell | bright; light | adj
+dunkel | dark | adj
+hoch | high; tall | adj
+niedrig | low | adj
+tief | deep; low | adj
+breit | wide; broad | adj
+schmal | narrow | adj
+rund | round | adj
+weich | soft | adj
+hart | hard | adj
+bequem | comfortable | adj
+modern | modern | adj
+günstig | good value; cheap; favourable | adj
+kostenlos | free (of charge) | adj
+bunt | colourful | adj
+rosa | pink | adj
+orange | orange | adj
+lila | purple | adj
+ganz | whole; quite | adj
+beide | both | det
+einige | some; several | det
+besser | better | adj
+genug | enough | adv
+fast | almost; nearly | adv
+ungefähr | about; roughly | adv
+ziemlich | rather; quite; fairly | adv
+besonders | especially; particularly | adv
+wirklich | really | adv
+leider | unfortunately | adv
+hoffentlich | hopefully | adv
+zum Beispiel | for example | phr
+## Verbs you hear every day
+denken | to think | v
+glauben | to believe; to think | v
+meinen | to think; to mean | v
+hoffen | to hope | v
+wünschen | to wish | v
+gefallen | to please; to appeal to | v
+gehören | to belong | v
+sich freuen | to be glad; to look forward | v
+sich interessieren | to be interested | v
+sich erinnern | to remember | v
+kennenlernen | to get to know; to meet | v
+versuchen | to try | v
+beginnen | to begin | v
+aufhören | to stop | v
+enden | to end | v
+dauern | to last; to take (time) | v
+passieren | to happen | v
+laufen | to run; to walk | v
+schwimmen | to swim | v
+springen | to jump | v
+steigen | to climb; to rise | v
+wandern | to hike | v
+werfen | to throw | v
+fangen | to catch | v
+ziehen | to pull; to move | v
+drücken | to press; to push | v
+halten | to hold; to stop | v
+lassen | to let; to leave | v
+verkaufen | to sell | v
+sparen | to save (money) | v
+leihen | to lend; to borrow | v
+benutzen | to use | v
+reparieren | to repair; to fix | v
+bauen | to build | v
+malen | to paint; to draw | v
+zeichnen | to draw | v
+fotografieren | to photograph | v
+sammeln | to collect | v
+wechseln | to change; to exchange | v
+ausmachen | to switch off; to agree on | v
+anmachen | to switch on | v
+schreien | to shout; to scream | v
+rufen | to call; to shout | v
+streiten | to argue; to quarrel | v
+danken | to thank | v
+sich entschuldigen | to apologise | v
+sich treffen | to meet (up) | v
+aussehen | to look (like) | v
+vorstellen | to introduce; to present | v
+teilnehmen | to take part | v
+ausfüllen | to fill in; to fill out | v
+unterschreiben | to sign | v
+wachsen | to grow | v
+schneien | to snow | v
+scheinen | to shine; to seem | v
+stimmen | to be right; to vote | v
+stören | to disturb; to bother | v
+fehlen | to be missing; to be absent | v
+reden | to talk | v
+bitten | to ask (for something) | v
+## Little words
+dass | that | conj
+ob | whether; if | conj
+als | when (in the past); than; as | conj
+deshalb | that’s why; therefore | adv
+trotzdem | all the same; even so | adv
+sonst | otherwise; else | adv
+doch | yes, I do! (against a no); but; after all | adv
+mal | just; once (softens a request) | adv
+eigentlich | actually; really | adv
+nun | now; well | adv
+bevor | before | conj
+damit | so that; with it | conj
+sondern | but (rather) | conj
+euer | your (to several friends) | det
+einander | each other; one another | pron
+selbst | self; even | pron
+irgendwie | somehow | adv
+ungern | unwillingly; not gladly | adv
+## People, places, things
+Leben | life | n
+Gott | God | n
+Ende | end | n
+Anfang | beginning; start | n
+Teil | part | n
+Stück | piece | n
+Problem | problem | n
+Idee | idea | n
+Geschichte | story; history | n
+Grund | reason; ground | n
+Spaß | fun | n
+Glück | luck; happiness | n
+Liebe | love | n
+Angst | fear | n
+Hobby | hobby | n
+Sport | sport | n
+Fußball | football; soccer | n
+Ball | ball | n
+Spiel | game; match | n
+Mannschaft | team | n
+Lied | song | n
+Instrument | instrument | n
+Gitarre | guitar | n
+Klavier | piano | n
+Radio | radio | n
+Nachricht | message; news | n
+E-Mail | email | n
+Internet | internet | n
+Zeitschrift | magazine | n
+Roman | novel | n
+Formular | form (to fill in) | n
+Unterschrift | signature | n
+Preis | price; prize | n
+Angebot | offer | n
+Stimme | voice; vote | n
+Wind | wind | n
+Wolke | cloud | n
+Gewitter | thunderstorm | n
+Nebel | fog; mist | n
+Grad | degree | n
+Temperatur | temperature | n
+Luft | air | n
+Feuer | fire | n
+Erde | earth; soil | n
+Stern | star | n
+Mond | moon | n
+Feld | field | n
+Gras | grass | n
+Kuh | cow | n
+Schwein | pig | n
+Maus | mouse | n
+Schaf | sheep | n
+Tüte | (plastic, paper) bag | n
+Kiste | box; crate | n
+Liste | list | n
+Gruppe | group | n
+Kreis | circle; district | n
+Linie | line | n
+Freizeit | free time | n
+Ausflug | outing; trip | n
+Verein | club; association | n
+## Set phrases
+keine Ahnung | no idea | phr
+guten Appetit | enjoy your meal | phr
+alles Gute | all the best | phr
+herzlichen Glückwunsch | congratulations | phr
+viel Spaß | have fun | phr
+viel Glück | good luck | phr
+zu Fuß | on foot | phr
+zum ersten Mal | for the first time | phr
+auf jeden Fall | in any case; definitely | phr
+immer noch | still | phr
+noch nicht | not yet | phr
+nicht mehr | no longer; not any more | phr
+tut mir leid | I’m sorry | phr
+kein Problem | no problem | phr
+## More everyday words
+tun | to do | v
+Sache | thing; matter | n
+zweite | second | adj
+eben | just (now); simply | adv
+egal | all the same; no matter | adj
+Gast | guest | n
+Ruhe | quiet; rest; calm | n
+Lust | desire; feeling like (doing something) | n
+König | king | n
+Königin | queen | n
+Punkt | point; full stop | n
+mitnehmen | to take along | v
+schwierig | difficult | adj
+hübsch | pretty | adj
+Dame | lady | n
+Kontakt | contact | n
+Information | information | n
+rennen | to run | v
+Meter | metre | n
+Kilometer | kilometre | n
+Kilo | kilo | n
+Liter | litre | n
+Prozent | per cent | n
+Million | million | n
+normal | normal | adj
+unterwegs | on the way; out and about | adv
+anhalten | to stop | v
+anschauen | to look at; to watch | v
+deutsch | German | adj
+Deutscher | German (person) | n
+merken | to notice; to remember | v
+Programm | programme; program | n
+diesmal | this time | adv
+still | quiet; silent; still | adj
+schrecklich | terrible; awful | adj
+perfekt | perfect | adj
+Team | team | n
+Video | video | n
+Partner | partner | n
+Boot | boat | n
+Rest | rest; remains | n
+Chance | chance; opportunity | n
+deswegen | because of that; that’s why | adv
+anders | different; differently | adv
+wach | awake | adj
+Band | volume; ribbon; tape | n
+Doktor | doctor; PhD | n
+Blick | look; view | n
+Ahnung | idea; hunch | n
+hinaus | out; outside (going) | adv
+herein | in (coming); come in! | adv
+schade | a pity; what a shame | adj
+wieso | why; how come | adv
+ansehen | to look at; to watch | v
+gerne | gladly; with pleasure | adv
+fühlen | to feel | v

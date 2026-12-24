@@ -1,0 +1,160 @@
+## Feelings and ideas
+Gefühl | feeling | n
+Freude | joy; pleasure | n
+Trauer | grief; mourning | n
+Wut | rage; anger | n
+Ärger | annoyance; trouble | n
+Sorge | worry; care | n
+Hoffnung | hope | n
+Traum | dream | n
+Wunsch | wish | n
+Mut | courage | n
+Vertrauen | trust | n
+Freundschaft | friendship | n
+Beziehung | relationship; connection | n
+Eindruck | impression | n
+Gedanke | thought | n
+Meinung | opinion | n
+Vorschlag | suggestion; proposal | n
+Entscheidung | decision | n
+Absicht | intention | n
+Ziel | goal; destination | n
+Zweck | purpose | n
+Plan | plan | n
+Möglichkeit | possibility; opportunity | n
+Gelegenheit | opportunity; occasion | n
+Erfahrung | experience | n
+Erlebnis | experience; adventure | n
+Erinnerung | memory; reminder | n
+Überraschung | surprise | n
+Unterschied | difference | n
+Vergleich | comparison | n
+Vorteil | advantage | n
+Nachteil | disadvantage | n
+Folge | consequence; episode | n
+Ergebnis | result | n
+Erfolg | success | n
+Schwierigkeit | difficulty | n
+Lösung | solution | n
+Wahrheit | truth | n
+Lüge | lie | n
+Geheimnis | secret | n
+Witz | joke | n
+Streit | argument; quarrel | n
+Schuld | guilt; fault; debt | n
+Verständnis | understanding | n
+Geduld | patience | n
+Interesse | interest | n
+Fähigkeit | ability; skill | n
+Verantwortung | responsibility | n
+Sicherheit | safety; security; certainty | n
+Freiheit | freedom | n
+Frieden | peace | n
+Krieg | war | n
+## Society and work
+Gesellschaft | society; company | n
+Regierung | government | n
+Politik | politics; policy | n
+Politiker | politician | n
+Partei | (political) party | n
+Wahl | election; choice | n
+Gesetz | law | n
+Recht | right; law | n
+Pflicht | duty | n
+Staat | state | n
+Bürger | citizen | n
+Bürgermeister | mayor | n
+Bundeskanzler | (federal) chancellor | n
+Behörde | authority; public office | n
+Amt | office; public authority | n
+Antrag | application; request | n
+Bewerbung | (job) application | n
+Lebenslauf | CV; résumé | n
+Vorstellungsgespräch | job interview | n
+Arbeitgeber | employer | n
+Arbeitnehmer | employee | n
+Angestellter | employee; office worker | n
+Mitarbeiter | employee; member of staff | n
+Ausbildung | (vocational) training | n
+Praktikum | internship; work placement | n
+Gehalt | salary | n
+Lohn | wage | n
+Steuer | tax | n
+Versicherung | insurance | n
+Vertrag | contract | n
+Kündigung | notice; dismissal | n
+Rente | pension | n
+Rentner | pensioner | n
+Besprechung | meeting | n
+Gespräch | conversation; talk | n
+Projekt | project | n
+Kunde | customer | n
+Kundin | customer (a woman) | n
+Industrie | industry | n
+Wirtschaft | economy; business | n
+Handel | trade | n
+Ware | goods; product | n
+Produkt | product | n
+Werbung | advertising; advert | n
+Qualität | quality | n
+Auswahl | selection; choice | n
+Garantie | guarantee | n
+Quittung | receipt | n
+Rabatt | discount | n
+Konto | account | n
+Überweisung | transfer; referral | n
+Schulden | debts | n
+Verkehr | traffic | n
+Stau | traffic jam | n
+Parkplatz | parking space; car park | n
+Baustelle | building site; roadworks | n
+Umleitung | diversion; detour | n
+Verbrecher | criminal | n
+Dieb | thief | n
+Strafe | punishment; fine | n
+Zeuge | witness | n
+Opfer | victim; sacrifice | n
+Flüchtling | refugee | n
+Heimat | home (country); homeland | n
+Grenze | border; limit | n
+Bevölkerung | population | n
+Einwohner | inhabitant | n
+## Learning and culture
+Bildung | education | n
+Fach | subject; compartment | n
+Zeugnis | (school) report; certificate | n
+Abitur | school-leaving exam (for university) | n
+Studium | studies; degree course | n
+Semester | semester; term | n
+Vorlesung | lecture | n
+Professor | professor | n
+Wissen | knowledge | n
+Wissenschaft | science | n
+Wissenschaftler | scientist | n
+Forschung | research | n
+Kenntnis | knowledge; skill | n
+Regel | rule | n
+Übung | exercise; practice | n
+Aussprache | pronunciation | n
+Muttersprache | mother tongue | n
+Fremdsprache | foreign language | n
+Übersetzung | translation | n
+Artikel | article | n
+Absatz | paragraph; heel | n
+Kapitel | chapter | n
+Titel | title | n
+Inhalt | content; contents | n
+Kunst | art | n
+Kultur | culture | n
+Ausstellung | exhibition | n
+Veranstaltung | event | n
+Vorstellung | performance; idea; introduction | n
+Eintritt | entry; admission | n
+Publikum | audience | n
+Schriftsteller | writer; author | n
+Gedicht | poem | n
+Märchen | fairy tale | n
+Sendung | programme; broadcast; parcel | n
+Zuschauer | viewer; spectator | n
+Medien | media | n
+Religion | religion | n

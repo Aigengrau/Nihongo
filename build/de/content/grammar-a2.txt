@@ -1,0 +1,198 @@
+@ perfect | haben + ge-…-t | talking about the past
+This is the past people speak in. Haben stands second, the participle goes to the end.
+F: machen → gemacht · kaufen → gekauft · arbeiten → gearbeitet
+N: It covers both “I did” and “I have done”: Ich habe gestern gekocht.
+R: participle-strong, perfect-sein, sentence-bracket
+X: Ich habe gestern Tennis gespielt. | I played tennis yesterday. | gespielt
+X: Was hast du gemacht? | What did you do? | gemacht
+X: Wir haben lange gewartet. | We waited for a long time. | gewartet
+@ participle-strong | ge-…-en | participles to learn by heart
+The most used verbs often make their participle with -en and a new vowel. Learn them in threes: gehen, ging, gegangen.
+F: sehen → gesehen · schreiben → geschrieben · trinken → getrunken · nehmen → genommen · essen → gegessen
+N: Patterns help: ei → ie (bleiben, geblieben), i → u (finden, gefunden).
+R: perfect, participle-no-ge
+X: Hast du den Film gesehen? | Have you seen the film? | gesehen
+X: Ich habe einen Brief geschrieben. | I wrote a letter. | geschrieben
+@ participle-no-ge | verstanden · angerufen · studiert | where the ge- goes
+Verbs with be-, ge-, er-, ver-, ent-, zer- take no ge-, nor do those in -ieren. In verbs that come apart it goes in the middle.
+F: verstehen → verstanden · bezahlen → bezahlt · telefonieren → telefoniert · anrufen → angerufen · einkaufen → eingekauft
+R: participle-strong, separable
+X: Ich habe dich nicht verstanden. | I did not understand you. | verstanden
+X: Hast du deine Mutter angerufen? | Did you call your mother? | angerufen
+X: Sie hat Musik studiert. | She studied music. | studiert
+@ perfect-sein | ist gegangen | the past with sein
+Verbs of going somewhere, and of changing from one state to another, use sein instead of haben.
+F: Ich bin gegangen · Er ist aufgewacht · Wir sind gefahren
+N: Bleiben and sein take it too: Ich bin geblieben. Ich bin gewesen.
+R: perfect
+X: Wir sind nach Rom geflogen. | We flew to Rome. | sind
+X: Bist du mit dem Bus gekommen? | Did you come by bus? | Bist
+X: Er ist zu Hause geblieben. | He stayed at home. | ist
+@ war-hatte | war · hatte | was, had
+With sein and haben even speech uses the short written past.
+F: ich war · du warst · er war · wir waren · ich hatte · du hattest · wir hatten
+R: preterite, perfect
+X: Gestern war ich krank. | Yesterday I was ill. | war
+X: Wir hatten viel Spaß. | We had a lot of fun. | hatten
+X: Wo warst du? | Where were you? | warst
+@ modal-past | konnte · musste · wollte · durfte | could, had to, wanted to
+The past of the modals is short, has -te, and loses its dots.
+F: können → konnte · müssen → musste · wollen → wollte · dürfen → durfte · sollen → sollte
+R: modals, war-hatte
+X: Ich konnte nicht schlafen. | I could not sleep. | konnte
+X: Wir mussten lange warten. | We had to wait for a long time. | mussten
+X: Als Kind wollte ich Pilot werden. | As a child I wanted to be a pilot. | wollte
+@ dative | dem · der · dem · den … -n | to whom
+The person who receives is in the dative. All the articles change: der and das become dem, die becomes der, the plural becomes den and the noun adds -n.
+F: Ich gebe dem Mann, der Frau, dem Kind, den Kindern ein Buch.
+N: Ein follows: einem Mann, einer Frau, einem Kind.
+R: dative-pronouns, dative-verbs, accusative
+X: Ich schenke meiner Mutter Blumen. | I am giving my mother flowers. | meiner
+X: Er zeigt dem Touristen den Weg. | He shows the tourist the way. | dem
+X: Sie liest den Kindern vor. | She reads to the children. | den Kindern
+@ dative-pronouns | mir · dir · ihm · ihr · uns · euch · ihnen | to me, to you …
+F: ich → mir · du → dir · er, es → ihm · sie → ihr · wir → uns · ihr → euch · sie → ihnen · Sie → Ihnen
+N: With two objects the person comes first: Ich gebe dir das Buch. But a pronoun for the thing overtakes it: Ich gebe es dir.
+R: dative, accusative-pronouns
+X: Kannst du mir helfen? | Can you help me? | mir
+X: Ich schreibe dir morgen. | I will write to you tomorrow. | dir
+X: Wie geht es Ihnen? | How are you? (polite) | Ihnen
+@ dative-verbs | helfen · gefallen · gehören · danken | verbs that want the dative
+A few everyday verbs take the dative where English has a plain object. With gefallen and schmecken the thing is the subject.
+F: helfen · danken · gefallen · gehören · schmecken · passen · antworten · folgen
+N: Das Bild gefällt mir: the picture pleases me, so I like it.
+R: dative, dative-pronouns
+X: Gefällt dir die Stadt? | Do you like the town? | dir
+X: Das Fahrrad gehört meinem Bruder. | The bike belongs to my brother. | gehört
+X: Die Suppe schmeckt mir. | I like the soup. | schmeckt
+@ dative-prepositions | aus · bei · mit · nach · seit · von · zu | always with the dative
+These seven always take the dative, whatever happens. Say them in a row until they stick.
+F: mit dem Bus · bei meiner Tante · seit einem Jahr · von der Arbeit · zu den Nachbarn
+N: Run together in speech and in writing: bei dem → beim, von dem → vom, zu dem → zum, zu der → zur.
+R: dative, accusative-prepositions
+X: Ich fahre mit dem Zug. | I go by train. | mit
+X: Wir wohnen seit einem Jahr hier. | We have lived here for a year. | seit
+X: Sie wohnt bei ihren Eltern. | She lives with her parents. | bei
+@ accusative-prepositions | durch · für · gegen · ohne · um | always with the accusative
+F: durch den Park · für meinen Vater · gegen die Wand · ohne einen Mantel · um den See
+R: accusative, dative-prepositions
+X: Das Geschenk ist für dich. | The present is for you. | für
+X: Wir laufen durch den Wald. | We are walking through the forest. | durch
+X: Ohne meine Brille sehe ich nichts. | Without my glasses I can’t see anything. | Ohne
+@ two-way | in · an · auf · unter … | where, or where to?
+Nine prepositions take the dative for where something is and the accusative for where it goes. Ask wo? or wohin?
+F: Wo? Das Buch liegt auf dem Tisch. · Wohin? Ich lege das Buch auf den Tisch.
+N: The nine: in, an, auf, über, unter, vor, hinter, neben, zwischen.
+N: Short forms: in dem → im, in das → ins, an dem → am, an das → ans.
+R: dative, accusative, stehen-stellen
+X: Wir gehen heute Abend ins Kino. | We are going to the cinema tonight. | ins
+X: Das Bild hängt an der Wand. | The picture is hanging on the wall. | der
+X: Stell die Flasche auf den Tisch! | Put the bottle on the table! | den
+@ stehen-stellen | liegen, legen · stehen, stellen | lying and laying
+Where a thing is: liegen, stehen, sitzen, hängen, with the dative. Putting it there: legen, stellen, setzen, hängen, with the accusative.
+F: Ich lege es hin. → Es liegt da. · Ich stelle es hin. → Es steht da.
+N: Flat things lie, things with a foot or an upright side stand: a plate stands on the table.
+R: two-way
+X: Die Zeitung liegt auf dem Sofa. | The newspaper is on the sofa. | liegt
+X: Ich stelle die Blumen ans Fenster. | I am putting the flowers by the window. | stelle
+@ weil | weil … verb | because
+After weil the verb goes to the very end. The same happens after dass, wenn, ob and nearly every word that opens a side sentence.
+F: Ich bleibe zu Hause, weil ich krank bin.
+N: Denn means the same and changes nothing: …, denn ich bin krank.
+N: There is always a comma before it.
+R: dass, wenn, da-denn
+X: Ich lerne Deutsch, weil ich in Wien arbeite. | I am learning German because I work in Vienna. | weil
+X: Er kommt nicht, weil er keine Zeit hat. | He is not coming because he has no time. | hat
+@ dass | dass … verb | that
+F: Ich glaube, dass er recht hat. · Es ist schön, dass du da bist.
+N: You can leave it out, and then the order is normal: Ich glaube, er hat recht.
+N: Dass with two s joins sentences. Das with one s is the, that or which.
+R: weil, indirect-questions
+X: Ich weiß, dass du müde bist. | I know that you are tired. | dass
+X: Schade, dass ihr nicht kommt. | A pity that you are not coming. | dass
+@ wenn | wenn … , (dann) … | if, whenever
+Wenn is both “if” and “whenever”. If it comes first, the verb of the main sentence follows right after the comma.
+F: Wenn es regnet, bleiben wir hier.
+N: For one single time in the past use als.
+R: als, weil, irreal-present
+X: Wenn ich Zeit habe, koche ich. | When I have time, I cook. | Wenn
+X: Ruf mich an, wenn du Hilfe brauchst! | Call me if you need help! | wenn
+@ indirect-questions | ob · wo · wann … verb | asking politely
+Put a question inside a sentence and its verb goes to the end. For yes or no questions add ob.
+F: Wo ist er? → Weißt du, wo er ist? · Kommt sie? → Ich frage, ob sie kommt.
+R: dass, question-words
+X: Wissen Sie, wo der Bahnhof ist? | Do you know where the station is? | wo
+X: Ich weiß nicht, ob sie zu Hause ist. | I do not know if she is at home. | ob
+@ comparative | -er als · so … wie | bigger than, as big as
+Add -er; short words with a, o or u usually take dots as well. There is no “more”.
+F: klein → kleiner als · alt → älter als · so alt wie
+N: Odd ones: gut → besser, viel → mehr, gern → lieber, hoch → höher, nah → näher.
+R: superlative, adjective-endings-der
+X: Der Zug ist schneller als das Auto. | The train is faster than the car. | schneller als
+X: Mein Bruder ist älter als ich. | My brother is older than me. | älter
+X: Sie ist so groß wie ihre Mutter. | She is as tall as her mother. | so groß wie
+@ superlative | am …-sten · der …-ste | the biggest
+Am …-sten after a verb, der, die, das …-ste before a noun.
+F: schnell → am schnellsten · der schnellste Zug
+N: gut → am besten, viel → am meisten, gern → am liebsten, hoch → am höchsten, groß → am größten.
+R: comparative
+X: Im Sommer ist es hier am schönsten. | It is loveliest here in summer. | am schönsten
+X: Das ist der älteste Baum im Park. | That is the oldest tree in the park. | älteste
+X: Am liebsten esse ich Nudeln. | I like eating pasta best. | Am liebsten
+@ adjective-endings-der | der gute · den guten · die guten | endings after der, die, das
+An adjective before a noun takes an ending. After der, die, das there are only two: -e or -en.
+F: -e: der alte Mann, die alte Frau, das alte Haus, and die, das when they are the object · -en: everywhere else
+N: After a verb there is no ending at all: Das Haus ist alt.
+R: adjective-endings-ein, adjective-endings-none
+X: Der kleine Hund schläft. | The little dog is asleep. | kleine
+X: Ich nehme den roten Pullover. | I will take the red jumper. | roten
+X: Die neuen Nachbarn sind nett. | The new neighbours are nice. | neuen
+@ adjective-endings-ein | ein guter · eine gute · ein gutes | endings after ein, mein, kein
+Ein does not show the gender in three places, so the adjective has to: ein guter Mann, ein gutes Kind.
+F: ein neuer Freund · eine neue Freundin · ein neues Auto · einen neuen Freund · mit einem neuen Auto
+R: adjective-endings-der, adjective-endings-none
+X: Das ist ein guter Film. | That is a good film. | guter
+X: Wir haben ein großes Zimmer. | We have a big room. | großes
+X: Sie trägt eine schwarze Jacke. | She is wearing a black jacket. | schwarze
+@ reflexive | sich freuen · ich freue mich | verbs with “myself”
+Many verbs carry a mich, dich, sich that English does not have. Only sich looks different from the ordinary pronoun.
+F: ich freue mich · du freust dich · er freut sich · wir freuen uns · ihr freut euch · sie freuen sich
+N: If there is another object, it is mir and dir: Ich wasche mir die Hände.
+R: accusative-pronouns, dative-pronouns
+X: Ich freue mich auf den Urlaub. | I am looking forward to the holiday. | mich
+X: Er fühlt sich nicht wohl. | He does not feel well. | sich
+X: Beeil dich! | Hurry up! | dich
+@ future-present | morgen … · werden | will
+For plans the present is enough. Werden makes a promise, a forecast or a guess.
+F: ich werde … kommen · du wirst · er wird · wir werden
+N: Das wird schon stimmen: “that will be right, I suppose”.
+R: modals, present
+X: Es wird morgen regnen. | It will rain tomorrow. | wird
+X: Ich werde dir helfen. | I will help you. | werde
+@ sondern | nicht … , sondern … | not this but that
+After a “not” that corrects, “but” is sondern. Otherwise it is aber.
+F: nicht heute, sondern morgen
+N: Nicht nur …, sondern auch … is “not only … but also”.
+R: nicht
+X: Das ist kein Wein, sondern Saft. | That is not wine but juice. | sondern
+X: Er ist nicht dumm, sondern faul. | He is not stupid but lazy. | sondern
+@ deshalb | deshalb · trotzdem · dann | that is why, all the same, then
+These take the first place, so the verb follows at once.
+F: Es regnet, deshalb bleiben wir hier. · Es regnet, trotzdem gehen wir.
+R: verb-second, weil
+X: Ich bin krank, deshalb bleibe ich im Bett. | I am ill, so I am staying in bed. | deshalb
+X: Es war teuer, trotzdem habe ich es gekauft. | It was expensive; I bought it all the same. | trotzdem
+@ noch-schon | schon · noch · nicht mehr · noch nicht | already, still, no longer, not yet
+F: schon ↔ noch nicht · noch ↔ nicht mehr
+R: nicht
+X: Wohnst du noch in Köln? | Do you still live in Cologne? | noch
+X: Ich bin noch nicht fertig. | I am not ready yet. | noch nicht
+X: Sie arbeitet nicht mehr hier. | She no longer works here. | nicht mehr
+@ compounds | Haus + Tür → die Haustür | building words out of words
+German writes together what English writes apart. The last piece says what the thing is and gives the gender; what stands in front only describes it.
+F: der Regen + der Mantel → der Regenmantel · das Zimmer + der Schlüssel → der Zimmerschlüssel
+N: An -s- or -n- may join the pieces: die Arbeit + der Tag → der Arbeitstag, die Straße + die Bahn → die Straßenbahn.
+N: Read long words from the back: Geburtstagskuchen is a cake, for a birthday.
+R: gender, capitals
+X: Hast du den Haustürschlüssel? | Do you have the front door key? | Haustürschlüssel
+X: Die Straßenbahn kommt gleich. | The tram is coming in a minute. | Straßenbahn

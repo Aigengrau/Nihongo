@@ -1,0 +1,31 @@
+# id: Hlc-edUW4Fc
+# lv: A2
+# title: Small talk about food
+# topic: food
+
+{1:Habt ihr} {2:schon} {3:den Kartoffelsalat} {1:probiert}? {4:Es} {5:schmeckt} {6:hervorragend}.
+{1:Have you tried} {3:the potato salad} {2:yet}? {4:It} {5:tastes} {6:excellent}.
+
+{1:Ja klar}, {2:den} {3:hat} Erik {3:gemacht}. {4:Der ist} {5:sogar} {6:vegan}.
+{1:Yes, of course}, Erik {3:made} {2:it}. {4:It's} {5:even} {6:vegan}.
+
+{1:Wirklich} {2:sehr lecker}, Erik. {3:Freut mich}, {4:dass} {5:es dir schmeckt}.
+{1:Really} {2:very tasty}, Erik. {3:I'm glad} {4:that} {5:you like it}.
+
+{1:Vielleicht} {2:kannst du} {3:mir} {4:das Rezept} {5:verraten}.
+{1:Maybe} {2:you can} {5:let} {3:me} {5:have} {4:the recipe}.
+
+{1:Ja klar}, {2:das} {3:ist} {4:eigentlich} {5:nur}, äh, {6:Kartoffeln},
+{1:Yes, sure}, {2:it}{3:'s} {4:actually} {5:just}, er, {6:potatoes},
+
+{2:vegane Mayonnaise} {3:und} {4:ein paar} {5:Gürkchen}. {6:Sehr lecker}.
+{2:vegan mayonnaise} {3:and} {4:a few} {5:little gherkins}. {6:Very tasty}.
+
+{1:Hast du} denn {2:schon} {3:den Kuchen} {1:probiert}?
+{1:Have you tried} {3:the cake} {2:yet}?
+
+{1:Nee}, {2:der Kuchen} {3:ist} {4:mir} {5:zu süß}.
+{1:Nah}, {2:the cake} {3:is} {5:too sweet} {4:for me}.
+
+{1:Der} {2:ist} aber {3:ganz} {4:ohne Zucker}. Hm. {5:Vielleicht}…
+But {1:it}{2:'s} {3:completely} {4:without sugar}. Hm. {5:Maybe}…

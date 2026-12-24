@@ -4,7 +4,7 @@
 //   OLD_MAIN=file  serves that file as js/main.js, to see the test catch it
 import { chromium, devices } from 'playwright';
 import fs from 'node:fs';
-const BASE = 'http://localhost:8099';
+const BASE = process.env.NIHONGO_BASE || 'http://localhost:8099';
 const browser = await chromium.launch();
 const ctx = await browser.newContext({ ...devices['Pixel 7'], serviceWorkers: 'block' });
 if (process.env.OLD_MAIN) await ctx.route('**/js/main.js', (r) => r.fulfill({ contentType: 'text/javascript', body: fs.readFileSync(process.env.OLD_MAIN, 'utf8') }));

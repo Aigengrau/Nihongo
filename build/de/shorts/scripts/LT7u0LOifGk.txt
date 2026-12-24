@@ -1,0 +1,40 @@
+# id: LT7u0LOifGk
+# lv: A1
+# title: What does a bank clerk do?
+# topic: work
+
+Max? {1:Ja}. {2:Was} {3:muss} {4:ein Bankkaufmann} {5:machen}?
+Max? {1:Yes}. {2:What} does {4:a bank clerk} {3:have to} {5:do}?
+
+{1:Ein Bankkaufmann}? Äh. {2:Geld} {3:zählen}?
+{1:A bank clerk}? Er. {3:Count} {2:money}?
+
+{1:Ja}, {2:manchmal} {3:muss} {4:ein Bankkaufmann} {5:auch} {6:Geld} {7:zählen}.
+{1:Yes}, {2:sometimes} {4:a bank clerk} {5:also} {3:has to} {7:count} {6:money}.
+
+{1:Und} {2:ein Bankkaufmann} {3:muss} {4:Kunden} {5:beraten},
+{1:And} {2:a bank clerk} {3:has to} {5:advise} {4:customers},
+
+{1:er muss} {2:Finanzen} {3:überprüfen} {4:und} {5:Termine} {6:mit Kunden} {7:organisieren}.
+{1:he has to} {3:check} {2:finances} {4:and} {7:organise} {5:appointments} {6:with customers}.
+
+{1:Ah, okay}. {2:Das ist} {3:viel} {4:Büroarbeit}. {5:Büroarbeit}? {6:Ja}. {7:Büroarbeit}.
+{1:Ah, okay}. {2:That's} {3:a lot of} {4:office work}. {5:Office work}? {6:Yes}. {7:Office work}.
+
+{1:Du musst} {2:zum Beispiel} {3:E-Mails} {4:schreiben} {5:und} {6:Verträge} {7:unterschreiben}.
+{2:For example}, {1:you have to} {4:write} {3:emails} {5:and} {7:sign} {6:contracts}.
+
+{1:Natürlich} {2:immer} {3:schön} {4:freundlich} {5:sein}.
+{1:Of course}, {2:always} {5:be} {3:nice and} {4:friendly}.
+
+{1:Das} {2:müssen} {3:wir} {4:im Restaurant} {5:auch}. {6:Ja}, {7:aber} {8:nicht immer}.
+{3:We} {2:have to do} {1:that} {4:in the restaurant} {5:too}. {6:Yes}, {7:but} {8:not always}.
+
+{1:Und} {2:dann} {3:ein Elektriker}? {4:Ein Elektriker} {5:muss} {6:Geräte} {7:installieren}
+{1:And} {2:then} {3:an electrician}? {4:An electrician} {5:has to} {7:install} {6:appliances}
+
+{1:oder} {2:er repariert} {3:etwas}. {4:Das klingt} {5:cool}. {6:Das ist es} {7:auch}.
+{1:or} {2:he repairs} {3:something}. {4:That sounds} {5:cool}. {6:It is}, {7:too}.
+
+{1:Aber} Max {2:hat recht}. {3:Hier} {4:sind wir} {5:die Chefs}, {6:das ist} {7:besser}. {8:Das} {9:mag ich}.
+{1:But} Max {2:is right}. {3:Here} {4:we're} {5:the bosses}, {6:that's} {7:better}. {9:I like} {8:that}.

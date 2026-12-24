@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Offline language-learning PWA: Japanese (JLPT N5 to business keigo), Arabic (A1 to C1, with the dialects), Spanish (A1 to C1, country by country), Mandarin Chinese (HSK 1 to 6, from Beijing to Taipei) and Korean (six TOPIK levels, from Busan to Jeju).",
+  "description": "Offline language-learning PWA: Japanese (JLPT N5 to business keigo), Arabic (A1 to C1, with the dialects), Spanish (A1 to C1, country by country), Mandarin Chinese (HSK 1 to 6, from Beijing to Taipei), Korean (six TOPIK levels, from Busan to Jeju) and German (A1 to C1, from Hamburg to Zurich).",
   "scripts": {
     "start": "node serve.mjs",
     "serve": "node serve.mjs",
@@ -20,7 +20,9 @@
     "build:videos:zh": "node build/zh/videos.mjs",
     "bake:videos:ko": "node build/bake-videos.mjs --lang ko",
     "build:videos:ko": "node build/ko/videos.mjs",
-    "test": "node build/test/srs.mjs && node build/test/deinflect.mjs && node build/test/tok.mjs && node build/test/grammar.mjs && node build/test/notify.mjs && node build/test/register.mjs && node push/test/webpush.test.mjs && node push/test/inbox.test.mjs && node build/ar/test.mjs && node build/es/test.mjs && node build/zh/test.mjs && node build/ko/test.mjs",
+    "bake:videos:de": "node build/bake-videos.mjs --lang de",
+    "build:videos:de": "node build/de/videos.mjs",
+    "test": "node build/test/srs.mjs && node build/test/deinflect.mjs && node build/test/tok.mjs && node build/test/grammar.mjs && node build/test/notify.mjs && node build/test/register.mjs && node push/test/webpush.test.mjs && node push/test/inbox.test.mjs && node build/ar/test.mjs && node build/es/test.mjs && node build/zh/test.mjs && node build/ko/test.mjs && node build/de/test.mjs",
     "build:ar": "node --max-old-space-size=6000 build/ar/dict.mjs && node build/ar/build.mjs && node build/ar/videos.mjs",
     "test:ar": "node build/ar/test.mjs",
     "build:es": "node --max-old-space-size=6000 build/es/dict.mjs && node build/es/pick.mjs && node build/es/build.mjs && node build/es/videos.mjs",
@@ -29,6 +31,8 @@
     "test:zh": "node build/zh/test.mjs",
     "build:ko": "node build/ko/dict.mjs && node build/ko/build.mjs && node build/ko/videos.mjs",
     "test:ko": "node build/ko/test.mjs",
+    "build:de": "node --max-old-space-size=6000 build/de/dict.mjs && node build/de/pick.mjs && node build/de/build.mjs && node build/de/videos.mjs",
+    "test:de": "node build/de/test.mjs",
     "test:e2e": "node build/test/run.mjs",
     "test:offline": "node build/test/offline.mjs",
     "relay:dev": "cd push && npx wrangler@4 dev",
@@ -43,6 +47,8 @@
     "fetch:shorts:zh": "python -X utf8 build/zh/fetch/ytdraft.py",
     "build:shorts:ko": "node build/build-shorts.mjs --lang ko",
     "fetch:shorts:ko": "python -X utf8 build/ko/fetch/ytdraft.py",
+    "build:shorts:de": "node build/build-shorts.mjs --lang de",
+    "fetch:shorts:de": "python -X utf8 build/de/fetch/ytdraft.py",
     "bake:audio": "node build/bake-word-audio.mjs"
   }
 }

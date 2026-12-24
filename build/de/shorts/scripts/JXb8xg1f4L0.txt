@@ -1,0 +1,43 @@
+# id: JXb8xg1f4L0
+# lv: B2
+# title: Friends or acquaintances?
+# topic: people
+
+{1:Was} {2:ist} {3:der Unterschied} {4:zwischen} {5:einem Freund} {6:und} {7:einem Bekannten}?
+{1:What} {2:is} {3:the difference} {4:between} {5:a friend} {6:and} {7:an acquaintance}?
+
+{1:Einem Bekannten}, {1:dem} {2:würde} {3:man} {4:nicht} {5:alles} {6:erzählen}.
+{3:You} {2:would}{4:n't} {6:tell} {1:an acquaintance} {5:everything}.
+
+{1:Ich würde sagen}, {2:dass} {3:man} wirklich {4:mit 'nem Bekannten} {5:eher} {6:auf oberflächlicher Ebene} {7:bleibt},
+{1:I'd say} {2:that} {4:with an acquaintance} {3:you} {5:rather} {7:stay} {6:on a superficial level},
+
+{1:dass} {2:man} {3:vielleicht} {4:sagt}, {5:man trifft sich} {6:zum Essen},
+{1:that} {2:you} {3:maybe} {4:say} {5:you'll meet up} {6:for a meal},
+
+{1:aber} {2:es wird} halt {3:nicht} {4:so} {5:tiefgründig}.
+{1:but} {2:it does}{3:n't} {2:get} {4:that} {5:deep}.
+
+Dass {1:man} {2:wirklich} {3:mit Freunden}, {4:engen Freunden und Freundinnen}, wirklich {5:über alles} {6:spricht},
+{3:With friends}, {4:close friends}, {1:you} {2:really} {6:talk} {5:about everything},
+
+{1:über jede Gefühlslage}, {2:und} {3:das} {4:würde ich} {5:persönlich} {6:mit 'ner bekannten Person} {7:eher nicht} {8:machen},
+{1:about every mood}, {2:and} {5:personally} {4:I'd} {7:rather not} {8:do} {3:that} {6:with an acquaintance};
+
+{1:da} {2:ist} {3:eher} {4:alles} {5:mehr positiv},
+{1:there} {4:everything} {2:is} {3:rather} {5:more positive},
+
+{1:und} {2:mit Freunden und Freundinnen} {3:darf} {4:es} {5:auch mal} {6:negativ} {7:sein}.
+{1:and} {2:with friends} {4:it} {3:can} {7:be} {6:negative} {5:sometimes too}.
+
+{1:Also} {2:Bekannte} {3:trifft} {4:man} halt mal {5:so} {6:alle paar Monate} {7:zum Kaffee},
+{1:So} {4:you} {3:meet} {2:acquaintances} {5:about} {6:every few months} {7:for a coffee},
+
+{1:würde ich sagen}, {2:und} {3:dann} {4:ist es} {5:auch} {6:total schön}.
+{1:I'd say}, {2:and} {3:then} {4:it's} {6:really lovely} {5:too}.
+
+{1:Ja}. {2:Ähm}, {3:und} {4:mit Freunden} {5:macht} {6:man} {7:auch mal} {8:so banale Dinge},
+{1:Yes}. {2:Um}, {3:and} {4:with friends} {6:you} {7:sometimes} {5:do} {8:such ordinary things},
+
+{1:wie} {2:irgendwie} {3:zusammen} {4:zu IKEA} {5:fahren} {6:oder sowas}.
+{1:like}, {2:somehow}, {5:going} {4:to IKEA} {3:together} {6:or something}.

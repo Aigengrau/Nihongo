@@ -1,0 +1,49 @@
+# id: Ogc6v30O5Ss
+# lv: B1
+# title: Small talk about friends
+# topic: people
+
+{1:Wow}. {2:Ah}, {3:interessant}. {4:Ah ja}, {5:schön}. {6:Gut}.
+{1:Wow}. {2:Ah}, {3:interesting}. {4:Ah yes}, {5:nice}. {6:Good}.
+
+{1:Hallo}. {2:Hi}. {3:Ich bin} Janusz. Hi. Ich bin Yves. Hi, Yves. {4:Ich bin} Lisa. {5:Hallo}.
+{1:Hello}. {2:Hi}. {3:I'm} Janusz. Hi. I'm Yves. Hi, Yves. {4:I'm} Lisa. {5:Hello}.
+
+{1:Woher} {2:kennt} {3:ihr} Jonathan?
+{1:How} do {3:you} {2:know} Jonathan?
+
+{1:Also} {2:ich} {3:hab} {4:früher mal} {5:mit ihm} {3:zusammengearbeitet}.
+{1:Well}, {2:I} {4:once} {3:worked} {5:with him}.
+
+{1:Ah}, {2:dann} {3:bist du} {4:auch} {5:Softwareingenieurin}?
+{1:Ah}, {2:then} {3:you're} {5:a software engineer} {4:too}?
+
+{1:Nicht} {2:direkt}. {3:Ich bin} {4:eigentlich} {5:Grafikdesignerin}.
+{1:Not} {2:exactly}. {3:I'm} {4:actually} {5:a graphic designer}.
+
+{1:Ah}, {2:spannend}. {3:Und du}? {4:Also} {5:wir kennen uns} {6:eigentlich} {7:über drei Ecken}.
+{1:Ah}, {2:fascinating}. {3:And you}? {4:Well}, {6:actually} {5:we know each other} {7:through friends of friends}.
+
+{1:Über drei Ecken}? {2:Was} {3:heißt} {4:das}?
+{1:“Around three corners”}? {2:What} does {4:that} {3:mean}?
+
+{1:Also} {2:meine Ex-Freundin} {3:hat} {4:früher mal} {5:mit Jonathan} {6:in einer WG} {3:gewohnt}.
+{1:Well}, {2:my ex-girlfriend} {4:once} {3:lived} {6:in a shared flat} {5:with Jonathan}.
+
+{1:Ah}, {2:toll}. {3:Und} {4:dann} {5:seid ihr} {6:in Kontakt} {5:geblieben}?
+{1:Ah}, {2:great}. {3:And} {4:then} {5:you stayed} {6:in touch}?
+
+{1:Genau}. {2:Also} {3:mit meiner Ex} {4:nicht mehr}, {5:aber} {6:Jonathan und ich},
+{1:Exactly}. {2:Well}, {4:no longer} {3:with my ex}, {5:but} {6:Jonathan and I},
+
+{1:haben} {2:uns} {3:später} {4:bei einem Zumba-Abend} {5:wieder} {1:getroffen}.
+{1:met} {2:each other} {5:again} {3:later} {4:at a Zumba night}.
+
+{1:Und} {2:seitdem} {3:sind wir} {4:befreundet}.
+{1:And} {2:since then} {3:we've been} {4:friends}.
+
+{1:Und du}, {2:ich hab} {3:dich} {4:noch nie} {2:gesehen}. {5:Woher} {6:kennst du} Jonathan?
+{1:And you}, {2:I've} {4:never} {2:seen} {3:you} {4:before}. {5:How} do {6:you know} Jonathan?
+
+{1:Ach}, {2:wir sind} {3:Arbeitskollegen}.
+{1:Oh}, {2:we're} {3:colleagues}.

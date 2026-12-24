@@ -1,0 +1,131 @@
+@ irreal-past | wenn ich … gehabt hätte | if I had …
+Wäre or hätte with a participle in both halves: what did not happen.
+F: Wenn ich das gewusst hätte, wäre ich gekommen.
+N: Without wenn the verb comes first: Hätte ich das gewusst, …
+R: irreal-present, haette-sollen
+X: Wenn wir früher gegangen wären, hätten wir den Zug bekommen. | If we had left earlier we would have caught the train. | gegangen wären
+X: Hätte ich das gewusst, wäre ich geblieben. | Had I known that, I would have stayed. | Hätte
+@ haette-sollen | hätte … machen sollen | should have done
+With a modal in the past the end of the sentence is two infinitives, the modal last.
+F: ich hätte fragen sollen · du hättest kommen können
+R: irreal-past, modals
+X: Du hättest mich fragen sollen. | You should have asked me. | sollen
+X: Wir hätten zu Fuß gehen können. | We could have walked. | können
+@ als-ob | als ob … | as if
+What it looks like and is not: the verb is in the “would” form, at the end.
+F: Er tut, als ob er schliefe, or schlafen würde. · Er tut, als wäre er krank.
+N: With als alone the verb follows at once.
+R: irreal-present
+X: Er tut so, als ob er alles wüsste. | He acts as if he knew everything. | als ob
+X: Sie sah aus, als wäre sie müde. | She looked as if she were tired. | wäre
+@ passive-state | ist geöffnet ≠ wird geöffnet | a state, or an action
+Werden tells what happens, sein tells what the result is.
+F: Die Tür wird geschlossen. · Die Tür ist geschlossen.
+R: passive
+X: Das Museum ist montags geschlossen. | The museum is closed on Mondays. | ist
+X: Der Tisch ist schon gedeckt. | The table is already laid. | gedeckt
+@ passive-substitutes | ist zu … · -bar · lässt sich … | can be done
+Three ways round the passive with können.
+F: Das ist nicht zu ändern. · Das Wasser ist trinkbar. · Das lässt sich erklären.
+N: Ist zu can also mean “must be”: Die Formulare sind bis Freitag abzugeben.
+R: passive, lassen
+X: Das Problem ist leicht zu lösen. | The problem is easy to solve. | zu lösen
+X: Das lässt sich nicht vermeiden. | That can’t be avoided. | lässt sich
+X: Die Schrift ist kaum lesbar. | The writing is barely legible. | lesbar
+@ wessen-dessen | dessen · deren | whose
+Dessen for a man or a das-word, deren for a woman or a plural. The noun after it has no article.
+F: der Mann, dessen Auto … · die Frau, deren Sohn …
+R: relative, genitive
+X: Das ist der Autor, dessen Buch ich lese. | That is the author whose book I am reading. | dessen
+X: Die Nachbarin, deren Hund bellt, ist nett. | The neighbour whose dog barks is nice. | deren
+@ relative-was | alles, was … · …, was | everything that; which
+After alles, nichts, etwas, das Beste, and to take up a whole sentence, use was.
+F: Alles, was du sagst · Er kam zu spät, was mich ärgerte.
+R: relative
+X: Das ist alles, was ich weiß. | That is all I know. | was
+X: Sie hat gewonnen, was uns sehr freut. | She has won, which makes us very happy. | was
+@ participle-adjective | der schlafende Hund · das gekochte Ei | participles before a noun
+With -d something is doing it, with the past participle it has been done. Both take adjective endings.
+F: schlafen → schlafend → das schlafende Kind · kochen → gekocht → das gekochte Ei
+R: extended-attribute, adjective-endings-der
+X: Im Nebel sah man einen bellenden Hund. | In the fog you could see a barking dog. | bellenden
+X: Die geplante Reise fiel aus. | The planned trip was cancelled. | geplante
+@ nominalization | das Lesen · beim Kochen · zum Schreiben | verbs as nouns
+Any infinitive becomes a das-noun with a capital.
+F: beim Essen “while eating” · zum Lesen “for reading” · das Warten
+R: capitals, nominal-style
+X: Beim Kochen höre ich Radio. | I listen to the radio while cooking. | Beim Kochen
+X: Zum Lesen brauche ich eine Brille. | I need glasses for reading. | Lesen
+@ adjective-noun | der Bekannte · etwas Neues | adjectives as nouns
+An adjective can be a person or a thing. It takes a capital and keeps its endings.
+F: der Deutsche, ein Deutscher · die Angestellte · etwas Gutes · nichts Neues · alles Gute
+R: adjective-endings-der
+X: Ein Bekannter von mir wohnt dort. | An acquaintance of mine lives there. | Bekannter
+X: Gibt es etwas Neues? | Is there any news? | Neues
+@ ohne-zu | ohne … zu · statt … zu | without doing, instead of doing
+F: Er ging, ohne sich zu verabschieden.
+N: With a new subject: ohne dass, statt dass.
+R: um-zu
+X: Sie ging, ohne ein Wort zu sagen. | She left without saying a word. | ohne
+X: Statt zu lernen, spielt er. | Instead of studying he plays. | Statt
+@ indem | indem · dadurch, dass | by doing
+F: Man lernt, indem man Fehler macht.
+R: sodass
+X: Er half uns, indem er Geld schickte. | He helped us by sending money. | indem
+X: Sie spart Geld, indem sie zu Hause kocht. | She saves money by cooking at home. | indem
+@ sodass | sodass · so … dass | so that, so … that
+A result, not an aim. For an aim use damit.
+F: Es regnete, sodass wir nass wurden. · Es war so laut, dass …
+R: um-zu
+X: Es war so kalt, dass der See zufror. | It was so cold that the lake froze over. | dass
+X: Er sprach leise, sodass ihn niemand hörte. | He spoke quietly, so nobody heard him. | sodass
+@ da-denn | da · denn · nämlich | because, three more ways
+Da opens a sentence with a reason both sides know. Denn keeps normal order. Nämlich stands after the verb.
+F: Da es spät ist, gehen wir. · Wir gehen, denn es ist spät. · Wir gehen. Es ist nämlich spät.
+R: weil
+X: Da er krank war, fiel der Kurs aus. | As he was ill, the course was cancelled. | Da
+X: Ich muss los, mein Zug fährt nämlich gleich. | I have to go: my train leaves in a minute, you see. | nämlich
+@ falls | falls · sofern · es sei denn | in case, provided, unless
+F: Falls es regnet, … · …, es sei denn, es regnet.
+R: wenn
+X: Falls du Hunger hast, steht Suppe im Kühlschrank. | In case you are hungry, there is soup in the fridge. | Falls
+X: Wir kommen, es sei denn, der Zug hat Verspätung. | We are coming, unless the train is late. | es sei denn
+@ noun-verb-pairs | eine Entscheidung treffen | nouns that need their own verb
+Written German likes a noun with a pale verb. The pair is fixed.
+F: eine Entscheidung treffen · eine Frage stellen · in Frage kommen · zur Verfügung stehen · Rücksicht nehmen auf
+R: nominal-style
+X: Wir müssen eine Entscheidung treffen. | We have to make a decision. | treffen
+X: Darf ich Ihnen eine Frage stellen? | May I ask you a question? | stellen
+X: Das kommt nicht in Frage. | That is out of the question. | kommt
+@ word-order-middle | wann · warum · wie · wo | the order in the middle
+Between the two halves of the verb: time, cause, manner, place. Known things come early, news comes late.
+F: Ich bin gestern wegen der Kälte schnell nach Hause gegangen.
+N: Pronouns go right behind the verb: Ich habe es ihm gestern gesagt.
+R: sentence-bracket
+X: Wir fahren morgen mit dem Bus in die Stadt. | We are taking the bus into town tomorrow. | morgen mit dem Bus
+X: Ich habe es ihr gestern gegeben. | I gave it to her yesterday. | es ihr
+@ modal-guess | muss · dürfte · könnte · mag … sein | how sure are you?
+A modal can say how likely something is, from certain to possible.
+F: Er muss krank sein (surely) · Er dürfte krank sein (probably) · Er könnte krank sein (perhaps)
+N: For the past: Er muss es vergessen haben.
+R: modals, modal-report
+X: Sie muss schon zu Hause sein. | She must be home already. | muss
+X: Das dürfte stimmen. | That is probably right. | dürfte
+X: Er könnte den Zug verpasst haben. | He may have missed the train. | könnte
+@ genitive-adjective | wegen schlechten Wetters · trotz großer Mühe | adjectives in the genitive
+With no article masculine and neuter take -en, for the noun already shows its -s; feminine and plural take -er.
+F: trotz großer Probleme · wegen starken Regens · ein Glas kalten Wassers
+R: genitive, adjective-endings-none
+X: Wegen starken Regens fällt das Spiel aus. | The match is off because of heavy rain. | starken
+X: Trotz großer Mühe gelang es nicht. | In spite of great effort it did not work. | großer
+@ two-part | zwar … aber · einerseits … andererseits | it is true … but; on the one hand
+F: Das ist zwar teuer, aber gut. · Einerseits …, andererseits …
+R: entweder, obwohl
+X: Die Wohnung ist zwar klein, aber hell. | The flat is small, it’s true, but bright. | zwar
+X: Einerseits will ich reisen, andererseits fehlt mir das Geld. | On the one hand I want to travel, on the other I lack the money. | andererseits
+@ indirect-speech-intro | Er sagt, er sei … | saying what others said
+News uses a special form, the Konjunktiv I, to pass words on without vouching for them. In everyday talk the ordinary form is fine.
+F: er sei · er habe · er komme · er könne · er werde
+R: konjunktiv-i, modal-report
+X: Der Minister sagte, er sei zufrieden. | The minister said he was satisfied. | sei
+X: Sie behauptet, sie habe nichts gewusst. | She claims she knew nothing. | habe

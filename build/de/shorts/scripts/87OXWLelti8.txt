@@ -1,0 +1,58 @@
+# id: 87OXWLelti8
+# lv: A2
+# title: A bicycle for Selma
+# topic: presents
+
+{1:Yara}? {2:Ja}?
+{1:Yara}? {2:Yes}?
+
+Lisa {1:hat} {2:mir} {1:gesagt}, {3:dass} Selma {4:bald} {5:Geburtstag} {6:hat}.
+Lisa {1:told} {2:me} {3:that} Selma {6:has} {5:her birthday} {4:soon}.
+
+Selma? {1:Eine Freundin} {2:von mir}. {3:Ich möchte} {4:ihr} {5:etwas} {6:schenken}.
+Selma? {1:A friend} {2:of mine}. {3:I'd like} {6:to give} {4:her} {5:something}.
+
+{1:Aha}. {2:Ich möchte} {3:ihr} {4:ein Fahrrad} {5:schenken}.
+{1:I see}. {2:I'd like} {5:to give} {3:her} {4:a bicycle}.
+
+{1:Was}? {2:Das} {3:kannst} {4:du dir} doch {5:gar nicht} {6:leisten}.
+{1:What}? {4:You} {3:can}{5:'t possibly} {6:afford} {2:that}.
+
+{1:Es muss} ja auch {3:kein neues Fahrrad} {4:sein}.
+{1:It} {3:doesn't} {1:have to} {4:be} {3:a new bicycle}.
+
+{1:Du meinst} {2:ein gebrauchtes}?
+{1:You mean} {2:a used one}?
+
+{1:Ja}, {2:ich schenke} {3:ihr} {4:ein gebrauchtes} {5:Fahrrad}.
+{1:Yes}, {2:I'll give} {3:her} {4:a used} {5:bicycle}.
+
+{1:Das ist} aber {2:immer noch} {3:ziemlich} {4:teuer} {5:für} {6:ein Geburtstagsgeschenk}.
+{1:That's} {2:still} {3:pretty} {4:expensive} {5:for} {6:a birthday present}.
+
+{1:Ich möchte} Selma {2:überraschen}. {3:Das ist} {4:wirklich} {5:nett} {6:von dir}.
+{1:I'd like} {2:to surprise} Selma. {3:That's} {4:really} {5:nice} {6:of you}.
+
+{1:Aber} {2:du solltest} {3:vielleicht} {4:mehr Zeit} {5:mit der Suche} {6:nach einer Arbeit} {7:verbringen}.
+{1:But} {3:maybe} {2:you should} {7:spend} {4:more time} {5:looking} {6:for a job}.
+
+{1:Mach dir} {2:keine} {3:Sorgen}. {4:Ich finde} {5:bald} {6:etwas}.
+{2:Don't} {1:you} {3:worry}. {4:I'll find} {6:something} {5:soon}.
+
+{1:Bestimmt}. {2:Bis dahin} {3:musst} {4:du} {5:deiner Freundin} eben {6:preiswertere} {7:Geschenke} {8:kaufen}.
+{1:I'm sure}. {2:Until then} {4:you}'ll {3:have to} {8:buy} {5:your friend} {6:cheaper} {7:presents}.
+
+{1:Bitte}, {2:Tante} Yara, {3:du kannst} doch {4:bestimmt} {5:ein gebrauchtes Fahrrad} {6:finden}.
+{1:Please}, {2:Aunt} Yara, {4:surely} {3:you can} {6:find} {5:a used bicycle}.
+
+{1:Ich zahle} {2:dir} {3:das Geld} auch {4:so schnell wie möglich} {1:zurück}.
+{1:I'll pay} {2:you} {1:back} {3:the money} {4:as soon as possible}.
+
+{1:Wann} {2:ist} denn {3:der Geburtstag}? {4:Bald}.
+{1:When} {2:is} {3:the birthday}? {4:Soon}.
+
+{1:Ich finde} {2:es} {3:heute noch} {1:heraus}. {4:Na schön}.
+{1:I'll find} {2:it} {1:out} {3:today}. {4:All right then}.
+
+{1:Danke}, danke, danke! {2:Ja}, {3:ist gut}. {4:Und} {5:jetzt} {6:pack mit an}.
+{1:Thank you}, thank you, thank you! {2:Yes}, {3:okay}. {4:And} {5:now} {6:give me a hand}.

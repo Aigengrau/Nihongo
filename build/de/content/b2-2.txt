@@ -1,0 +1,152 @@
+## More verbs
+prägen | to shape; to mould | v
+regeln | to regulate; to settle | v
+regieren | to govern; to rule | v
+reißen | to tear; to rip | v
+schildern | to describe | v
+schleichen | to creep; to sneak | v
+schlucken | to swallow | v
+senken | to lower; to reduce | v
+spüren | to feel; to sense | v
+steigern | to increase | v
+streben | to strive | v
+streichen | to paint; to cancel; to stroke | v
+streiken | to strike; to be on strike | v
+stürzen | to fall; to plunge | v
+tarnen | to disguise; to camouflage | v
+täuschen | to deceive; to mislead | v
+sich täuschen | to be wrong | v
+treiben | to drive; to drift; to do (sport) | v
+treten | to step; to kick | v
+überholen | to overtake | v
+übernehmen | to take over; to take on | v
+überprüfen | to check; to verify | v
+überschreiten | to exceed; to cross | v
+übersehen | to overlook; to miss | v
+übertragen | to transmit; to transfer | v
+übertreiben | to exaggerate | v
+überwachen | to monitor; to supervise | v
+überwinden | to overcome | v
+umfassen | to include; to comprise | v
+unterbrechen | to interrupt | v
+unterdrücken | to suppress; to oppress | v
+unterscheiden | to distinguish; to tell apart | v
+sich unterscheiden | to differ | v
+verabschieden | to say goodbye to; to pass (a law) | v
+verachten | to despise | v
+veranstalten | to organise; to hold | v
+verarbeiten | to process | v
+verbergen | to hide; to conceal | v
+verbreiten | to spread | v
+verdächtigen | to suspect | v
+verdanken | to owe (thanks to) | v
+verdrängen | to push aside; to repress | v
+verfassen | to write; to draw up | v
+verfolgen | to pursue; to follow; to persecute | v
+verfügen | to have at one’s disposal | v
+verhaften | to arrest | v
+verhandeln | to negotiate | v
+verlängern | to extend; to renew | v
+vermitteln | to convey; to arrange; to mediate | v
+vermuten | to suspect; to assume | v
+vernachlässigen | to neglect | v
+vernichten | to destroy; to wipe out | v
+veröffentlichen | to publish | v
+verringern | to reduce | v
+versagen | to fail | v
+verschlechtern | to make worse | v
+verschwenden | to waste | v
+versichern | to insure; to assure | v
+versorgen | to supply; to look after | v
+verteidigen | to defend | v
+vertreten | to represent; to stand in for | v
+verurteilen | to condemn; to sentence | v
+verwalten | to administer; to manage | v
+verwandeln | to transform; to turn into | v
+verwechseln | to mix up; to confuse | v
+verweigern | to refuse; to deny | v
+verwirklichen | to realise; to make come true | v
+verzögern | to delay | v
+voraussetzen | to presuppose; to require | v
+vorbeugen | to prevent | v
+vorwerfen | to reproach; to accuse | v
+vorziehen | to prefer | v
+wahrnehmen | to perceive; to notice | v
+widersprechen | to contradict | v
+widerstehen | to resist | v
+zerbrechen | to break; to shatter | v
+zugeben | to admit | v
+zulassen | to allow; to admit | v
+zurechtkommen | to cope; to get by | v
+zusammenarbeiten | to work together | v
+zusammenbrechen | to collapse | v
+zusammenhängen | to be connected | v
+zwingen | to force | v
+## News and society
+Abgeordneter | member of parliament | n
+Abkommen | agreement; treaty | n
+Angriff | attack | n
+Anspruch | claim; demand; right | n
+Asyl | asylum | n
+Aufstand | uprising; revolt | n
+Ausländer | foreigner | n
+Ausnahme | exception | n
+Außenpolitik | foreign policy | n
+Bedingung | condition | n
+Bedrohung | threat | n
+Bericht | report | n
+Beschluss | decision; resolution | n
+Bundestag | (German) parliament | n
+Demokratie | democracy | n
+Demonstration | demonstration | n
+Diktatur | dictatorship | n
+Einfluss | influence | n
+Einheit | unity; unit | n
+Einwanderung | immigration | n
+Entwicklung | development | n
+Forderung | demand | n
+Gemeinde | community; municipality; parish | n
+Gerechtigkeit | justice | n
+Gewalt | violence; force | n
+Gewerkschaft | trade union | n
+Gleichberechtigung | equality; equal rights | n
+Herausforderung | challenge | n
+Hinweis | hint; tip; notice | n
+Integration | integration | n
+Katastrophe | disaster; catastrophe | n
+Koalition | coalition | n
+Konflikt | conflict | n
+Krise | crisis | n
+Lage | situation; location | n
+Macht | power | n
+Maßnahme | measure; step | n
+Mehrheit | majority | n
+Menschenrechte | human rights | n
+Minderheit | minority | n
+Ministerium | ministry | n
+Mitglied | member | n
+Opposition | opposition | n
+Rede | speech; talk | n
+Schlagzeile | headline | n
+Schutz | protection | n
+Sitzung | meeting; session | n
+Streik | strike | n
+Täter | culprit; offender | n
+Umfrage | survey; poll | n
+Ursache | cause | n
+Urteil | judgement; verdict | n
+Veränderung | change | n
+Verbrechen | crime | n
+Verbot | ban | n
+Verdacht | suspicion | n
+Verfassung | constitution; condition | n
+Verhandlung | negotiation; trial | n
+Verlust | loss | n
+Versammlung | assembly; meeting | n
+Verwaltung | administration | n
+Vorurteil | prejudice | n
+Wähler | voter | n
+Widerstand | resistance | n
+Zeitraum | period (of time) | n
+Zusammenarbeit | cooperation | n
+Zustand | state; condition | n

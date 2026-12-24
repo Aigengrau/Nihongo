@@ -1,0 +1,160 @@
+## School and things
+Buch | book | n
+Lehrer | teacher | n
+Lehrerin | teacher (a woman) | n
+Schüler | pupil; schoolboy | n
+Student | student (at university) | n
+Klasse | class | n
+Kurs | course | n
+Wort | word | n
+Satz | sentence | n
+Sprache | language | n
+Deutsch | German (the language) | n
+Englisch | English (the language) | n
+Frage | question | n
+Antwort | answer | n
+Stift | pen; pencil | n
+Papier | paper | n
+Heft | exercise book; notebook | n
+Tasche | bag; pocket | n
+Computer | computer | n
+Handy | mobile phone; cell phone | n
+Telefon | telephone | n
+Foto | photo | n
+Musik | music | n
+Film | film; movie | n
+Zeitung | newspaper | n
+Brief | letter | n
+Arbeit | work; job | n
+Beruf | profession; job | n
+Büro | office | n
+Arzt | doctor | n
+Ärztin | doctor (a woman) | n
+Geld | money | n
+Euro | euro | n
+Ding | thing | n
+## Body and clothes
+Kopf | head | n
+Hand | hand | n
+Auge | eye | n
+Ohr | ear | n
+Mund | mouth | n
+Nase | nose | n
+Haar | hair | n
+Fuß | foot | n
+Bein | leg | n
+Arm | arm | n
+Hose | trousers; pants | n
+Hemd | shirt | n
+T-Shirt | T-shirt | n
+Kleid | dress | n
+Jacke | jacket | n
+Mantel | coat | n
+Schuh | shoe | n
+Hut | hat | n
+Brille | glasses | n
+## What things are like
+gut | good; well | adj
+schlecht | bad; badly | adj
+groß | big; large; tall | adj
+klein | small; little | adj
+neu | new | adj
+alt | old | adj
+jung | young | adj
+schön | beautiful; nice; lovely | adj
+hässlich | ugly | adj
+lang | long | adj
+kurz | short | adj
+warm | warm | adj
+kalt | cold | adj
+heiß | hot | adj
+schnell | fast; quick | adj
+langsam | slow | adj
+teuer | expensive | adj
+billig | cheap | adj
+leicht | easy; light | adj
+schwer | hard; difficult; heavy | adj
+einfach | simple; easy; just | adj
+richtig | right; correct | adj
+falsch | wrong; false | adj
+müde | tired | adj
+krank | ill; sick | adj
+gesund | healthy | adj
+glücklich | happy | adj
+traurig | sad | adj
+lecker | tasty; delicious | adj
+nett | nice; kind | adj
+frei | free; not taken | adj
+offen | open | adj
+geschlossen | closed; shut | adj
+fertig | ready; finished | adj
+wichtig | important | adj
+interessant | interesting | adj
+voll | full | adj
+leer | empty | adj
+laut | loud; noisy | adj
+leise | quiet; soft | adj
+sauber | clean | adj
+hungrig | hungry | adj
+## Colours
+Farbe | colour | n
+rot | red | adj
+blau | blue | adj
+grün | green | adj
+gelb | yellow | adj
+schwarz | black | adj
+weiß | white | adj
+braun | brown | adj
+grau | grey | adj
+## Around us
+Hund | dog | n
+Katze | cat | n
+Vogel | bird | n
+Pferd | horse | n
+Tier | animal | n
+Baum | tree | n
+Blume | flower | n
+Sonne | sun | n
+Regen | rain | n
+Schnee | snow | n
+Wetter | weather | n
+Meer | sea | n
+See | lake; (die See) sea | n
+Berg | mountain | n
+Welt | world | n
+Himmel | sky; heaven | n
+regnen | to rain | v
+## More little words
+viel | much; a lot of; many | det
+wenig | little; few | det
+alle | all; everybody | det
+alles | everything; all | pron
+nichts | nothing | pron
+etwas | something; a little | pron
+jemand | somebody; anybody | pron
+niemand | nobody | pron
+jeder | every; each; everyone | det
+ander | other; different | adj
+zusammen | together | adv
+allein | alone | adv
+wieder | again | adv
+schon | already | adv
+noch | still; yet; another | adv
+dann | then | adv
+denn | because; for; then | conj
+also | so; well then | adv
+vielleicht | perhaps; maybe | adv
+natürlich | of course; natural | adv
+genau | exactly; exact | adv
+so | so; like this | adv
+zu Hause | at home | phr
+nach Hause | home (going there) | phr
+ein bisschen | a little; a bit | phr
+ein paar | a few; a couple | phr
+um | at (a time); around | prep
+vor | in front of; before; ago | prep
+hinter | behind | prep
+unter | under; below | prep
+über | over; above; about | prep
+neben | next to; beside | prep
+zwischen | between | prep

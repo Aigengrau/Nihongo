@@ -1,0 +1,135 @@
+## Verbs
+abnehmen | to lose weight; to take off; to decrease | v
+zunehmen | to put on weight; to increase | v
+ablehnen | to refuse; to turn down | v
+annehmen | to accept; to assume | v
+anbieten | to offer | v
+ändern | to change; to alter | v
+sich ändern | to change; to become different | v
+ärgern | to annoy | v
+sich ärgern | to be annoyed; to get cross | v
+sich aufregen | to get worked up; to get upset | v
+aufpassen | to pay attention; to look after | v
+ausgeben | to spend (money) | v
+ausgehen | to go out; to end (well, badly) | v
+aussprechen | to pronounce; to express | v
+auswählen | to choose; to select | v
+beantworten | to answer (a question) | v
+sich bedanken | to say thank you | v
+sich befinden | to be located; to be | v
+begleiten | to accompany; to go with | v
+begrüßen | to greet; to welcome | v
+behalten | to keep | v
+behandeln | to treat; to deal with | v
+behaupten | to claim; to maintain | v
+beißen | to bite | v
+sich beklagen | to complain | v
+bemerken | to notice; to remark | v
+beraten | to advise | v
+berichten | to report | v
+beruhigen | to calm down | v
+beschäftigen | to employ; to occupy | v
+beschließen | to decide | v
+beschreiben | to describe | v
+sich beschweren | to complain | v
+bestätigen | to confirm | v
+bestimmen | to determine; to decide | v
+bestrafen | to punish | v
+beten | to pray | v
+betreten | to enter; to step into | v
+sich bewegen | to move | v
+beweisen | to prove | v
+sich bewerben | to apply (for a job) | v
+bieten | to offer; to bid | v
+biegen | to bend; to turn | v
+binden | to tie | v
+blühen | to bloom; to flourish | v
+brechen | to break | v
+brennen | to burn | v
+diskutieren | to discuss | v
+drehen | to turn; to shoot (a film) | v
+drucken | to print | v
+sich eignen | to be suitable | v
+einfallen | to occur to; to come to mind | v
+sich einigen | to agree; to reach an agreement | v
+einrichten | to furnish; to set up | v
+einstellen | to hire; to adjust; to stop | v
+empfangen | to receive | v
+empfehlen | to recommend | v
+entdecken | to discover | v
+entfernen | to remove | v
+entlassen | to dismiss; to discharge | v
+entscheiden | to decide | v
+sich entscheiden | to make up one’s mind; to choose | v
+entschuldigen | to excuse | v
+sich entspannen | to relax | v
+entstehen | to arise; to come into being | v
+enttäuschen | to disappoint | v
+entwickeln | to develop | v
+sich ereignen | to happen; to occur | v
+erfahren | to find out; to experience | v
+erfinden | to invent | v
+erfüllen | to fulfil | v
+erhalten | to receive; to preserve | v
+sich erholen | to recover; to rest | v
+sich erkälten | to catch a cold | v
+erkennen | to recognise | v
+sich erkundigen | to enquire | v
+erlauben | to allow; to permit | v
+erleben | to experience; to live to see | v
+erledigen | to deal with; to get done | v
+erreichen | to reach; to achieve | v
+erscheinen | to appear; to come out | v
+erschrecken | to frighten; to get a fright | v
+erwarten | to expect | v
+erziehen | to bring up; to educate | v
+existieren | to exist | v
+fließen | to flow | v
+fliehen | to flee; to escape | v
+folgen | to follow | v
+fordern | to demand; to challenge | v
+fördern | to promote; to support | v
+funktionieren | to work; to function | v
+fürchten | to fear | v
+genießen | to enjoy | v
+geschehen | to happen | v
+gewinnen | to win; to gain | v
+sich gewöhnen | to get used to | v
+gießen | to pour; to water | v
+graben | to dig | v
+gratulieren | to congratulate | v
+greifen | to grasp; to reach for | v
+grillen | to grill; to barbecue | v
+grüßen | to greet; to say hello | v
+handeln | to act; to trade; to haggle | v
+hassen | to hate | v
+heben | to lift; to raise | v
+heilen | to heal; to cure | v
+hinterlassen | to leave behind | v
+informieren | to inform | v
+sich irren | to be mistaken | v
+kämpfen | to fight; to struggle | v
+klagen | to complain; to sue | v
+klappen | to work out; to go well | v
+klettern | to climb | v
+klingeln | to ring | v
+klingen | to sound | v
+klopfen | to knock | v
+kontrollieren | to check; to control | v
+korrigieren | to correct | v
+sich kümmern | to look after; to take care of | v
+kündigen | to give notice; to cancel | v
+küssen | to kiss | v
+lächeln | to smile | v
+leiden | to suffer | v
+leiten | to lead; to manage | v
+liefern | to deliver | v
+löschen | to delete; to put out | v
+lösen | to solve; to loosen | v
+lügen | to lie; to tell lies | v
+melden | to report; to notify | v
+messen | to measure | v
+mischen | to mix | v
+nähen | to sew | v
+nennen | to name; to call | v
+nicken | to nod | v

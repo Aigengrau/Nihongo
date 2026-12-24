@@ -1,0 +1,40 @@
+# id: JRclVXOW8S4
+# lv: B2
+# title: Ill over Christmas
+# topic: health
+
+{1:Du bist} {2:an Weihnachten} {3:plötzlich} {4:krank}? {5:Ich verrate} {6:dir}, {7:was} {8:du tun kannst},
+{1:You're} {3:suddenly} {4:ill} {2:at Christmas}? {5:I'll tell} {6:you} {7:what} {8:you can do}
+
+{1:ohne} {2:gleich} {3:in die Notaufnahme} {4:zu fahren}.
+{1:without} {4:driving} {2:straight} {3:to A&E}.
+
+{1:Über die Feiertage} {2:haben} {3:viele Arztpraxen} {2:geschlossen}.
+{1:Over the holidays} {3:many surgeries} {2:are closed}.
+
+{1:Ärztliche Hilfe} {2:bekommst du} aber {3:trotzdem} {4:rund um die Uhr} {5:über den ärztlichen Bereitschaftsdienst}.
+But {2:you'll} {3:still} {2:get} {1:medical help} {4:around the clock} {5:through the doctors' on-call service}.
+
+{1:Das ist} {2:die richtige Anlaufstelle} {3:für dich}, {4:wenn} {5:du} {6:Beschwerden} {5:hast}
+{1:That is} {2:the right place to turn} {3:for you} {4:if} {5:you have} {6:complaints}
+
+{1:und} {2:nicht} {3:warten} {4:kannst}, {5:bis} {6:deine Praxis} {7:wieder} {8:aufhat}.
+{1:and} {4:can}{2:'t} {3:wait} {5:until} {6:your surgery} {8:is open} {7:again}.
+
+{1:Bei der} 11 6 11 7 {2:wird} {3:dann} {2:geguckt}, {4:welche Praxis} {5:bei dir in der Nähe} {6:gerade} {7:Bereitschaftsdienst hat},
+{1:At} 11 6 11 7 {3:then} {2:they look} {4:which surgery} {5:near you} {7:is on call} {6:right now},
+
+{1:ob} {2:du} {3:einen Termin} {4:in einer Videosprechstunde} {5:bekommen} {2:kannst}
+{1:whether} {2:you can} {5:get} {3:an appointment} {4:for a video consultation}
+
+{1:oder} {2:ob} {3:es Sinn macht}, {4:dass} {5:jemand} {6:zu dir} {7:nach Hause} {8:kommt}.
+{1:or} {2:whether} {3:it makes sense} {4:for} {5:someone} {8:to come} {6:to your} {7:home}.
+
+{1:Achtung}, {2:bei Problemen} {3:mit Zähnen} {4:gibt es} {5:noch mal} {6:einen extra Notdienst}.
+{1:Careful}, {2:for problems} {3:with teeth} {4:there is} {5:another} {6:separate emergency service}.
+
+{1:Generell gilt}: {2:In akuten Notfällen} {3:bekommst du} {4:natürlich} {5:auch} {6:über die Feiertage}
+{1:As a general rule}: {2:in acute emergencies} {3:you} {4:of course} {5:also} {3:get}, {6:over the holidays},
+
+{1:unter der} 112 {2:Hilfe}.
+{2:help} {1:by calling} 112.

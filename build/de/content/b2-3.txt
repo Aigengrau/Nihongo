@@ -1,0 +1,151 @@
+## Science, nature, technology
+Abfall | waste; rubbish | n
+Abgase | exhaust fumes | n
+Atom | atom | n
+Bewegung | movement; exercise | n
+Beweis | proof; evidence | n
+Bodenschatz | mineral resource | n
+Daten | data | n
+Dürre | drought | n
+Energie | energy | n
+Entdeckung | discovery | n
+Entfernung | distance; removal | n
+Erdbeben | earthquake | n
+Erderwärmung | global warming | n
+Erfindung | invention | n
+Fläche | area; surface | n
+Flüssigkeit | liquid | n
+Fortschritt | progress | n
+Gefahr | danger | n
+Geschwindigkeit | speed | n
+Gift | poison | n
+Kernkraft | nuclear power | n
+Klimawandel | climate change | n
+Kraft | strength; force; power | n
+Kraftwerk | power station | n
+Labor | laboratory | n
+Lebewesen | living being | n
+Lebensmittel | food; groceries | n
+Leistung | performance; achievement; power | n
+Messung | measurement | n
+Netz | net; network | n
+Oberfläche | surface | n
+Quelle | source; spring | n
+Raum | room; space | n
+Rohstoff | raw material | n
+Schadstoff | pollutant; harmful substance | n
+Sonnenenergie | solar energy | n
+Stoffwechsel | metabolism | n
+Strahlung | radiation | n
+Technik | technology; technique | n
+Überschwemmung | flood | n
+Umgebung | surroundings; environment | n
+Verschmutzung | pollution | n
+Versuch | attempt; experiment | n
+Vorgang | process; event | n
+Weltall | universe; space | n
+Windrad | wind turbine | n
+Wirkung | effect | n
+Zelle | cell | n
+## People and life
+Abschied | farewell; parting | n
+Abhängigkeit | dependence; addiction | n
+Alleinerziehender | single parent | n
+Anerkennung | recognition; appreciation | n
+Aufmerksamkeit | attention | n
+Aufwand | effort; expense | n
+Bedürfnis | need | n
+Begabung | talent; gift | n
+Begegnung | encounter; meeting | n
+Bekannter | acquaintance | n
+Benehmen | behaviour; manners | n
+Beratung | advice; counselling | n
+Charakter | character | n
+Ehe | marriage | n
+Ehrgeiz | ambition | n
+Eigenschaft | quality; characteristic | n
+Einsamkeit | loneliness | n
+Einstellung | attitude; setting | n
+Enttäuschung | disappointment | n
+Erziehung | upbringing; education | n
+Gastfreundschaft | hospitality | n
+Generation | generation | n
+Gewissen | conscience | n
+Gewohnheit | habit | n
+Humor | humour | n
+Kompromiss | compromise | n
+Laune | mood | n
+Lebensstandard | standard of living | n
+Leidenschaft | passion | n
+Missverständnis | misunderstanding | n
+Neid | envy | n
+Pubertät | puberty | n
+Rat | advice; council | n
+Respekt | respect | n
+Rolle | role; roll | n
+Scheidung | divorce | n
+Sehnsucht | longing; yearning | n
+Selbstbewusstsein | self-confidence | n
+Stimmung | mood; atmosphere | n
+Sucht | addiction | n
+Tätigkeit | activity; job | n
+Umgang | dealings; contact; handling | n
+Verhalten | behaviour | n
+Verhältnis | relationship; ratio | n
+Verwandter | relative | n
+Vorbild | role model; example | n
+Vorsicht | caution; careful! | n
+Zweifel | doubt | n
+## Things and ideas
+Abschnitt | section; paragraph | n
+Anlass | occasion; reason | n
+Anteil | share; proportion | n
+Aufenthalt | stay | n
+Aufnahme | recording; photo; admission | n
+Aussage | statement | n
+Aussicht | view; prospect | n
+Bedeutung | meaning; importance | n
+Begriff | term; concept | n
+Beitrag | contribution; fee; article | n
+Bereich | area; field | n
+Betrag | amount; sum | n
+Betrieb | business; operation | n
+Beschwerde | complaint | n
+Ereignis | event | n
+Einkommen | income | n
+Einzelheit | detail | n
+Fall | case; fall | n
+Gebühr | fee; charge | n
+Gegensatz | contrast; opposite | n
+Gegenteil | opposite | n
+Gewinn | profit; win | n
+Grundlage | basis; foundation | n
+Haltung | attitude; posture | n
+Kosten | costs; expenses | n
+Kredit | loan; credit | n
+Lücke | gap | n
+Mangel | lack; shortage; defect | n
+Marke | brand; mark | n
+Mittel | means; remedy | n
+Nachfrage | demand; enquiry | n
+Nutzen | benefit; use | n
+Reihe | row; series | n
+Rücksicht | consideration | n
+Schaden | damage | n
+Schritt | step | n
+Sinn | sense; meaning | n
+Spur | trace; track; lane | n
+Stil | style | n
+Stufe | step; level | n
+Summe | sum; total | n
+Tatsache | fact | n
+Thema | topic; subject | n
+Überblick | overview | n
+Umstand | circumstance | n
+Unternehmen | company; enterprise | n
+Voraussetzung | requirement; precondition | n
+Vorgehen | approach; procedure | n
+Vorwurf | reproach; accusation | n
+Wert | value; worth | n
+Zusammenhang | connection; context | n
+Zufall | coincidence; chance | n

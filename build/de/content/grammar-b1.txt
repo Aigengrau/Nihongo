@@ -1,0 +1,187 @@
+@ preterite | sagte · ging · kam | the written past
+Books, news and stories use the short past. Regular verbs add -te, strong ones change the vowel and take no ending after ich and er.
+F: machen → machte · gehen → ging · kommen → kam · bringen → brachte
+N: In speech people use the perfect, except with sein, haben, the modals and a few such as es gab, ich wusste, ich dachte.
+R: perfect, war-hatte
+X: Der König hatte drei Söhne. | The king had three sons. | hatte
+X: Sie ging langsam zur Tür. | She walked slowly to the door. | ging
+X: Niemand sagte etwas. | Nobody said anything. | sagte
+@ pluperfect | hatte gegessen · war gegangen | had done
+The past before the past: war or hatte plus the participle.
+F: ich hatte gelernt · er war gekommen
+R: preterite, nachdem
+X: Der Zug war schon abgefahren. | The train had already left. | war
+X: Ich hatte meinen Schlüssel vergessen. | I had forgotten my key. | hatte
+@ als | als … | when: one time in the past
+Als is for one event or one stretch of the past. Wenn is for what happened again and again, and for the present and future.
+F: Als ich jung war, … · Immer wenn ich krank war, …
+N: Als also means “than” and “as a”: größer als, als Kind.
+R: wenn, preterite
+X: Als ich nach Hause kam, war es dunkel. | When I came home it was dark. | Als
+X: Ich war zehn, als wir umzogen. | I was ten when we moved. | als
+@ nachdem | nachdem · bevor · während · bis · seit | after, before, while, until, since
+All of them send the verb to the end. After nachdem the tense is one step further back.
+F: Nachdem wir gegessen hatten, gingen wir. · Bevor du gehst, …
+N: Seit takes the present for what still goes on: Seit ich hier wohne, …
+R: pluperfect, als
+X: Bevor wir essen, waschen wir uns die Hände. | Before we eat we wash our hands. | Bevor
+X: Nachdem er bezahlt hatte, ging er. | After he had paid, he left. | Nachdem
+X: Warte, bis ich fertig bin! | Wait until I am ready! | bis
+@ relative | der · die · das … verb | who, which, that
+The word for who and which is der, die, das. Its gender comes from the noun, its case from its job in the side sentence, and the verb goes last.
+F: der Mann, der dort steht · der Mann, den ich kenne · der Mann, dem ich helfe
+N: It can never be left out as in English: das Buch, das ich lese, “the book I am reading”.
+N: The plural after a dative is denen: die Leute, denen ich helfe.
+R: relative-prep, relative-was, wessen-dessen
+X: Das ist die Frau, die mir geholfen hat. | That is the woman who helped me. | die mir
+X: Wo ist das Buch, das ich gekauft habe? | Where is the book I bought? | das ich
+X: Der Film, den wir gesehen haben, war lang. | The film we saw was long. | den
+@ relative-prep | mit dem · in der · auf die | with whom, in which
+The preposition goes in front, never to the end.
+F: der Freund, mit dem ich reise · die Stadt, in der ich lebe
+N: For a place wo is fine too: die Stadt, wo ich lebe.
+R: relative
+X: Das ist der Freund, mit dem ich reise. | That is the friend I am travelling with. | mit dem
+X: Die Firma, für die sie arbeitet, ist groß. | The company she works for is big. | für die
+@ konjunktiv-wuerde | würde + verb | would
+For wishes, advice and anything that is not so, use würde with the verb at the end.
+F: ich würde · du würdest · er würde · wir würden … gehen
+N: Sein, haben and the modals have forms of their own: wäre, hätte, könnte, müsste.
+R: waere-haette, irreal-present
+X: Ich würde gern in Berlin wohnen. | I would like to live in Berlin. | würde
+X: Was würdest du tun? | What would you do? | würdest
+@ waere-haette | wäre · hätte · könnte · sollte | would be, would have, could, should
+F: ich wäre · ich hätte · ich könnte · ich müsste · ich dürfte · ich sollte
+N: The polite forms of every day: Ich hätte gern … Könnten Sie …?
+R: konjunktiv-wuerde, modals
+X: Könnten Sie mir bitte helfen? | Could you help me, please? | Könnten
+X: Ich hätte gern ein Brot. | I would like a loaf of bread. | hätte
+X: Du solltest mehr schlafen. | You should sleep more. | solltest
+@ irreal-present | wenn ich … hätte, würde ich … | if I had …
+Both halves are in the “would” form.
+F: Wenn ich Zeit hätte, würde ich kommen. · Hätte ich Zeit, würde ich kommen.
+R: konjunktiv-wuerde, irreal-past
+X: Wenn ich reich wäre, würde ich reisen. | If I were rich I would travel. | wäre
+X: Wenn du früher aufstehen würdest, hättest du mehr Zeit. | If you got up earlier you would have more time. | hättest
+@ passive | wird gebaut · wurde gebaut | is built, was built
+Werden plus the participle: what is done matters, not who does it.
+F: es wird gemacht · es wurde gemacht · es ist gemacht worden · es kann gemacht werden
+N: By someone is von: von einem Kind gemalt.
+R: passive-state, man
+X: Hier wird ein Hotel gebaut. | A hotel is being built here. | gebaut
+X: Das Haus wurde 1910 gebaut. | The house was built in 1910. | wurde
+X: Die Rechnung muss bezahlt werden. | The bill has to be paid. | werden
+@ man | man | one, you, people
+Man is anybody and everybody, with the er form. Often it is the simplest way to say a passive.
+F: Das macht man nicht. · Man kann hier parken.
+N: It has no other forms: the accusative is einen, the dative einem.
+R: passive
+X: Hier darf man nicht rauchen. | You may not smoke here. | man
+X: Wie sagt man das auf Deutsch? | How do you say that in German? | man
+@ zu-infinitive | … zu lernen | to do
+A second verb takes zu, unless the first is a modal. In a verb that comes apart it goes in the middle: aufzustehen.
+F: Ich versuche zu schlafen. · Es ist schwer, aufzuhören.
+N: Typical starts: Ich habe Lust, … · Es ist wichtig, … · Ich vergesse, …
+R: um-zu, modals
+X: Ich habe vergessen, dich anzurufen. | I forgot to call you. | anzurufen
+X: Es ist schön, dich zu sehen. | It is good to see you. | zu sehen
+X: Hast du Lust, ins Kino zu gehen? | Do you feel like going to the cinema? | zu gehen
+@ um-zu | um … zu · damit | in order to
+Um … zu if both halves have the same person, damit if not.
+F: Ich lerne, um die Prüfung zu bestehen. · Ich schreibe es auf, damit du es nicht vergisst.
+R: zu-infinitive, ohne-zu
+X: Ich fahre nach Bonn, um meine Tante zu besuchen. | I am going to Bonn to visit my aunt. | um
+X: Sprich lauter, damit dich alle hören! | Speak up so that everybody can hear you! | damit
+@ genitive | des · der · eines … -s | of the
+The genitive says whose. Masculine and neuter nouns add -s or -es, feminine ones nothing.
+F: das Auto des Lehrers · die Farbe der Tür · am Ende des Jahres
+N: With a name just add -s, with no apostrophe: Annas Fahrrad.
+N: In speech von is more usual: das Auto von meinem Lehrer.
+R: genitive-prepositions, wessen-dessen
+X: Das ist das Büro der Chefin. | That is the boss’s office. | der
+X: Am Ende des Monats bekomme ich Geld. | At the end of the month I get money. | des Monats
+X: Annas Bruder ist Arzt. | Anna’s brother is a doctor. | Annas
+@ genitive-prepositions | wegen · trotz · während · statt | because of, in spite of, during, instead of
+Careful German gives them the genitive. In speech you will hear the dative as well.
+F: wegen des Regens · trotz der Kälte · während der Arbeit · statt eines Autos
+R: genitive
+X: Wegen des Regens blieben wir zu Hause. | Because of the rain we stayed at home. | Wegen
+X: Trotz der Hitze ging er laufen. | In spite of the heat he went running. | Trotz
+X: Während des Essens klingelte das Telefon. | During the meal the phone rang. | Während
+@ n-declension | den Herrn · dem Kunden · den Studenten | weak nouns
+A small group of masculine nouns, most of them people, adds -n or -en everywhere but in the basic form.
+F: der Kunde → den Kunden, dem Kunden · der Student → den Studenten · der Herr → den Herrn
+N: Who they are: men and animals in -e (Junge, Kollege, Löwe), and borrowed words in -ent, -ant, -ist.
+R: accusative, dative
+X: Kennst du diesen Jungen? | Do you know this boy? | Jungen
+X: Ich habe dem Kunden geschrieben. | I wrote to the customer. | Kunden
+@ verb-prepositions | warten auf · denken an · sich freuen über | verbs with a fixed preposition
+The preposition belongs to the verb and rarely matches the English one. Learn the pair, with its case.
+F: warten auf + acc · denken an + acc · sich interessieren für · Angst haben vor + dat · träumen von
+N: Sich freuen auf looks ahead, sich freuen über is about what is here.
+R: da-wo-compounds
+X: Ich warte auf den Bus. | I am waiting for the bus. | auf
+X: Sie denkt oft an ihre Heimat. | She often thinks of her home country. | an ihre
+X: Er interessiert sich für Kunst. | He is interested in art. | für
+@ da-wo-compounds | darauf · damit · worauf · womit | on it, with it, what … for
+For things, not people, the preposition joins da- or wo-. An r slips in before a vowel.
+F: Ich warte darauf. · Worauf wartest du? · Womit fährst du?
+N: For people keep the pronoun: Ich warte auf ihn. Auf wen wartest du?
+R: verb-prepositions
+X: Worüber sprecht ihr? | What are you talking about? | Worüber
+X: Ich freue mich darauf. | I am looking forward to it. | darauf
+X: Womit kann ich helfen? | What can I help with? | Womit
+@ obwohl | obwohl … verb | although
+F: Obwohl es kalt war, schwammen wir.
+N: Trotzdem says the same from the other side: Es war kalt, trotzdem schwammen wir.
+R: deshalb, weil
+X: Er arbeitet, obwohl er krank ist. | He is working although he is ill. | obwohl
+X: Obwohl es regnet, gehen wir spazieren. | Although it is raining, we are going for a walk. | Obwohl
+@ adjective-endings-none | frisches Brot · mit kaltem Wasser | endings with no article
+With nothing in front, the adjective itself takes the ending that der, die, das would have shown.
+F: frischer Kaffee · frische Milch · frisches Brot · mit frischem Brot · frische Eier
+R: adjective-endings-der, adjective-endings-ein
+X: Ich trinke gern kalten Tee. | I like drinking cold tea. | kalten
+X: Hier gibt es frisches Brot. | There is fresh bread here. | frisches
+X: Mit großer Freude lesen wir Ihren Brief. | We read your letter with great pleasure. | großer
+@ je-desto | je … desto … | the more, the more
+Je sends its verb to the end; desto is followed by the verb at once.
+F: Je mehr ich lese, desto mehr verstehe ich.
+N: Umso instead of desto is just as good.
+R: comparative
+X: Je älter er wird, desto ruhiger ist er. | The older he gets, the calmer he is. | desto
+X: Je früher du kommst, desto besser. | The earlier you come the better. | Je
+@ lassen | lassen + verb | to let, to have done
+Letting something happen, or getting someone else to do it.
+F: Ich lasse mir die Haare schneiden. · Lass mich schlafen!
+N: Sich lassen is “can be done”: Das lässt sich reparieren.
+R: passive, modals
+X: Ich lasse mein Auto reparieren. | I am having my car repaired. | lasse
+X: Lass uns gehen! | Let’s go! | Lass
+@ entweder | entweder … oder · weder … noch · sowohl … als auch | either … or, neither … nor, both … and
+F: entweder heute oder morgen · weder heiß noch kalt · sowohl Deutsch als auch Englisch
+R: sondern
+X: Ich trinke weder Kaffee noch Tee. | I drink neither coffee nor tea. | weder
+X: Sie spricht sowohl Deutsch als auch Türkisch. | She speaks both German and Turkish. | sowohl
+X: Wir fahren entweder ans Meer oder in die Berge. | We are going either to the sea or to the mountains. | entweder
+@ hin-her | hin · her | away from me, towards me
+Hin goes away from the speaker, her comes closer. They join other small words: hinein, heraus.
+F: Komm her! · Geh hin! · Er geht hinaus. · Sie kommt herein.
+N: In speech all of them shrink to r-: rein, raus, rauf, runter.
+R: separable
+X: Komm bitte her! | Come here, please! | her
+X: Er ging hinaus in den Garten. | He went out into the garden. | hinaus
+@ particles | doch · mal · ja · denn · eben | the small words of speech
+They have no translation; they set the tone. Doch pushes back or invites, mal makes it casual, ja says “as you know”, denn makes a question friendly.
+F: Komm doch mit! · Warte mal! · Das ist ja toll! · Was machst du denn?
+N: They are never loud. Without them German sounds correct and a bit cold.
+R: doch-yes
+X: Schau mal! | Take a look! | mal
+X: Was ist denn los? | What’s the matter? | denn
+X: Setz dich doch! | Do sit down! | doch
+@ doch-yes | doch! | yes, it is!
+The answer to a “no” or a “not” that is wrong. English needs a whole sentence for it.
+F: Du kommst nicht mit? – Doch!
+R: questions, particles
+X: Das stimmt nicht! – Doch! | That’s not true! – Yes, it is! | Doch
+X: Hast du keinen Hunger? – Doch, sehr! | Aren’t you hungry? – Yes, very! | Doch

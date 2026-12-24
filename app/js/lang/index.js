@@ -10,7 +10,7 @@
 //   `ja`     in a content line: the sentence in the language being learned
 //   `kanji`  on a card, a route, a deck: the language's "building block" deck —
 //            kanji for Japanese, three-letter roots for Arabic, word families
-//            for Spanish, characters for Chinese, word roots for Korean (see pack.char)
+//            for Spanish and German, characters for Chinese, word roots for Korean (see pack.char)
 //   `kana`   the script stage before the first level — kana, the alphabet, or
 //            what its letters sound like
 //   `furigana` the reading aid over text — furigana, the vowel marks,
@@ -28,8 +28,9 @@ import { ar } from './ar/pack.js';
 import { es } from './es/pack.js';
 import { zh } from './zh/pack.js';
 import { ko } from './ko/pack.js';
+import { de } from './de/pack.js';
 
-export const LANGS = { ja, ar, es, zh, ko };
+export const LANGS = { ja, ar, es, zh, ko, de };
 const KEY = 'nihongo:lang';
 
 function current() {

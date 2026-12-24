@@ -1,0 +1,153 @@
+@@ spoken | How people really talk | Rede | Textbook German is correct and a little stiff. Real talk drops endings and is full of small words that carry the mood: they soften, push, shrug and invite. Learn thirty of them and you stop sounding like a letter from an office.
+STAGE s1 | Small words | A1 | Yes, no, well, so: the ones in every second sentence.
+STAGE s2 | Keeping a conversation alive | A2 | Reactions, fillers, agreeing and disagreeing.
+STAGE s3 | Politeness and warmth | A2 | Du or Sie, set replies, what to say at somebody's home.
+STAGE s4 | Idioms and proverbs | B1 | What the words say and what they mean.
+
+@ shortcuts | s1 | transform | From the page to the mouth | The same sentence, written with care and said in a hurry. Recognition: write the left one.
+NOTE These are heard nearly everywhere in relaxed speech. In writing they belong to messages between friends.
+COLS page:On the page | mouth:In the mouth
+- Ich habe | Ich hab | I have
+- Hast du | Haste | do you have
+- eine Tasse | ne Tasse | a cup | *Ein* shrinks to *n*, *einen* to *nen*.
+- Es ist kalt. | Is kalt. | It's cold.
+- nicht | nich | not | The north above all.
+- etwas | was | something | *Ich muss dir was sagen.*
+- Wie geht es dir? | Wie geht's? | How are you?
+- Hast du das gesehen? | Haste das gesehn? | Did you see that?
+- herein, heraus | rein, raus | in, out
+- einmal | mal | once; just
+- haben wir | hamwa | have we; we have | Berlin and the north.
+- Das weiß ich nicht. | Weiß ich nicht. | I don't know. | The first word often goes.
+
+@ small-words | s1 | phrases | The smallest words | One at a time they are nothing. Together they are half of conversation.
+- na? | well?; hi, how are things? | A whole greeting between friends. The answer is *na?*
+- also | so; well then | Never English “also”.
+- genau | exactly; right | Said after every second sentence.
+- doch | yes, it is!; do … | Against a “no”.
+- eben | exactly; just | Alone and firm: “that's what I'm saying”.
+- naja | well; so-so
+- ach so | oh, I see | Said when the penny drops.
+- halt | just; simply | “That's how it is.”
+- so | right; there we are | Said on finishing something, or on standing up to go.
+- tja | oh well | When nothing can be done.
+- oder? | right?; isn't it? | At the end of a sentence, for agreement. In the south *gell?*, in Berlin *wa?*
+
+@ reactions | s2 | phrases | Showing that you are listening | Silence sounds like disagreement. Fill it.
+- Echt? | Really?
+- Im Ernst? | Seriously?
+- Ach, komm! | Oh, come on!
+- Wie schön! | How nice!
+- Schade! | What a pity!
+- Wie peinlich! | How embarrassing!
+- So ein Mist! | Damn! | Mild enough for the office.
+- Komisch! | Odd!
+- Glück gehabt! | That was lucky!
+- Zum Glück! | Thank goodness!
+- Kein Wunder. | No wonder.
+- Stimmt. | True.
+- Krass! | Wow! | Young people, for good and bad alike.
+- Na klar! | Of course!
+
+@ fillers | s2 | phrases | Buying time | What to say while you look for the next word.
+- Moment mal … | Just a moment …
+- Wie soll ich sagen … | How shall I put it …
+- Sagen wir mal … | Let's say …
+- Das heißt … | That is …
+- Wie heißt das noch? | What's it called again?
+- Mal sehen. | Let's see.
+- Sozusagen | so to speak
+- Keine Ahnung. | No idea.
+- Lass mich kurz überlegen. | Let me think for a second.
+- Jedenfalls … | Anyway …
+- Ich meine … | I mean …
+
+@ opinions | s2 | phrases | Agreeing and disagreeing | Germans disagree more openly than the English. It is about the matter, not about you.
+- Das finde ich auch. | I think so too.
+- Da hast du recht. | You're right there.
+- Genau das meine ich. | That's just what I mean.
+- Auf jeden Fall. | Definitely.
+- Von mir aus. | Fine by me.
+- Das sehe ich anders. | I see it differently.
+- Ich bin mir nicht sicher. | I'm not sure.
+- Kommt darauf an. | It depends.
+- Das stimmt nicht ganz. | That's not quite right.
+- Auf keinen Fall! | No way!
+- Quatsch! | Nonsense! | Among friends.
+- Ist mir egal. | I don't mind. | Can sound cold. *Mir ist beides recht* is kinder.
+
+@ du-or-sie | s3 | transform | Du or Sie? | If in doubt start with *Sie*: nobody minds being asked to say *du*.
+COLS who:Who | you:What to say
+- a child, up to about sixteen | du | a child
+- other students, in the gym, online | du | people like you
+- someone in a shop or an office | Sie | staff
+- your neighbour, over forty | Sie | neighbours | Until one of you offers the *du*.
+- colleagues in a young company | du | colleagues | In a bank or a public office: *Sie*.
+- the police | Sie | police | Saying *du* to an officer can cost you a fine.
+- “Wollen wir uns duzen?” | Gern! Ich bin … | Shall we say du? | The older person, or the boss, asks.
+
+@ courtesy-pairs | s3 | transform | Say this, answer that | Most courtesies have a set reply.
+COLS say:They say | answer:You answer
+- Danke! | Bitte! | Thank you!
+- Vielen Dank! | Gern geschehen! | Thanks a lot!
+- Entschuldigung! | Kein Problem! | Sorry!
+- Guten Appetit! | Danke, gleichfalls! | Enjoy your meal!
+- Schönes Wochenende! | Danke, dir auch! | Have a good weekend!
+- Gesundheit! | Danke! | Bless you!
+- Wie geht's? | Gut, und dir? | How are you? | In Germany it is a real question, and an honest answer is fine.
+- Grüß deine Eltern! | Mach ich! | Say hello to your parents!
+- Alles Gute zum Geburtstag! | Vielen Dank! | Happy birthday! | Never before the day itself. It brings bad luck.
+
+@ visiting | s3 | phrases | At somebody's home | Come on time, bring something small, and ask about your shoes.
+- Kommt rein! | Come in!
+- Soll ich die Schuhe ausziehen? | Shall I take my shoes off?
+- Das ist für euch. | This is for you.
+- Fühl dich wie zu Hause! | Make yourself at home!
+- Möchtest du etwas trinken? | Would you like something to drink?
+- Es schmeckt sehr gut. | It tastes very good.
+- Möchtest du noch etwas? | Would you like some more? | *Danke* on its own means no. For yes say *Ja, gern*.
+- Ich bin satt, danke. | I'm full, thanks.
+- Wir müssen langsam los. | We should get going. | Literally “slowly”. It may take another hour.
+- Danke für die Einladung! | Thanks for having us!
+- Komm gut nach Hause! | Get home safely!
+
+@ texting | s3 | phrases | Messages | How friends write. Read these; use them once somebody has used them with you.
+- LG | best wishes | *Liebe Grüße*. *VG*, viele Grüße, is a little cooler.
+- MfG | yours sincerely | *Mit freundlichen Grüßen*. In a private message it is ice cold.
+- kp | no idea | *kein Plan*.
+- vllt | maybe | *vielleicht*.
+- hdl | love you (as a friend) | *hab dich lieb*.
+- Bin gleich da. | I'll be there in a minute.
+- Bist du schon wach? | Are you awake yet?
+- Meld dich! | Get in touch!
+- Bis dann! | See you then!
+- Ich drück dir die Daumen! | Fingers crossed! | Germans press their thumbs.
+
+@ idioms | s4 | transform | What it says, what it means | Translate word by word and smile; then learn the meaning.
+COLS says:It says | word:Word for word
+- Ich verstehe nur Bahnhof. | I understand only station. | It's all Greek to me.
+- Das ist mir Wurst. | That is sausage to me. | I couldn't care less.
+- Schwein haben | to have pig | to be lucky
+- Tomaten auf den Augen haben | to have tomatoes on one's eyes | to miss what is right in front of you
+- die Nase voll haben | to have the nose full | to be fed up
+- jemandem auf den Keks gehen | to go on somebody's biscuit | to get on somebody's nerves
+- den Nagel auf den Kopf treffen | to hit the nail on the head | to be exactly right
+- ins Fettnäpfchen treten | to step into the little fat pot | to put your foot in it
+- unter vier Augen | under four eyes | in private
+- die Daumen drücken | to press the thumbs | to keep your fingers crossed
+- um den heißen Brei reden | to talk around the hot porridge | to beat about the bush
+- Da steppt der Bär. | The bear is tap-dancing there. | That's where the party is.
+- aus einer Mücke einen Elefanten machen | to make an elephant out of a mosquito | to make a mountain out of a molehill
+
+@ proverbs | s4 | phrases | Proverbs people still use | Often only the first half is said. The listener supplies the rest.
+- Übung macht den Meister. | Practice makes perfect.
+- Aller Anfang ist schwer. | Every beginning is hard.
+- Ende gut, alles gut. | All's well that ends well.
+- Morgenstund hat Gold im Mund. | The early bird catches the worm. | “The morning hour has gold in its mouth.”
+- Wer zuletzt lacht, lacht am besten. | He who laughs last laughs longest.
+- Der Apfel fällt nicht weit vom Stamm. | The apple doesn't fall far from the tree.
+- Es ist noch kein Meister vom Himmel gefallen. | Nobody is born a master. | Said to comfort a beginner.
+- Andere Länder, andere Sitten. | When in Rome … | “Other countries, other customs.”
+- Lügen haben kurze Beine. | Lies have short legs. | They don't get far.
+- Viele Köche verderben den Brei. | Too many cooks spoil the broth.
+- Wer rastet, der rostet. | If you rest, you rust.

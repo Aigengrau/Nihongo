@@ -1,0 +1,112 @@
+@ konjunktiv-i | er sei · er habe · sie kämen | reported speech in full
+Take the stem and add -e: er gehe, er wisse, er wolle. Where that looks just like the ordinary form, use the Konjunktiv II instead: sie haben → sie hätten.
+F: present: er komme · past: er sei gekommen, er habe gesagt · future: er werde kommen
+N: Whole paragraphs can stand in it with no “he said” in sight.
+N: It lives on in recipes and wishes: Man nehme … Es lebe die Freiheit!
+R: indirect-speech-intro, modal-report
+X: Der Zeuge erklärte, er habe niemanden gesehen. | The witness stated that he had seen nobody. | habe
+X: Man müsse handeln, so die Ministerin. | Action must be taken, according to the minister. | müsse
+X: Die Firma teilte mit, die Zahlen seien falsch. | The company announced that the figures were wrong. | seien
+@ modal-report | soll · will … haben | is said to, claims to
+Sollen passes on a rumour. Wollen says somebody claims it about themself.
+F: Er soll reich sein. · Er will nichts gehört haben.
+R: modal-guess, konjunktiv-i
+X: Sie soll in Paris leben. | She is said to live in Paris. | soll
+X: Er will den Unfall nicht gesehen haben. | He claims not to have seen the accident. | will
+@ extended-attribute | die von allen erwartete Antwort | a sentence packed before the noun
+Written German folds a whole relative clause between article and noun. Find the noun first, then unpack from the right.
+F: die Antwort, die alle erwarteten → die von allen erwartete Antwort
+R: participle-adjective, relative
+X: Die gestern veröffentlichten Zahlen überraschen. | The figures published yesterday are surprising. | gestern veröffentlichten
+X: Das von vielen gelesene Buch wird verfilmt. | The book, read by many, is being made into a film. | von vielen gelesene
+@ gerundive | das zu lösende Problem | the problem to be solved
+Zu with an -end form before the noun means can be or must be done.
+F: lösen → das zu lösende Problem · abschließen → die abzuschließende Arbeit
+R: passive-substitutes, extended-attribute
+X: Die zu zahlende Summe steht unten. | The sum to be paid is given below. | zu zahlende
+X: Das ist ein ernst zu nehmendes Problem. | That is a problem to be taken seriously. | zu nehmendes
+@ nominal-style | nach Abschluss der Arbeiten | verbs turned into nouns
+Offices, science and newspapers prefer nouns. Turn them back into verbs and you understand.
+F: weil die Preise steigen → wegen steigender Preise · bevor er abreiste → vor seiner Abreise
+R: nominalization, genitive-prepositions
+X: Nach Abschluss der Arbeiten wird die Straße geöffnet. | Once the work is finished the road will be opened. | Nach Abschluss
+X: Bei Nichtgefallen erhalten Sie Ihr Geld zurück. | If you do not like it, you get your money back. | Bei
+@ genitive-formal | angesichts · aufgrund · hinsichtlich · infolge | prepositions of written German
+F: angesichts der Lage · aufgrund eines Fehlers · hinsichtlich der Kosten · infolge des Sturms · mithilfe eines Lehrers
+R: genitive-prepositions, nominal-style
+X: Aufgrund eines Fehlers fiel der Strom aus. | Owing to an error the power failed. | Aufgrund
+X: Angesichts der Lage ist Vorsicht geboten. | In view of the situation caution is advised. | Angesichts
+@ genitive-verbs | bedürfen · sich bedienen · gedenken | verbs with the genitive
+Few, formal and still alive in speeches and law.
+F: Das bedarf keiner Erklärung. · Wir gedenken der Opfer.
+R: genitive
+X: Das bedarf einer Erklärung. | That calls for an explanation. | bedarf
+X: Er bediente sich einer List. | He made use of a trick. | einer List
+@ subjectless-passive | Es wird getanzt. | a passive with nobody in it
+Even verbs without an object can be passive. Es fills the first place and vanishes when something else stands there.
+F: Es wird getanzt. · Hier wird gearbeitet. · Ihm wurde geholfen.
+R: passive, man
+X: Sonntags wird nicht gearbeitet. | There is no work on Sundays. | wird
+X: Dem Mann konnte geholfen werden. | It was possible to help the man. | geholfen
+@ bekommen-passive | bekommt … geschenkt | to get something done to you
+With bekommen or kriegen the person who receives is the subject.
+F: Mir wurde ein Rad geschenkt. → Ich bekam ein Rad geschenkt.
+R: passive, dative
+X: Sie bekam den Preis überreicht. | She was handed the prize. | bekam
+X: Ich habe das Buch geliehen bekommen. | I was lent the book. | bekommen
+@ inversion-if | Sollte … · Käme … | if, without wenn
+Verb first, no wenn: brisk, and very common in letters.
+F: Sollten Sie Fragen haben, … · Wäre er hier, …
+R: irreal-past, falls
+X: Sollten Sie Fragen haben, rufen Sie uns an. | Should you have any questions, call us. | Sollten
+X: Käme er heute, wäre alles gut. | If he came today, all would be well. | Käme
+@ concession | so … auch · wie dem auch sei · wenngleich | however much, be that as it may
+F: So müde er auch war, er arbeitete weiter. · Was auch immer geschieht, …
+R: obwohl, two-part
+X: So klug er auch ist, hier irrt er. | Clever as he is, he is wrong here. | auch
+X: Wie dem auch sei, wir müssen handeln. | Be that as it may, we have to act. | Wie dem auch sei
+X: Was auch immer geschieht, ich bleibe. | Whatever happens, I am staying. | Was auch immer
+@ geschweige | geschweige denn · kaum … als · es sei denn | let alone, hardly … when
+F: Er kann kaum gehen, geschweige denn laufen.
+R: falls, two-part
+X: Ich habe keine Zeit, geschweige denn Lust. | I have no time, let alone the wish. | geschweige denn
+X: Kaum war sie eingeschlafen, klingelte es. | She had hardly fallen asleep when the doorbell rang. | Kaum
+@ participle-clause | Dort angekommen, … | a participle opens the sentence
+A short participle phrase, set off by a comma, stands for a side sentence.
+F: In Rom angekommen, … · Von der Sonne geblendet, …
+R: participle-adjective
+X: Zu Hause angekommen, legte er sich hin. | Having got home, he lay down. | angekommen
+X: Kurz gesagt, es war ein Fehler. | In short, it was a mistake. | gesagt
+@ apposition | Berlin, die Hauptstadt Deutschlands, … | a second name in the same case
+What explains a noun takes the same case as the noun.
+F: mit Herrn Beck, dem neuen Direktor · für Anna, meine beste Freundin
+R: dative, genitive
+X: Ich sprach mit Frau Roth, der neuen Leiterin. | I spoke with Ms Roth, the new head. | der neuen Leiterin
+X: Wien, die Hauptstadt Österreichs, liegt an der Donau. | Vienna, the capital of Austria, lies on the Danube. | die Hauptstadt Österreichs
+@ inseparable-meaning | umfahren ≠ umfahren | one spelling, two verbs
+With über-, unter-, um-, durch-, the loud beat decides. Loud in front it comes apart and is meant literally; loud behind it stays whole.
+F: ÜBERsetzen: Er setzt über (ferries across) · überSETZEN: Er übersetzt (translates)
+N: Participles tell them apart too: untergebracht, but unterschrieben.
+R: separable, participle-no-ge
+X: Sie übersetzt Romane aus dem Russischen. | She translates novels from Russian. | übersetzt
+X: Die Sonne geht unter. | The sun is setting. | unter
+@ emphasis-order | Gelesen habe ich es nicht. | what stands first
+German can put almost anything in front of the verb, even half the verb. What stands there is what the sentence is about, or what it contrasts.
+F: Das weiß ich nicht. · Gesehen habe ich ihn nicht. · Mit ihm rede ich nicht.
+R: verb-second, word-order-middle
+X: Geärgert hat mich nur der Ton. | It was only the tone that annoyed me. | Geärgert
+X: Diesen Satz verstehe ich nicht. | This sentence I do not understand. | Diesen Satz
+@ connectors-formal | demnach · folglich · hingegen · indes · zumal | the joints of an essay
+Most take the first place, with the verb right after. Zumal sends it to the end.
+F: Folglich ist die These falsch. · Der Norden hingegen wächst. · …, zumal die Zeit drängt.
+R: deshalb, da-denn
+X: Die Kosten stiegen, der Umsatz hingegen fiel. | Costs rose, while turnover fell. | hingegen
+X: Wir sollten warten, zumal die Daten fehlen. | We should wait, especially as the data are missing. | zumal
+X: Folglich muss der Plan geändert werden. | Consequently the plan has to be changed. | Folglich
+@ particles-fine | wohl · schon · eigentlich · halt · bloß | finer shades
+Wohl guesses, schon reassures, halt and eben shrug, bloß warns or wishes.
+F: Er ist wohl krank. · Das wird schon! · So ist es halt. · Komm bloß nicht zu spät!
+R: particles
+X: Das wird schon klappen. | It will work out, don’t worry. | schon
+X: So ist das Leben halt. | That’s just the way life is. | halt
+X: Wäre ich bloß zu Hause geblieben! | If only I had stayed at home! | bloß

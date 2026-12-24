@@ -1,0 +1,121 @@
+@@ media | News, books and signs | Presse | Written German keeps you waiting for the verb and packs whole sentences in front of a noun. Signs are the opposite: a noun, a *nicht*, a full stop. Between the two lies everything you will read.
+STAGE s1 | Signs and notices | A1 | One or two words, and they matter.
+STAGE s2 | Headlines and news | B1 | The verbs of reporting and the phrases that return every day.
+STAGE s3 | Essays and argument | B2 | The connectors that hold a long sentence together.
+STAGE s4 | Literary German | C1 | Turns you meet in novels and good columns.
+
+@ signs | s1 | phrases | Signs | The words on doors, walls and roads.
+- Eingang | entrance
+- Ausgang | exit
+- Notausgang | emergency exit
+- Drücken | push
+- Ziehen | pull
+- Geöffnet | open
+- Geschlossen | closed
+- Besetzt | occupied; engaged
+- Frei | vacant; free
+- Herren | gentlemen | On the toilet door: *H* and *D*.
+- Damen | ladies
+- Rauchen verboten | no smoking
+- Kein Trinkwasser | not drinking water
+- Außer Betrieb | out of order
+- Vorsicht, Stufe! | mind the step
+- Betreten verboten | keep out
+- Achtung, bissiger Hund! | beware of the dog
+- Einbahnstraße | one-way street
+- Umleitung | diversion | Also: *Ausfahrt* is only “exit”, not a town.
+- Bitte nicht stören | please do not disturb
+- Ruhetag | day off (when the restaurant is closed)
+
+@ buttons | s1 | phrases | On the phone and at the machine | Set your phone to German for a week: these will stick by themselves.
+- Einstellungen | settings
+- Anmelden | log in; sign in
+- Abmelden | log out
+- Speichern | save
+- Löschen | delete
+- Abbrechen | cancel
+- Weiter | next; continue
+- Zurück | back
+- Suchen | search
+- Teilen | share
+- Hinzufügen | add
+- Herunterladen | download
+- Bestätigen | confirm
+- Karte einführen | insert card
+- PIN eingeben | enter PIN
+- Bitte warten | please wait
+
+@ headlines | s2 | transform | Reading a headline | Headlines drop the articles and the verb *sein*, and use the present for what has just happened.
+COLS headline:The headline | full:In full
+- Zug entgleist: zwölf Verletzte | Ein Zug ist entgleist. Zwölf Menschen wurden verletzt. | Train derailed: twelve injured
+- Kanzler reist nach Paris | Der Kanzler ist nach Paris gereist, oder er wird bald reisen. | Chancellor travels to Paris
+- Mieten steigen weiter | Die Mieten sind wieder gestiegen. | Rents keep rising
+- Minister tritt zurück | Der Minister ist zurückgetreten. | Minister resigns
+- Brand in Lagerhalle gelöscht | Der Brand in einer Lagerhalle wurde gelöscht. | Fire in warehouse put out
+- Einigung im Tarifstreit | Im Streit um die Löhne hat man sich geeinigt. | Agreement in pay dispute
+- Neue Regeln für E-Scooter geplant | Es sind neue Regeln für E-Scooter geplant. | New rules for e-scooters planned
+
+@ reporting | s2 | phrases | Who said it | A news article is a chain of these, and the verb after them is often *sei* or *habe*.
+- Nach Angaben der Polizei … | according to the police …
+- Laut einer Studie … | according to a study …
+- Der Sprecher teilte mit, dass … | the spokesperson announced that …
+- Er betonte, dass … | he stressed that …
+- Sie wies darauf hin, dass … | she pointed out that …
+- Er wies die Vorwürfe zurück. | he rejected the accusations
+- Es heißt, … | it is said that …
+- wie die Zeitung berichtet | as the newspaper reports
+- Näheres ist noch nicht bekannt. | no further details are known yet
+
+@ news-words | s2 | phrases | Phrases of every bulletin | Two or three words that always travel together.
+- die Tagesschau | the evening news | At eight, since 1952. Private parties used to begin after it.
+- ums Leben kommen | to lose one's life
+- in Kraft treten | to come into force
+- ein Gesetz verabschieden | to pass a law
+- Verhandlungen aufnehmen | to open negotiations
+- unter Druck geraten | to come under pressure
+- eine Rede halten | to give a speech
+- Maßnahmen ergreifen | to take measures
+- mit sofortiger Wirkung | with immediate effect
+- die Wettervorhersage | the weather forecast
+- heiter bis wolkig | bright to cloudy
+
+@ connectors | s3 | phrases | Holding an argument together | Most take the first place, with the verb right after.
+- zunächst | first of all
+- darüber hinaus | moreover; beyond that
+- zudem | in addition
+- einerseits …, andererseits … | on the one hand …, on the other …
+- dennoch | nevertheless
+- hingegen | by contrast
+- infolgedessen | as a result
+- im Gegensatz dazu | in contrast to this
+- mit anderen Worten | in other words
+- was … betrifft | as far as … is concerned
+- es sei denn | unless
+- schließlich | finally; after all
+- zusammenfassend lässt sich sagen | to sum up, it can be said
+
+@ essay-frame | s3 | template | The short essay | Four moves. Examiners look for them, and so do readers.
+SLOT In den letzten Jahren wird viel über … diskutiert. | In recent years there has been much discussion of … | Say what it is about. || Immer mehr Menschen … || Die Frage, ob …, ist umstritten.
+SLOT Für … spricht vor allem, dass … | The main argument for … is that … | One reason per paragraph. || Ein weiteres Argument ist … || Hinzu kommt, dass …
+SLOT Dagegen lässt sich einwenden, dass … | Against this it can be objected that … | Show the other side. || Kritiker weisen darauf hin, dass … || Zwar …, aber …
+SLOT Meiner Meinung nach … | In my opinion … | Nail your colours to the mast. || Abschließend lässt sich feststellen, dass … || Alles in allem bin ich überzeugt, dass …
+CUSHION zum Beispiel | for example
+CUSHION beziehungsweise | or rather; respectively
+CUSHION nicht zuletzt | not least
+CUSHION im Großen und Ganzen | by and large
+
+@ literary | s4 | phrases | Turns from novels | You will meet these on the first pages of almost any novel.
+- Es war einmal … | once upon a time …
+- Ihm war, als … | it seemed to him as if …
+- Es dämmerte. | day was breaking; dusk was falling | Both. The page has to tell you which.
+- Er pflegte zu sagen … | he used to say …
+- Kaum hatte sie …, als … | hardly had she … when …
+- Ihr blieb nichts übrig, als … | there was nothing left for her but to …
+- eines Tages | one day
+- von da an | from then on
+- nach und nach | little by little
+- ohne ein Wort | without a word
+- in Gedanken versunken | lost in thought
+- mit einem Mal | all of a sudden
+- so mancher | many a
+- Und wenn sie nicht gestorben sind, dann leben sie noch heute. | And they lived happily ever after. | “And if they have not died, they are living still.”

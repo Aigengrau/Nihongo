@@ -1,0 +1,31 @@
+# id: v8vgRcnhbWk
+# lv: A2
+# title: Small talk about the weather
+# topic: weather
+
+{1:Hallo}. {2:Hi}. {3:Puh}, {4:ganz schön} {5:heiß} {6:heute}.
+{1:Hello}. {2:Hi}. {3:Phew}, {4:pretty} {5:hot} {6:today}.
+
+{1:Es sind} {2:bestimmt} {3:dreißig Grad}, {4:oder}?
+{1:It} {2:must} {1:be} {3:thirty degrees}, {4:right}?
+
+{1:Ach}, {2:ich find}{3:'s} {4:eigentlich} {5:ganz} {6:angenehm}.
+{1:Oh}, {4:actually} {2:I find} {3:it} {5:quite} {6:pleasant}.
+
+{1:Dreißig Grad} {2:im Sommer} {3:sind} {4:besser} {5:als} {6:fünf Grad} {7:im Winter}.
+{1:Thirty degrees} {2:in summer} {3:are} {4:better} {5:than} {6:five degrees} {7:in winter}.
+
+{1:Stimmt}, {2:im Winter} {3:ist es} {4:oft} {5:viel kälter} {6:und} {7:auch} {8:unangenehmer}.
+{1:True}, {2:in winter} {3:it's} {4:often} {5:much colder} {6:and} {8:more unpleasant} {7:too}.
+
+{1:Ja}, {2:der Winter} {3:in Berlin} {4:ist} {5:fies}.
+{1:Yes}, {2:winter} {3:in Berlin} {4:is} {5:nasty}.
+
+{1:Ich bleib} {2:lieber} {3:zu Hause}. {4:Ich sitze} {5:hinter} {6:meinem Schreibtisch},
+{1:I} {2:prefer} {1:to stay} {3:at home}. {4:I sit} {5:behind} {6:my desk},
+
+{1:spiele} {2:Gitarre}, {3:nehme} {4:mich} {3:auf}, {5:schicke} {6:das} {7:zu meinem Freund}, {8:ja}?
+{1:play} {2:guitar}, {3:record} {4:myself}, {5:send} {6:it} {7:to my friend}, {8:right}?
+
+{1:Wir} {2:spielen} {3:zusammen} {4:dann}. {5:Cool}.
+{4:Then} {1:we} {2:play} {3:together}. {5:Cool}.

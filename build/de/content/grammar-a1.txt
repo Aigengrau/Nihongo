@@ -1,0 +1,229 @@
+# @ id | pattern | meaning        then: detail, F: how to build it, N: note, R: related, X: German | English | the part to blank
+@ gender | der · die · das | three genders
+Every noun is masculine, feminine or neuter, things included: the spoon is der Löffel, the fork die Gabel, the knife das Messer. Learn each noun with its article, as if it were one word.
+F: der + masculine · die + feminine · das + neuter
+N: Endings that give it away: -ung, -heit, -keit, -schaft, -tion and most nouns in -e are feminine; -chen and -lein are always neuter; days, months and -er for a person or tool are masculine.
+N: A noun made of nouns takes the gender of the last one: die Tür → die Haustür.
+R: articles, capitals, compounds
+X: Der Kaffee ist heiß. | The coffee is hot. | Der
+X: Die Wohnung ist klein. | The flat is small. | Die
+X: Das Kind schläft. | The child is asleep. | Das
+@ capitals | der Tisch, das Leben | nouns take a capital
+Every noun starts with a capital letter, wherever it stands. It is a help when you read: the capitals are the things.
+F: das Haus · die Liebe · mein Bruder
+N: Sie and Ihr with a capital mean “you” and “your”, politely. With a small letter sie is she or they, and ihr is “you all”, her or their.
+N: Ich, unlike English “I”, takes a small letter inside a sentence.
+R: gender, du-sie
+X: Heute kommt mein Bruder. | My brother is coming today. | Bruder
+X: Wo wohnen Sie? | Where do you live? (polite) | Sie
+@ articles | der · die · das · die — ein · eine · ein | the, a
+“The” is der, die or das, and die for every plural. “A” is ein for masculine and neuter, eine for feminine, and there is no “a” in the plural.
+F: der Mann, ein Mann · die Frau, eine Frau · das Kind, ein Kind · die Kinder, Kinder
+N: No article before a job or a nationality: Ich bin Lehrerin “I am a teacher”.
+R: gender, plural, kein
+X: Das ist ein Hund. | That is a dog. | ein
+X: Ich habe eine Frage. | I have a question. | eine
+X: Die Kinder spielen im Garten. | The children are playing in the garden. | Die
+@ plural | -e · -er · -(e)n · -s · Umlaut | plurals
+There are five ways to make a plural, and often the vowel changes too. The article is always die. Learn the plural together with the noun.
+F: der Tag → die Tage · das Kind → die Kinder · die Frau → die Frauen · das Auto → die Autos · der Apfel → die Äpfel
+N: Most feminine nouns add -n or -en: die Blume → die Blumen, die Wohnung → die Wohnungen.
+N: Masculine and neuter nouns in -er, -el, -en usually add nothing: der Lehrer → die Lehrer.
+R: articles, gender
+X: Ich habe zwei Brüder. | I have two brothers. | Brüder
+X: Die Häuser sind alt. | The houses are old. | Häuser
+X: Wir brauchen vier Stühle. | We need four chairs. | Stühle
+@ subject-pronouns | ich · du · er · sie · es · wir · ihr · sie · Sie | I, you, he, she …
+German has three words for “you”: du for one friend, ihr for several, Sie for anyone you would call Mr or Mrs. The pronoun is not left out.
+F: ich · du · er, sie, es · wir · ihr · sie, Sie
+N: Things are he, she or it by their gender: Der Tisch? Er ist neu.
+N: The verb tells sie “she” from sie “they”: sie kommt, sie kommen.
+R: du-sie, present
+X: Wir wohnen in Hamburg. | We live in Hamburg. | Wir
+X: Wo ist der Schlüssel? Er liegt auf dem Tisch. | Where is the key? It is on the table. | Er
+X: Kommt ihr aus Berlin? | Do you all come from Berlin? | ihr
+@ du-sie | du ≠ Sie | friendly you, polite you
+Du is for family, friends, children and, among young people, nearly everyone. Sie is for strangers, offices and shops, and takes the same verb form as “they”.
+F: Wie heißt du? · Wie heißen Sie?
+N: The older person offers the du: Wollen wir uns duzen?
+R: subject-pronouns, imperative-sie
+X: Haben Sie Zeit, Herr Weber? | Do you have time, Mr Weber? | Sie
+X: Hast du Hunger? | Are you hungry? | du
+@ sein | bin · bist · ist · sind · seid · sind | to be
+The one verb you cannot work out. Learn it like a song.
+F: ich bin · du bist · er, sie, es ist · wir sind · ihr seid · sie, Sie sind
+N: Age takes sein, as in English: Ich bin zwanzig.
+N: Feeling hot or cold does not: Mir ist kalt “I am cold”. Ich bin kalt means you are a cold person.
+R: haben, present
+X: Ich bin müde. | I am tired. | bin
+X: Wir sind im Urlaub. | We are on holiday. | sind
+X: Seid ihr fertig? | Are you all ready? | Seid
+@ haben | habe · hast · hat · haben · habt · haben | to have
+Haben is having, and it is also being hungry, thirsty, right and scared.
+F: ich habe · du hast · er hat · wir haben · ihr habt · sie haben
+N: Hunger haben, Durst haben, Angst haben, recht haben, Zeit haben, Lust haben: all with haben and no article.
+R: sein, accusative
+X: Ich habe Hunger. | I am hungry. | habe
+X: Sie hat zwei Kinder. | She has two children. | hat
+X: Hast du ein Fahrrad? | Do you have a bike? | Hast
+@ present | -e · -st · -t · -en · -t · -en | the present
+Take -en off the verb and add the ending. One present does three English jobs: Ich lerne is I learn, I am learning and I do learn.
+F: wohnen: ich wohne · du wohnst · er wohnt · wir wohnen · ihr wohnt · sie wohnen
+N: After -t or -d an e slips in so that you can say it: du arbeitest, er findet.
+N: After -s, -ß or -z du adds only -t: du heißt, du tanzt.
+N: With a word of time it is also the future: Morgen komme ich.
+R: present-vowel, sein
+X: Ich wohne in Köln. | I live in Cologne. | wohne
+X: Sie arbeitet am Samstag. | She works on Saturday. | arbeitet
+X: Lernst du Deutsch? | Are you learning German? | Lernst
+@ present-vowel | e → i · a → ä | verbs that change with du and er
+Some very common verbs change their vowel after du and er, sie, es, and nowhere else.
+F: sprechen → du sprichst, er spricht · sehen → er sieht · fahren → er fährt · schlafen → er schläft
+N: Nehmen changes more: du nimmst, er nimmt. So does essen: er isst.
+R: present
+X: Er fährt nach Berlin. | He is driving to Berlin. | fährt
+X: Sprichst du Englisch? | Do you speak English? | Sprichst
+X: Das Baby schläft. | The baby is asleep. | schläft
+@ verb-second | Heute gehe ich … | the verb is always second
+In a statement the verb is the second piece. Whatever you put first (the time, the place, the thing) the verb follows at once, and the subject moves behind it.
+F: Ich gehe heute ins Kino. · Heute gehe ich ins Kino. · Ins Kino gehe ich heute.
+N: The first piece can be long: Jeden Morgen um sieben Uhr trinke ich Tee.
+N: Und, aber, oder and denn do not count as a piece: … und ich gehe.
+R: questions, sentence-bracket
+X: Morgen fahren wir nach Hause. | Tomorrow we are driving home. | fahren
+X: Am Montag habe ich keine Zeit. | On Monday I have no time. | habe
+X: Hier wohnt meine Tante. | My aunt lives here. | wohnt
+@ questions | Kommst du? | yes or no questions
+Put the verb first. There is no “do”.
+F: Du kommst. → Kommst du?
+N: Answer a “not” question with doch if the truth is yes: Hast du kein Geld? – Doch!
+R: question-words, doch-yes
+X: Trinkst du Kaffee? | Do you drink coffee? | Trinkst
+X: Ist das dein Auto? | Is that your car? | Ist
+@ question-words | wer · was · wo · wann · wie · warum | who, what, where …
+The question word comes first, the verb second.
+F: Wo wohnst du? · Wann kommt der Zug?
+N: Where has three words: wo is at a place, wohin is to it, woher is from it.
+N: Wer is who, wo is where. They are the wrong way round for English ears.
+R: questions, wie-lange
+X: Wo ist die Toilette? | Where is the toilet? | Wo
+X: Woher kommst du? | Where do you come from? | Woher
+X: Warum lachst du? | Why are you laughing? | Warum
+@ wie-lange | wie viel · wie viele · wie lange · wie alt | how much, how many, how long
+Wie plus a second word asks for an amount.
+F: wie viel Geld · wie viele Leute · wie lange · wie oft · wie alt · wie weit
+N: Viel goes with what you cannot count, viele with what you can.
+R: question-words
+X: Wie viel kostet das? | How much does that cost? | Wie viel
+X: Wie viele Kinder hast du? | How many children do you have? | Wie viele
+X: Wie alt bist du? | How old are you? | Wie alt
+@ accusative | den · einen | the object: only “der” changes
+The thing that gets the action is in the accusative. Only masculine words show it: der becomes den, ein becomes einen. Die and das stay as they are.
+F: der Kaffee → Ich trinke den Kaffee. · ein Hund → Ich habe einen Hund.
+N: After es gibt it is always the accusative: Es gibt einen Park.
+R: articles, accusative-pronouns, dative
+X: Ich kaufe einen Tisch. | I am buying a table. | einen
+X: Siehst du den Mann? | Do you see the man? | den
+X: Sie liest ein Buch. | She is reading a book. | ein Buch
+@ accusative-pronouns | mich · dich · ihn · sie · es · uns · euch · Sie | me, you, him …
+As in English, the pronoun changes when it is not the subject.
+F: ich → mich · du → dich · er → ihn · wir → uns · ihr → euch · sie, es, Sie stay
+N: Ihn is also “it” for a der-word: Der Film? Ich kenne ihn.
+R: accusative, dative-pronouns
+X: Ich liebe dich. | I love you. | dich
+X: Kennst du ihn? | Do you know him? | ihn
+X: Er ruft uns morgen an. | He will call us tomorrow. | uns
+@ kein | kein · keine · keinen | no, not a
+Kein is ein with a k: use it wherever you would say “a” or nothing at all before the noun.
+F: ein Auto → kein Auto · Zeit → keine Zeit · einen Hund → keinen Hund
+N: With the, my or a name use nicht: Das ist nicht mein Auto.
+R: nicht, articles
+X: Ich habe keine Zeit. | I have no time. | keine
+X: Das ist kein Problem. | That is no problem. | kein
+X: Wir haben keinen Hunger. | We are not hungry. | keinen
+@ nicht | nicht | not
+Nicht usually stands late: after the object and the time, before what completes the verb (an adjective, a place, a second verb).
+F: Ich komme nicht. · Das ist nicht gut. · Ich kenne ihn nicht. · Ich wohne nicht hier.
+N: To deny one word, put nicht right in front of it: Nicht ich, sondern du.
+R: kein, noch-schon
+X: Das ist nicht teuer. | That is not expensive. | nicht
+X: Ich verstehe das nicht. | I do not understand that. | nicht
+@ possessives | mein · dein · sein · ihr · unser · euer · Ihr | my, your, his, her …
+They take the same endings as ein. The owner chooses the word, the thing owned chooses the ending.
+F: mein Vater · meine Mutter · mein Kind · meine Eltern · meinen Vater
+N: Sein is his and its, ihr is her and their: his car sein Auto, her car ihr Auto.
+N: Euer loses an e when an ending comes: eure Mutter.
+R: articles, accusative
+X: Das ist meine Schwester. | That is my sister. | meine
+X: Wo ist dein Schlüssel? | Where is your key? | dein
+X: Ihr Sohn wohnt in Wien. | Her son lives in Vienna. | Ihr
+@ modals | kann · muss · will · möchte · darf · soll | can, must, want to …
+These verbs send the other verb to the very end of the sentence, unchanged. Ich and er take no ending.
+F: ich kann … helfen · du musst … gehen · er will … schlafen
+N: Will is “wants to”, never the English future. Möchte is the polite “would like”.
+N: Muss nicht means “doesn’t have to”. “Must not” is darf nicht.
+R: sentence-bracket, wollen-moechte
+X: Ich kann gut schwimmen. | I can swim well. | kann
+X: Wir müssen jetzt gehen. | We have to go now. | müssen
+X: Darf ich hier rauchen? | May I smoke here? | Darf
+@ wollen-moechte | ich will ≠ ich möchte | I want, I would like
+Ich will is blunt, a child at the till. In a shop or a restaurant say ich möchte or ich hätte gern.
+F: ich möchte · du möchtest · er möchte · wir möchten
+N: Both take a thing or a verb at the end: Ich möchte einen Tee. Ich möchte zahlen.
+R: modals
+X: Ich möchte einen Kaffee, bitte. | I would like a coffee, please. | möchte
+X: Was möchten Sie trinken? | What would you like to drink? | möchten
+@ gern | gern · lieber | to like doing
+Add gern to a verb and you like doing it. Lieber means you would rather.
+F: Ich koche gern. · Ich trinke lieber Tee.
+N: For things and people use mögen: Ich mag Käse. Ich mag dich.
+R: comparative, modals
+X: Ich lese gern. | I like reading. | gern
+X: Ich trinke lieber Wasser. | I would rather drink water. | lieber
+@ separable | aufstehen → ich stehe … auf | verbs that come apart
+Many verbs have a small word in front that breaks off and goes to the end. That small word carries half of the meaning, so listen to the end.
+F: anrufen → Ich rufe dich an. · aufstehen → Ich stehe um sieben auf. · einkaufen → Wir kaufen heute ein.
+N: The front piece is always the loud one: ANrufen, AUFstehen.
+N: After a modal verb it stays in one piece: Ich muss früh aufstehen.
+R: sentence-bracket, modals
+X: Der Zug fährt um acht ab. | The train leaves at eight. | ab
+X: Rufst du mich an? | Will you call me? | an
+X: Ich stehe früh auf. | I get up early. | auf
+@ sentence-bracket | Ich muss heute … arbeiten | the end of the sentence matters
+When the verb has two parts, one stands second and the other last, and everything else goes in between. Germans wait for the end; so must you.
+F: modal … verb · verb … front piece
+R: separable, modals, verb-second
+X: Kannst du mir morgen helfen? | Can you help me tomorrow? | helfen
+X: Ich möchte am Sonntag lange schlafen. | On Sunday I would like to sleep in. | schlafen
+@ imperative-sie | Kommen Sie! · Komm! | asking and telling
+With Sie, just turn the words around. With du, take the ending off.
+F: Kommen Sie bitte! · Komm! · Warte! · Fahr langsam!
+N: Verbs that go e → i keep it: Nimm! Gib! Lies!
+N: A bitte turns an order into a request. For sein: Sei ruhig! Seien Sie so nett!
+R: du-sie, present-vowel
+X: Warten Sie bitte hier! | Please wait here. | Warten Sie
+X: Komm schnell! | Come quickly! | Komm
+X: Nehmen Sie bitte Platz! | Please take a seat. | Nehmen
+@ es-gibt | es gibt | there is, there are
+One form for one or for many, and what there is stands in the accusative.
+F: Es gibt einen Markt. · Gibt es hier ein Café?
+R: accusative
+X: Es gibt hier viele Restaurants. | There are many restaurants here. | gibt
+X: Gibt es noch Kuchen? | Is there any cake left? | Gibt es
+@ time-when | um · am · im · von … bis | at, on, in: saying when
+Um for the clock, am for days and parts of the day, im for months and seasons.
+F: um acht Uhr · am Montag · am Abend · im Mai · im Sommer · von neun bis fünf
+N: The night is the exception: in der Nacht. A year stands alone: 2020.
+N: Halb acht is half past seven: half of the way to eight.
+R: verb-second
+X: Der Kurs beginnt um neun Uhr. | The course begins at nine. | um
+X: Am Wochenende schlafe ich lange. | At the weekend I sleep in. | Am
+X: Im Winter ist es kalt. | In winter it is cold. | Im
+@ to-from | aus · nach · in · zu | from and to
+Nach for towns and most countries, zu for people and places in town, in for countries with an article and for places you go into. Aus is where you come from.
+F: aus Spanien · nach Italien · in die Schweiz · zum Arzt · ins Kino
+N: Two set phrases: nach Hause is going home, zu Hause is being there.
+R: two-way
+X: Ich komme aus Irland. | I come from Ireland. | aus
+X: Wir fliegen nach Portugal. | We are flying to Portugal. | nach
+X: Ich gehe jetzt nach Hause. | I am going home now. | nach Hause

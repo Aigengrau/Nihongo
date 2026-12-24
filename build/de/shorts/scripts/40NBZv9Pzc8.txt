@@ -1,0 +1,40 @@
+# id: 40NBZv9Pzc8
+# lv: B1
+# title: A face mask from the fridge
+# topic: everyday life
+
+{1:Heute} {2:ist} {3:wieder} {4:mein Beauty-Tag}. {5:Dafür} {6:mache ich mir} {7:selbst} {8:eine Gesichtsmaske}
+{1:Today} {2:is} {4:my beauty day} {3:again}. {5:For that} {6:I make myself} {8:a face mask} {7:on my own}
+
+{1:aus} {2:einer reifen} {3:Avocado}. {4:Sie sollte} {5:schön weich} {6:sein},
+{1:out of} {2:a ripe} {3:avocado}. {4:It should} {6:be} {5:nice and soft}
+
+{1:damit} {2:ich} {3:sie} {4:leicht} {5:zerdrücken} {2:kann}.
+{1:so that} {2:I can} {4:easily} {5:mash} {3:it}.
+
+{1:Dazu} {2:brauche ich} {3:auch} {4:Honig} {5:und} {6:ein bisschen} {7:Olivenöl}. {8:Am besten} {9:alles} {10:Bio-Qualität}.
+{1:For it} {2:I} {3:also} {2:need} {4:honey} {5:and} {6:a little} {7:olive oil}. {8:Ideally} {9:all} {10:organic}.
+
+{1:Diese Zutaten} {2:sollen} {3:super} {4:für die Haut} {5:sein}.
+{1:These ingredients} {2:are said} {5:to be} {3:great} {4:for the skin}.
+
+{1:Jetzt} {2:vermische ich} {3:alles} {4:gut} {5:miteinander} {6:und} {7:trage} {8:die Maske} {9:auf meinem Gesicht} {7:auf}.
+{1:Now} {2:I mix} {3:everything} {5:together} {4:well} {6:and} {7:apply} {8:the mask} {9:to my face}.
+
+{1:Dann} {2:lasse ich} {3:sie} {4:etwa} {5:zehn Minuten} {6:einwirken}.
+{1:Then} {2:I let} {3:it} {6:work} for {4:about} {5:ten minutes}.
+
+{1:Fun Fact}: {2:Junge Menschen} {3:in Deutschland} {4:schätzen}, {5:dass} {6:sie} {7:im Schnitt}
+{1:Fun fact}: {2:young people} {3:in Germany} {4:estimate} {5:that} {7:on average} {6:they}
+
+{1:oft} {2:über} {3:neunzig} {4:Beauty-Produkte} {5:im Schrank} {6:haben}.
+{1:often} {6:have} {2:over} {3:ninety} {4:beauty products} {5:in the cupboard}.
+
+{1:Bei den über Dreißigjährigen} {2:sollen es} {3:nur noch} {4:etwa} {5:vierzig Artikel} {6:sein}.
+{1:For the over-thirties} {2:it's said} {6:to be} {3:only} {4:about} {5:forty items}.
+
+{1:Aber} {2:ich bin} {3:glücklich} {4:mit meiner Beauty-Maske} {5:aus} {6:drei Zutaten}.
+{1:But} {2:I'm} {3:happy} {4:with my beauty mask} {5:made of} {6:three ingredients}.
+
+{1:Und du}? {2:Wie viele} {3:Beauty-Produkte} {4:hast} {5:du} {6:im Schrank}?
+{1:And you}? {2:How many} {3:beauty products} do {5:you} {4:have} {6:in the cupboard}?

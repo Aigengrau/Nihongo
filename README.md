@@ -1,14 +1,15 @@
 # Nihongo
 
-An offline language-learning app for your phone, with five languages in it:
+An offline language-learning app for your phone, with six languages in it:
 
 - **Japanese** — kana → JLPT N5–N1 → business keigo
 - **Arabic** — the alphabet → A1–C1 Standard Arabic → the spoken dialects
 - **Spanish** — the sounds → A1–C1 → how Spain, Mexico, Colombia and Argentina differ
 - **Chinese** (Mandarin) — pinyin and tones → HSK 1–6 → from Beijing to Taipei
 - **Korean** — Hangul → six TOPIK levels → from Seoul to Busan and Jeju
+- **German** — the sounds and umlauts → A1–C1 → how Austria, Switzerland, Bavaria and the North differ
 
-All five use the same screens, the same scheduler and the same games. Switch under
+All six use the same screens, the same scheduler and the same games. Switch under
 Settings → Language, or with the button at the top of Today. Each language keeps
 its own words, reviews, streak, reminders and settings; switching loses nothing.
 
@@ -255,6 +256,31 @@ no Korean on screen, so their lines rest on the speech track alone. Few people
 have recorded single Korean words under a free licence, which is why only one word in
 eight has a person's voice. Nobody who speaks Korean natively has read it all through yet.
 
+### German
+
+Standard German as it is spoken in Germany, the same structure again:
+
+| | |
+|---|---|
+| **Sounds** | 36 sounds, umlauts and letter pairs that fool English readers, each in a word. |
+| **Words** | 2,815 words, A1 to C1, each with its gender and plural, which syllable is stressed, its forms and example sentences. 2,698 of them play a person's recording; the other 117 use the phone's German voice. |
+| **Word families** | 261 roots and the family of each. |
+| **Grammar** | 120 points, taught and practised the same way. |
+| **Reading and Listen** | 15 graded stories written for the app, plus sentence practice. |
+| **Watch** | 38 videos with a human-written German caption track, 7 of them with English too. They play with YouTube's own captions. |
+| **Shorts** | 28 YouTube Shorts, A1 to C1, with colour-linked German and English subtitles: short scenes, street interviews, explainers and stories. |
+| **Conjugation drill** | 2,352 verbs, nouns and describing words. The wrong answers are the mistakes learners make: *gegeht* for *gegangen*, *Wander* for *Wände*. |
+| **Beyond the levels** | Six tracks: travel, what people really say, regions, numbers, business, and news and media. |
+
+**How far the German was checked.** The word lists, grammar, stories and tracks were
+written for this app and run through its own dictionary, which finds misspellings and wrong
+forms but is no native speaker. Most example sentences come from Tatoeba; they were filtered by
+rule for common slips, and only about 185 of the 7,571 were read by eye. The Shorts' subtitles were written from
+each video's speech track and matched back against it. 21 of the 28 show German in the
+picture, and those 268 lines were compared with that text; about 17 were changed. The
+other seven show none, so their 114 lines rest on the speech track alone. Nobody who speaks
+German natively has read it all through yet.
+
 ### In all of them
 
 **Everywhere** — tap any word, anywhere in the app, and a sheet tells
@@ -299,6 +325,11 @@ polite*. Its lookup (`app/js/lang/ko/dict.js`) tries every way of taking a stret
 the ways each stem can bend, and weighs them by how common the words are and by the words
 next to it, which is how 배 turns out to be a ship, a pear or a belly. 48,465 entries, 1.3 MB
 gzipped.
+
+German glues words together and pulls verbs apart: *Mietschulden* is *rent + debts*, and in
+*ich rufe dich morgen an* the verb is *anrufen*. Its lookup (`app/js/lang/de/dict.js`) finds
+the far half of a split verb, takes compounds apart, and uses capitals and the words around
+to tell *sein* (to be) from *sein* (his). 34,571 entries, 1.0 MB gzipped.
 
 About the Japanese side:
 
@@ -480,6 +511,16 @@ npm run build:shorts:ko   # build/ko/shorts/scripts/ → the Shorts feed
 npm run test:ko           # is it whole?
 ```
 
+**German.** Everything written by hand is in `build/de/content/`.
+
+```bash
+npm run build:de          # dictionary, then app/data/de/  (needs build/cache/, see build/de/STATUS.md)
+npm run build:videos:de   # content/videos.txt → the Watch list
+npm run fetch:shorts:de   # timing tracks for build/de/shorts/catalog.json
+npm run build:shorts:de   # build/de/shorts/scripts/ → the Shorts feed
+npm run test:de           # is it whole?
+```
+
 **Japanese.**
 
 Only needed if you want fresher upstream data. `app/data/` is already built.
@@ -622,6 +663,7 @@ build/               build-time only, never shipped
   es/                the same for app/data/es
   zh/                the same for app/data/zh
   ko/                the same for app/data/ko
+  de/                the same for app/data/de
   lib/               shared build helpers
   test/              SRS tests and a Playwright pass over every screen
 serve.mjs            zero-dependency local server
@@ -632,7 +674,7 @@ serve.mjs            zero-dependency local server
 ```bash
 npm test            # scheduler, deinflection, tokenizer, grammar syllabus, reminder schedule,
                     # dialect marking on real text, Web Push crypto vs RFC 8291, the relay's per-phone logic,
-                    # and the Arabic, Spanish, Chinese and Korean data and word lookup
+                    # and the Arabic, Spanish, Chinese, Korean and German data and word lookup
 npm run test:e2e    # every screen in a headless phone browser
 node build/test/layout.mjs        # no screen wider than the phone, at 412/360/320px, before and after a swipe
 node build/test/quiz.mjs          # kana/kanji quiz: no repeats, strikes, best runs; kanji in review; dialect colour
@@ -649,11 +691,13 @@ node build/test/arabic.mjs        # every Arabic screen, and that the languages 
 node build/test/spanish.mjs       # the same for Spanish
 node build/test/chinese.mjs       # and for Chinese
 node build/test/korean.mjs        # and for Korean
+node build/test/german.mjs        # and for German
 node build/test/upgrade.mjs      # upgrade from the real previous commit, mixed-build safety
 node build/test/notify-ui.mjs     # reminders: settings, scheduling, delivery, the worker's own path
 ```
 
-The browser tests need a server on port 8099 (`node serve.mjs 8099`) and
+The browser tests need a server on port 8099 (`node serve.mjs 8099`; `node build/test/run.mjs <suites>`
+starts one itself, and `NIHONGO_PORT` picks another port so groups can run side by side) and
 `npm --prefix build install` once for Playwright.
 
 ---

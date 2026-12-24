@@ -1,0 +1,37 @@
+# id: y4vO8w-CjYc
+# lv: B1
+# title: Lost in the forest
+# topic: directions
+
+{1:Ich bin} {2:im Wald} {3:unterwegs}. {4:Wo} {5:muss ich} {6:lang}?
+{1:I'm} {3:out and about} {2:in the forest}. {4:Which way} {5:do I have to} {6:go}?
+
+{1:Ich habe} {2:einen Koffer} {3:dabei} {4:und} {5:keine Ahnung}, {6:wie} {7:ich} {8:zurück} {9:zum Parkplatz} {10:komme}.
+{1:I have} {2:a suitcase} {3:with me} {4:and} {5:no idea} {6:how} {7:I} {10:get} {8:back} {9:to the car park}.
+
+{1:Vor mir} {2:ist} {3:eine Kreuzung}. {4:Rechts} {5:geht} {6:ein schmaler} {7:Waldweg} {5:weiter}.
+{1:In front of me} {2:is} {3:a crossing}. {4:On the right} {6:a narrow} {7:forest path} {5:goes on}.
+
+{1:Links} {2:sehe ich} {3:eine Brücke}. {4:Ich gehe} {5:links} {6:unter der Brücke durch}.
+{1:On the left} {2:I see} {3:a bridge}. {4:I go} {5:left} {6:under the bridge}.
+
+{1:Dann} {2:biege ich} {3:um die Ecke} {4:und} {5:gehe} {6:geradeaus}.
+{1:Then} {2:I turn} {3:the corner} {4:and} {5:go} {6:straight on}.
+
+{1:Hier} {2:im Wald} {3:gibt es} {4:keine Ampeln}, {5:keine Schilder}, {6:kein Signal}. {7:Puh}, {8:geschafft}.
+{1:Here} {2:in the forest} {3:there are} {4:no traffic lights}, {5:no signs}, {6:no signal}. {7:Phew}, {8:made it}.
+
+{1:Aber} {2:mal ehrlich}, {3:den Weg} {4:ohne Navi} {5:zu finden}, {6:gar nicht so} {7:einfach}.
+{1:But} {2:honestly}, {5:finding} {3:the way} {4:without a sat nav}, {6:not all that} {7:easy}.
+
+{1:84 Prozent} {2:der Deutschen} {3:nutzen} {4:Navigations-Apps}
+{1:84 per cent} {2:of Germans} {3:use} {4:navigation apps}
+
+{1:und} {2:64 Prozent} {3:bestätigen}, {4:dass} {5:ihr Orientierungssinn} {6:dadurch} {7:schlechter} {8:geworden ist}.
+{1:and} {2:64 per cent} {3:confirm} {4:that} {5:their sense of direction} {8:has got} {7:worse} {6:because of it}.
+
+{1:Vielleicht} {2:sollten} {3:wir} {4:also} {5:ab und zu} {6:mal wieder} {7:ohne Navi} {8:losgehen}.
+{4:So} {1:maybe} {3:we} {2:should} {8:set off} {7:without a sat nav} {6:again} {5:now and then}.
+
+{1:Und du}? {2:Kannst} {3:du} {4:dich} {5:noch} {4:orientieren}, {6:ohne Navigations-App}?
+{1:And you}? {2:Can} {3:you} {5:still} {4:find your way} {6:without a navigation app}?

@@ -1,0 +1,272 @@
+# piece | what it means | taught words built on it, commonest first (one the course does not teach is shown and not counted; a_space is written _)
+# ---- roots: one stem, its vowel often changing
+-fahr- | going, driving (also führ-, fuhr) | fahren Fahrrad Fahrer Fahrkarte abfahren Abfahrt Führerschein Erfahrung erfahren führen Führungskraft Straßenbahn Fahrt
+-geh- | going (also gang) | gehen Ausgang Eingang spazieren_gehen ausgehen vergehen begehen umgehen Umgang Vorgang Vergangenheit vergänglich gängig eingehen angehen
+-komm- | coming (also kunft) | kommen ankommen Ankunft bekommen mitkommen zurückkommen vorkommen Einkommen Abkommen Zukunft zukünftig willkommen herkömmlich
+-steh- | standing (also stand-) | stehen aufstehen verstehen bestehen entstehen gestehen Verstand Verständnis Zustand Umstand Abstand Widerstand verständlich ständig Gegenstand
+-stell- | putting upright | stellen Stelle bestellen vorstellen einstellen feststellen herstellen anstellen Angestellter Vorstellung Einstellung Haltestelle Baustelle Tankstelle darstellen unterstellen Ausstellung
+-setz- | setting (also satz) | setzen Satz sich_setzen übersetzen Übersetzung ersetzen einsetzen Gesetz gesetzlich umsetzen Umsatz Ansatz voraussetzen Absatz Gegensatz grundsätzlich
+-leg- | laying | legen überlegen Überlegung widerlegen darlegen auslegen Grundlage
+-lieg- | lying (also lag-) | liegen Lage unterliegen Anlage
+-sitz- | sitting | sitzen besitzen Sitzung Sitz
+-seh- | seeing (also sicht) | sehen fernsehen Fernseher aussehen ansehen zusehen einsehen übersehen Aussicht Einsicht Absicht Vorsicht vorsichtig Rücksicht Gesicht offensichtlich ansehnlich
+-schau- | looking | schauen anschauen Zuschauer Schauspieler Weltanschauung veranschaulichen
+-hör- | hearing | hören gehören zuhören anhören aufhören Zubehör
+-sprech- | speaking (also sprach-, spruch) | sprechen Sprache Gespräch besprechen Besprechung versprechen aussprechen Aussprache ansprechen widersprechen Widerspruch Anspruch Muttersprache Fremdsprache entsprechen beanspruchen
+-sag- | saying | sagen Aussage versagen absagen sozusagen
+-red- | talking | reden Rede verabreden redselig Ausrede
+-schreib- | writing (also schrift) | schreiben unterschreiben Unterschrift beschreiben Schriftsteller schriftlich Zeitschrift Vorschrift zuschreiben
+-les- | reading | lesen vorlesen Vorlesung lesbar
+-denk- | thinking (also dach-, dank-) | denken Gedanke nachdenken bedenklich Bedenken Verdacht verdächtigen
+-dank- | thanking | danken danke dankbar sich_bedanken vielen_Dank verdanken
+-kenn- | knowing (also kann-, kennt-) | kennen kennenlernen bekannt Bekannter unbekannt erkennen Kenntnis Erkenntnis anerkennen Anerkennung verkennen bekanntlich
+-wiss- | knowing for a fact (also wuss-) | wissen Wissen Wissenschaft Wissenschaftler Gewissen gewiss Bewusstsein bewusst Selbstbewusstsein Ungewissheit gewissermaßen
+-lehr- | teaching | lehren Lehrer Lehrerin Lehre
+-lern- | learning | lernen kennenlernen auswendig_lernen
+-schul- | school | Schule Schüler Hochschule
+-frag- | asking | fragen Frage Umfrage Nachfrage hinterfragen fragwürdig in_Frage_kommen
+-antwort- | answering | antworten Antwort beantworten Verantwortung verantwortlich
+-mein- | meaning, thinking | meinen Meinung gemeinsam vermeintlich
+-glaub- | believing | glauben Glaube unglaublich
+-fühl- | feeling | fühlen sich_fühlen Gefühl einfühlsam
+-freu- | joy | Freude sich_freuen froh erfreulich
+-freund- | friend | Freund Freundin Freundschaft freundlich Gastfreundschaft
+-lieb- | love | Liebe lieben beliebt sich_verlieben verliebt Vorliebe
+-leb- | living | leben Leben lebendig erleben Erlebnis überleben Lebensmittel Lebenslauf Lebewesen Lebensstandard
+-tod- | death (also töt-) | Tod tot töten tödlich
+-nehm- | taking (also nahm-) | nehmen teilnehmen mitnehmen annehmen abnehmen zunehmen aufnehmen Aufnahme Ausnahme übernehmen Unternehmen wahrnehmen Wahrnehmung angenehm Maßnahme Arbeitnehmer
+-geb- | giving (also gab-) | geben es_gibt ausgeben zurückgeben Aufgabe Hausaufgabe aufgeben zugeben nachgeben Ergebnis Arbeitgeber vergeblich angeben
+-bring- | bringing | bringen mitbringen verbringen beibringen unterbringen voranbringen
+-trag- | carrying (also träg-) | tragen beitragen Beitrag Vertrag Antrag Betrag übertragen ertragen beauftragen
+-halt- | holding | halten behalten erhalten enthalten Inhalt Haushalt aushalten anhalten festhalten Verhalten sich_verhalten Verhältnis Aufenthalt Haltestelle Haltung unterhalten
+-zieh- | pulling (also zug-, zog-) | ziehen anziehen ausziehen umziehen Umzug Zug Anzug erziehen Erziehung Beziehung Bezug vorziehen entziehen beziehungsweise
+-stoß- | pushing | stoßen anstoßen verstoßen Verstoß
+-fall- | falling | fallen Fall Unfall Zufall zufällig gefallen einfallen auffallen Notfall Abfall falls ebenfalls jedenfalls hinfällig
+-steig- | climbing (also stieg) | steigen einsteigen aussteigen umsteigen steigern steil
+-lauf- | running, walking | laufen Lebenslauf sich_verlaufen vorläufig geläufig beiläufig im_Laufe zwangsläufig
+-flieg- | flying (also flug) | fliegen Flug Flughafen Flugzeug Fliege
+-fließ- | flowing (also fluss, flüss-) | fließen Fluss Flüssigkeit Einfluss beeinflussen überflüssig
+-schließ- | closing (also schloss, schluss) | schließen Schlüssel Schloss geschlossen abschließen beschließen Beschluss Schluss ausschließen einschließlich schließlich sich_entschließen schlüssig
+-öffn- | open (also offen) | öffnen offen öffentlich veröffentlichen eröffnen offenbar
+-bind- | tying (also band-, bund-) | binden verbinden Verbindung verbindlich Band Bundestag Bundeskanzler
+-brech- | breaking (also bruch) | brechen unterbrechen abbrechen Verbrechen Verbrecher zerbrechen zusammenbrechen
+-schneid- | cutting (also schnitt) | schneiden Abschnitt Schnitt
+-schlag- | hitting | schlagen Vorschlag vorschlagen Umschlag Schlagzeile ausschlaggebend
+-greif- | grabbing (also griff) | greifen begreifen Begriff Angriff angreifen
+-fang- | catching | fangen anfangen Anfang empfangen Umfang umfangreich
+-find- | finding (also fund) | finden erfinden Erfindung stattfinden empfindlich herausfinden sich_befinden
+-such- | looking for | suchen besuchen Besuch versuchen Versuch untersuchen Untersuchung aussuchen Sehnsucht
+-lass- | letting | lassen verlassen entlassen zulassen hinterlassen unterlassen veranlassen Anlass zuverlässig
+-werf- | throwing (also wurf) | werfen vorwerfen Vorwurf entwerfen aufwerfen unterwerfen
+-wend- | turning (also wand-) | anwenden verwenden einwenden Einwand Verwandter verwandeln Wandel notwendig
+-treib- | driving (also trieb) | treiben übertreiben betreiben Betrieb
+-tret- | stepping (also tritt) | treten eintreten Eintritt auftreten betreten vertreten Schritt
+-reis- | travel | reisen Reise verreisen
+-arbeit- | work | arbeiten Arbeit arbeitslos Mitarbeiter Arbeitgeber Arbeitnehmer verarbeiten zusammenarbeiten Zusammenarbeit Schwarzarbeit
+-wohn- | living somewhere; being used to | wohnen Wohnung Wohnzimmer Einwohner sich_gewöhnen gewöhnlich Gewohnheit ungewöhnlich außergewöhnlich
+-bau- | building; farming | bauen Bauer Gebäude Baustelle aufbauen abbauen Ausbau
+-koch- | cooking (also küch-) | kochen Koch Küche
+-back- | baking | backen Bäcker Bäckerei
+-ess- | eating | essen Essen Mittagessen Abendessen
+-trink- | drinking (also trank, trunk-) | trinken Getränk Trinkgeld betrunken
+-kauf- | buying | kaufen verkaufen Verkäufer einkaufen Kaufhaus
+-zahl- | number; paying (also zähl-) | Zahl bezahlen zahlen zählen erzählen Erzähler zahlreich
+-rechn- | reckoning | rechnen Rechnung
+-spiel- | playing | spielen Spiel Spielzeug Spieler Beispiel Schauspieler zum_Beispiel eine_Rolle_spielen
+-mach- | making, doing | machen aufmachen zumachen anmachen ausmachen mitmachen weitermachen
+-tu- | doing (also tat, tät-) | tun Tätigkeit Täter Tatsache tatsächlich wehtun
+-wirk- | having an effect (also werk) | wirken Wirkung wirklich verwirklichen bewirken wirksam auswirken Werk Werkzeug Kraftwerk
+-schaff- | making, managing | schaffen Wirtschaft abschaffen
+-führ- | leading | führen Führerschein durchführen einführen ausführlich Führungskraft verführen ausführen
+-leit- | guiding | leiten Umleitung begleiten verleiten Leitartikel
+-folg- | following | folgen Folge Erfolg erfolgreich verfolgen folglich infolge
+-wart- | waiting | warten erwarten unerwartet Gegenwart gegenwärtig
+-ruh- | rest, calm | ruhig Ruhe sich_ausruhen beruhigen
+-schlaf- | sleep | schlafen einschlafen Schlafzimmer Schlaf
+-wach- | awake | aufwachen wach überwachen wecken
+-wachs- | growing (also wuchs) | wachsen aufwachsen Wachstum erwachsen Erwachsener
+-sorg- | care, worry | Sorge sorgen besorgen versorgen sich_Sorgen_machen
+-pfleg- | looking after; a duty (also pflicht) | pflegen Pflicht
+-schutz- | protection (also schütz-) | Schutz schützen Umweltschutz
+-kämpf- | fighting | kämpfen Kampf
+-streit- | quarrel | streiten Streit bestreiten umstritten sich_streiten
+-stör- | disturbing | stören zerstören
+-brauch- | using, needing | brauchen verbrauchen Gebrauch
+-nutz- | use (also nütz-) | benutzen nutzen Nutzen nützlich
+-zeig- | showing (also zeug-) | zeigen Zeuge Zeugnis überzeugen Überzeugung erzeugen
+-weis- | pointing; proof | Hinweis hinweisen beweisen Beweis Ausweis nachweisen überweisen Überweisung
+-merk- | noticing | merken bemerken Merkmal merkwürdig Aufmerksamkeit
+-acht- | paying heed | beachten beobachten betrachten verachten missachten erachten Betrachtung Verachtung
+-deut- | meaning | bedeuten Bedeutung deutlich eindeutig andeuten verdeutlichen bedeutend
+-klär- | clear (also klar) | klar erklären aufklären Aufklärung
+-wähl- | choosing (also wahl) | wählen Wahl Wähler auswählen Auswahl
+-entscheid- | deciding (also schied, scheid-) | entscheiden Entscheidung entscheidend Unterschied unterscheiden unterschiedlich Abschied verschieden Scheidung geschieden verabschieden
+-urteil- | judging (also teil) | Urteil Teil teilen verteilen beurteilen verurteilen Vorurteil Vorteil Nachteil mitteilen Anteil beteiligen
+-richt- | right, straight; judging | richtig Richtung Richter Gericht unterrichten Unterricht Nachricht berichten Bericht einrichten Richtlinie aufrichtig
+-recht- | right, law | rechts Recht gerecht Gerechtigkeit berechtigt recht_haben Menschenrechte Gleichberechtigung senkrecht
+-gleich- | same, equal | gleich vergleichen Vergleich gleichzeitig Gleichgewicht ausgleichen Gleichberechtigung Gleichgültigkeit obgleich
+-ander- | other, different (also änder-) | ander anders ändern verändern Veränderung einander miteinander
+-eig- | own | eigen eigentlich Eigenschaft sich_eignen geeignet sich_aneignen
+-ein- | one | einmal einzig einzeln Einzelheit einsam Einsamkeit Einheit einig Verein sich_einigen vereinbaren
+-all- | every, all | alle alles allgemein überall Alltag allerdings allmählich allein
+-viel- | many | viel vielleicht wie_viel Vielfalt vielfältig vielschichtig
+-groß- | big (also größ-) | groß Größe Großeltern Großmutter Großvater großartig vergrößern
+-klein- | small | klein Kleinigkeit verkleinern
+-lang- | long (also läng-) | lang langsam langweilig verlängern langfristig verlangen bislang entlang
+-kurz- | short (also kürz-) | kurz kürzlich kurzfristig verkürzen
+-hoch- | high (also höh-) | hoch Höhe Hochzeit höchstens erhöhen Hochschule
+-neu- | new | neu neugierig neulich erneuerbar Neuigkeit
+-alt- | old (also ält-) | alt Alter veraltet
+-jung- | young (also jug-) | jung Junge Jugend Jugendlicher
+-stark- | strong (also stärk-) | stark verstärken Stärke
+-kraft- | power (also kräft-) | Kraft kräftig Kraftwerk Kernkraft bekräftigen Fachkraft
+-macht- | might (also mög-) | Macht möglich Möglichkeit unmöglich Vollmacht ermöglichen möglicherweise
+-gut- | good (also güt-) | gut Güte guten_Tag alles_Gute vergüten Vergütung
+-schlecht- | bad | schlecht verschlechtern schlechthin
+-besser- | better | besser verbessern
+-schwer- | heavy, hard (also schwier-) | schwer schwierig Schwierigkeit sich_beschweren Beschwerde Schwerpunkt Schwermut
+-leicht- | light, easy | leicht vielleicht erleichtern
+-krank- | ill | krank Krankheit Krankenhaus Krankenschwester Krankenkasse erkranken
+-gesund- | healthy | gesund Gesundheit
+-heil- | whole, healing | heilen heilig unheilbar
+-warm- | warm | warm Wärme Erderwärmung
+-kalt- | cold (also kält-) | kalt Kälte sich_erkälten
+-trock- | dry | trocken trocknen
+-frei- | free | frei Freiheit Freizeit befreien freiwillig
+-sicher- | safe, sure | sicher Sicherheit versichern Versicherung
+-fest- | firm | fest feststellen festhalten
+-wahr- | true | wahr Wahrheit wahrscheinlich wahrnehmen
+-schein- | shining, seeming | scheinen wahrscheinlich Führerschein erscheinen Anschein
+-schuld- | guilt, debt | Schuld Schulden Entschuldigung entschuldigen sich_entschuldigen unschuldig
+-mut- | mood, courage | Mut mutig vermuten vermutlich zumuten Wehmut Schwermut Gemüt gemütlich
+-sinn- | sense | Sinn sinnvoll Unsinn besonnen
+-hoff- | hope | hoffen Hoffnung hoffentlich
+-wunsch- | wish (also wünsch-) | wünschen Wunsch herzlichen_Glückwunsch
+-glück- | luck, happiness | Glück glücklich viel_Glück glücklicherweise unglücklich
+-trau- | trust; sadness | vertrauen Vertrauen traurig Trauer
+-angst- | fear, tightness | Angst ängstlich eng
+-ärger- | annoyance | Ärger ärgern sich_ärgern
+-will- | will | wollen willkommen freiwillig bewilligen
+-zeit- | time | Zeit Zeitung Zeitschrift Uhrzeit Jahreszeit Freizeit jederzeit rechtzeitig Zeitraum Zeitgeist derzeit Hochzeit
+-tag- | day (also täg-) | Tag Montag Geburtstag täglich Alltag Feiertag Bundestag
+-jahr- | year (also jähr-) | Jahr Jahreszeit Jahrhundert jährlich
+-abend- | evening | Abend Abendessen guten_Abend
+-nacht- | night (also nächt-) | Nacht übernachten Mitternacht Weihnachten gute_Nacht
+-mittag- | midday | Mittag Mittagessen Vormittag Nachmittag
+-land- | land, country | Land Deutschland Ausland Ausländer Landschaft landen
+-stadt- | town (also stätt-) | Stadt Stadtplan Innenstadt
+-stand | standing, a state | Verstand Zustand Umstand Wohlstand Vorstand Standpunkt Aufstand Gegenstand
+-staat- | state | Staat Staatsanwalt staatlich
+-volk- | people (also völk-) | Volk Bevölkerung
+-mensch- | human | Mensch menschlich Menschenrechte
+-mann- | man (also männ-) | Mann Ehemann männlich Mannschaft
+-frau- | woman | Frau Ehefrau Hausfrau
+-kind- | child | Kind Kindheit Kindergarten
+-vater- | father | Vater Großvater
+-mutter- | mother (also mütter-) | Mutter Großmutter Muttersprache
+-herr- | lord | Herr herrschen beherrschen vorherrschen
+-haus- | house (also häus-) | Haus zu_Hause nach_Hause Krankenhaus Haushalt Rathaus Hausaufgabe Kaufhaus Zuhause
+-zimmer- | room | Zimmer Schlafzimmer Wohnzimmer Badezimmer
+-raum- | room, space (also räum-) | Raum aufräumen Zeitraum einräumen
+-wasser- | water (also wässer-) | Wasser Mineralwasser
+-hand- | hand (also händ-) | Hand Handy Handschuh Handtuch Handel handeln behandeln Behandlung verhandeln Verhandlung
+-kopf- | head | Kopf Kopfschmerzen
+-herz- | heart | Herz herzlichen_Glückwunsch
+-schmerz- | pain | Schmerz Kopfschmerzen schmerzhaft
+-seele- | soul (also seel-) | Seele seelisch
+-geist- | mind, spirit | Geist Zeitgeist begeistert
+-körper- | body | Körper körperlich verkörpern
+-stimm- | voice | Stimme stimmen bestimmt bestimmen zustimmen abstimmen Stimmung
+-wort- | word (also wört-) | Wort Wörterbuch Antwort Passwort Sprichwort
+-buch- | book (also büch-) | Buch Wörterbuch buchen buchstabieren Kochbuch
+-bild- | picture, forming | Bild bilden Bildung Ausbildung ausbilden Vorbild Bildschirm
+-zeichen- | sign | Zeichen zeichnen ausgezeichnet bezeichnen
+-weg- | way, away (also weg-) | Weg weg bewegen Bewegung unterwegs deswegen abwegig
+-bahn- | track | Bahnhof Straßenbahn Autobahn U-Bahn
+-flucht- | fleeing (also flieh-) | fliehen Flüchtling flüchten
+-geld- | money (also gelt-) | Geld Trinkgeld gelten
+-wert- | worth | Wert wertvoll bewerten
+-preis- | price, praise | Preis preiswert preisgeben
+-gewinn- | winning | gewinnen Gewinn
+-natur- | nature (also natür-) | Natur natürlich
+-erd- | earth | Erde Erdbeere Erdgeschoss Erdbeben Erderwärmung
+-luft- | air (also lüft-) | Luft lüften
+-feuer- | fire | Feuer Feuerwehr
+-schad- | harm | schade schaden Schaden schädlich Schadstoff beschädigen Entschädigung
+-stoff- | stuff | Stoff Rohstoff Schadstoff Stoffwechsel
+-fähr- | danger (also fahr) | Gefahr gefährlich gefährden ungefähr
+-gegen- | against, facing | gegen gegenüber Gegend Gegenstand Gegenteil dagegen hingegen gegenseitig Gegensatz
+-wider- | against, back | wieder wiederholen Widerspruch Widerstand widersprechen widerstehen widerlegen
+-schieb- | pushing (also schub) | schieben verschieben
+-rat- | advice (also rät-) | raten Rat beraten Beratung verraten Rathaus Rätsel
+-lös- | loose, solving (also los) | lösen Lösung auflösen auslösen loswerden arbeitslos
+-dreh- | turning | drehen sich_umdrehen
+-heb- | lifting | heben aufheben erheblich hervorheben beheben überheblich
+-spar- | saving | sparen sparsam spärlich
+-ehr- | honour | ehrlich Ehrgeiz verehren
+-pass- | fitting | passen anpassen aufpassen
+-druck- | pressure, print (also drück-) | drücken Druck drucken Drucker Eindruck beeindrucken ausdrücken unterdrücken zum_Ausdruck_bringen
+-forsch- | research | forschen Forschung
+-zwing- | forcing (also zwang) | zwingen bezwingen zwangsläufig
+-zwei- | two | zwei zweite zweimal Zweifel zweifeln bezweifeln zweifellos Zwiespalt
+-drei- | three (also dritt) | drei dreißig dritte
+-stud- | studying | Student studieren Studium
+-produ- | making (Latin) | Produkt produzieren
+-form- | shape | Form Formular informieren Information
+# ---- beginnings that change a verb
+be- | makes a verb act on something | besuchen bekommen bezahlen beginnen besitzen beantworten beschreiben benutzen beachten bewundern
+ver- | away, wrongly, or into a new state | verstehen vergessen verlieren verkaufen verändern verschwinden verlaufen verbessern verpassen verwechseln
+er- | reaching a result | erklären erzählen erreichen erfinden erleben erkennen erhalten erfüllen ermöglichen
+ent- | away, un- | entdecken entfernen entlassen entscheiden entwickeln entstehen entspannen entziehen
+zer- | to pieces | zerstören zerbrechen zerreißen
+ge- | together; result | gehören gefallen Gebäude Geschwister Gemüse Getränk Gespräch Geräusch Gewitter
+miss- | wrongly | Missverständnis missachten Misserfolg
+un- | not | unmöglich unbekannt ungewöhnlich ungefähr Unfall unabhängig unglaublich unerwartet ungern
+auf- | up, open | aufstehen aufmachen aufwachen aufhören aufpassen aufgeben aufbauen auffallen aufwachsen
+an- | on, at, starting | anfangen anrufen ankommen anziehen anmachen anbieten annehmen anschauen anfassen
+ab- | off, away | abfahren abholen abnehmen ablehnen abschließen abgeben abhängen abbrechen
+aus- | out, off | aussteigen ausgeben ausmachen aussehen ausfüllen auswählen ausziehen ausschließen
+ein- | in | einkaufen einsteigen einladen einschlafen Eingang einstellen einführen Einfluss Einwanderung
+mit- | along, with | mitbringen mitkommen mitnehmen mitmachen mitteilen Mitarbeiter Mitglied
+vor- | before, forward | vorstellen vorbereiten vorschlagen vorlesen vorher Vorteil Vorsicht vorhaben
+nach- | after, following | nachdenken nachher Nachmittag Nachteil Nachricht nachgeben Nachfrage
+zu- | shut; towards; more | zumachen zuhören zunehmen zustimmen zugeben Zukunft
+um- | around; changing over | umziehen umsteigen umtauschen Umwelt Umgebung umgehen umsetzen sich_umdrehen
+über- | over, across | über übersetzen übernachten überlegen überraschen überweisen übertreiben übernehmen übersehen
+unter- | under, among | unter unterschreiben Unterricht unterstützen unterhalten untersuchen unterbrechen Unterschied
+zurück- | back | zurück zurückkommen zurückgeben zurückkehren
+zusammen- | together | zusammen zusammenfassen zusammenarbeiten zusammenbrechen Zusammenhang
+fern- | far | fernsehen Fernseher Fernweh Entfernung entfernen
+selbst- | self | selbst selbstständig selbstverständlich Selbstbewusstsein
+haupt- | main, head | Hauptstadt überhaupt behaupten
+da- | that, it: put in front of a preposition | danach dafür damit darauf daran darüber davon dazu dabei dagegen
+irgend- | some- or other | irgendwo irgendwie irgendwann irgendein
+hin- | away from here | hin wohin hinaus hinweisen Hinweis hinzufügen
+her- | towards here | her woher herein heraus hierher herstellen Herausforderung herausfinden
+# ---- endings that make a word, and its gender
+-ung | makes die-words from verbs | Wohnung Zeitung Übung Rechnung Einladung Meinung Prüfung Lösung Hoffnung Entscheidung Erfahrung
+-heit | makes die-words from adjectives: -ness | Krankheit Gesundheit Freiheit Sicherheit Kindheit Wahrheit Mehrheit Schönheit
+-keit | the same, after -ig, -lich, -sam | Möglichkeit Schwierigkeit Flüssigkeit Fähigkeit Einsamkeit Aufmerksamkeit Gerechtigkeit Ewigkeit
+-schaft | makes die-words: -ship | Freundschaft Gesellschaft Wissenschaft Mannschaft Wirtschaft Landschaft Leidenschaft Gewerkschaft
+-tion | borrowed die-words | Information Situation Position Tradition Integration Generation Demonstration Koalition
+-tät | borrowed die-words: -ty | Universität Qualität Identität Pubertät
+-er | who does it, or what it is done with | Lehrer Fahrer Verkäufer Bäcker Fernseher Sänger Drucker Politiker Künstler
+-in | a woman | Freundin Lehrerin Ärztin Kellnerin Kollegin Königin Kundin
+-chen | small; always das | Mädchen Brötchen Hähnchen Kaninchen Märchen ein_bisschen
+-nis | a result or state | Ergebnis Erlebnis Geheimnis Zeugnis Verständnis Gefängnis Ereignis Verhältnis Missverständnis
+-tum | a whole or a state | Wachstum Irrtum Reichtum
+-ling | someone who is … | Flüchtling Frühling Lehrling
+-e | makes die-words for a quality | Größe Höhe Kälte Hitze Nähe Stille Liebe
+-lich | -ly, -like | freundlich natürlich täglich glücklich gefährlich möglich persönlich öffentlich ähnlich
+-ig | -y | wichtig lustig richtig ruhig hungrig billig schmutzig salzig fleißig
+-isch | -ish, -ic, languages | vegetarisch praktisch typisch politisch elektrisch sympathisch technisch kritisch
+-bar | can be done | dankbar erneuerbar verfügbar unverzichtbar nachvollziehbar offenbar wunderbar
+-los | without: -less | arbeitslos kostenlos rücksichtslos zweifellos
+-voll | full of | wertvoll sinnvoll verhängnisvoll voll
+-reich | rich in | erfolgreich hilfreich zahlreich umfangreich reich
+-sam | having a quality | langsam gemeinsam sparsam einsam wirksam einfühlsam mühsam
+-wert | worth | preiswert wertvoll
+-weise | in a way | teilweise möglicherweise glücklicherweise beziehungsweise
+-ieren | borrowed verbs, never with ge- | studieren reparieren probieren fotografieren reservieren informieren funktionieren organisieren diskutieren kontrollieren
+-zeug | gear | Flugzeug Spielzeug Werkzeug Zeug Feuerzeug
+-tag | days | Montag Dienstag Donnerstag Freitag Samstag Sonntag

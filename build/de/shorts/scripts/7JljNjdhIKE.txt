@@ -1,0 +1,80 @@
+# id: 7JljNjdhIKE
+# lv: C1
+# title: Printed or ironed?
+# cut: 117
+# topic: stories
+
+{1:Ich hatte} {2:neulich} {3:einen lustigen Dialog} {4:an der Kasse} {5:in einem Biomarkt}.
+{2:The other day} {1:I had} {3:a funny exchange} {4:at the checkout} {5:in an organic supermarket}.
+
+Und {1:also}, {2:ich erzähle} {3:euch} {4:zuerst} {5:den Dialog} {6:und} {7:dann} {8:kommentiere ich} {9:kurz}.
+{1:So}, {4:first} {2:I'll tell} {3:you} {5:the dialogue} {6:and} {7:then} {8:I'll comment} {9:briefly}.
+
+{1:Also}, {2:ich bezahlte} {3:ausnahmsweise} {4:mit Bargeld}, {5:das} {6:mache ich} {7:nicht so häufig},
+{1:So}, {3:for once} {2:I was paying} {4:with cash}, {6:I} {7:don't} {6:do} {5:that} {7:very often},
+
+{1:aber} {2:dieses eine Mal} {3:hatte ich} {4:gerade} {5:Bargeld} {6:bei der Bank} {3:abgehoben}
+{1:but} {2:this one time} {3:I had} {4:just} {3:withdrawn} {5:cash} {6:at the bank}
+
+{1:und} {2:wollte} eben {3:bar} {4:bezahlen}.
+{1:and} {2:wanted} {4:to pay} {3:in cash}.
+
+{1:Und} {2:dadurch, dass} {3:ich} {4:das Geld} {5:gerade} {6:aus dem Bankautomaten}, {7:Geldautomaten} {3:geholt hatte},
+{1:And} {2:because} {3:I had} {5:just} {3:got} {4:the money} {6:out of the bank machine}, {7:the cash machine},
+
+war, {1:sah es} {2:noch} {3:entsprechend} {4:frisch} {1:aus}.
+{3:accordingly} {1:it} {2:still} {1:looked} {4:fresh}.
+
+{1:Und} {2:die Kassiererin} {3:schaute sich} {4:die Scheine} {3:an} {5:und} {6:sagte}: „{7:Gedruckt} {8:oder} {9:gebügelt}?“
+{1:And} {2:the cashier} {3:looked at} {4:the notes} {5:and} {6:said}: “{7:Printed} {8:or} {9:ironed}?”
+
+{1:Ich musste} {2:erst mal} {3:kurz} {4:überlegen}, {5:was} {6:die} {7:meint}.
+{2:First} {1:I had to} {4:think} {3:for a moment} {5:what} {6:she} {7:meant}.
+
+{1:Also}, {2:und} {3:dann} {4:habe ich verstanden}, {5:sie meinte},
+{1:Well}, {2:and} {3:then} {4:I understood}, {5:she meant}
+
+{1:dass} {2:die Scheine} {3:so frisch} {4:aussahen}, {5:dass} {6:ich sie} {7:entweder} {8:frisch gedruckt haben} {9:musste},
+{1:that} {2:the notes} {4:looked} {3:so fresh} {5:that} {6:I} {7:either} {9:had to} {8:have freshly printed} {6:them},
+
+{1:das war} {2:natürlich} {3:ein Witz}, {4:oder} {5:gebügelt}.
+{1:that was} {2:of course} {3:a joke}, {4:or} {5:ironed} them.
+
+{1:Und} {2:ich war} {3:kurz} {4:ein bisschen} {5:lost} {6:und} {7:wusste nicht}, {8:was ich antworten soll}.
+{1:And} {3:for a moment} {2:I was} {4:a bit} {5:lost} {6:and} {7:didn't know} {8:what to answer}.
+
+{1:Und} {2:dann} {3:fand ich mich wieder} {4:und} {5:sagte}: „{6:Gezeichnet}.“
+{1:And} {2:then} {3:I collected myself} {4:and} {5:said}: “{6:Drawn}.”
+
+{1:Und} {2:in dem Moment} {3:lachte} {4:die Kassiererin}, {5:es lachten} {6:auch} {7:die anderen Kunden},
+{1:And} {2:at that moment} {4:the cashier} {3:laughed}, {7:the other customers} {5:laughed} {6:too},
+
+{1:die} {2:das} {3:mitgehört hatten}.
+{1:who} {3:had overheard} {2:it}.
+
+{1:Ich bekam} {2:mein Restgeld} {3:und} {4:ging} {5:glückselig} {6:aus dem Laden raus}.
+{1:I got} {2:my change} {3:and} {4:went} {6:out of the shop} {5:blissfully happy}.
+
+{1:Aber} {2:im Nachhinein} {3:musste ich} {4:wirklich} {5:schmunzeln}, {6:weil}
+{1:But} {2:afterwards} {4:really} {3:I had to} {5:smile}, {6:because}
+
+{1:ich} {2:sehr häufig} {3:Gespräche} {4:mit Kunden} {1:habe}, {5:die} {6:sagen}:
+{2:very often} {1:I have} {3:conversations} {4:with clients} {5:who} {6:say}:
+
+„{1:Ah}, {2:ich würde gerne} {3:in jeder Situation} {4:schlagfertig} {5:reagieren} {6:können}
+“{1:Ah}, {2:I'd like} {6:to be able to} {5:react} {4:quick-wittedly} {3:in every situation}
+
+{1:und} {2:auf Deutsch} {3:die richtigen Worte} {4:finden} {5:und so weiter}.“
+{1:and} {4:find} {3:the right words} {2:in German} {5:and so on}.”
+
+{1:Also}, {2:ich kann} {3:euch} {4:sagen}, {5:ich beschäftige mich} {6:mit der deutschen Sprache} {7:seit über dreißig Jahren},
+{1:Well}, {2:I can} {4:tell} {3:you}, {5:I've been working} {6:with the German language} {7:for over thirty years},
+
+{1:und} {2:es gibt} {3:immer noch} {4:genügend Situationen}, {5:in denen}
+{1:and} {2:there are} {3:still} {4:plenty of situations} {5:in which}
+
+{1:ich} {2:entweder} {3:völlig perplex} {1:bin} {4:und} {5:gar nicht weiß}, {6:was} {7:ich antworten kann, soll},
+{1:I'm} {2:either} {3:completely baffled} {4:and} {5:have no idea} {6:what} {7:I can or should answer},
+
+{1:aus unterschiedlichen Gründen}.
+{1:for various reasons}.

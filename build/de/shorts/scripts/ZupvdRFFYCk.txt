@@ -1,0 +1,31 @@
+# id: ZupvdRFFYCk
+# lv: A2
+# title: On the plane
+# topic: travel
+
+{1:Heute} {2:fliege} {3:ich} {4:in den Urlaub} {5:und} {6:ich} {7:nehme} {8:dich} {7:mit} {9:ins Flugzeug}.
+{1:Today} {3:I}'m {2:flying} {4:off on holiday} {5:and} {6:I}'m {7:taking} {8:you} {7:along} {9:on the plane}.
+
+{1:Ich setze mich} {2:auf meinen Sitzplatz}. {3:Ich sitze} {4:am Fenster}.
+{1:I sit down} {2:in my seat}. {3:I'm sitting} {4:by the window}.
+
+{1:Ich muss} {2:mich anschnallen}, {3:also} {4:schließe ich} {5:meinen Gurt}.
+{1:I have to} {2:buckle up}, {3:so} {4:I fasten} {5:my belt}.
+
+{1:Nach} {2:der Sicherheitseinweisung} {3:geht's los}. {4:Wir rollen} {5:zur Startbahn}
+{1:After} {2:the safety briefing} {3:off we go}. {4:We taxi} {5:to the runway}
+
+{1:und} {2:schon} {3:heben} {4:wir} {3:ab}.
+{1:and} {2:just like that} {4:we} {3:take off}.
+
+{1:Im Handumdrehen} {2:erreichen} {3:wir} {4:die Reiseflughöhe}.
+{1:In no time} {3:we} {2:reach} {4:cruising altitude}.
+
+{1:Es ist} {2:ein ruhiger Flug} {3:ohne} {4:Turbulenzen}. {5:Das Wetter} {6:ist klar}, {7:die Sicht} {8:super}.
+{1:It's} {2:a calm flight} {3:without} {4:turbulence}. {5:The weather} {6:is clear}, {7:the view} {8:great}.
+
+{1:Jetzt} {2:kann ich} {3:meinen Klapptisch} {4:herunterklappen} {5:und} {6:den Flug} {7:genießen}.
+{1:Now} {2:I can} {4:fold down} {3:my tray table} {5:and} {7:enjoy} {6:the flight}.
+
+{1:Fliegst} {2:du} {3:gerne}? {4:Schreib's} {5:mal} {6:in die Kommentare}.
+Do {2:you} {3:like} {1:flying}? {5:Go on}, {4:write it} {6:in the comments}.

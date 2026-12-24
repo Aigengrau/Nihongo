@@ -412,7 +412,7 @@ export async function conjugate({ params, view, setChrome, signal }) {
     const answer = t.forms[key];
 
     // Where the language knows better wrong answers than another word's forms.
-    const wrong = new Set(L.conj.decoys?.(answer, key, t) || []);
+    const wrong = new Set(L.conj.decoys?.(answer, key, t, w) || []);
     for (let guard = 0; wrong.size < 3 && guard < 200; guard++) {
       const o = drillable[Math.floor(Math.random() * drillable.length)];
       const v = table[o.id]?.forms[key];

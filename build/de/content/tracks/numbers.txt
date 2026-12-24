@@ -1,0 +1,165 @@
+@@ numbers | Numbers, dates and prices | Zahl | German says the ones before the tens: 25 is “five and twenty”. Every learner turns numbers round for a while, and so do German children. Practise phone numbers and prices until they need no thought.
+STAGE s1 | Nought to a hundred | A1 | The names, and the order they come in.
+STAGE s2 | Time, dates, money | A1 | Where you will meet numbers every day.
+STAGE s3 | Counting and measuring | A2 | First, second, half, a dozen, a couple.
+STAGE s4 | Large numbers | B1 | Years, percentages, sums, and the trap called *Milliarde*.
+
+@ digits | s1 | transform | Nought to twelve | Thirteen names to learn by heart. Everything after is built from them.
+COLS digit:Digit | word:Word
+- 0 | null | zero
+- 1 | eins | one | Before a noun it is *ein* or *eine*: ein Kaffee, eine Tasse.
+- 2 | zwei | two | On the phone *zwo*, so that nobody hears *drei*.
+- 3 | drei | three
+- 4 | vier | four
+- 5 | fünf | five
+- 6 | sechs | six
+- 7 | sieben | seven
+- 8 | acht | eight
+- 9 | neun | nine
+- 10 | zehn | ten
+- 11 | elf | eleven
+- 12 | zwölf | twelve
+
+@ teens | s1 | transform | Thirteen to nineteen | The digit plus *zehn*. Two of them lose a piece.
+COLS digit:Digit | word:Word
+- 13 | dreizehn | thirteen
+- 14 | vierzehn | fourteen
+- 15 | fünfzehn | fifteen
+- 16 | sechzehn | sixteen | Without the s of *sechs*.
+- 17 | siebzehn | seventeen | Without the -en of *sieben*.
+- 18 | achtzehn | eighteen
+- 19 | neunzehn | nineteen
+
+@ tens | s1 | transform | Twenty to a hundred | The ones first, then *und*, then the tens, all in one word.
+NOTE Write the tens digit second: hear *fünfund…*, leave a gap, and wait for the *…zwanzig*.
+COLS digit:Digit | word:Word
+- 20 | zwanzig | twenty
+- 21 | einundzwanzig | twenty-one
+- 25 | fünfundzwanzig | twenty-five
+- 30 | dreißig | thirty | The only one with ß.
+- 34 | vierunddreißig | thirty-four
+- 40 | vierzig | forty
+- 52 | zweiundfünfzig | fifty-two
+- 60 | sechzig | sixty
+- 67 | siebenundsechzig | sixty-seven
+- 70 | siebzig | seventy
+- 76 | sechsundsiebzig | seventy-six
+- 80 | achtzig | eighty
+- 90 | neunzig | ninety
+- 100 | hundert | a hundred
+
+@ clock | s2 | phrases | What time is it? | *Halb drei* is half past two: half of the way to three. Missing this one costs trains.
+- Wie spät ist es? | What time is it?
+- Es ist ein Uhr. | It's one o'clock. | *Ein Uhr*, but *Es ist eins*.
+- Es ist halb drei. | It's half past two.
+- Es ist Viertel nach fünf. | It's a quarter past five.
+- Es ist Viertel vor sechs. | It's a quarter to six.
+- Es ist zehn vor acht. | It's ten to eight.
+- Es ist fünf nach halb neun. | It's twenty-five to nine. | “Five past half nine”.
+- Um wie viel Uhr? | At what time?
+- Um achtzehn Uhr dreißig. | At 6.30 p.m. | Timetables use 24 hours.
+- Punkt zwölf | at twelve sharp
+
+@ days | s2 | transform | The days of the week | *Am* is “on”: *am Montag*. With an -s and a small letter it is every week: *montags*.
+COLS day:Day | every:Every week
+- Montag | montags | Monday
+- Dienstag | dienstags | Tuesday
+- Mittwoch | mittwochs | Wednesday | “Mid-week”, the only day without *-tag*.
+- Donnerstag | donnerstags | Thursday
+- Freitag | freitags | Friday
+- Samstag | samstags | Saturday | *Sonnabend* in the north and east.
+- Sonntag | sonntags | Sunday
+
+@ months | s2 | transform | The months | All are masculine. *Im Mai*, in May.
+COLS month:Month | in:In that month
+- Januar | im Januar | January | *Jänner* in Austria.
+- Februar | im Februar | February
+- März | im März | March
+- April | im April | April
+- Mai | im Mai | May
+- Juni | im Juni | June | On the phone people say *Juno*, not to be mistaken for July.
+- Juli | im Juli | July | On the phone *Julei*.
+- August | im August | August
+- September | im September | September
+- Oktober | im Oktober | October
+- November | im November | November
+- Dezember | im Dezember | December
+
+@ dates | s2 | phrases | Dates | Day, month, year, with full stops: 5.8.2026 is the fifth of August.
+- Der Wievielte ist heute? | What's the date today?
+- Heute ist der fünfte August. | Today is the fifth of August.
+- am dritten Mai | on the third of May
+- am ersten Januar | on the first of January
+- vom zweiten bis zum neunten Juni | from the second to the ninth of June
+- Wann hast du Geburtstag? | When is your birthday?
+- im Jahr 1990 | in 1990 | *Neunzehnhundertneunzig*. Never *in 1990*.
+- 2026 | twenty twenty-six | *Zweitausendsechsundzwanzig*.
+- vor drei Tagen | three days ago
+- in einer Woche | in a week
+
+@ money | s2 | phrases | Prices | The comma and the point change places: 1.250,50 €. In Switzerland 1'250.50.
+- Was kostet das? | How much is it?
+- Das macht zwölf Euro fünfzig. | That's twelve euros fifty.
+- drei Euro neunundneunzig | three euros ninety-nine
+- Haben Sie es passend? | Do you have the exact money?
+- Bar oder mit Karte? | Cash or card?
+- ein Schein, eine Münze | a note, a coin
+- fünfzig Cent | fifty cents
+- zum halben Preis | at half price
+
+@ ordinals | s3 | transform | First to tenth | Up to 19 add *-te*, from 20 on *-ste*. In writing it is a full stop: 3. = dritte.
+COLS digit:Digit | word:With der, die, das
+- 1. | erste | first
+- 2. | zweite | second
+- 3. | dritte | third
+- 4. | vierte | fourth
+- 5. | fünfte | fifth
+- 6. | sechste | sixth
+- 7. | siebte | seventh
+- 8. | achte | eighth
+- 9. | neunte | ninth
+- 10. | zehnte | tenth
+- 20. | zwanzigste | twentieth
+
+@ amounts | s3 | phrases | Amounts | No “of”: *eine Tasse Kaffee*, a cup coffee.
+- eine Tasse Kaffee | a cup of coffee
+- ein Glas Wasser | a glass of water
+- zwei Kilo Kartoffeln | two kilos of potatoes | Masculine and neuter measures have no plural: *zwei Glas Bier*.
+- ein halbes Brot | half a loaf
+- eineinhalb Stunden | an hour and a half | Also *anderthalb*.
+- ein paar Tage | a few days | With a capital, *ein Paar*, it is a pair: *ein Paar Schuhe*.
+- ein Dutzend Eier | a dozen eggs
+- hundert Gramm Käse | a hundred grams of cheese
+- ein Stück Kuchen | a piece of cake
+
+@ phone | s3 | phrases | Numbers out loud | Digit by digit is safest.
+- Wie ist deine Nummer? | What's your number?
+- null eins sieben sechs … | zero one seven six …
+- Können Sie das langsam wiederholen? | Can you repeat that slowly?
+- zwo, nicht drei | two, not three
+- Meine Postleitzahl ist 10115. | My postcode is 10115.
+- mit B wie Berta | B for Berta
+- at, Punkt, Bindestrich, Unterstrich | @, dot, hyphen, underscore
+
+@ large | s4 | transform | Hundreds, thousands, millions | Everything below a million is written as one word.
+NOTE *Eine Milliarde* is a thousand million, an English billion. *Eine Billion* is a thousand times more.
+COLS digit:Digit | word:Word
+- 101 | hunderteins | a hundred and one
+- 200 | zweihundert | two hundred
+- 365 | dreihundertfünfundsechzig | three hundred and sixty-five
+- 1.000 | tausend | a thousand
+- 2.500 | zweitausendfünfhundert | two thousand five hundred
+- 10.000 | zehntausend | ten thousand
+- 1.000.000 | eine Million | a million
+- 1.000.000.000 | eine Milliarde | a billion
+
+@ maths | s4 | phrases | Percentages, fractions, sums | The comma is said: 3,5 is *drei Komma fünf*.
+- drei Komma fünf | three point five
+- zwanzig Prozent | twenty per cent
+- ein Drittel | a third
+- drei Viertel | three quarters
+- Zwei plus drei ist fünf. | Two plus three is five.
+- Zehn minus vier ist sechs. | Ten minus four is six.
+- Drei mal vier ist zwölf. | Three times four is twelve.
+- Zehn geteilt durch zwei ist fünf. | Ten divided by two is five.
+- doppelt so viel | twice as much

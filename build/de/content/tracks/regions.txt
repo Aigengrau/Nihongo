@@ -1,0 +1,133 @@
+@@ regions | German from place to place | Karte | Germany, Austria and Switzerland share one written language, and everybody understands the standard German of the news. What changes is a few hundred everyday words, the greetings and the melody. This track sets them side by side, with the south and the north of Germany where they go their own way.
+STAGE s1 | The words that change most | A1 | Bread rolls, bikes and greetings: things you need on the first day.
+STAGE s2 | How the grammar moves | B1 | Small differences that sound like mistakes and are not.
+STAGE s3 | Talking like the street | B1 | Cool, mate, money, work: the words people are proudest of.
+STAGE s4 | Listening for the accent | A2 | A few sounds tell you within a sentence where somebody is from.
+
+@ greetings | s1 | transform | Hello and goodbye | Say the local word as you walk in, and the shop is yours.
+NOTE *Hallo* and *Guten Tag* are right everywhere. *Grüezi* is polite; to a friend the Swiss say *hoi* or *salü*.
+COLS germany:Germany | austria:Austria | switzerland:Switzerland | south:Bavaria | north:The north
+- Hallo | Servus | Hoi | Servus | Moin | hello (to friends) | *Moin* is good at any hour, evenings too.
+- Guten Tag | Grüß Gott | Grüezi | Grüß Gott | Guten Tag | hello (polite)
+- Tschüss | Baba | Ciao | Pfiat di | Tschüss | bye | *Servus* is hello and goodbye alike.
+- Auf Wiedersehen | Auf Wiederschauen | Adieu | Auf Wiederschauen | Auf Wiedersehen | goodbye (polite)
+- Danke | Danke | Merci | Danke | Danke | thank you | In Switzerland also *merci vielmal*.
+
+@ bakery | s1 | transform | At the baker’s and the butcher’s | One bread roll, half a dozen names.
+COLS germany:Germany | austria:Austria | switzerland:Switzerland | south:Bavaria | north:The north
+- Brötchen | Semmel | Brötli | Semmel | Brötchen | bread roll | In Berlin *Schrippe*, in Hamburg *Rundstück*, in Swabia *Wecken*.
+- Croissant | Kipferl | Gipfeli | Croissant | Croissant | croissant
+- Metzger | Fleischhauer | Metzger | Metzger | Schlachter | butcher | *Fleischer* in the east of Germany.
+- Hackfleisch | Faschiertes | Hackfleisch | Hackfleisch | Hackfleisch | mince; ground meat
+- Hähnchen | Hendl | Poulet | Hendl | Hähnchen | chicken (to eat)
+- Pfannkuchen | Palatschinke | Omelette | Pfannkuchen | Pfannkuchen | pancake | In Berlin a *Pfannkuchen* is a doughnut, which the rest of the country calls *Berliner* or *Krapfen*.
+
+@ kitchen | s1 | transform | Fruit, vegetables, milk | An Austrian menu can puzzle a German.
+COLS germany:Germany | austria:Austria | switzerland:Switzerland
+- Kartoffel | Erdapfel | Kartoffel | potato | “Earth apple”. *Kartoffel* is understood and used too.
+- Tomate | Paradeiser | Tomate | tomato | Mostly in and around Vienna.
+- Aprikose | Marille | Aprikose | apricot
+- Blumenkohl | Karfiol | Blumenkohl | cauliflower
+- grüne Bohnen | Fisolen | Bohnen | green beans
+- Johannisbeere | Ribisel | Johannisbeere | redcurrant
+- Quark | Topfen | Quark | quark; curd cheese
+- Sahne | Obers | Rahm | cream | Whipped: *Schlagsahne*, *Schlagobers*, *Schlagrahm*.
+- Meerrettich | Kren | Meerrettich | horseradish | *Kren* in Bavaria as well.
+- Speiseeis | Eis | Glace | ice cream | In Germany people simply say *Eis*.
+
+@ getting-around | s1 | transform | Getting around | The Swiss words are often French.
+COLS germany:Germany | austria:Austria | switzerland:Switzerland
+- Fahrrad | Radl | Velo | bicycle | *Radl* in Bavaria too.
+- Straßenbahn | Bim | Tram | tram | *Bim* is Viennese. *Tram* is said in Munich as well.
+- Fahrkarte | Fahrschein | Billett | ticket
+- Bahnsteig | Bahnsteig | Perron | platform
+- Bürgersteig | Gehsteig | Trottoir | pavement; sidewalk
+- parken | parken | parkieren | to park
+- Führerschein | Führerschein | Führerausweis | driving licence
+- Krankenhaus | Spital | Spital | hospital
+- Handy | Handy | Natel | mobile phone | *Natel* is getting old; young Swiss say *Handy*.
+
+@ at-home | s1 | transform | Around the house | In Austria a *Sessel* is a kitchen chair. In Germany it is an armchair.
+COLS germany:Germany | austria:Austria | switzerland:Switzerland
+- Stuhl | Sessel | Stuhl | chair
+- Schrank | Kasten | Schrank | cupboard; wardrobe
+- Kissen | Polster | Kissen | pillow; cushion
+- Treppe | Stiege | Treppe | stairs
+- Tüte | Sackerl | Säckli | (carrier) bag
+- Müll | Mist | Abfall | rubbish; garbage
+- Januar | Jänner | Januar | January | In Austria also *Feber* for February.
+- Abitur | Matura | Matura | school-leaving exam
+- Abendessen | Nachtmahl | Nachtessen | dinner; evening meal
+- Junge | Bub | Bub | boy | *Bub* in the south of Germany as well.
+
+@ swiss-spelling | s2 | transform | No ß in Switzerland | The Swiss never write it, and Swiss prices use an apostrophe.
+COLS germany:Germany and Austria | swiss:Switzerland
+- die Straße | die Strasse | the street
+- groß | gross | big
+- heißen | heissen | to be called
+- Viele Grüße | Viele Grüsse | Best wishes
+- 1.250 Euro | 1'250 Franken | 1,250 euros; 1,250 francs
+
+@ sitting | s2 | transform | “Ich habe” or “ich bin” gesessen? | In the south, sitting, standing and lying take *sein*.
+COLS north:Centre and north | south:South, Austria, Switzerland
+- Ich habe lange gesessen. | Ich bin lange gesessen. | I sat for a long time.
+- Wir haben eine Stunde gestanden. | Wir sind eine Stunde gestanden. | We stood for an hour.
+- Es hat auf dem Tisch gelegen. | Es ist auf dem Tisch gelegen. | It was lying on the table.
+- Er kam gestern. | Er ist gestern gekommen. | He came yesterday. | South of the Main the written past is hardly spoken at all.
+- Anna hat angerufen. | Die Anna hat angerufen. | Anna called. | In the south a name takes an article. It is friendly, not rude.
+
+@ gender | s2 | transform | “Die” or “das”? | A few nouns change their article at the border.
+COLS germany:Germany | elsewhere:Austria, Switzerland or the south
+- die E-Mail | das E-Mail | email | Both are heard in Austria; *das* is normal in Switzerland.
+- die Cola | das Cola | cola | Austria, Bavaria and Switzerland.
+- das Foto | die Foto | photo | Switzerland, in older use.
+- der Joghurt | das Joghurt | yoghurt | Austria and Switzerland.
+- das Viertel | der Viertel | quarter | Switzerland.
+
+@ clock | s2 | transform | Quarter to what? | *Viertel zehn* is not a quarter to ten. It is a quarter of the way to ten.
+NOTE The words on the right are used in the east, in Swabia and Franconia, and in much of Austria. If in doubt ask: *Also neun Uhr fünfzehn?*
+COLS west:North and west | east:East and south
+- Viertel nach neun | viertel zehn | 9.15
+- halb zehn | halb zehn | 9.30
+- Viertel vor zehn | drei viertel zehn | 9.45
+
+@ slang | s3 | transform | Cool, mate, money | Say these with friends, not in a job interview.
+COLS germany:Germany | austria:Austria | switzerland:Switzerland
+- geil | leiwand | lässig | cool; great | *Geil* is everyday among the young and still coarse to older ears. *Leiwand* is Viennese.
+- Alter | Oida | Alte | mate; dude | *Oida* can mean nearly anything; the voice decides.
+- Kohle | Marie | Stutz | money (slang)
+- lecker | köstlich | fein | tasty | *Lecker* sounds very German to Austrian ears.
+- arbeiten | hackeln | schaffen | to work | *Schaffen* is said in Swabia, too.
+- gucken | schauen | luege | to look | *Schauen* is also standard in the south.
+
+@ city-words | s3 | phrases | A word from each corner | One each, to make somebody smile.
+- Dit is jut. | That is good. | Berlin. *Ich* is *ick*, *das* is *dit*.
+- Moin, moin! | Hello! | Hamburg. One *moin* is enough; two are nearly chatty.
+- Et hätt noch immer jot jejange. | It has always turned out fine. | Cologne, the city’s whole philosophy.
+- Des passt scho. | That’s fine. | Bavaria. High praise.
+- Nu! | Yes! | Saxony. Not “now”.
+- Schaffe, schaffe, Häusle baue. | Work, work, build a little house. | Swabia, about itself.
+- Na servas! | Well, how about that! | Vienna, with a sigh.
+- Das isch guet. | That is good. | Zurich. Swiss German is spoken by everyone, professors included, and written German is learned at school.
+
+@ accents | s4 | transform | Sounds to listen for | You need not imitate any of them. You do need to hear through them.
+COLS word:Word | place:Where | sound:What you hear
+- ich, nicht | Berlin | ick, nich | I, not
+- ich, nicht | the Rhineland | isch, nischt | I, not
+- ist, fest | Swabia, Switzerland | isch, fescht | is, firm
+- Kind, Chuchichäschtli | Switzerland | k scrapes, like *loch*: Chind | child, kitchen cupboard
+- rot, rund | Bavaria | r rolled with the tip of the tongue | red, round
+- Tag, Weg | the north | Tach, Wech | day, way
+- Paul, Tee | Saxony, Franconia | p and t go soft: Baul, Dee | Paul, tea
+- Mädchen, ein bisschen | Austria, Bavaria | -erl for -chen: Mäderl, ein bisserl | girl, a little
+- Haus, klein | Switzerland | -li for -chen: Hüsli | house, small
+
+@ careful | s4 | phrases | Same word, other meaning | Harmless here, puzzling there.
+- der Sessel | armchair; chair | Armchair in Germany, any chair in Austria.
+- der Kasten | box; cupboard | A box or crate in Germany, a wardrobe in Austria.
+- der Mist | dung; rubbish | In Austria it is what goes into the bin. Everywhere it is also a mild “damn”.
+- der Estrich | screed floor; attic | A layer of concrete in Germany, the attic in Switzerland.
+- laufen | to run; to walk | To walk in the south and in Switzerland, more often to run in the north.
+- der Pfannkuchen | pancake; doughnut | A doughnut in Berlin.
+- heben | to lift; to hold | To lift, but in Swabia it is to hold.
+- die Karotte, die Möhre | carrot | *Möhre* in the centre, *Wurzel* in the far north, *Rüebli* in Switzerland. All of them are carrots.

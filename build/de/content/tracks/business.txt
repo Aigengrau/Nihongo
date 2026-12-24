@@ -1,0 +1,98 @@
+@@ business | German at work | Büro | Young companies say *du* from the first day; banks, ministries and most customers expect *Sie*. Emails are more formal than the talk that follows them, and the frame hardly changes, so learn the frame first.
+STAGE s1 | Introducing yourself | A2 | Name, position, company, what you do.
+STAGE s2 | Emails | B1 | Opening, body, closing. Fill in the middle.
+STAGE s3 | Meetings and calls | B1 | Opening, proposing, disagreeing, closing.
+STAGE s4 | Looking for a job | B2 | The interview, and the words of a contract.
+
+@ introductions | s1 | phrases | Who you are | One sentence each, and you have introduced yourself.
+- Ich leite den Verkauf. | I'm the head of sales.
+- Ich arbeite in der Buchhaltung. | I work in accounting.
+- Ich bin Ingenieurin bei Siemens. | I'm an engineer at Siemens. | *Bei* for the company, no article for the job.
+- Ich bin seit fünf Jahren in der Firma. | I've been with the company for five years.
+- Ich bin selbstständig. | I'm self-employed.
+- Darf ich Ihnen meine Kollegin vorstellen? | May I introduce my colleague?
+- Freut mich, Sie kennenzulernen. | Pleased to meet you. | Shake hands with everyone, and say your surname.
+- Hier ist meine Karte. | Here is my card.
+- Was macht Ihre Firma genau? | What exactly does your company do?
+
+@ people-at-work | s1 | transform | Titles and jobs | Women's titles add *-in*. Use it: *Frau Doktor*, *die Chefin*.
+NOTE For everyone together you will read *Kolleginnen und Kollegen*, *Mitarbeitende*, or with a star, *Kolleg*innen*.
+COLS m:A man | f:A woman
+- der Chef | die Chefin | boss | Not a cook: that is *der Koch*.
+- der Geschäftsführer | die Geschäftsführerin | managing director
+- der Leiter | die Leiterin | head (of a department)
+- der Ingenieur | die Ingenieurin | engineer
+- der Anwalt | die Anwältin | lawyer
+- der Kollege | die Kollegin | colleague
+- der Angestellte | die Angestellte | employee | With *ein* it is *ein Angestellter*.
+- der Kunde | die Kundin | customer
+- der Auszubildende | die Auszubildende | trainee | Everyone says *Azubi*.
+
+@ email-frame | s2 | template | The email | Every formal email is built from these parts, in this order.
+NOTE After the greeting comes a comma, and the next line starts with a small letter.
+SLOT Sehr geehrte Frau …, | Dear Ms …, | To a man: Sehr geehrter Herr …, || Sehr geehrter Herr …, || Sehr geehrte Damen und Herren, || Liebe Frau Weber, || Guten Tag, Herr Kaya,
+SLOT ich schreibe Ihnen, weil … | I am writing to you because … | The reason, in the first line. || vielen Dank für Ihre Nachricht vom … || ich beziehe mich auf unser Gespräch vom … || wie besprochen, …
+SLOT Könnten Sie mir bitte … schicken? | Could you please send me …? | One request per email. || Ich wäre Ihnen dankbar, wenn … || Im Anhang finden Sie … || Bitte geben Sie mir bis Freitag Bescheid.
+SLOT Ich freue mich auf Ihre Antwort. | I look forward to your reply. | The last line before the closing. || Bei Fragen melden Sie sich gern. || Vielen Dank im Voraus!
+SLOT Mit freundlichen Grüßen | Yours sincerely | No comma after it; then your name. || Freundliche Grüße || Viele Grüße || Beste Grüße
+CUSHION wenn möglich | if possible
+CUSHION so bald wie möglich | as soon as possible
+CUSHION wenn es Ihnen passt | when it suits you
+CUSHION Entschuldigen Sie die späte Antwort. | I apologise for the late reply.
+CUSHION Zögern Sie nicht, mich anzurufen. | Do not hesitate to call me.
+
+@ soften | s2 | transform | From blunt to polite | The same request, three ways. The *würde* and *könnte* forms do most of the work.
+COLS blunt:Blunt | polite:Polite | soft:Very polite
+- Schicken Sie mir die Datei. | Können Sie mir bitte die Datei schicken? | Könnten Sie mir vielleicht die Datei schicken? | Send me the file.
+- Das ist falsch. | Das stimmt nicht ganz. | Könnte es sein, dass hier ein Fehler ist? | That's wrong.
+- Ich will einen Termin. | Ich möchte einen Termin vereinbaren. | Wäre es möglich, einen Termin zu vereinbaren? | I want an appointment.
+- Nein. | Das geht leider nicht. | Das ist im Moment leider etwas schwierig. | No.
+- Wann ist es fertig? | Wann können wir damit rechnen? | Könnten Sie ungefähr sagen, wann es fertig ist? | When will it be ready?
+
+@ meeting | s3 | phrases | In the meeting | Meetings start on time, keep to the agenda and get to the point.
+- Sind alle da? Dann fangen wir an. | Is everyone here? Then let's begin.
+- Heute stehen drei Punkte auf der Tagesordnung. | There are three items on the agenda today.
+- Ich schlage vor, dass wir … | I suggest that we …
+- Darf ich kurz etwas sagen? | May I say something?
+- Da bin ich anderer Meinung. | I'm of a different opinion.
+- Das ist ein guter Punkt. | That's a good point.
+- Können Sie das genauer erklären? | Can you explain that in more detail?
+- Bis wann brauchen wir das? | When do we need it by?
+- Wer übernimmt das? | Who will take that on?
+- Fassen wir kurz zusammen. | Let's sum up briefly.
+
+@ phone | s3 | phrases | On the phone | Answer with your surname. *Hallo?* is for private calls.
+- Weber, guten Tag. | Weber, hello. | How you answer.
+- Guten Tag, hier ist Sato. | Hello, this is Sato.
+- Könnte ich bitte mit Frau Roth sprechen? | Could I speak to Ms Roth, please?
+- Einen Moment, ich verbinde. | One moment, I'll put you through.
+- Sie ist gerade in einer Besprechung. | She's in a meeting at the moment.
+- Möchten Sie eine Nachricht hinterlassen? | Would you like to leave a message?
+- Können Sie mich zurückrufen? | Can you call me back?
+- Die Verbindung ist schlecht. | The line is bad.
+- Auf Wiederhören! | Goodbye! | On the phone only: until we *hear* each other again.
+
+@ interview | s4 | phrases | The job interview | The question first, then an answer to adapt.
+- Erzählen Sie etwas über sich. | Tell us something about yourself.
+- Ich habe drei Jahre als Köchin gearbeitet. | I worked as a cook for three years.
+- Warum möchten Sie bei uns arbeiten? | Why do you want to work for us?
+- Ihre Produkte haben mich überzeugt. | Your products convinced me.
+- Was sind Ihre Stärken? | What are your strengths?
+- Ich arbeite gern im Team und bin zuverlässig. | I like working in a team and I'm reliable.
+- Was sind Ihre Gehaltsvorstellungen? | What salary do you have in mind? | Name a yearly sum before tax.
+- Wann könnten Sie anfangen? | When could you start?
+- Ab dem ersten März. | From the first of March.
+- Haben Sie noch Fragen an uns? | Do you have any questions for us? | Have two ready.
+
+@ contract-words | s4 | phrases | Words in a contract | Recognition: know these before you sign.
+- der Arbeitsvertrag | employment contract
+- unbefristet | permanent | *Befristet* is for a fixed time.
+- die Probezeit | probation period | Up to six months.
+- brutto, netto | before tax, after tax
+- die Kündigungsfrist | notice period
+- der Urlaubsanspruch | holiday entitlement
+- die Überstunden | overtime
+- die Krankschreibung | sick note
+- die Steuerklasse | tax class
+- die Sozialversicherung | social insurance
+- die Unterschrift | signature

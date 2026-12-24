@@ -1,0 +1,16 @@
+# id: d6-gyx3chF0
+# lv: A2
+# title: Where would you fly?
+# topic: travel
+
+{1:Stell dir vor}, {2:du gewinnst} {3:ein Flugticket} {4:und} {5:du kannst} {6:fliegen}, {7:wohin} {8:du willst}.
+{1:Imagine} {2:you win} {3:a plane ticket} {4:and} {5:you can} {6:fly} {7:wherever} {8:you like}.
+
+{1:Wohin} {2:würdest} {3:du} {4:fliegen}? {5:In die USA}, {6:nach Frankreich}, {7:in die Türkei},
+{1:Where} {2:would} {3:you} {4:fly}? {5:To the USA}, {6:to France}, {7:to Turkey},
+
+{1:auf die Malediven}, {2:in den Oman}, {3:auf die Kapverden}?
+{1:to the Maldives}, {2:to Oman}, {3:to Cape Verde}?
+
+{1:In welches} {2:Land} {3:würdest} {4:du} {5:fliegen}? {6:Schreib's} {7:mal} {8:in die Kommentare}.
+{1:Which} {2:country} {3:would} {4:you} {5:fly} {1:to}? {7:Go on}, {6:write it} {8:in the comments}.

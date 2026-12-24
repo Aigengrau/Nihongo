@@ -763,6 +763,8 @@ rt {
 .reg-argentina, [data-reg="argentina"] { --reg: var(--reg-west); }
 .reg-north, [data-reg="north"] { --reg: var(--reg-casual); }
 .reg-south, [data-reg="south"], .reg-jeolla, [data-reg="jeolla"] { --reg: var(--reg-south); }
+.reg-austria, [data-reg="austria"] { --reg: var(--reg-west); }
+.reg-switzerland, [data-reg="switzerland"] { --reg: var(--reg-kansai); }
 .reg-taiwan, [data-reg="taiwan"], .reg-gyeongsang, [data-reg="gyeongsang"] { --reg: var(--reg-kansai); }
 .reg-chungcheong, [data-reg="chungcheong"] { --reg: var(--reg-west); }
 .reg-jeju, [data-reg="jeju"] { --reg: var(--reg-north); }
@@ -849,24 +851,26 @@ b[dir="rtl"], span[dir="rtl"], button [dir="rtl"] { unicode-bidi: isolate; }
    The same letters as the English around it, so it needs no font of its own —
    only the weight to stand apart from its translation, and room: a Spanish
    line is twice as long as a Japanese one that says the same. */
-:root[data-lang="es"] { --jp: var(--ui); }
-[data-lang="es"] .jp-lg { font-size: clamp(27px, 8vw, 42px); line-height: 1.25; overflow-wrap: break-word; }
-[data-lang="es"] .jp-md { font-size: clamp(18px, 5vw, 23px); line-height: 1.6; }
-[data-lang="es"] .jp-sm { font-size: 16px; line-height: 1.55; }
-[data-lang="es"] .subline .ja { font-size: clamp(18px, 5vw, 27px); line-height: 1.45; }
-[data-lang="es"] .subline[data-active="true"] .ja { font-size: clamp(22px, 6.2vw, 34px); }
-[data-lang="es"] .fja { font-size: clamp(20px, 5.8vw, 30px); line-height: 1.5; }
-[data-lang="es"] .listen-ja { font-size: clamp(23px, 6.8vw, 38px); line-height: 1.45; }
-[data-lang="es"] .wrow-jp { font-size: 18px; line-height: 1.4; }
-[data-lang="es"] .kana-cell .k { font-size: 19px; line-height: 1.3; }
-[data-lang="es"] .kana-cell .r { font-size: 11px; line-height: 1.25; overflow-wrap: anywhere; }
-[data-lang="es"] .qz-glyph { font-size: clamp(38px, 12vw, 62px); line-height: 1.3; overflow-wrap: break-word; }
-[data-lang="es"] .qz-opt.jp { font-size: 19px; line-height: 1.3; }
-[data-lang="es"] .char-big { overflow-wrap: break-word; }
-[data-lang="es"] .letter-big { font-size: 58px; line-height: 1.25; }
-[data-lang="es"] .ar-extra b { font-size: 15.5px; }
-[data-lang="es"] .tile-ico { font-size: 13px; font-weight: 650; line-height: 1.2; letter-spacing: -0.02em; }
-[data-lang="es"] .empty-mark { font-size: 32px; }
+:root:is([data-lang="es"], [data-lang="de"]) { --jp: var(--ui); }
+:is([data-lang="es"], [data-lang="de"]) .jp-lg { font-size: clamp(27px, 8vw, 42px); line-height: 1.25; overflow-wrap: break-word; }
+:is([data-lang="es"], [data-lang="de"]) .jp-md { font-size: clamp(18px, 5vw, 23px); line-height: 1.6; }
+:is([data-lang="es"], [data-lang="de"]) .jp-sm { font-size: 16px; line-height: 1.55; }
+:is([data-lang="es"], [data-lang="de"]) .subline .ja { font-size: clamp(18px, 5vw, 27px); line-height: 1.45; }
+:is([data-lang="es"], [data-lang="de"]) .subline[data-active="true"] .ja { font-size: clamp(22px, 6.2vw, 34px); }
+:is([data-lang="es"], [data-lang="de"]) .fja { font-size: clamp(20px, 5.8vw, 30px); line-height: 1.5; }
+:is([data-lang="es"], [data-lang="de"]) .listen-ja { font-size: clamp(23px, 6.8vw, 38px); line-height: 1.45; }
+:is([data-lang="es"], [data-lang="de"]) .wrow-jp { font-size: 18px; line-height: 1.4; }
+:is([data-lang="es"], [data-lang="de"]) .kana-cell .k { font-size: 19px; line-height: 1.3; }
+:is([data-lang="es"], [data-lang="de"]) .kana-cell .r { font-size: 11px; line-height: 1.25; overflow-wrap: anywhere; }
+:is([data-lang="es"], [data-lang="de"]) .qz-glyph { font-size: clamp(38px, 12vw, 62px); line-height: 1.3; overflow-wrap: break-word; }
+:is([data-lang="es"], [data-lang="de"]) .qz-opt.jp { font-size: 19px; line-height: 1.3; }
+:is([data-lang="es"], [data-lang="de"]) .char-big { overflow-wrap: break-word; }
+:is([data-lang="es"], [data-lang="de"]) .letter-big { font-size: 58px; line-height: 1.25; }
+:is([data-lang="es"], [data-lang="de"]) .ar-extra b { font-size: 15.5px; }
+:is([data-lang="es"], [data-lang="de"]) .tile-ico { font-size: 13px; font-weight: 650; line-height: 1.2; letter-spacing: -0.02em; }
+:is([data-lang="es"], [data-lang="de"]) .empty-mark { font-size: 32px; }
+/* Geschwindigkeitsbegrenzung has to break somewhere sensible. */
+[data-lang="de"] :is(.jp-lg, .jp-md, .fja, .listen-ja, .subline .ja, .char-big) { hyphens: auto; }
 
 /* ---------- Chinese ----------
    Simplified characters have shapes of their own, so the Japanese fonts must

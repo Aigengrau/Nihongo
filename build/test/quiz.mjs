@@ -24,6 +24,8 @@ await page.addInitScript(() => {
 
 // ---------------------------------------------------------------- kana chart
 await page.goto(`${BASE}/#/kana`, { waitUntil: 'load' });
+// A first visit installs the app's worker and then reloads the page, once.
+await page.waitForFunction(() => navigator.serviceWorker.controller && performance.getEntriesByType('navigation')[0]?.type === 'reload', null, { timeout: 60000 }).catch(() => {});
 await page.waitForTimeout(1200);
 const order = await page.evaluate(() => {
   const q = document.getElementById('quiz')?.getBoundingClientRect();

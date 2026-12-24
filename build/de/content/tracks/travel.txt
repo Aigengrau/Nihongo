@@ -1,0 +1,118 @@
+@@ travel | Travel German | Reise | Everything here works in Berlin, Vienna and Zurich. People will often answer in English: say *Können wir Deutsch sprechen? Ich lerne es gerade.* and most are glad to. Each page has the questions you will hear as well as the ones you will ask.
+STAGE s1 | Arriving | A1 | Border, taxi, hotel.
+STAGE s2 | Eating and buying | A1 | Order, pay, and how to split the bill.
+STAGE s3 | Finding your way | A2 | Directions and trains.
+STAGE s4 | When something goes wrong | A2 | Not understanding, the doctor, the police.
+
+@ airport | s1 | phrases | Airport and border | Five questions, and short answers are fine.
+- Was ist der Grund Ihrer Reise? | What is the purpose of your trip? | You will hear this one.
+- Ich mache Urlaub. | I'm on holiday.
+- Ich bin beruflich hier. | I'm here on business.
+- Wie lange bleiben Sie? | How long are you staying? | You will hear this one.
+- Ich bleibe zwei Wochen. | I'm staying two weeks.
+- Hier ist mein Pass. | Here is my passport.
+- Ich habe nichts zu verzollen. | I have nothing to declare.
+- Mein Koffer ist nicht angekommen. | My suitcase hasn't arrived.
+- Wo kann ich Geld wechseln? | Where can I change money?
+
+@ taxi | s1 | phrases | The taxi | Taxis have a meter. Round the price up for a tip.
+- Zum Bahnhof, bitte. | To the station, please.
+- Ich möchte zu dieser Adresse. | I'd like to go to this address.
+- Was kostet das ungefähr? | Roughly how much will that be?
+- Fahren Sie hier bitte links. | Turn left here, please.
+- Halten Sie bitte hier. | Stop here, please.
+- Kann ich mit Karte zahlen? | Can I pay by card? | Ask before you get in: not everyone takes cards.
+- Machen Sie zwanzig. | Make it twenty. | How a tip is given: you name the round sum.
+- Stimmt so. | Keep the change.
+
+@ hotel | s1 | phrases | The hotel | From the front desk to the broken shower.
+- Ich habe ein Zimmer reserviert. | I have booked a room.
+- Auf den Namen … | In the name of …
+- Haben Sie noch ein Zimmer frei? | Do you have a room free?
+- Ein Doppelzimmer mit Bad, bitte. | A double room with a bathroom, please.
+- Ist das Frühstück inklusive? | Is breakfast included?
+- Bis wann müssen wir auschecken? | When do we have to check out?
+- Wie ist das WLAN-Passwort? | What is the wifi password? | WLAN is said *WEH-lan*.
+- Es gibt kein warmes Wasser. | There is no hot water.
+- Die Heizung funktioniert nicht. | The heating doesn't work.
+- Kann ich mein Gepäck hier lassen? | Can I leave my luggage here?
+
+@ asking-for | s2 | transform | Asking for things | One request in three tones. The middle one is right almost everywhere.
+COLS plain:Direct | polite:Friendly | formal:Very polite
+- Einen Kaffee, bitte. | Ich hätte gern einen Kaffee. | Könnten Sie mir bitte einen Kaffee bringen? | A coffee | Without *bitte* the first one is rude.
+- Zahlen, bitte! | Wir möchten bitte zahlen. | Könnten wir bitte die Rechnung bekommen? | The bill | It will not come until you ask.
+- Ein Wasser. | Kann ich ein Wasser haben? | Dürfte ich Sie um ein Wasser bitten? | Some water | You will get fizzy water. For still say *ohne Kohlensäure* or *still*.
+- Das hier. | Ich nehme das hier, bitte. | Ich würde gern das hier nehmen. | I want this one
+- Hilfe! | Können Sie mir helfen? | Entschuldigung, könnten Sie mir kurz helfen? | Help
+- Ruhe! | Können Sie bitte leiser sein? | Würde es Ihnen etwas ausmachen, etwas leiser zu sein? | Quiet
+
+@ restaurant | s2 | phrases | In the restaurant | In simple places you find a table yourself. *Mahlzeit!* is what colleagues say at noon.
+- Einen Tisch für zwei, bitte. | A table for two, please.
+- Ist hier noch frei? | Is this seat taken? | Literally “is it still free here?” Sharing tables is normal in beer gardens.
+- Die Karte, bitte. | The menu, please. | *Das Menü* is a set meal.
+- Was empfehlen Sie? | What do you recommend?
+- Ich nehme die Suppe. | I'll have the soup.
+- Haben Sie etwas Vegetarisches? | Do you have anything vegetarian?
+- Ich bin allergisch gegen Nüsse. | I'm allergic to nuts.
+- Guten Appetit! | Enjoy your meal! | Everyone says it, and you say it back.
+- Zusammen oder getrennt? | Together or separately? | You will hear this one. Splitting the bill is entirely normal.
+- Getrennt, bitte. | Separately, please.
+- Prost! | Cheers! | Look each other in the eye.
+
+@ shopping | s2 | phrases | Shops and markets | Most shops are shut on Sundays. Bring a bag, and pack fast.
+- Kann ich Ihnen helfen? | Can I help you? | You will hear this one.
+- Ich schaue nur, danke. | I'm just looking, thanks.
+- Was kostet das? | How much is this?
+- Haben Sie das auch in Blau? | Do you have this in blue too?
+- Kann ich das anprobieren? | Can I try this on?
+- Das ist mir zu teuer. | That's too expensive for me.
+- Darf es sonst noch etwas sein? | Anything else? | You will hear this one, at the baker's and the butcher's.
+- Das ist alles, danke. | That's all, thanks.
+- Brauchen Sie den Kassenzettel? | Do you need the receipt? | You will hear this one.
+- Wo ist der Pfandautomat? | Where is the bottle return machine? | You pay a deposit, *Pfand*, on most bottles in Germany.
+
+@ directions | s3 | phrases | Asking the way | Start with *Entschuldigung*.
+- Entschuldigung, wo ist der Bahnhof? | Excuse me, where is the station?
+- Wie komme ich zum Museum? | How do I get to the museum? | *Zur* with a die-word: zur Kirche.
+- Ist das weit von hier? | Is it far from here?
+- Gehen Sie geradeaus. | Go straight on.
+- Dann die zweite Straße links. | Then the second street on the left.
+- An der Ampel rechts. | Right at the traffic lights.
+- Es ist gleich um die Ecke. | It's just around the corner.
+- Können Sie mir das auf der Karte zeigen? | Can you show me on the map?
+- Ich habe mich verlaufen. | I'm lost. | On foot. In a car: *Ich habe mich verfahren.*
+
+@ transport | s3 | phrases | Bus, train, underground | In many towns you stamp the ticket before you travel.
+- Eine Fahrkarte nach Köln, bitte. | A ticket to Cologne, please.
+- Einfach oder hin und zurück? | Single or return? | You will hear this one.
+- Von welchem Gleis fährt der Zug? | Which platform does the train leave from?
+- Muss ich umsteigen? | Do I have to change?
+- Ist dieser Platz frei? | Is this seat free?
+- Der Zug hat zehn Minuten Verspätung. | The train is ten minutes late.
+- Zurückbleiben, bitte! | Stand clear, please! | Said as the doors close.
+- Wo muss ich aussteigen? | Where do I have to get off?
+- Der Zug fällt heute aus. | The train is cancelled today. | The announcement nobody wants.
+- Die Fahrkarten, bitte. | Tickets, please.
+
+@ i-dont-understand | s4 | phrases | Keeping a conversation alive | Better than switching to English at the first bump.
+- Wie bitte? | Sorry? (I didn't hear) | Just *Was?* is rude.
+- Können Sie das bitte wiederholen? | Can you repeat that, please?
+- Können Sie bitte langsamer sprechen? | Can you speak more slowly, please?
+- Was bedeutet das? | What does that mean?
+- Wie sagt man das auf Deutsch? | How do you say that in German?
+- Wie schreibt man das? | How do you spell that?
+- Ich lerne noch. | I'm still learning.
+- Können wir Deutsch sprechen? | Can we speak German? | When they switch to English.
+- Meinen Sie heute oder morgen? | Do you mean today or tomorrow?
+
+@ emergency | s4 | phrases | Doctor, police, help | The emergency number 112 works in all three countries. The police: 110 in Germany, 133 in Austria, 117 in Switzerland.
+- Hilfe! | Help!
+- Rufen Sie einen Krankenwagen! | Call an ambulance!
+- Es ist ein Notfall. | It's an emergency.
+- Ich brauche einen Arzt. | I need a doctor.
+- Mir ist schlecht. | I feel sick. | Not *Ich bin schlecht*, which is “I am bad”.
+- Mein Kopf tut weh. | My head hurts.
+- Ich bin allergisch gegen Penizillin. | I'm allergic to penicillin.
+- Meine Tasche wurde gestohlen. | My bag has been stolen.
+- Ich habe meinen Pass verloren. | I've lost my passport.
+- Wo ist die nächste Apotheke? | Where is the nearest chemist's? | At night one is always open; the address hangs on every chemist's door.

@@ -1,0 +1,34 @@
+# id: Hl1yjP07vRs
+# lv: A1
+# title: Where are you going, Selma?
+# topic: everyday life
+
+{1:Wo} {2:gehst} {3:du} {1:hin}, Selma? {4:Wo} {5:ich gehe}? {6:Zum Sprachkurs}.
+{1:Where} are {3:you} {2:going}, Selma? {4:Where} am {5:I going}? {6:To the language course}.
+
+{1:Aber} {2:da} {3:warst} {4:du} {5:gestern}. {6:Ja}, {7:das stimmt}.
+{1:But} {4:you} {3:were} {2:there} {5:yesterday}. {6:Yes}, {7:that's right}.
+
+{1:Und} {2:heute} {3:habe ich} {4:wieder} {5:Unterricht}.
+{1:And} {2:today} {3:I have} {5:lessons} {4:again}.
+
+{1:Ehrlich}, {2:Mama}, {3:du musst} dir {5:keine} {6:Sorgen machen}.
+{1:Honestly}, {2:Mum}, {3:you} {5:don't} {3:have to} {6:worry}.
+
+{1:Okay}, {2:dann} {3:bis später}.
+{1:Okay}, {3:see you later} {2:then}.
+
+{1:Ich schreibe} {2:dir} {3:eine SMS}, {4:wenn} {5:ich} {6:fertig bin}.
+{1:I'll write} {2:you} {3:a text} {4:when} {5:I}{6:'m finished}.
+
+{1:Hey}, Selma. {2:Bin} {3:schon} {4:da}. {5:Wie lange} {6:brauchst} {7:du} {8:noch}?
+{1:Hey}, Selma. {2:I'm} {4:here} {3:already}. {5:How much} {8:longer} do {7:you} {6:need}?
+
+{1:Ich warte} {2:auf dich}. {3:Moment}, {4:wie war das}? LG, {5:liebe Grüße}. {6:Liebe Grüße}.
+{1:I'm waiting} {2:for you}. {3:Hang on}, {4:how did that go}? LG, {5:best wishes}. {6:Best wishes}.
+
+Nico? {1:Danach} {2:Kaffee}? {3:Bei} Max {4:und} Tarek. {5:Freu mich} {6:auf dich}.
+Nico? {2:Coffee} {1:afterwards}? {3:At} Max {4:and} Tarek's. {5:Looking forward} {6:to seeing you}.
+
+{1:Entschuldigung}, {2:kann} {3:nicht} {4:kommen}. {5:Was}?
+{1:Sorry}, {2:can}{3:'t} {4:come}. {5:What}?

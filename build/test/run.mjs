@@ -11,7 +11,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '.
 // Two runs at once need a port each: NIHONGO_PORT=8101 node build/test/run.mjs arabic
 const PORT = +process.env.NIHONGO_PORT || 8099;
 const ALL = ['e2e', 'scroll', 'layout', 'blockers', 'hurry', 'listen', 'produce', 'drill', 'quiz', 'tracks', 'grammar-ui',
-  'swipe', 'fixes', 'offline', 'offline-level', 'notify-ui', 'push-e2e', 'update', 'upgrade', 'arabic', 'spanish', 'chinese', 'korean'];
+  'swipe', 'fixes', 'offline', 'offline-level', 'notify-ui', 'push-e2e', 'update', 'upgrade', 'arabic', 'spanish', 'chinese', 'korean', 'german'];
 const want = process.argv.slice(2).length ? process.argv.slice(2) : ALL;
 
 const server = spawn(process.execPath, [path.join(ROOT, 'serve.mjs'), String(PORT)], { cwd: ROOT, stdio: 'ignore' });

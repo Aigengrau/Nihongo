@@ -1,5 +1,5 @@
 import { chromium, devices } from 'playwright';
-const BASE = 'http://localhost:8099';
+const BASE = process.env.NIHONGO_BASE || 'http://localhost:8099';
 const browser = await chromium.launch();
 const ctx = await browser.newContext({ ...devices['Pixel 7'], hasTouch: true, isMobile: true });
 const page = await ctx.newPage();
@@ -11,6 +11,9 @@ const check = (n, ok, d = '') => { if (!ok) fail++; console.log(`${ok ? 'OK  ' :
 const idx = await (await fetch(`${BASE}/data/tracks/index.json`)).json();
 check('six tracks in the index', idx.length === 6, idx.map((t) => t.id).join(', '));
 
+await page.goto(`${BASE}/#/today`, { waitUntil: 'load' });
+// A first visit installs the app's worker and then reloads the page, once.
+await page.waitForFunction(() => navigator.serviceWorker.controller && performance.getEntriesByType('navigation')[0]?.type === 'reload', null, { timeout: 60000 }).catch(() => {});
 for (const t of idx) {
   await page.goto(`${BASE}/#/track/${t.id}`, { waitUntil: 'load' });
   await page.waitForTimeout(1400);

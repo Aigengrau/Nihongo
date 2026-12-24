@@ -1,0 +1,85 @@
+# id: 8qPJQLh3e6M
+# lv: A1
+# title: Viewing a room in a shared flat
+# topic: home
+
+{1:Du} {2:willst} {3:dir das Zimmer} {4:anschauen}?
+{1:You} {2:want} {4:to look at} {3:the room}?
+
+{1:Ja}. {2:Ich} {3:suche} {4:eine neue} {5:WG}.
+{1:Yes}. {2:I}'m {3:looking for} {4:a new} {5:shared flat}.
+
+{1:Wir haben} {2:telefoniert}, {3:ich bin} {4:Lisa Brunner}.
+{1:We} {2:spoke on the phone}, {3:I'm} {4:Lisa Brunner}.
+
+{1:Cool}. {2:So}, {3:das ist} {4:die Wohnung}.
+{1:Cool}. {2:So}, {3:this is} {4:the flat}.
+
+{1:Hi} Lisa. {2:Das ist} Marvin. {3:Hi}.
+{1:Hi} Lisa. {2:This is} Marvin. {3:Hi}.
+
+Marvin {1:möchte} {2:dein Zimmer} {3:sehen}.
+Marvin {1:would like} {3:to see} {2:your room}.
+
+{1:Ah, hi}. {2:Ich bin} Marvin, {3:freut mich}. {4:Hi}.
+{1:Ah, hi}. {2:I'm} Marvin, {3:nice to meet you}. {4:Hi}.
+
+{1:Schon okay}. {2:Wo ist} Emma?
+{1:It's okay}. {2:Where's} Emma?
+
+{1:Draußen} {2:mit} Nina. {3:Okay}.
+{1:Outside} {2:with} Nina. {3:Okay}.
+
+{1:Okay}, {2:dann} {3:fangen} {4:wir} {3:an}.
+{1:Okay}, {2:then} {4:let's} {3:start}.
+
+{1:Äh}, {2:das ist} {3:das Wohnzimmer}.
+{1:Er}, {2:this is} {3:the living room}.
+
+{1:Die Fenster} {2:sind} {3:groß} {4:und} {5:das Zimmer} {6:ist hell}. {7:Cool}.
+{1:The windows} {2:are} {3:big} {4:and} {5:the room} {6:is bright}. {7:Cool}.
+
+{1:Wie viele} {2:Zimmer} {3:hat} {4:die Wohnung}?
+{1:How many} {2:rooms} does {4:the flat} {3:have}?
+
+{1:Es gibt} {2:fünf Zimmer}, {3:eine Küche} {4:und} {5:ein Bad}.
+{1:There are} {2:five rooms}, {3:a kitchen} {4:and} {5:a bathroom}.
+
+{1:Ja}, {2:dann} {3:komm mal mit}.
+{1:Right}, {3:come with me} {2:then}.
+
+{1:Das Zimmer} {2:ist} {3:bald} {4:frei}. {5:Schön} {6:groß}.
+{1:The room} {2:is} {4:free} {3:soon}. {5:Nice and} {6:big}.
+
+{1:Wie viele} {2:Quadratmeter} {3:hat} {4:das Zimmer} denn?
+{1:How many} {2:square metres} {3:is} {4:the room}?
+
+{1:Ich glaube}, {2:es hat} {3:zehn} {4:Quadratmeter}, {5:oder}?
+{1:I think} {2:it's} {3:ten} {4:square metres}, {5:right}?
+
+{1:Äh}, {2:das Zimmer} {3:hat} {4:elf} {5:Quadratmeter}. {6:Ah}.
+{1:Er}, {2:the room} {3:is} {4:eleven} {5:square metres}. {6:Ah}.
+
+{1:Ja}, {2:und} {3:es ist} {4:sehr ruhig}, {5:keine Autos}.
+{1:Yes}, {2:and} {3:it's} {4:very quiet}, {5:no cars}.
+
+{1:So}, {2:das ist} {3:die Küche}.
+{1:So}, {2:this is} {3:the kitchen}.
+
+{1:Die Küche} {2:ist} {3:sehr gemütlich}, {4:hier} {5:sitzen} {6:wir} {7:oft}.
+{1:The kitchen} {2:is} {3:very cosy}, {6:we} {7:often} {5:sit} {4:here}.
+
+{1:Wie teuer} {2:ist} {3:das Zimmer}?
+{1:How much} {2:is} {3:the room}?
+
+{1:Äh}, {2:die Miete} {3:kostet} {4:mit Nebenkosten} {5:vierhundert Euro} {6:im Monat}.
+{1:Er}, {2:the rent} {3:is} {5:four hundred euros} {6:a month} {4:with bills}.
+
+{1:Okay}. {2:Ich} {3:nehme} {4:das Zimmer}. {5:Super}.
+{1:Okay}. {2:I}'ll {3:take} {4:the room}. {5:Great}.
+
+{1:Äh}, {2:es kommen} {3:noch andere} {4:Interessenten}, {5:aber} {6:wir} {7:rufen} {8:dich} {7:an}.
+{1:Er}, {3:some other} {4:people interested} {2:are coming}, {5:but} {6:we}'ll {7:call} {8:you}.
+
+{1:Boah}, {2:cool}. {3:Und dann}? {4:Tschüss}.
+{1:Wow}, {2:cool}. {3:And then}? {4:Bye}.

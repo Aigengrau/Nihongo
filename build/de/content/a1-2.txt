@@ -1,0 +1,181 @@
+## Food and drink
+Essen | food; meal | n
+Wasser | water | n
+Kaffee | coffee | n
+Tee | tea | n
+Milch | milk | n
+Bier | beer | n
+Wein | wine | n
+Saft | juice | n
+Brot | bread | n
+Brötchen | bread roll | n
+Käse | cheese | n
+Butter | butter | n
+Ei | egg | n
+Fleisch | meat | n
+Fisch | fish | n
+Huhn | chicken; hen | n
+Wurst | sausage; cold meat | n
+Reis | rice | n
+Nudel | noodle; pasta | n
+Kartoffel | potato | n
+Gemüse | vegetables | n
+Salat | salad; lettuce | n
+Tomate | tomato | n
+Obst | fruit | n
+Apfel | apple | n
+Banane | banana | n
+Orange | orange | n
+Kuchen | cake | n
+Schokolade | chocolate | n
+Eis | ice; ice cream | n
+Zucker | sugar | n
+Salz | salt | n
+Suppe | soup | n
+Frühstück | breakfast | n
+Mittagessen | lunch | n
+Abendessen | dinner; supper | n
+Restaurant | restaurant | n
+Café | café | n
+Glas | glass | n
+Tasse | cup | n
+Flasche | bottle | n
+Teller | plate | n
+## Everyday verbs
+gehen | to go; to walk | v
+kommen | to come | v
+machen | to do; to make | v
+sprechen | to speak | v
+sagen | to say | v
+fragen | to ask | v
+antworten | to answer | v
+verstehen | to understand | v
+wissen | to know (a fact) | v
+kennen | to know (a person, a place) | v
+sehen | to see | v
+hören | to hear; to listen | v
+lesen | to read | v
+schreiben | to write | v
+lernen | to learn; to study | v
+arbeiten | to work | v
+wohnen | to live (somewhere) | v
+leben | to live; to be alive | v
+essen | to eat | v
+trinken | to drink | v
+kochen | to cook; to boil | v
+kaufen | to buy | v
+brauchen | to need | v
+suchen | to look for | v
+finden | to find; to think (something is) | v
+nehmen | to take | v
+geben | to give | v
+schlafen | to sleep | v
+spielen | to play | v
+fahren | to go (by vehicle); to drive | v
+warten | to wait | v
+helfen | to help | v
+öffnen | to open | v
+schließen | to close; to shut | v
+bezahlen | to pay | v
+kosten | to cost | v
+lieben | to love | v
+mögen | to like | v
+möchten | would like | v
+können | can; to be able to | v
+müssen | must; to have to | v
+wollen | to want | v
+dürfen | may; to be allowed to | v
+sollen | should; to be supposed to | v
+aufstehen | to get up; to stand up | v
+einkaufen | to shop; to do the shopping | v
+anrufen | to call; to phone | v
+anfangen | to begin; to start | v
+aufmachen | to open | v
+zumachen | to close; to shut | v
+liegen | to lie; to be (somewhere) | v
+stehen | to stand; to be (written) | v
+sitzen | to sit | v
+bleiben | to stay; to remain | v
+gern | gladly; (with a verb) to like doing | adv
+## Time
+Zeit | time | n
+Tag | day | n
+Nacht | night | n
+Morgen | morning | n
+Vormittag | (late) morning | n
+Mittag | noon; midday | n
+Nachmittag | afternoon | n
+Abend | evening | n
+Woche | week | n
+Monat | month | n
+Jahr | year | n
+Stunde | hour; lesson | n
+Minute | minute | n
+Uhr | clock; watch; o’clock | n
+heute | today | adv
+morgen | tomorrow | adv
+gestern | yesterday | adv
+jetzt | now | adv
+später | later | adv
+bald | soon | adv
+immer | always | adv
+oft | often | adv
+manchmal | sometimes | adv
+nie | never | adv
+Wochenende | weekend | n
+Montag | Monday | n
+Dienstag | Tuesday | n
+Mittwoch | Wednesday | n
+Donnerstag | Thursday | n
+Freitag | Friday | n
+Samstag | Saturday | n
+Sonntag | Sunday | n
+Januar | January | n
+Februar | February | n
+März | March | n
+April | April | n
+Mai | May | n
+Juni | June | n
+Juli | July | n
+August | August | n
+September | September | n
+Oktober | October | n
+November | November | n
+Dezember | December | n
+Geburtstag | birthday | n
+## In town
+Stadt | town; city | n
+Straße | street; road | n
+Platz | square; place; seat | n
+Bahnhof | station | n
+Zug | train | n
+Bus | bus | n
+Auto | car | n
+Fahrrad | bicycle; bike | n
+Taxi | taxi | n
+U-Bahn | underground; subway | n
+Flughafen | airport | n
+Flugzeug | plane | n
+Hotel | hotel | n
+Supermarkt | supermarket | n
+Geschäft | shop; store; business | n
+Bäckerei | bakery | n
+Markt | market | n
+Bank | bank; bench | n
+Post | post; mail; post office | n
+Apotheke | pharmacy; chemist’s | n
+Krankenhaus | hospital | n
+Schule | school | n
+Kirche | church | n
+Park | park | n
+Kino | cinema; movies | n
+Land | country; land | n
+Deutschland | Germany | name
+Österreich | Austria | name
+Schweiz | Switzerland | name
+Ausgang | exit; way out | n
+Eingang | entrance | n
+links | on the left; to the left | adv
+rechts | on the right; to the right | adv
+geradeaus | straight ahead | adv
+weit | far; wide | adj

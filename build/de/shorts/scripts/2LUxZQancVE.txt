@@ -1,0 +1,34 @@
+# id: 2LUxZQancVE
+# lv: B1
+# title: Mietschuldenfreiheitsbescheinigung
+# topic: home
+
+{1:Heute} {2:erkläre ich} {3:dir} {4:das Wort} {5:Mietschuldenfreiheitsbescheinigung}.
+{1:Today} {2:I'll explain} {4:the word} {5:“Mietschuldenfreiheitsbescheinigung”} {3:to you}.
+
+{1:Ja}, {2:das ist} {3:ein sehr langes} {4:deutsches Wort}.
+{1:Yes}, {2:that's} {3:a very long} {4:German word}.
+
+{1:Wenn} {2:du} {3:eine neue Wohnung} {2:suchst}, {4:kann} {5:ein Vermieter}
+{1:When} {2:you're looking for} {3:a new flat}, {5:a landlord} {4:can}
+
+{1:nach} {2:einer Mietschuldenfreiheitsbescheinigung} {1:fragen}.
+{1:ask for} {2:a certificate that you owe no rent}.
+
+{1:Es ist} {2:ein Dokument}, {3:das} {4:bestätigt}: {5:Du hast} {6:deine Miete} {5:bezahlt} {7:und} {8:du hast} {9:keine Mietschulden}.
+{1:It's} {2:a document} {3:that} {4:confirms}: {5:you have paid} {6:your rent} {7:and} {8:you have} {9:no rent debts}.
+
+{1:Dieses formlose Schreiben} {2:bekommst du} {3:von deinem bisherigen Vermieter}.
+{2:You get} {1:this informal letter} {3:from your previous landlord}.
+
+{1:Kurz gesagt}, {2:eine Mietschuldenfreiheitsbescheinigung} {3:sagt},
+{1:In short}, {2:such a certificate} {3:says}
+
+{1:dass} {2:du} {3:deine Miete} {2:gezahlt hast}.
+{1:that} {2:you have paid} {3:your rent}.
+
+{1:Es ist} {2:ein Trenddokument} {3:bei Wohnungsbewerbungen} {4:in Deutschland}.
+{1:It's} {2:a trending document} {3:when applying for flats} {4:in Germany}.
+
+{1:Rechtlich} {2:ist es} {3:aber} {2:nicht} {5:vorgeschrieben} {6:und} {7:Vermieter} {8:stellen} {9:es} {10:oft} {11:freiwillig} {8:aus}.
+{3:But} {2:it isn't} {1:legally} {5:required}, {6:and} {7:landlords} {10:often} {8:issue} {9:it} {11:voluntarily}.

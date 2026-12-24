@@ -1,0 +1,40 @@
+# id: jrPW56WgpkE
+# lv: B2
+# title: The Federal Constitutional Court
+# topic: politics
+
+{1:Heute} {2:erkläre ich} {3:das Bundesverfassungsgericht}.
+{1:Today} {2:I'll explain} {3:the Federal Constitutional Court}.
+
+{1:Das Bundesverfassungsgericht} {2:ist} {3:das höchste Gericht} {4:in Deutschland} {5:für Fragen} {6:zur Verfassung}.
+{1:The Federal Constitutional Court} {2:is} {3:the highest court} {4:in Germany} {5:for questions} {6:about the constitution}.
+
+{1:Die Verfassung} {2:heißt} {3:in Deutschland} {4:Grundgesetz}.
+{3:In Germany} {1:the constitution} {2:is called} {4:the Basic Law}.
+
+{1:Das Gericht} {2:prüft}, {3:ob} {4:neue Gesetze} {5:und} {6:staatliche Entscheidungen}
+{1:The court} {2:examines} {3:whether} {4:new laws} {5:and} {6:state decisions}
+
+{1:mit dem Grundgesetz} {2:vereinbar} {3:sind}.
+{3:are} {2:compatible} {1:with the Basic Law}.
+
+{1:Wenn} {2:ein Gesetz} {3:gegen das Grundgesetz} {4:verstößt},
+{1:If} {2:a law} {4:violates} {3:the Basic Law},
+
+{1:kann} {2:das Bundesverfassungsgericht} {3:es} {4:für verfassungswidrig} {5:erklären}.
+{2:the Federal Constitutional Court} {1:can} {5:declare} {3:it} {4:unconstitutional}.
+
+{1:Auch} {2:Bürgerinnen und Bürger} {3:können} {4:sich} {5:an das Gericht} {4:wenden},
+{2:Citizens} {3:can} {1:also} {4:turn} {5:to the court}
+
+{1:wenn} {2:sie} {3:ihre Grundrechte} {4:verletzt} {5:sehen}.
+{1:if} {2:they} {5:see} {3:their basic rights} {4:violated}.
+
+{1:Das Bundesverfassungsgericht} {2:hat} {3:seinen Sitz} {4:in Karlsruhe}.
+{1:The Federal Constitutional Court} {2:has} {3:its seat} {4:in Karlsruhe}.
+
+{1:Kurz gesagt}, {2:das Bundesverfassungsgericht} {3:schützt} {4:das Grundgesetz}
+{1:In short}, {2:the Federal Constitutional Court} {3:protects} {4:the Basic Law}
+
+{1:und} {2:die Grundrechte} {3:der Menschen} {4:in Deutschland}.
+{1:and} {2:the basic rights} {3:of the people} {4:in Germany}.

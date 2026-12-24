@@ -1,0 +1,159 @@
+# word | meaning | part — in teaching order. The article and the plural come from the dictionary.
+## Greetings
+hallo | hello; hi | int
+guten Morgen | good morning | phr
+guten Tag | hello; good day | phr
+guten Abend | good evening | phr
+gute Nacht | good night | phr
+tschüss | bye | int
+auf Wiedersehen | goodbye | phr
+bis später | see you later | phr
+bis morgen | see you tomorrow | phr
+bitte | please; you’re welcome | adv
+danke | thanks; thank you | int
+vielen Dank | thank you very much | phr
+Entschuldigung | excuse me; sorry; apology | n
+ja | yes | adv
+nein | no | adv
+nicht | not | adv
+wie geht’s | how are you?; how’s it going? | phr
+willkommen | welcome | adj
+Herr | Mr; gentleman; lord | n
+Frau | woman; Mrs; Ms; wife | n
+## People
+ich | I | pron
+du | you (to a friend) | pron
+er | he | pron
+sie | she; they | pron
+es | it | pron
+wir | we | pron
+ihr | you all (to friends); to her | pron
+Sie | you (polite) | pron
+man | one; people; you (in general) | pron
+Mann | man; husband | n
+Kind | child | n
+Junge | boy | n
+Mädchen | girl | n
+Freund | friend; boyfriend | n
+Freundin | friend (a woman); girlfriend | n
+Leute | people | n
+Person | person | n
+Name | name | n
+## Being and having
+sein | to be | v
+haben | to have | v
+es gibt | there is; there are | phr
+heißen | to be called; to mean | v
+werden | to become; will | v
+## Questions
+was | what | pron
+wer | who | pron
+wie | how; as; like | adv
+wo | where | adv
+woher | where from | adv
+wohin | where to | adv
+wann | when | adv
+warum | why | adv
+wie viel | how much | phr
+wie viele | how many | phr
+welcher | which | pron
+weil | because | conj
+## Little words
+der | the (masculine) | det
+die | the (feminine; all plurals) | det
+das | the (neuter) | det
+ein | a; an; one | det
+kein | no; not a; not any | det
+und | and | conj
+oder | or | conj
+aber | but | conj
+in | in; into | prep
+an | on; at; by | prep
+auf | on; on top of; onto | prep
+aus | from; out of; made of | prep
+von | from; of; by | prep
+mit | with; by (transport) | prep
+ohne | without | prep
+für | for | prep
+zu | to; at | prep
+nach | after; to (a city, a country) | prep
+bei | at; near; with (at somebody’s place) | prep
+mein | my | det
+dein | your (to a friend) | det
+Ihr | your (polite) | det
+ihr | her; their | det
+sich | oneself; himself, herself; themselves | pron
+sein | his; its | det
+unser | our | det
+dieser | this; these | det
+auch | also; too | adv
+sehr | very; very much | adv
+mehr | more | adv
+nur | only; just | adv
+hier | here | adv
+da | there; here | adv
+dort | there; over there | adv
+wenn | if; when; whenever | conj
+## Family
+Familie | family | n
+Eltern | parents | n
+Vater | father | n
+Mutter | mother | n
+Mama | mum; mom | n
+Papa | dad | n
+Sohn | son | n
+Tochter | daughter | n
+Bruder | brother | n
+Schwester | sister | n
+Geschwister | brothers and sisters; siblings | n
+Großvater | grandfather | n
+Großmutter | grandmother | n
+Oma | grandma; granny | n
+Opa | grandpa | n
+Großeltern | grandparents | n
+Onkel | uncle | n
+Tante | aunt | n
+Baby | baby | n
+verheiratet | married | adj
+## Numbers
+null | zero | num
+eins | one | num
+zwei | two | num
+drei | three | num
+vier | four | num
+fünf | five | num
+sechs | six | num
+sieben | seven | num
+acht | eight | num
+neun | nine | num
+zehn | ten | num
+elf | eleven | num
+zwölf | twelve | num
+zwanzig | twenty | num
+dreißig | thirty | num
+hundert | hundred | num
+tausend | thousand | num
+Zahl | number; figure | n
+Nummer | number (of a phone, a house) | n
+halb | half; half past (the hour before) | adj
+## Home
+Haus | house; building | n
+Wohnung | flat; apartment | n
+Zimmer | room | n
+Küche | kitchen | n
+Bad | bath; bathroom | n
+Schlafzimmer | bedroom | n
+Wohnzimmer | living room | n
+Tür | door | n
+Fenster | window | n
+Tisch | table | n
+Stuhl | chair | n
+Bett | bed | n
+Lampe | lamp | n
+Schlüssel | key | n
+Garten | garden | n
+Toilette | toilet | n
+Boden | floor; ground | n
+Wand | wall | n
+Schrank | cupboard; wardrobe | n
+Sofa | sofa; couch | n

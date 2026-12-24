@@ -1,0 +1,158 @@
+# word | German | English        for words the outside sentences leave without an example
+tschüss | Ich muss los, tschüss! | I have to go, bye!
+wie geht’s | Hallo Anna, wie geht’s? | Hi Anna, how are you?
+U-Bahn | Ich fahre mit der U-Bahn zur Arbeit. | I take the underground to work.
+T-Shirt | Das weiße T-Shirt ist sauber. | The white T-shirt is clean.
+tot | Die Blume ist leider tot. | The flower is dead, unfortunately.
+besser | Heute ist das Wetter besser als gestern. | Today the weather is better than yesterday.
+Blut | Da ist etwas Blut an deinem Finger. | There is some blood on your finger.
+ungern | Ich stehe ungern früh auf. | I don’t like getting up early.
+geschieden | Meine Eltern sind geschieden. | My parents are divorced.
+E-Mail | Ich schicke dir morgen eine E-Mail. | I’ll send you an email tomorrow.
+guten Appetit | Das Essen ist fertig. Guten Appetit! | Dinner is ready. Enjoy your meal!
+dazu | Ich nehme die Suppe und ein Brötchen dazu. | I’ll have the soup and a roll with it.
+töten | Der Frost hat die Pflanzen getötet. | The frost has killed the plants.
+blöd | Ich habe einen blöden Fehler gemacht. | I made a stupid mistake.
+schießen | Er schoss den Ball über das Tor. | He shot the ball over the goal.
+Hölle | Der Verkehr war heute die Hölle. | The traffic was hell today.
+Schmuck | Meine Oma hat viel alten Schmuck. | My grandma has a lot of old jewellery.
+Kündigung | Sie hat ihre Kündigung geschrieben. | She has written her letter of notice.
+Schulden | Nach dem Studium hatte er Schulden. | After university he had debts.
+Überweisung | Die Überweisung dauert einen Tag. | The transfer takes a day.
+Schlange stehen | Wir mussten eine Stunde Schlange stehen. | We had to queue for an hour.
+Platz nehmen | Bitte nehmen Sie Platz! | Please take a seat.
+erfahren/adjective | Sie ist eine erfahrene Ärztin. | She is an experienced doctor.
+sich durchsetzen | Die neue Idee hat sich durchgesetzt. | The new idea has won through.
+zudem | Die Wohnung ist hell und zudem günstig. | The flat is bright and cheap in addition.
+betrunken | Er war zu betrunken, um zu fahren. | He was too drunk to drive.
+gestalten | Wir wollen den Garten neu gestalten. | We want to redesign the garden.
+übertragen | Das Spiel wird live übertragen. | The match is being broadcast live.
+erweitern | Die Firma will ihr Angebot erweitern. | The company wants to extend its range.
+hingegen | Er mag Kaffee, sie hingegen trinkt nur Tee. | He likes coffee; she, by contrast, only drinks tea.
+abbauen | Hier wurde früher Kohle abgebaut. | Coal used to be mined here.
+Abgeordneter | Ein Abgeordneter stellte die erste Frage. | A member of parliament asked the first question.
+beauftragen | Wir haben einen Anwalt beauftragt. | We have instructed a lawyer.
+veranstalten | Die Schule veranstaltet ein Sommerfest. | The school is holding a summer party.
+demnach | Er war in Rom, demnach kann er es nicht gewesen sein. | He was in Rome, so it can’t have been him.
+anhand | Sie erklärte es anhand eines Beispiels. | She explained it by means of an example.
+Beratung | Die Beratung ist kostenlos. | The advice is free of charge.
+Vorgehen | Wir müssen über das weitere Vorgehen sprechen. | We need to talk about how to proceed.
+mithilfe | Er öffnete die Dose mithilfe eines Messers. | He opened the tin with the help of a knife.
+hervorheben | Diesen Punkt möchte ich besonders hervorheben. | I would particularly like to emphasise this point.
+verdrängen | Er hat die Erinnerung daran verdrängt. | He has repressed the memory of it.
+schildern | Die Zeugin schilderte den Unfall genau. | The witness described the accident in detail.
+Abhängigkeit | Die Abhängigkeit vom Öl ist groß. | The dependence on oil is great.
+ökologisch | Sie achten auf ökologische Landwirtschaft. | They care about organic farming.
+mangelhaft | Die Qualität war leider mangelhaft. | Unfortunately the quality was poor.
+Stoffwechsel | Sport ist gut für den Stoffwechsel. | Sport is good for the metabolism.
+Alleinerziehender | Als Alleinerziehender hat er wenig Freizeit. | As a single parent he has little free time.
+Schadstoff | Im Wasser wurden Schadstoffe gefunden. | Pollutants were found in the water.
+Kernkraft | Über Kernkraft wird viel gestritten. | There is a lot of argument about nuclear power.
+bestehen auf | Sie besteht auf einer Antwort. | She insists on an answer.
+von vornherein | Der Plan war von vornherein falsch. | The plan was wrong from the start.
+zur Verfügung stehen | Das Auto steht dir am Wochenende zur Verfügung. | The car is at your disposal at the weekend.
+in Frage kommen | Ein Umzug kommt für uns nicht in Frage. | Moving house is out of the question for us.
+Rücksicht nehmen | Bitte nehmen Sie Rücksicht auf die Nachbarn. | Please be considerate of the neighbours.
+Bezug | Der Text hat keinen Bezug zum Thema. | The text has no relation to the topic.
+unterstellen | Willst du mir unterstellen, dass ich lüge? | Are you insinuating that I am lying?
+gefährden | Rauchen gefährdet die Gesundheit. | Smoking endangers your health.
+Erkenntnis | Die Studie brachte neue Erkenntnisse. | The study produced new findings.
+Auseinandersetzung | Die Auseinandersetzung endete vor Gericht. | The dispute ended in court.
+Aufklärung | Die Aufklärung begann im 18. Jahrhundert. | The Enlightenment began in the 18th century.
+bewirken | Ein Lächeln kann viel bewirken. | A smile can bring about a lot.
+einräumen | Der Minister räumte Fehler ein. | The minister conceded mistakes.
+zumuten | Das kann man den Kindern nicht zumuten. | You can’t ask that of the children.
+vorenthalten | Man hat uns wichtige Informationen vorenthalten. | Important information was withheld from us.
+Verordnung | Die neue Verordnung gilt ab Januar. | The new regulation applies from January.
+vermeintlich | Der vermeintliche Dieb war der Hausmeister. | The supposed thief was the caretaker.
+zugunsten | Das Gericht entschied zugunsten der Mieterin. | The court decided in favour of the tenant.
+eindämmen | Der Regen half, das Feuer einzudämmen. | The rain helped to contain the fire.
+auffassen | Sie hat meine Worte als Kritik aufgefasst. | She took my words as criticism.
+nunmehr | Der Laden besteht nunmehr seit hundert Jahren. | The shop has now existed for a hundred years.
+Entschädigung | Die Fahrgäste fordern eine Entschädigung. | The passengers are demanding compensation.
+erwägen | Wir erwägen, nach Wien zu ziehen. | We are considering moving to Vienna.
+sich aneignen | Er hat sich das Wissen selbst angeeignet. | He acquired the knowledge by himself.
+missachten | Wer die Regeln missachtet, muss gehen. | Whoever disregards the rules has to go.
+bekanntlich | Übung macht bekanntlich den Meister. | Practice makes perfect, as is well known.
+zwangsläufig | Mehr Geld macht nicht zwangsläufig glücklich. | More money does not inevitably make you happy.
+ungeachtet | Ungeachtet der Gefahr ging er weiter. | Regardless of the danger he went on.
+verwehren | Man verwehrte ihm den Eintritt. | He was refused entry.
+sich scheuen | Sie scheut sich nicht, Fragen zu stellen. | She does not shy away from asking questions.
+Betrachtung | Bei näherer Betrachtung sieht man die Fehler. | On closer consideration you see the mistakes.
+mühsam | Der Weg durch den Schnee war mühsam. | The walk through the snow was laborious.
+Gemüt | Er hat ein sonniges Gemüt. | He has a sunny disposition.
+herkömmlich | Das Gerät ist besser als herkömmliche Modelle. | The device is better than conventional models.
+verkörpern | Sie verkörpert im Film eine Richterin. | In the film she embodies a judge.
+verschleiern | Er versuchte, die Wahrheit zu verschleiern. | He tried to conceal the truth.
+wahren | Bitte wahren Sie Abstand! | Please keep your distance.
+verblüffend | Die Ähnlichkeit ist verblüffend. | The likeness is amazing.
+indes | Die Gäste warteten, der Koch indes schlief. | The guests were waiting; the cook, meanwhile, was asleep.
+verdeutlichen | Dieses Bild soll das Problem verdeutlichen. | This picture is meant to make the problem clear.
+Vollmacht | Ohne Vollmacht dürfen Sie das Paket nicht abholen. | Without written authority you may not collect the parcel.
+Ausbeutung | Die Arbeiter protestierten gegen die Ausbeutung. | The workers protested against exploitation.
+Pracht | Im Mai steht der Garten in voller Pracht. | In May the garden is in its full splendour.
+Fachkraft | Dem Betrieb fehlen Fachkräfte. | The firm is short of skilled workers.
+ausschlaggebend | Der Preis war ausschlaggebend. | The price was decisive.
+Aufschwung | Die Wirtschaft erlebt einen Aufschwung. | The economy is seeing an upturn.
+Haftung | Für Garderobe übernehmen wir keine Haftung. | We accept no liability for coats.
+maßgeblich | Sie war maßgeblich am Erfolg beteiligt. | She played a significant part in the success.
+Abfindung | Bei der Kündigung bekam er eine Abfindung. | He got severance pay when he was dismissed.
+gleichwohl | Es war spät, gleichwohl arbeitete sie weiter. | It was late; nevertheless she went on working.
+schüren | Solche Berichte schüren nur die Angst. | Such reports only stir up fear.
+vorherrschen | In dieser Gegend herrscht Westwind vor. | In this region the west wind prevails.
+gängig | Das ist eine gängige Methode. | That is a common method.
+verbindlich | Ihre Anmeldung ist verbindlich. | Your registration is binding.
+fahnden | Die Polizei fahndet nach zwei Männern. | The police are searching for two men.
+pauschal | Das kann man nicht pauschal sagen. | You can’t make a sweeping statement about that.
+schlichten | Ein Nachbar schlichtete den Streit. | A neighbour settled the quarrel.
+nichtsdestotrotz | Es regnete, nichtsdestotrotz gingen wir wandern. | It was raining; nonetheless we went hiking.
+schlechthin | Berlin ist für ihn die Großstadt schlechthin. | For him Berlin is the big city per se.
+begünstigen | Feuchte Luft begünstigt den Schimmel. | Damp air encourages mould.
+unweigerlich | Wer so fährt, hat unweigerlich einen Unfall. | Anyone who drives like that will inevitably have an accident.
+schlüssig | Ihre Erklärung klingt schlüssig. | Her explanation sounds conclusive.
+einfühlsam | Der Arzt sprach sehr einfühlsam mit ihr. | The doctor spoke to her very sensitively.
+wanken | Der Boden begann zu wanken. | The ground began to sway.
+abwegig | Der Gedanke ist gar nicht so abwegig. | The idea is not so absurd at all.
+spärlich | Das Zimmer war nur spärlich beleuchtet. | The room was only sparsely lit.
+bekräftigen | Sie bekräftigte ihr Versprechen. | She reinforced her promise.
+voranbringen | Dieser Vorschlag bringt uns voran. | This suggestion moves us forward.
+verharren | Das Reh verharrte am Waldrand. | The deer paused at the edge of the wood.
+hinfällig | Damit ist der Vertrag hinfällig. | That makes the contract invalid.
+besonnen | Er reagierte ruhig und besonnen. | He reacted in a calm and level-headed way.
+Bürgschaft | Der Vermieter verlangt eine Bürgschaft. | The landlord demands a guarantee.
+prekär | Viele leben in prekären Verhältnissen. | Many live in precarious circumstances.
+zwecks | Er rief zwecks Terminvereinbarung an. | He called for the purpose of making an appointment.
+einleuchtend | Das ist ein einleuchtendes Argument. | That is a plausible argument.
+vergänglich | Schönheit ist vergänglich. | Beauty is fleeting.
+Zeitgeist | Der Roman traf den Zeitgeist. | The novel caught the spirit of the age.
+ausarten | Die Diskussion artete in Streit aus. | The discussion degenerated into a quarrel.
+entgegnen | „Das stimmt nicht“, entgegnete sie. | “That’s not true,” she retorted.
+beanstanden | Der Kunde hat die Ware beanstandet. | The customer complained about the goods.
+stichhaltig | Dafür gibt es keinen stichhaltigen Beweis. | There is no sound evidence for that.
+zeitgemäß | Dieses Gesetz ist nicht mehr zeitgemäß. | This law is no longer up to date.
+anmaßend | Es wäre anmaßend, das zu behaupten. | It would be presumptuous to claim that.
+tadeln | Die Lehrerin tadelte den Schüler. | The teacher rebuked the pupil.
+gelassen | Bleib gelassen, wir haben Zeit. | Stay calm, we have time.
+heucheln | Er heuchelte Interesse. | He feigned interest.
+mithin | Er ist achtzehn und mithin erwachsen. | He is eighteen and consequently an adult.
+hadern | Sie hadert mit ihrem Schicksal. | She quarrels with her fate.
+Schwermut | Eine tiefe Schwermut lag über dem Lied. | A deep melancholy lay over the song.
+aufbegehren | Die Jugend begehrte gegen die Regeln auf. | Young people rebelled against the rules.
+verhängnisvoll | Das war ein verhängnisvoller Irrtum. | That was a fatal error.
+taumeln | Er taumelte vor Müdigkeit. | He staggered with tiredness.
+ambivalent | Meine Gefühle dazu sind ambivalent. | My feelings about it are ambivalent.
+Schwarzarbeit | Schwarzarbeit ist verboten. | Undeclared work is illegal.
+zwiespältig | Der Film hinterließ einen zwiespältigen Eindruck. | The film left a mixed impression.
+Wehmut | Mit Wehmut dachte sie an den Sommer. | She thought of the summer with wistfulness.
+Zwiespalt | Ich bin in einem Zwiespalt. | I am in an inner conflict.
+Fernweh | Im Winter bekomme ich immer Fernweh. | In winter I always get a longing to travel.
+bagatellisieren | Man darf die Gefahr nicht bagatellisieren. | The danger must not be played down.
+zaudern | Er zauderte nicht lange und sprang. | He did not hesitate for long, and jumped.
+Einbußen | Die Bauern hatten große Einbußen. | The farmers had heavy losses.
+verflechten | Die beiden Firmen sind eng verflochten. | The two companies are closely intertwined.
+im Hinblick auf | Im Hinblick auf die Kosten warten wir noch. | With regard to the costs we are still waiting.
+in Anbetracht | In Anbetracht der Lage bleiben wir hier. | In view of the situation we are staying here.
+unter Umständen | Das kann unter Umständen länger dauern. | That may possibly take longer.
+in Kauf nehmen | Den Lärm nehmen wir in Kauf. | We accept the noise as the price of it.
+auf der Hand liegen | Die Gründe liegen auf der Hand. | The reasons are obvious.
+in erster Linie | Es geht in erster Linie um Vertrauen. | It is primarily about trust.

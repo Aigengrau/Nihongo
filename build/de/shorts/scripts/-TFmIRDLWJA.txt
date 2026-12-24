@@ -1,0 +1,61 @@
+# id: -TFmIRDLWJA
+# lv: C1
+# title: How a fake study gets published
+# topic: science
+
+{1:Wenn} {2:ich} {3:euch} {2:frage}, {4:wie} {5:kommt} {6:eine Fake-Studie} {7:überhaupt} {8:in eine wissenschaftliche Fachzeitschrift},
+{1:If} {2:I ask} {3:you} {4:how} {6:a fake study} {5:gets} {8:into a scientific journal} {7:at all},
+
+{1:dann} {2:denken} {3:wahrscheinlich} {4:viele}: {5:gar nicht}, {6:weil} {7:dafür} {8:gibt es} ja {9:Kontrollen}.
+{1:then} {4:many people} {3:probably} {2:think}: {5:not at all}, {6:because} {8:there are} {9:checks} {7:for that}.
+
+{1:Und} {2:ja}, {3:die gibt es}. {4:Normalerweise} {5:läuft} {6:das} ja {7:so}:
+{1:And} {2:yes}, {3:there are}. {4:Normally} {6:it} {5:goes} {7:like this}:
+
+{1:Jemand} {2:forscht}, {3:schreibt} {4:ein Paper} {5:und} {6:reicht} {7:es} {8:bei einer Fachzeitschrift} {6:ein}.
+{1:Someone} {2:does research}, {3:writes} {4:a paper} {5:and} {6:submits} {7:it} {8:to a journal}.
+
+{1:Dann} {2:prüft} {3:ein Herausgeber}, {4:ob} {5:das} {6:überhaupt} {7:relevant} {8:ist}
+{1:Then} {3:an editor} {2:checks} {4:whether} {5:it} {8:is} {7:relevant} {6:at all}
+
+{1:und} {2:danach} {3:kommt} {4:das sogenannte} {5:Peer-Review}.
+{1:and} {2:after that} {3:comes} {4:the so-called} {5:peer review}.
+
+{1:Andere Forschende} {2:aus dem gleichen Fachgebiet} {3:schauen sich} {4:die Studie} {5:kritisch} {3:an}.
+{1:Other researchers} {2:from the same field} {5:critically} {3:look at} {4:the study}.
+
+{1:Stimmen} {2:die Methoden}, {3:die Daten}, {4:sind} {5:die Schlussfolgerungen} {6:nachvollziehbar}?
+{1:Are} {2:the methods} {1:right}, {3:the data}, {4:are} {5:the conclusions} {6:comprehensible}?
+
+{1:Erst wenn} {2:diese Hürden} {3:genommen sind}, {4:dann} {5:wird} {5:veröffentlicht}.
+{1:Only when} {2:these hurdles} {3:have been cleared}, {4:then} it {5:is published}.
+
+{1:Das Problem}: {2:Genau} {3:an diesen Stellen} {4:versuchen} {5:Papermills} {6:anzugreifen}.
+{1:The problem}: {2:exactly} {3:at these points} {5:paper mills} {4:try} {6:to attack}.
+
+{1:Das sind} {2:dubiose Firmen}, {3:die} {4:wissenschaftliche Arbeiten} {5:verkaufen}.
+{1:Those are} {2:dubious companies} {3:that} {5:sell} {4:scientific papers}.
+
+{1:Sie versuchen} {2:zum Beispiel}, {3:gefälschte} {4:Gutachten} {5:einzuschleusen}
+{2:For example}, {1:they try} {5:to smuggle in} {3:fake} {4:reviews}
+
+{1:oder} {2:schlagen} {3:angebliche Experten} {4:als Reviewer} {2:vor}, {5:die} {6:in Wirklichkeit} {7:mit ihnen} {8:verbunden sind}.
+{1:or} {2:suggest} {3:supposed experts} {4:as reviewers} {5:who} {6:in reality} {8:are connected} {7:with them}.
+
+{1:Und} {2:manchmal} {3:gibt es} {4:sogar} {5:Hinweise} {6:auf Bestechungsversuche}
+{1:And} {2:sometimes} {3:there are} {4:even} {5:signs} {6:of attempts at bribery}
+
+{1:gegenüber Verantwortlichen} {2:von Fachzeitschriften}.
+{1:towards people in charge} {2:of journals}.
+
+{1:Das bedeutet} aber {2:nicht}, {3:dass} {4:das ganze} {5:Wissenschaftssystem} {6:kaputt ist},
+But {1:that does}{2:n't} {1:mean} {3:that} {4:the whole} {5:science system} {6:is broken},
+
+{1:aber} {2:es zeigt} eben, {3:wo} {4:die Schwachstellen} {5:liegen}.
+{1:but} {2:it shows} {3:where} {4:the weak points} {5:are}.
+
+{1:Und} {2:genau deshalb} {3:beschäftigen sich} {4:Forschende} {5:weltweit} {6:inzwischen} {7:mit der Frage}:
+{1:And} {2:that's exactly why} {4:researchers} {5:worldwide} {3:are} {6:now} {3:dealing} {7:with the question}:
+
+{1:Wie} {2:erkennt} {3:man} {4:solche} {5:Fake-Paper} {6:möglichst früh}?
+{1:How} do {3:you} {2:recognise} {4:such} {5:fake papers} {6:as early as possible}?

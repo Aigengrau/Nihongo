@@ -1,0 +1,156 @@
+## What things are like
+abhängig | dependent; addicted | adj
+anwesend | present | adj
+abwesend | absent | adj
+angemessen | appropriate; reasonable | adj
+angenehm | pleasant | adj
+ausführlich | detailed | adj
+außergewöhnlich | extraordinary; exceptional | adj
+bedeutend | important; significant | adj
+bescheiden | modest | adj
+betrunken | drunk | adj
+bewusst | conscious; deliberate | adj
+brutal | brutal | adj
+dauerhaft | permanent; lasting | adj
+demokratisch | democratic | adj
+dicht | dense; close; tight | adj
+dringend | urgent | adj
+effektiv | effective | adj
+egoistisch | selfish | adj
+eindeutig | clear; unambiguous | adj
+empfindlich | sensitive | adj
+endgültig | final; definitive | adj
+entscheidend | decisive; crucial | adj
+entsetzt | horrified | adj
+erforderlich | required; necessary | adj
+erfahren | experienced | adj
+erheblich | considerable | adj
+erneuerbar | renewable | adj
+erschöpft | exhausted | adj
+erstaunlich | astonishing; amazing | adj
+fähig | capable; able | adj
+fair | fair | adj
+flexibel | flexible | adj
+geeignet | suitable | adj
+gegenseitig | mutual; each other | adj
+gegenwärtig | current; present | adj
+gerecht | fair; just | adj
+gering | low; small | adj
+gesellschaftlich | social | adj
+gesetzlich | legal; by law | adj
+gewaltig | enormous; huge | adj
+gewiss | certain | adj
+gleichzeitig | at the same time; simultaneous | adj
+gründlich | thorough | adj
+häufig | frequent; often | adj
+heftig | violent; intense | adj
+hervorragend | outstanding; excellent | adj
+jährlich | annual; yearly | adj
+kritisch | critical | adj
+kulturell | cultural | adj
+locker | loose; relaxed | adj
+mangelhaft | poor; inadequate | adj
+menschlich | human; humane | adj
+mündlich | oral; by word of mouth | adj
+naiv | naive | adj
+negativ | negative | adj
+objektiv | objective | adj
+offensichtlich | obvious | adj
+offiziell | official | adj
+ökologisch | ecological; organic | adj
+peinlich | embarrassing | adj
+politisch | political | adj
+positiv | positive | adj
+psychisch | psychological; mental | adj
+rechtzeitig | in time | adj
+regelmäßig | regular | adj
+rücksichtslos | reckless; inconsiderate | adj
+schädlich | harmful | adj
+schriftlich | written; in writing | adj
+selbstständig | independent; self-employed | adj
+selbstverständlich | of course; natural | adj
+sozial | social | adj
+ständig | constant; constantly | adj
+steil | steep | adj
+tatsächlich | actual; really | adj
+technisch | technical | adj
+überflüssig | superfluous; unnecessary | adj
+überzeugt | convinced | adj
+umfangreich | extensive | adj
+umstritten | controversial | adj
+unabhängig | independent | adj
+unerwartet | unexpected | adj
+unterschiedlich | different; varying | adj
+ursprünglich | original; originally | adj
+verfügbar | available | adj
+vergeblich | futile; in vain | adj
+vernünftig | sensible; reasonable | adj
+verständlich | understandable; clear | adj
+vielfältig | diverse; varied | adj
+vollständig | complete | adj
+vorhanden | present; available | adj
+vorläufig | provisional; for now | adj
+weltweit | worldwide | adj
+wesentlich | essential; considerably | adj
+wirksam | effective | adj
+wirtschaftlich | economic; economical | adj
+zahlreich | numerous | adj
+zufällig | by chance; random | adj
+zukünftig | future | adj
+zusätzlich | additional; extra | adj
+zuständig | responsible; in charge | adj
+## Joining words
+aufgrund | because of; on the basis of | prep
+anhand | by means of; on the basis of | prep
+hinsichtlich | with regard to | prep
+laut | according to | prep
+gemäß | in accordance with | prep
+mithilfe | with the help of | prep
+angesichts | in view of; given | prep
+infolge | as a result of | prep
+einschließlich | including | prep
+anstatt | instead of | conj
+indem | by (doing) | conj
+insofern | in this respect; as far as | adv
+sofern | provided that; if | conj
+soweit | as far as | conj
+dennoch | nevertheless; yet | adv
+folglich | consequently | adv
+somit | thus; so | adv
+daher | therefore; from there | adv
+demnach | accordingly; so | adv
+hingegen | by contrast; on the other hand | adv
+stattdessen | instead | adv
+zudem | in addition; moreover | adv
+ebenfalls | likewise; also | adv
+ebenso | just as; likewise | adv
+beziehungsweise | or rather; respectively | conj
+letztendlich | ultimately; in the end | adv
+grundsätzlich | in principle; fundamental | adv
+teilweise | partly | adv
+lediglich | merely; only | adv
+nahezu | almost; nearly | adv
+durchaus | quite; definitely | adv
+keineswegs | by no means | adv
+vermutlich | presumably | adv
+angeblich | supposedly; allegedly | adv
+möglicherweise | possibly | adv
+glücklicherweise | fortunately | adv
+neulich | recently; the other day | adv
+kürzlich | recently | adv
+mittlerweile | by now; meanwhile | adv
+derzeit | at present | adv
+künftig | in future | adv
+allmählich | gradually | adv
+vor allem | above all | phr
+im Großen und Ganzen | by and large | phr
+unter anderem | among other things | phr
+nach wie vor | still; as before | phr
+in Bezug auf | with regard to | phr
+im Laufe | in the course (of) | phr
+von vornherein | from the start | phr
+zur Verfügung stehen | to be available | phr
+in der Lage sein | to be able to | phr
+eine Rolle spielen | to play a part; to matter | phr
+in Frage kommen | to be a possibility | phr
+Rücksicht nehmen | to be considerate | phr

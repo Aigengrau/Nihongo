@@ -1,0 +1,37 @@
+# id: SluqzMIb_48
+# lv: B1
+# title: What does the Federal President do?
+# topic: politics
+
+{1:Heute} {2:geht es um} {3:den Bundespräsidenten}.
+{1:Today} {2:is about} {3:the Federal President}.
+
+{1:Der Bundespräsident} {2:ist} {3:das Staatsoberhaupt} {4:von Deutschland}.
+{1:The Federal President} {2:is} {3:the head of state} {4:of Germany}.
+
+{1:Das bedeutet}, {2:er repräsentiert} {3:Deutschland} {4:im Inland} {5:und} {6:Ausland}.
+{1:That means} {2:he represents} {3:Germany} {4:at home} {5:and} {6:abroad}.
+
+{1:Zum Beispiel} {2:reist er} {3:in andere Länder} {4:und} {5:empfängt} {6:wichtigste Gäste} {7:aus aller Welt}.
+{1:For example}, {2:he travels} {3:to other countries} {4:and} {5:receives} {6:the most important guests} {7:from all over the world}.
+
+{1:Der Bundespräsident} {2:trifft} {3:normalerweise} {4:keine} {5:täglichen} {6:politischen} {7:Entscheidungen}.
+{1:The Federal President} {3:normally} {2:makes} {4:no} {5:day-to-day} {6:political} {7:decisions}.
+
+{1:Das ist} {2:die Aufgabe} {3:der Bundesregierung}. {4:Aber} {5:seine Rolle} {6:ist} {7:trotzdem} {8:wichtig}.
+{1:That is} {2:the job} {3:of the federal government}. {4:But} {5:his role} {6:is} {7:still} {8:important}.
+
+{1:Er unterschreibt} {2:neue Gesetze}, {3:damit} {4:sie} {5:gültig} {6:werden}.
+{1:He signs} {2:new laws} {3:so that} {4:they} {6:become} {5:valid}.
+
+{1:Außerdem} {2:hält er} {3:oft} {4:Reden} {5:und} {6:spricht} {7:über wichtige Themen} {8:der Gesellschaft}.
+{1:Besides that}, {2:he} {3:often} {2:gives} {4:speeches} {5:and} {6:talks} {7:about important issues} {8:in society}.
+
+{1:Kurz gesagt}, {2:der Bundespräsident} {3:ist} {4:das offizielle} {5:Staatsoberhaupt}
+{1:In short}, {2:the Federal President} {3:is} {4:the official} {5:head of state}
+
+{1:und} {2:repräsentiert} {3:Deutschland} {4:nach außen} {5:und} {6:innen}.
+{1:and} {2:represents} {3:Germany} {4:abroad} {5:and} {6:at home}.
+
+{1:Hat} {2:dein Land} {3:einen Präsidenten} {4:oder} {5:eine Präsidentin}?
+Does {2:your country} {1:have} {3:a president} {4:or} {5:a woman president}?

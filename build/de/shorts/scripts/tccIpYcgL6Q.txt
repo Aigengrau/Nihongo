@@ -1,0 +1,37 @@
+# id: tccIpYcgL6Q
+# lv: A2
+# title: An early flight
+# topic: travel
+
+{1:Mein Flug} {2:geht} {3:morgen} {4:um sieben Uhr}.
+{1:My flight} {2:leaves} {3:tomorrow} {4:at seven}.
+
+{1:Ich muss} {2:zwei Stunden} {3:vorher} {4:am Flughafen} {5:sein}, {6:also} {7:um fünf Uhr}.
+{1:I have to} {5:be} {4:at the airport} {2:two hours} {3:before}, {6:so} {7:at five}.
+
+{1:Dort} {2:hole} {3:ich mir} {4:zuerst} {5:einen Kaffee}.
+{1:There} {4:first} {3:I} {2:get myself} {5:a coffee}.
+
+{1:Bis} {2:fünf Uhr fünfundvierzig} {3:muss ich} {4:die Sicherheitskontrolle} {5:passieren}.
+{1:By} {2:five forty-five} {3:I have to} {5:go through} {4:security}.
+
+{1:Spätestens} {2:um sechs Uhr fünfzehn} {3:muss ich} {4:am Gate} {5:sein}.
+{3:I have to} {5:be} {4:at the gate} {2:at six fifteen} {1:at the latest}.
+
+{1:Das Boarding} {2:beginnt} {3:um sechs Uhr dreißig}.
+{1:Boarding} {2:starts} {3:at six thirty}.
+
+{1:Okay}, {2:also} {3:muss ich} {4:spätestens} {5:um vier Uhr} {6:die Wohnung} {7:verlassen}.
+{1:Okay}, {2:so} {3:I have to} {7:leave} {6:the flat} {5:at four} {4:at the latest}.
+
+{1:Also} {2:stelle ich} {3:meinen Wecker} {4:auf drei Uhr dreißig},
+{1:So} {2:I set} {3:my alarm} {4:for three thirty},
+
+{1:drei Uhr fünfundzwanzig} {2:und} {3:drei Uhr zwanzig}.
+{1:three twenty-five} {2:and} {3:three twenty}.
+
+{1:Wie} {2:stellst du} {3:deinen Wecker}, {4:wenn} {5:du} {6:einen frühen Flug} {7:erwischen musst}?
+{1:How} do {2:you set} {3:your alarm} {4:when} {5:you} {7:have to catch} {6:an early flight}?
+
+{1:Schreib's} {2:mal} {3:in die Kommentare}.
+{2:Go on}, {1:write it} {3:in the comments}.

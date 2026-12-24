@@ -52,9 +52,13 @@ const errs = [];
 page.on('pageerror', (e) => errs.push(e.message));
 
 await page.goto(`${BASE}/#/settings`, { waitUntil: 'load' });
-await page.waitForTimeout(2500);
+// A first visit installs the app's worker and then reloads the page, once.
+await page.waitForFunction(() => navigator.serviceWorker.controller && performance.getEntriesByType('navigation')[0]?.type === 'reload', null, { timeout: 60000 }).catch(() => {});
+await page.waitForTimeout(1500);
 await page.click('#notifyOn');
-await page.waitForTimeout(4000);
+// Windows takes its own time to hand out a push address.
+for (let i = 0; i < 60 && !relay.requests.some((r) => r.path === '/v1/schedule'); i++) await page.waitForTimeout(500);
+await page.waitForFunction(() => /on time, even with/.test(document.querySelector('#notifyNext')?.innerText || ''), null, { timeout: 10000 }).catch(() => {});
 
 const schedule = relay.requests.find((r) => r.path === '/v1/schedule');
 const sent = schedule ? JSON.parse(schedule.body) : null;

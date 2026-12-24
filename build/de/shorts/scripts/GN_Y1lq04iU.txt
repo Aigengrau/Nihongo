@@ -1,0 +1,118 @@
+# id: GN_Y1lq04iU
+# lv: C1
+# title: One hour on the train
+# topic: stories
+
+{1:Ich bin} {2:neulich} {3:aus München} {4:nach Nürnberg} {5:mit dem ICE} {1:gefahren},
+{2:The other day} {1:I went} {3:from Munich} {4:to Nuremberg} {5:on the high-speed train},
+
+{1:und} {2:es ist} {3:eine Stunde Fahrt}, {4:und} {5:ich dachte},
+{1:and} {2:it's} {3:an hour's journey}, {4:and} {5:I thought},
+
+{1:was} {2:könnte ich} {3:Schönes} {4:in dieser einen Stunde} {5:machen}?
+{1:what} {3:nice thing} {2:could I} {5:do} {4:in this one hour}?
+
+{1:Und} {2:ich hatte mir} {2:vorgenommen}, {3:wirklich} {4:unplugged} {5:zu sein},
+{1:And} {2:I had resolved} {5:to be} {3:really} {4:unplugged},
+
+{1:sprich} {2:keine Gadgets} {3:zu benutzen}, {4:sondern} {5:mich ins Bordrestaurant zu setzen},
+{1:that is}, {3:to use} {2:no gadgets}, {4:but} {5:to sit in the train's restaurant},
+
+{1:mir} {2:einen Tee} {1:zu bestellen} {3:und} {4:in Ruhe} {5:mein Buch} {6:zu lesen}.
+{1:order myself} {2:a tea} {3:and} {6:read} {5:my book} {4:in peace}.
+
+{1:Ich musste} {2:für den darauffolgenden Tag} {3:mein Buch} {4:für den Buchclub} {5:fertig gelesen haben},
+{1:I had to} {5:have finished} {3:my book} {4:for the book club} {2:by the following day},
+
+{1:was ich}, äh, {2:im Rückblick betrachtet}, {3:nicht} {4:geschafft hatte}.
+{1:which}, {2:looking back}, {1:I} {3:hadn't} {4:managed}.
+
+{1:Also}, {2:ich hatte} {3:eine Stunde Zeit} {4:zum Lesen und Teetrinken}. {5:Aber} {6:es kam} {7:anders},
+{1:So}, {2:I had} {3:an hour} {4:to read and drink tea}. {5:But} {6:things turned out} {7:differently},
+
+{1:denn} {2:im Bordrestaurant} {3:waren} {4:nicht viele Leute},
+{1:because} {3:there were} {4:not many people} {2:in the restaurant},
+
+{1:aber} {6:einige Sitze} {7:von mir entfernt}, {8:oder} {2:einige Tische} {3:von mir entfernt}, {4:saß} {5:eine junge Frau},
+{1:but} {6:a few seats} {7:away from me}, {8:or} {2:a few tables} {3:away from me}, {4:sat} {5:a young woman}
+
+{1:die} {2:permanent} {3:telefoniert hat}.
+{1:who} {3:was on the phone} {2:constantly}.
+
+{1:Und zwar} {2:nicht} {3:einfach kurz}, {4:um} {5:etwas Bescheid} {4:zu sagen}
+{1:And} {2:not} {3:just briefly}, {4:to let} {5:someone know}
+
+{1:oder} {2:jemanden} {3:über ihre Ankunft} {4:zu informieren} {5:oder was weiß ich}.
+{1:or} {4:to inform} {2:somebody} {3:of her arrival} {5:or whatever}.
+
+{1:Sie hat}, {2:ich übertreibe} {3:nicht}, {4:ein Telefonat nach dem anderen} {1:geführt},
+{1:She made}, {2:I'm} {3:not} {2:exaggerating}, {4:one phone call after another},
+
+{1:und} {2:sie hat} {3:in dieser einen Stunde} {4:nonstop} {2:telefoniert}.
+{1:and} {2:she phoned} {4:non-stop} {3:for that whole hour}.
+
+{1:In dieser einen Stunde} {2:hatte ich} {3:alles} {4:über sie} {2:erfahren}.
+{1:In that one hour} {2:I had learned} {3:everything} {4:about her}.
+
+{1:Ich hatte} {2:einen sehr genauen Überblick} {3:über ihren Erziehungsstil},
+{1:I had} {2:a very exact picture} {3:of her parenting style},
+
+{1:denn} {2:sie hatte} {3:mit einer von ihren Töchtern} {2:gesprochen},
+{1:because} {2:she had talked} {3:to one of her daughters},
+
+{1:und} {2:dann} {3:hat sie} {4:mit unterschiedlichen Freunden} {5:und} {6:Bekannten}
+{1:and} {2:then} {3:she talked} {4:to various friends} {5:and} {6:acquaintances}
+
+{1:und} {2:vielleicht} {3:Kollegen} gesprochen {4:über einen Vortrag}, {5:den} {6:sie gehalten hatte} {7:am Vortag},
+{1:and} {2:maybe} {3:colleagues} {4:about a talk} {5:that} {6:she had given} {7:the day before},
+
+{1:und} {2:eigentlich} {3:über die wesentlichen Aspekte} {4:ihres Lebens}.
+{1:and}, {2:really}, {3:about the essential aspects} {4:of her life}.
+
+{1:Und} {2:ich war} {3:irgendwann} {4:so genervt}, {5:dass ich}, {6:kurz bevor} {7:ich ausstieg} {8:in Nürnberg},
+{1:And} {3:at some point} {2:I was} {4:so annoyed} {5:that}, {6:just before} {7:I got off} {8:in Nuremberg}, {5:I}
+
+{1:zu ihr hinging}, {2:sie} {3:freundlich} {4:unterbrach}, {5:weil} {6:sie telefonierte} {7:immer noch},
+{1:went over to her}, {4:interrupted} {2:her} {3:in a friendly way}, {5:because} {6:she was} {7:still} {6:on the phone},
+
+{1:das war}, {2:glaube ich}, {3:das ungefähr elfte Telefonat},
+{1:it was}, {2:I think}, {3:about the eleventh call},
+
+{1:und} {2:ich sagte}: {3:Entschuldigen Sie}, {4:dass} {5:ich} {6:Sie} {5:störe}.
+{1:and} {2:I said}: {3:Excuse me} {4:for} {5:disturbing} {6:you}.
+
+{1:Ganz kurz} {2:möchte ich} {3:mich} {4:herzlich} {5:bei Ihnen} {3:bedanken} {6:für Ihre Offenheit},
+{1:Very briefly}, {2:I'd like} {3:to thank} {5:you} {4:warmly} {6:for your openness},
+
+{1:dafür, dass} {2:Sie} {3:so viele} {4:persönliche Details} {5:mit uns} {6:hier} {2:geteilt haben}.
+{1:for} {2:having shared} {3:so many} {4:personal details} {5:with us} {6:here}.
+
+{1:Ich fühle mich} {2:so geehrt}, {3:und} {4:ich werde} {5:dafür sorgen}, {6:dass}
+{1:I feel} {2:so honoured}, {3:and} {4:I will} {5:make sure} {6:that}
+
+{1:ich} {2:alle diese Details} {3:in meinem nächsten Buch} äh {4:verarbeiten} {5:werde},
+{1:I} {5:will} {4:work} {2:all these details} {3:into my next book},
+
+{1:weil} {2:Sie} {3:so eine interessante Persönlichkeit} {2:sind}.
+{1:because} {2:you are} {3:such an interesting personality}.
+
+{1:Ich werde} {2:auf jeden Fall} {3:eine Figur} {4:in meinem neuen Roman} {5:aus Ihnen} {6:machen}.
+{1:I will} {2:definitely} {6:turn} {5:you} {6:into} {3:a character} {4:in my new novel}.
+
+{1:Und} {2:mit diesen Worten} {3:stieg} {4:ich} {3:aus}, {5:und} {6:mir ging es} {7:deutlich} {8:besser},
+{1:And} {2:with those words} {4:I} {3:got off}, {5:and} {6:I felt} {7:distinctly} {8:better}
+
+{1:als wenn} {2:ich} {3:einfach} {4:nichts} {2:gesagt hätte}.
+{1:than if} {2:I had} {3:simply} {2:said} {4:nothing}.
+
+{1:Und ich wäre innerlich so}… {2:also}, {3:ich wäre} {4:fast} {3:explodiert}, {5:weil} {6:ich} {7:einfach} {8:so genervt} {6:war}.
+{1:And inside I would have}… {2:well}, {3:I would have} {4:almost} {3:exploded}, {5:because} {6:I was} {7:just} {8:so annoyed}.
+
+{1:Und} {2:die Frau} {3:sagte}, äh: {4:Ja}, {5:bitte}, {6:machen Sie das}.
+{1:And} {2:the woman} {3:said}: {4:Yes}, {5:please}, {6:do that}.
+
+{1:Ich glaube}, {2:ich weiß nicht}, {3:ob} {4:sie} {5:meinen Sarkasmus} {4:verstanden hat},
+{1:I think}, {2:I don't know} {3:whether} {4:she understood} {5:my sarcasm},
+
+{1:aber} {2:so} {3:endete} {4:diese Geschichte}.
+{1:but} {2:that's how} {4:this story} {3:ended}.

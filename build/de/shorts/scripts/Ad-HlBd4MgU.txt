@@ -1,0 +1,31 @@
+# id: Ad-HlBd4MgU
+# lv: B1
+# title: Karl-Marx-Allee in Berlin
+# topic: cities
+
+{1:Ich nehme} {2:dich} {1:mit} {3:auf eine Rundfahrt} {4:durch Berlin}.
+{1:I'm taking} {2:you} {3:on a tour} {4:of Berlin}.
+
+{1:Heute} {2:zeige ich} {3:dir} {4:die Karl-Marx-Allee}.
+{1:Today} {2:I'll show} {3:you} {4:Karl-Marx-Allee}.
+
+{1:Die breite} {2:und} {3:lange} {4:Straße} {5:ist} {6:bekannt} {7:für ihre monumentalen} {8:Wohnhäuser}.
+{1:The wide} {2:and} {3:long} {4:street} {5:is} {6:known} {7:for its monumental} {8:apartment blocks}.
+
+{1:Die Karl-Marx-Allee} {2:wurde} {3:in den 1950er Jahren} {2:gebaut} {4:als Vorzeigeprojekt} {5:der DDR}.
+{1:Karl-Marx-Allee} {2:was built} {3:in the 1950s} {4:as a showcase project} {5:of East Germany}.
+
+{1:Die Wohngebäude} {2:wurden} {3:als Arbeiterpaläste} {2:konzipiert}.
+{1:The residential buildings} {2:were designed} {3:as palaces for workers}.
+
+{1:Sie sollten} {2:die Stärke} {3:und} {4:Ingenieurskunst} {5:der DDR} {6:repräsentieren}.
+{1:They were meant} {6:to represent} {2:the strength} {3:and} {4:engineering skill} {5:of East Germany}.
+
+{1:Nirgendwo} {2:in Berlin} {3:gibt es} {4:vergleichbare} {5:Architektur}.
+{1:Nowhere} {2:in Berlin} {3:is there} {4:comparable} {5:architecture}.
+
+{1:Früher} {2:wohnten} {3:hier} {4:Arbeiter}, {5:heute} {6:sind} {7:die Wohnungen} {8:teuer}.
+{4:Workers} {1:used to} {2:live} {3:here}; {5:today} {7:the flats} {6:are} {8:expensive}.
+
+{1:Warst du} {2:schon mal} {3:hier}? {4:Schreib’s} {5:mal} {6:in die Kommentare}.
+{1:Have you} {2:ever} {1:been} {3:here}? {5:Go on}, {4:write it} {6:in the comments}.

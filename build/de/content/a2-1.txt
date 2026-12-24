@@ -1,0 +1,199 @@
+## Daily life
+Alltag | everyday life | n
+frühstücken | to have breakfast | v
+duschen | to have a shower | v
+sich waschen | to wash (oneself) | v
+sich anziehen | to get dressed | v
+sich ausziehen | to get undressed | v
+putzen | to clean | v
+aufräumen | to tidy up | v
+spülen | to wash up; to rinse | v
+waschen | to wash | v
+aufwachen | to wake up | v
+einschlafen | to fall asleep | v
+fernsehen | to watch TV | v
+Fernseher | television; TV set | n
+sich ausruhen | to rest | v
+sich beeilen | to hurry | v
+treffen | to meet; to hit | v
+besuchen | to visit; to attend | v
+einladen | to invite | v
+Einladung | invitation | n
+Besuch | visit; visitors | n
+Party | party | n
+feiern | to celebrate | v
+tanzen | to dance | v
+singen | to sing | v
+lachen | to laugh | v
+weinen | to cry | v
+rauchen | to smoke | v
+spazieren gehen | to go for a walk | v
+abholen | to pick up; to collect | v
+mitbringen | to bring along | v
+mitkommen | to come along | v
+zurückkommen | to come back | v
+vergessen | to forget | v
+verlieren | to lose | v
+bekommen | to get; to receive | v
+holen | to fetch; to get | v
+bringen | to bring; to take | v
+schicken | to send | v
+zeigen | to show | v
+erzählen | to tell (a story) | v
+erklären | to explain; to declare | v
+## House and things
+Haushalt | household; housework; budget | n
+Dusche | shower | n
+Badezimmer | bathroom | n
+Balkon | balcony | n
+Treppe | stairs; staircase | n
+Keller | cellar; basement | n
+Dach | roof | n
+Stock | floor; storey; stick | n
+Erdgeschoss | ground floor; first floor (US) | n
+Miete | rent | n
+mieten | to rent | v
+Vermieter | landlord | n
+Nachbar | neighbour | n
+Möbel | furniture | n
+Regal | shelf; shelves | n
+Teppich | carpet; rug | n
+Spiegel | mirror | n
+Bild | picture | n
+Kühlschrank | fridge | n
+Herd | cooker; stove | n
+Waschmaschine | washing machine | n
+Heizung | heating | n
+Müll | rubbish; garbage | n
+Kissen | pillow; cushion | n
+Decke | blanket; ceiling | n
+Handtuch | towel | n
+Seife | soap | n
+Zahnbürste | toothbrush | n
+Messer | knife | n
+Gabel | fork | n
+Löffel | spoon | n
+Topf | pot; pan | n
+Schüssel | bowl | n
+Dose | tin; can | n
+Kerze | candle | n
+Licht | light | n
+Strom | electricity; stream | n
+umziehen | to move house | v
+Umzug | move (to a new home); parade | n
+stellen | to put (upright) | v
+legen | to lay; to put (flat) | v
+hängen | to hang | v
+setzen | to set; to seat | v
+sich setzen | to sit down | v
+## Food
+Speisekarte | menu | n
+Gericht | dish; court (of law) | n
+Getränk | drink | n
+Kellner | waiter | n
+Kellnerin | waitress | n
+Rechnung | bill; invoice | n
+Trinkgeld | tip | n
+bestellen | to order | v
+probieren | to try; to taste | v
+schmecken | to taste (good) | v
+backen | to bake | v
+schneiden | to cut | v
+braten | to fry; to roast | v
+Hähnchen | chicken (to eat) | n
+Rindfleisch | beef | n
+Schweinefleisch | pork | n
+Schinken | ham | n
+Pommes | chips; fries | n
+Zwiebel | onion | n
+Knoblauch | garlic | n
+Gurke | cucumber; gherkin | n
+Karotte | carrot | n
+Paprika | (bell) pepper; paprika | n
+Pilz | mushroom | n
+Bohne | bean | n
+Birne | pear; light bulb | n
+Erdbeere | strawberry | n
+Zitrone | lemon | n
+Traube | grape | n
+Kirsche | cherry | n
+Marmelade | jam | n
+Honig | honey | n
+Joghurt | yoghurt | n
+Sahne | cream | n
+Öl | oil | n
+Essig | vinegar | n
+Pfeffer | pepper | n
+Mehl | flour | n
+Torte | (layer) cake; gateau | n
+Keks | biscuit; cookie | n
+Nachtisch | dessert; pudding | n
+Mineralwasser | mineral water | n
+Durst | thirst | n
+Hunger | hunger | n
+satt | full (after eating) | adj
+süß | sweet; cute | adj
+sauer | sour; cross | adj
+salzig | salty | adj
+scharf | hot; spicy; sharp | adj
+frisch | fresh | adj
+roh | raw | adj
+vegetarisch | vegetarian | adj
+## Out and about
+Reise | journey; trip | n
+reisen | to travel | v
+Urlaub | holiday; vacation | n
+Ferien | (school) holidays; vacation | n
+Koffer | suitcase | n
+Rucksack | backpack; rucksack | n
+Pass | passport; pass | n
+Ausweis | ID card | n
+Fahrkarte | ticket (for a train, a bus) | n
+Ticket | ticket | n
+Gleis | platform; track | n
+Haltestelle | (bus) stop | n
+Straßenbahn | tram | n
+Verspätung | delay | n
+Abfahrt | departure | n
+Ankunft | arrival | n
+abfahren | to leave; to depart | v
+ankommen | to arrive | v
+einsteigen | to get in; to get on | v
+aussteigen | to get out; to get off | v
+umsteigen | to change (trains) | v
+fliegen | to fly | v
+Flug | flight | n
+Schiff | ship | n
+Fahrer | driver | n
+Führerschein | driving licence | n
+Autobahn | motorway; highway | n
+Ampel | traffic lights | n
+Kreuzung | crossing; junction | n
+Brücke | bridge | n
+Weg | way; path | n
+Ecke | corner | n
+Stadtplan | street map | n
+Karte | card; map; ticket | n
+Tourist | tourist | n
+Museum | museum | n
+Schloss | castle; lock | n
+Turm | tower | n
+Theater | theatre | n
+Konzert | concert | n
+Bibliothek | library | n
+Schwimmbad | swimming pool | n
+Strand | beach | n
+Insel | island | n
+Fluss | river | n
+Wald | forest; wood | n
+Dorf | village | n
+Rathaus | town hall | n
+Kaufhaus | department store | n
+Laden | shop; store | n
+Kasse | till; checkout; ticket office | n
+Tankstelle | petrol station; gas station | n
+übernachten | to stay the night | v
+packen | to pack; to grab | v
+reservieren | to reserve; to book | v
+buchen | to book | v
+bar | in cash | adj

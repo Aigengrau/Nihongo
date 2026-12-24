@@ -1,0 +1,43 @@
+# id: jUOfXvBN1rw
+# lv: A2
+# title: Loading the dishwasher
+# topic: home
+
+{1:Willkommen zurück} {2:in der Küche}. {3:Nach dem Essen} {4:kommt} {5:der Abwasch}.
+{1:Welcome back} {2:to the kitchen}. {3:After the meal} {4:comes} {5:the washing-up}.
+
+{1:Dabei} {2:hilft} {3:mir} {4:die Spülmaschine}.
+{4:The dishwasher} {2:helps} {3:me} {1:with that}.
+
+{1:Zuerst} {2:muss} {3:ich} {4:sie} {5:einräumen}.
+{1:First} {3:I} {2:have to} {5:load} {4:it}.
+
+{1:Das bedeutet}, {2:Teller}, {3:Gläser} {4:und} {5:Besteck} {6:in die Maschine} {7:stellen}.
+{1:That means} {7:putting} {2:plates}, {3:glasses} {4:and} {5:cutlery} {6:in the machine}.
+
+{1:Gläser} {2:stelle} {3:ich} {4:nach oben}, {5:Teller} {6:nach unten}.
+{1:Glasses} {3:I} {2:put} {4:at the top}, {5:plates} {6:at the bottom}.
+
+{1:Das Besteck} {2:kommt} {3:in den Besteckkasten}.
+{1:The cutlery} {2:goes} {3:in the cutlery basket}.
+
+{1:Dann} {2:gebe} {3:ich} {4:den Spültab} {2:hinein}.
+{1:Then} {3:I} {2:put in} {4:the dishwasher tablet}.
+
+{1:Jetzt} {2:schließe} {3:ich} {4:die Tür} {5:und} {6:starte} {7:das Programm}.
+{1:Now} {3:I} {2:close} {4:the door} {5:and} {6:start} {7:the programme}.
+
+{1:Die Maschine} {2:spült} {3:das Geschirr}.
+{1:The machine} {2:washes} {3:the dishes}.
+
+{1:Wenn} {2:die Spülmaschine} {3:fertig ist}, {4:räume} {5:ich} {6:sie} {4:aus}.
+{1:When} {2:the dishwasher} {3:is done}, {5:I} {4:unload} {6:it}.
+
+{1:Jetzt} {2:ist} {3:alles} {4:wieder} {5:sauber}.
+{1:Now} {3:everything} {2:is} {5:clean} {4:again}.
+
+{1:Hast du} {2:eine Spülmaschine} {3:oder} {4:einen Geschirrspüler} {5:zu Hause}?
+{1:Do you have} {2:a dishwasher} {3:or} {4:a “Geschirrspüler”} {5:at home}?
+
+{1:Oder} {2:spülst} {3:du} {4:per Hand}? {5:Schreib's} {6:mal} {7:in die Kommentare}.
+{1:Or} do {3:you} {2:wash up} {4:by hand}? {6:Go on}, {5:write it} {7:in the comments}.

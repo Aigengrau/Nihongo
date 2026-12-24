@@ -1,0 +1,208 @@
+## Ideas and argument
+Abgrund | abyss; precipice | n
+Ansatz | approach; beginning | n
+Anschein | appearance; impression | n
+Argument | argument | n
+Aufklärung | enlightenment; clarification | n
+Auffassung | view; opinion | n
+Auseinandersetzung | dispute; debate; examination | n
+Ausmaß | extent; scale | n
+Bestandteil | component; part | n
+Betrachtung | consideration; contemplation | n
+Bewusstsein | consciousness; awareness | n
+Bezug | reference; relation | n
+Dilemma | dilemma | n
+Einsicht | insight; understanding | n
+Einwand | objection | n
+Erkenntnis | realisation; finding | n
+Erörterung | discussion; debate | n
+Fazit | conclusion; upshot | n
+Gesichtspunkt | point of view; aspect | n
+Gleichgewicht | balance | n
+Hintergrund | background | n
+Hypothese | hypothesis | n
+Identität | identity | n
+Irrtum | error; mistake | n
+Kehrseite | downside; other side | n
+Klischee | cliché | n
+Merkmal | feature; characteristic | n
+Notwendigkeit | necessity | n
+Schwerpunkt | focus; main emphasis | n
+Sichtweise | perspective; way of seeing | n
+Standpunkt | point of view; standpoint | n
+Stellungnahme | statement; comment | n
+These | thesis; proposition | n
+Tragweite | scope; consequence | n
+Überlegung | consideration; thought | n
+Überzeugung | conviction; belief | n
+Vernunft | reason; good sense | n
+Verstand | mind; intellect | n
+Vielfalt | diversity; variety | n
+Wahrnehmung | perception | n
+Wandel | change | n
+Weltanschauung | world view | n
+Widerspruch | contradiction | n
+Zeitgeist | spirit of the age | n
+Zwiespalt | inner conflict | n
+## Law, money, work
+Abfindung | severance pay; compensation | n
+Aktie | share; stock | n
+Anklage | charge; accusation | n
+Aufschwung | upswing; upturn | n
+Ausbeutung | exploitation | n
+Börse | stock exchange | n
+Bürgschaft | guarantee; surety | n
+Einbußen | losses | n
+Entschädigung | compensation | n
+Fachkraft | skilled worker; specialist | n
+Führungskraft | executive; manager | n
+Genehmigung | permit; approval | n
+Haftung | liability | n
+Insolvenz | insolvency; bankruptcy | n
+Kapital | capital | n
+Konkurrenz | competition; rivals | n
+Rezession | recession | n
+Richtlinie | guideline; directive | n
+Schwarzarbeit | undeclared work | n
+Staatsanwalt | public prosecutor | n
+Umsatz | turnover; sales | n
+Vergütung | remuneration; payment | n
+Verordnung | regulation; decree | n
+Vollmacht | power of attorney; authority | n
+Vorschrift | rule; regulation | n
+Vorstand | board (of directors) | n
+Wachstum | growth | n
+Wettbewerb | competition | n
+Wohlstand | prosperity | n
+Zuschuss | subsidy; grant | n
+## What things are like
+abwegig | absurd; far-fetched | adj
+ambivalent | ambivalent | adj
+anmaßend | presumptuous | adj
+ansehnlich | considerable; handsome | adj
+ausschlaggebend | decisive | adj
+beharrlich | persistent | adj
+beiläufig | casual; in passing | adj
+bedenklich | worrying; questionable | adj
+berechtigt | justified; entitled | adj
+besonnen | level-headed; prudent | adj
+bodenständig | down-to-earth | adj
+brisant | explosive; controversial | adj
+einfühlsam | sensitive; empathetic | adj
+einleuchtend | plausible; clear | adj
+einseitig | one-sided | adj
+fadenscheinig | flimsy; threadbare | adj
+fragwürdig | questionable; dubious | adj
+gängig | common; current | adj
+geläufig | familiar; common | adj
+gelassen | calm; relaxed | adj
+gravierend | serious; grave | adj
+hartnäckig | stubborn; persistent | adj
+heikel | delicate; tricky | adj
+herkömmlich | conventional | adj
+hinfällig | invalid; frail | adj
+langfristig | long-term | adj
+kurzfristig | short-term; at short notice | adj
+maßgeblich | decisive; significant | adj
+mühsam | laborious; arduous | adj
+nachhaltig | sustainable; lasting | adj
+nachvollziehbar | understandable; comprehensible | adj
+nüchtern | sober; matter-of-fact | adj
+pauschal | across-the-board; sweeping | adj
+plausibel | plausible | adj
+prekär | precarious | adj
+raffiniert | clever; refined | adj
+redselig | talkative | adj
+schlüssig | conclusive; logical | adj
+spärlich | sparse; meagre | adj
+stichhaltig | valid; sound | adj
+trügerisch | deceptive | adj
+überheblich | arrogant | adj
+unausweichlich | inevitable | adj
+unerlässlich | essential; indispensable | adj
+unermüdlich | tireless | adj
+unverzichtbar | indispensable | adj
+vage | vague | adj
+verbindlich | binding; obliging | adj
+verblüffend | amazing; baffling | adj
+verhängnisvoll | disastrous; fatal | adj
+verheerend | devastating | adj
+vermeintlich | supposed; alleged | adj
+vielschichtig | complex; multi-layered | adj
+vergänglich | transient; fleeting | adj
+wehmütig | wistful; melancholy | adj
+widersprüchlich | contradictory | adj
+zeitgemäß | up to date; contemporary | adj
+zielstrebig | determined; purposeful | adj
+zwiespältig | mixed; conflicting | adj
+## Joining words and phrases
+wohingegen | whereas | conj
+wenngleich | although | conj
+obgleich | although | conj
+zumal | especially as | conj
+geschweige denn | let alone | phr
+nichtsdestotrotz | nonetheless | adv
+gleichwohl | nevertheless | adv
+indes | meanwhile; however | adv
+mithin | therefore; consequently | adv
+schlechthin | per se; quite simply | adv
+gewissermaßen | so to speak; in a way | adv
+sozusagen | so to speak | adv
+zweifellos | undoubtedly | adv
+allenfalls | at most; at best | adv
+zwangsläufig | inevitably | adv
+bekanntlich | as is well known | adv
+unweigerlich | inevitably | adv
+ohnehin | anyway | adv
+vorerst | for the time being | adv
+seither | since then | adv
+bislang | so far | adv
+mitunter | at times; now and then | adv
+nunmehr | now; from now on | adv
+zugunsten | in favour of | prep
+mittels | by means of | prep
+ungeachtet | regardless of | prep
+zwecks | for the purpose of | prep
+im Hinblick auf | with regard to | phr
+in Anbetracht | in view (of) | phr
+unter Umständen | possibly; under certain circumstances | phr
+in erster Linie | primarily | phr
+im Grunde genommen | basically | phr
+zum Ausdruck bringen | to express | phr
+in Kauf nehmen | to accept (as the price of) | phr
+in Betracht ziehen | to take into consideration | phr
+aufs Spiel setzen | to put at risk | phr
+auf der Hand liegen | to be obvious | phr
+es kommt darauf an | it depends | phr
+## Reading the papers and books
+Antlitz | countenance; face | n
+Atem | breath | n
+Dämmerung | twilight; dusk; dawn | n
+Elend | misery | n
+Erzähler | narrator; storyteller | n
+Ewigkeit | eternity | n
+Finsternis | darkness; eclipse | n
+Gemüt | mind; nature; disposition | n
+Gleichnis | parable; simile | n
+Gleichgültigkeit | indifference | n
+Hauch | breath; touch; hint | n
+Heimweh | homesickness | n
+Fernweh | longing to travel | n
+Kluft | gap; chasm | n
+Kummer | grief; sorrow | n
+Leitartikel | leading article; editorial | n
+Muse | muse | n
+Pracht | splendour | n
+Rätsel | riddle; puzzle | n
+Reue | remorse | n
+Schatten | shadow; shade | n
+Schicksal | fate; destiny | n
+Schweigen | silence | n
+Schwermut | melancholy | n
+Seele | soul | n
+Stille | silence; quiet | n
+Ungewissheit | uncertainty | n
+Verzweiflung | despair | n
+Wehmut | wistfulness; melancholy | n
+Würde | dignity | n
+Zärtlichkeit | tenderness | n

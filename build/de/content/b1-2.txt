@@ -1,0 +1,113 @@
+## More verbs
+operieren | to operate on | v
+organisieren | to organise | v
+pflegen | to care for; to nurse | v
+planen | to plan | v
+produzieren | to produce | v
+protestieren | to protest | v
+prüfen | to check; to test | v
+raten | to advise; to guess | v
+reagieren | to react | v
+rechnen | to calculate; to reckon | v
+reichen | to be enough; to pass (hand over) | v
+retten | to save; to rescue | v
+riechen | to smell | v
+schaden | to harm; to damage | v
+schaffen | to manage; to create | v
+schätzen | to estimate; to value | v
+schauen | to look | v
+sich scheiden lassen | to get divorced | phr
+schieben | to push | v
+schießen | to shoot | v
+schimpfen | to scold; to grumble | v
+schlagen | to hit; to beat | v
+schließlich | finally; after all | adv
+schmelzen | to melt | v
+schützen | to protect | v
+schweigen | to be silent; to say nothing | v
+schwitzen | to sweat | v
+segeln | to sail | v
+sich sehnen | to long for | v
+senden | to send; to broadcast | v
+sinken | to sink; to fall | v
+sorgen | to see to; to care for | v
+sich Sorgen machen | to worry | phr
+speichern | to save (data); to store | v
+starten | to start; to take off | v
+stattfinden | to take place | v
+stecken | to put (into); to be stuck | v
+stehlen | to steal | v
+stoßen | to push; to bump | v
+sich streiten | to argue; to quarrel | v
+tauschen | to swap; to exchange | v
+teilen | to share; to divide | v
+töten | to kill | v
+träumen | to dream | v
+trennen | to separate | v
+sich trennen | to split up | v
+trocknen | to dry | v
+überlegen | to think about; to consider | v
+überraschen | to surprise | v
+überqueren | to cross | v
+überweisen | to transfer (money); to refer | v
+überzeugen | to convince | v
+sich umdrehen | to turn round | v
+umgehen | to deal with; to handle | v
+sich unterhalten | to chat; to enjoy oneself | v
+unterstützen | to support | v
+untersuchen | to examine; to investigate | v
+verändern | to change | v
+verbessern | to improve; to correct | v
+verbieten | to forbid; to ban | v
+verbinden | to connect; to bandage | v
+verbrauchen | to use up; to consume | v
+verbringen | to spend (time) | v
+vereinbaren | to arrange; to agree on | v
+vergleichen | to compare | v
+sich verhalten | to behave | v
+verhindern | to prevent | v
+verlangen | to demand; to ask for | v
+verlassen | to leave | v
+sich verlaufen | to get lost | v
+verletzen | to injure; to hurt | v
+sich verlieben | to fall in love | v
+vermeiden | to avoid | v
+vermieten | to let; to rent out | v
+vermissen | to miss | v
+verpassen | to miss (a train, a chance) | v
+verraten | to betray; to give away | v
+verreisen | to go away (on a trip) | v
+verschieben | to postpone; to move | v
+verschwinden | to disappear | v
+versprechen | to promise | v
+verstecken | to hide | v
+verteilen | to distribute; to share out | v
+vertrauen | to trust | v
+verursachen | to cause | v
+verwenden | to use | v
+verzeihen | to forgive | v
+verzichten | to do without; to give up | v
+vorbereiten | to prepare | v
+vorhaben | to plan; to intend | v
+vorkommen | to occur; to seem | v
+vorlesen | to read aloud | v
+vorschlagen | to suggest; to propose | v
+wagen | to dare | v
+wählen | to choose; to vote; to dial | v
+warnen | to warn | v
+wecken | to wake (somebody) | v
+sich weigern | to refuse | v
+werben | to advertise | v
+wiegen | to weigh | v
+winken | to wave | v
+wirken | to have an effect; to seem | v
+sich wundern | to be surprised | v
+zählen | to count | v
+zerstören | to destroy | v
+zittern | to tremble; to shiver | v
+zubereiten | to prepare (food) | v
+zuhören | to listen | v
+zurückgeben | to give back | v
+zusammenfassen | to summarise | v
+zustimmen | to agree | v
+zweifeln | to doubt | v

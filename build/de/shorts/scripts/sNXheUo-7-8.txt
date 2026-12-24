@@ -1,0 +1,64 @@
+# id: sNXheUo-7-8
+# lv: C1
+# title: Is doing nothing healthy?
+# topic: science
+
+{1:Ist} {2:Nichtstun} {3:gesund}? {4:Und} {5:was} {6:passiert} {7:währenddessen} {8:im Gehirn}?
+{1:Is} {2:doing nothing} {3:healthy}? {4:And} {5:what} {6:happens} {8:in the brain} {7:meanwhile}?
+
+{1:Früher} {2:glaubten} {3:Wissenschaftler}, {4:dass} {5:dein Gehirn} {6:praktisch} {7:abschaltet},
+{3:Scientists} {1:used to} {2:believe} {4:that} {5:your brain} {6:practically} {7:switches off}
+
+{1:wenn} {2:du} {3:gerade} {4:nichts} {5:tust}.
+{1:when} {2:you}'re {5:doing} {4:nothing} {3:at the moment}.
+
+{1:In den 1990er Jahren} {2:zeigten} {3:Hirnscans}: {4:Das stimmt} {5:nicht}.
+{1:In the 1990s} {3:brain scans} {2:showed}: {4:that is} {5:not} {4:true}.
+
+{1:Bestimmte Hirnregionen} {2:wurden} {3:während Aufgaben} {4:sogar} {5:inaktiver}
+{1:Certain brain regions} {4:even} {2:became} {5:less active} {3:during tasks}
+
+{1:als} {2:in weniger fokussierten} {3:Momenten}.
+{1:than} {2:in less focused} {3:moments}.
+
+{1:Dieses Muster} {2:wurde} {3:später} {4:als Default Mode Network} {2:bekannt}.
+{1:This pattern} {3:later} {2:became known} {4:as the default mode network}.
+
+{1:Einige Studien später} {2:vermutet man} {3:Folgendes}: {4:Eine Idee ist}, {5:es hilft} {6:deinem Gehirn} {7:dabei},
+{1:Several studies later}, {2:people suspect} {3:the following}: {4:one idea is} {5:it helps} {6:your brain} {7:to}
+
+{1:ein Bild} {2:zu erschaffen}, {3:wer} {4:du bist}.
+{2:create} {1:a picture} of {3:who} {4:you are}.
+
+{1:Dafür} {2:verknüpft es} {3:Erinnerungen}, {4:dein Wissen} {5:über dich selbst} {6:und} {7:die Welt},
+{1:For that} {2:it links} {3:memories}, {4:your knowledge} {5:about yourself} {6:and} {7:the world},
+
+{1:deine innere Stimme} {2:und} {3:die Frage}, {4:wie} {5:andere Menschen} {6:dich} {7:wahrnehmen}.
+{1:your inner voice} {2:and} {3:the question} of {4:how} {5:other people} {7:perceive} {6:you}.
+
+{1:Es wird} {2:auch} {3:mit Tagträumen} {4:und} {5:Gedankenschweifen} {1:in Verbindung gebracht},
+{1:It is} {2:also} {1:associated} {3:with daydreaming} {4:and} {5:a wandering mind},
+
+{1:mit Gedanken} {2:an die Vergangenheit} {3:und} {4:Zukunft}.
+{1:with thoughts} {2:of the past} {3:and} {4:future}.
+
+{1:Das Gehirn} {2:mixt} {3:alte Erinnerungen} {4:neu} {5:und} {6:kreiert} {7:Zukunftsszenarien}.
+{1:The brain} {2:mixes} {3:old memories} {4:anew} {5:and} {6:creates} {7:scenarios of the future}.
+
+Das DMN {1:hilft} {2:auch}, {3:andere Menschen} {4:zu verstehen}, {5:zum Beispiel} {6:einzuschätzen},
+The DMN {2:also} {1:helps} {4:to understand} {3:other people}, {5:for example} {6:to judge}
+
+{1:was} {2:sie} {3:fühlen} {4:oder} {5:wie} {6:eine Nachricht} {7:wirklich} {8:gemeint war}.
+{1:what} {2:they} {3:feel} {4:or} {5:how} {6:a message} {8:was} {7:really} {8:meant}.
+
+{1:Ständiges} {2:Handy-Scrollen} {3:gibt} {4:dem Gehirn} {5:vermutlich} {6:weniger Möglichkeiten},
+{1:Constant} {2:scrolling on the phone} {5:presumably} {3:gives} {4:the brain} {6:fewer chances}
+
+{1:in diese} {2:nach innen gerichteten} {3:Denkzustände} {4:zu wechseln}.
+{4:to switch} {1:into these} {2:inward-looking} {3:states of mind}.
+
+{1:Probier} {2:doch mal} {3:fünf Minuten} DMN-{4:Zeit} {1:aus}. {5:Einfach} {6:nichts} {7:tun}, {8:kein Handy}, {9:keine Ablenkung},
+{2:Why not} {1:try out} {3:five minutes} of DMN {4:time}. {5:Simply} {7:do} {6:nothing}, {8:no phone}, {9:no distraction},
+
+{1:und} {2:lass} {3:uns} {4:wissen}, {5:wie} {6:es war}.
+{1:and} {2:let} {3:us} {4:know} {5:how} {6:it was}.

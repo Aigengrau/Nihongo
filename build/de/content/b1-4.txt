@@ -1,0 +1,369 @@
+## Nature and body
+Natur | nature | n
+Umwelt | environment | n
+Umweltschutz | environmental protection | n
+Landschaft | landscape; countryside | n
+Klima | climate | n
+Hitze | heat | n
+Kälte | cold | n
+Sturm | storm | n
+Blitz | lightning; flash | n
+Donner | thunder | n
+Wüste | desert | n
+Ufer | bank; shore | n
+Küste | coast | n
+Tal | valley | n
+Hügel | hill | n
+Stein | stone | n
+Sand | sand | n
+Pflanze | plant | n
+Blatt | leaf; sheet (of paper) | n
+Wurzel | root | n
+Ast | branch | n
+Holz | wood | n
+Insekt | insect | n
+Biene | bee | n
+Fliege | fly; bow tie | n
+Schlange | snake; queue | n
+Bär | bear | n
+Wolf | wolf | n
+Kaninchen | rabbit | n
+Ente | duck | n
+Gehirn | brain | n
+Knochen | bone | n
+Muskel | muscle | n
+Magen | stomach | n
+Schulter | shoulder | n
+Stirn | forehead | n
+Lippe | lip | n
+Zunge | tongue | n
+Zeh | toe | n
+Verletzung | injury | n
+Wunde | wound | n
+Behandlung | treatment | n
+Untersuchung | examination; investigation | n
+Krankenkasse | health insurance (fund) | n
+Notfall | emergency | n
+Rettungswagen | ambulance | n
+Ernährung | diet; nutrition | n
+Schlaf | sleep | n
+Stress | stress | n
+Tod | death | n
+Geburt | birth | n
+Kindheit | childhood | n
+Jugend | youth | n
+## Everyday things
+Gegenstand | object | n
+Gerät | device; appliance | n
+Maschine | machine | n
+Werkzeug | tool | n
+Hammer | hammer | n
+Nagel | nail | n
+Schere | scissors | n
+Nadel | needle; pin | n
+Stoff | material; fabric; substance | n
+Leder | leather | n
+Baumwolle | cotton | n
+Metall | metal | n
+Gold | gold | n
+Silber | silver | n
+Plastik | plastic | n
+Schmuck | jewellery | n
+Kette | chain; necklace | n
+Paket | parcel; package | n
+Briefmarke | stamp | n
+Umschlag | envelope | n
+Bildschirm | screen | n
+Tastatur | keyboard | n
+Drucker | printer | n
+Datei | file | n
+Passwort | password | n
+Steckdose | socket; power point | n
+Ladegerät | charger | n
+Kamera | camera | n
+Spielzeug | toy; toys | n
+Puppe | doll | n
+Zelt | tent | n
+Reifen | tyre | n
+Benzin | petrol; gas | n
+Motor | engine; motor | n
+Aufzug | lift; elevator | n
+Flur | hall; corridor | n
+Dachboden | attic; loft | n
+Mieter | tenant | n
+Hof | courtyard; farm | n
+Gebäude | building | n
+Gebiet | area; region | n
+Ort | place; village | n
+Gegend | area; neighbourhood | n
+Viertelstunde | quarter of an hour | n
+Jahrhundert | century | n
+Vergangenheit | past | n
+Zukunft | future | n
+Gegenwart | present (time) | n
+Mitternacht | midnight | n
+Gewicht | weight | n
+Menge | amount; crowd | n
+Hälfte | half | n
+Form | form; shape | n
+Art | kind; sort; way | n
+Zeichen | sign; signal | n
+Schild | sign; plate | n
+Lärm | noise | n
+Geräusch | sound; noise | n
+Geruch | smell | n
+Geschmack | taste | n
+## What things are like
+ähnlich | similar | adj
+allgemein | general | adj
+anstrengend | tiring; strenuous | adj
+aufgeregt | excited; nervous | adj
+ausgezeichnet | excellent | adj
+begeistert | enthusiastic; thrilled | adj
+beliebt | popular | adj
+bereit | ready; willing | adj
+beschäftigt | busy; employed | adj
+blind | blind | adj
+dankbar | grateful | adj
+deutlich | clear; distinct | adj
+direkt | direct; directly | adj
+durstig | thirsty | adj
+echt | real; genuine; really | adj
+ehrlich | honest | adj
+eifersüchtig | jealous | adj
+eilig | urgent; in a hurry | adj
+einsam | lonely | adj
+eifrig | eager; keen | adj
+einzig | only; single | adj
+elektrisch | electric; electrical | adj
+ernst | serious | adj
+erfolgreich | successful | adj
+erwachsen | grown-up; adult | adj
+feucht | damp; humid | adj
+flach | flat; shallow | adj
+fett | fat; fatty | adj
+geduldig | patient | adj
+geheim | secret | adj
+gemeinsam | together; shared; common | adj
+gemütlich | cosy; comfortable | adj
+gewöhnlich | usual; ordinary | adj
+giftig | poisonous; toxic | adj
+glatt | smooth; slippery | adj
+grausam | cruel | adj
+hilfreich | helpful | adj
+intelligent | intelligent | adj
+klar | clear; of course | adj
+komisch | funny; strange | adj
+kompliziert | complicated | adj
+körperlich | physical | adj
+kräftig | strong; powerful | adj
+kreativ | creative | adj
+künstlich | artificial | adj
+lebendig | alive; lively | adj
+männlich | male; masculine | adj
+merkwürdig | strange; odd | adj
+mutig | brave | adj
+neugierig | curious; nosy | adj
+notwendig | necessary | adj
+nützlich | useful | adj
+öffentlich | public | adj
+persönlich | personal; in person | adj
+praktisch | practical; handy | adj
+privat | private | adj
+reif | ripe; mature | adj
+schüchtern | shy | adj
+seltsam | strange; odd | adj
+sinnvoll | sensible; meaningful | adj
+sparsam | economical; thrifty | adj
+spannend | exciting; gripping | adj
+streng | strict; severe | adj
+stolz | proud | adj
+sympathisch | likeable; pleasant | adj
+taub | deaf; numb | adj
+traditionell | traditional | adj
+typisch | typical | adj
+überrascht | surprised | adj
+unbekannt | unknown | adj
+ungewöhnlich | unusual | adj
+verantwortlich | responsible | adj
+verliebt | in love | adj
+verrückt | crazy; mad | adj
+verschieden | different; various | adj
+vorsichtig | careful; cautious | adj
+wahr | true | adj
+wahrscheinlich | probable; probably | adj
+weiblich | female; feminine | adj
+wertvoll | valuable | adj
+wild | wild | adj
+wütend | furious; angry | adj
+zuverlässig | reliable | adj
+aktuell | current; up to date | adj
+## Joining words
+obwohl | although; though | conj
+nachdem | after | conj
+sobald | as soon as | conj
+solange | as long as | conj
+falls | if; in case | conj
+sodass | so that; with the result that | conj
+seitdem | since; since then | conj
+je | the (more … the more); ever; each | adv
+entweder | either | conj
+weder | neither | conj
+sowohl | both (… and) | conj
+außerdem | besides; also | adv
+allerdings | however; though | adv
+jedoch | however | adv
+dagegen | against it; on the other hand | adv
+dadurch | because of that; through it | adv
+dafür | for it; in return | adv
+daran | on it; of it; about it | adv
+darauf | on it; to it | adv
+darüber | about it; over it | adv
+davon | of it; from it | adv
+dazu | to it; in addition | adv
+dabei | with it; at the same time | adv
+wegen | because of | prep
+trotz | in spite of; despite | prep
+statt | instead of | prep
+außer | except; apart from | prep
+innerhalb | within; inside | prep
+außerhalb | outside; out of | prep
+pro | per | prep
+entlang | along | prep
+inzwischen | meanwhile; by now | adv
+bisher | so far; until now | adv
+bereits | already | adv
+kaum | hardly; scarcely | adv
+sogar | even | adv
+wenigstens | at least | adv
+mindestens | at least (an amount) | adv
+höchstens | at most | adv
+überhaupt | at all; in general | adv
+unbedingt | absolutely; definitely | adv
+bestimmt | certainly; definitely | adv
+offenbar | apparently | adv
+gar | at all (gar nicht: not at all) | adv
+immerhin | at least; after all | adv
+übrigens | by the way | adv
+irgendwann | sometime; at some point | adv
+jederzeit | at any time | adv
+niemals | never | adv
+vorbei | past; over | adv
+rückwärts | backwards | adv
+vorwärts | forwards | adv
+hin | there; to there | adv
+her | here; ago | adv
+umsonst | for nothing; in vain; free | adv
+mehrere | several | det
+manch | some; many a | det
+solch | such | det
+jener | that; those | det
+derselbe | the same | det
+wessen | whose | pron
+irgendein | some; any | det
+ab und zu | now and then | phr
+auf einmal | suddenly; all at once | phr
+im Gegenteil | on the contrary | phr
+in der Regel | as a rule | phr
+Bescheid sagen | to let somebody know | phr
+Schlange stehen | to queue; to stand in line | phr
+recht haben | to be right | phr
+Platz nehmen | to take a seat | phr
+## More words you will meet
+eigen | own | adj
+wohl | probably; well | adv
+etwa | about; roughly; perhaps | adv
+nämlich | namely; you see (because) | adv
+völlig | completely | adv
+absolut | absolute; absolutely | adj
+System | system | n
+Situation | situation | n
+Verbindung | connection | n
+Richtung | direction | n
+Schluss | end; conclusion | n
+Kampf | fight; struggle | n
+Präsident | president | n
+Soldat | soldier | n
+Waffe | weapon | n
+Gefängnis | prison | n
+Geist | mind; spirit; ghost | n
+Glaube | faith; belief | n
+Druck | pressure; print | n
+Kontrolle | check; control | n
+Richter | judge | n
+zahlen | to pay | v
+aufhalten | to hold up; to stop | v
+auftauchen | to turn up; to appear | v
+dienen | to serve | v
+bilden | to form; to educate | v
+fassen | to grasp; to take hold of | v
+interessieren | to interest | v
+überleben | to survive | v
+beibringen | to teach; to show how | v
+mitteilen | to inform; to tell | v
+anfassen | to touch | v
+aussuchen | to pick; to choose | v
+weitermachen | to carry on; to continue | v
+loswerden | to get rid of | v
+stammen | to come from; to date from | v
+erinnern | to remind | v
+bewegen | to move | v
+zumindest | at least | adv
+jedenfalls | in any case; anyway | adv
+weiterhin | still; from now on | adv
+jemals | ever | adv
+zunächst | at first; first of all | adv
+unglaublich | unbelievable; incredible | adj
+einzeln | individual; single | adj
+gesamt | whole; entire | adj
+komplett | complete; completely | adj
+Typ | guy; type | n
+Kerl | guy; chap | n
+Kumpel | mate; buddy | n
+Schatz | treasure; darling | n
+Zeug | stuff | n
+Mist | rubbish; dung; damn! | n
+blöd | stupid; annoying | adj
+Ordnung | order; tidiness | n
+Volk | people; nation | n
+Werk | work (of art); factory; plant | n
+Position | position | n
+Höhe | height; amount | n
+Szene | scene | n
+Spieler | player | n
+Risiko | risk | n
+Teufel | devil | n
+Hölle | hell | n
+Zuhause | home | n
+Armee | army | n
+Sieg | victory | n
+fest | firm; solid; fixed | adj
+wunderschön | gorgeous; beautiful | adj
+übrig | left over; remaining | adj
+ewig | eternal; for ages | adj
+riesig | huge; gigantic | adj
+international | international | adj
+zwar | it’s true (…, but); namely | adv
+darum | that’s why; about it | adv
+darin | in it | adv
+genauso | just as; in the same way | adv
+heraus | out (coming) | adv
+hierher | here (to this place) | adv
+zuvor | before (that) | adv
+zurückkehren | to return | v
+mitmachen | to join in | v
+zusehen | to watch; to make sure | v
+anhören | to listen to | v
+ansprechen | to speak to; to address | v
+angehen | to concern; to go on | v
+abgeben | to hand in | v
+festhalten | to hold on; to record | v
+aufbauen | to build up; to set up | v
+anstellen | to employ; to switch on; to be up to | v
+landen | to land; to end up | v
+laden | to load; to charge | v
+richten | to direct; to judge | v
+schwören | to swear (an oath) | v
+sowie | as well as; as soon as | conj
+Zeitpunkt | point in time; moment | n
+Befehl | order; command | n

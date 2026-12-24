@@ -14,7 +14,7 @@
  *  - Range requests are answered with a real 206, or Safari's <audio> silently
  *    refuses to play.
  */
-const BUILD = 'v1.9.0';
+const BUILD = 'v1.10.0';
 const SHELL = `shell-${BUILD}`;
 // Versioned with the build: a fixed name meant shipped data corrections
 // could never reach anyone who had already installed.
@@ -64,6 +64,12 @@ const SHELL_FILES = [
   './js/lang/ko/text.js',
   './js/lang/ko/conj.js',
   './js/lang/ko/letters.js',
+  './js/lang/de/pack.js',
+  './js/lang/de/dict.js',
+  './js/lang/de/tokenize.js',
+  './js/lang/de/text.js',
+  './js/lang/de/conj.js',
+  './js/lang/de/letters.js',
   './js/screens/home.js',
   './js/screens/browse.js',
   './js/screens/review.js',
@@ -171,6 +177,21 @@ const CORE = {
     './data/ko/levels/t1/vocab.json',
     './data/ko/levels/t1/roots.json',
     './data/ko/levels/t1/grammar.json',
+  ],
+  de: [
+    './data/de/index.json',
+    './data/de/alphabet.json',
+    './data/de/dict/common.json',
+    './data/de/register.json',
+    './data/de/tracks/index.json',
+    './data/de/i1.json',
+    './data/de/sentence-words.json',
+    './data/de/stories/index.json',
+    './data/de/videos/index.json',
+    './data/de/audio.json',
+    './data/de/levels/a1/vocab.json',
+    './data/de/levels/a1/roots.json',
+    './data/de/levels/a1/grammar.json',
   ],
 };
 // Its first file is how a language is recognised as being in use here.
@@ -437,7 +458,7 @@ const NOTIF_TAG = 'nihongo-notify';
 const NOTIF_PREFIX = 'notif:';
 const NOTIF_GRACE = 2 * 60 * 60 * 1000;
 // One database per language (pack.db in js/lang/*/pack.js).
-const NOTIF_DBS = { ja: 'nihongo', ar: 'nihongo-ar', es: 'nihongo-es', zh: 'nihongo-zh', ko: 'nihongo-ko' };
+const NOTIF_DBS = { ja: 'nihongo', ar: 'nihongo-ar', es: 'nihongo-es', zh: 'nihongo-zh', ko: 'nihongo-ko', de: 'nihongo-de' };
 /** A reminder's link, naming its language so the app opens in the right one. */
 const inLang = (url, lang) => (/[?&]lang=/.test(url) ? url : `${url}${url.includes('?') ? '&' : '?'}lang=${lang}`);
 const langOf = (url) => /[?&]lang=([a-z]+)/.exec(url || '')?.[1] || 'ja';

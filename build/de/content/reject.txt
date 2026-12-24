@@ -1,0 +1,3 @@
+# Tatoeba sentences not to show: slips, or odd German.
+8888080 1743815 1743817 444878 5634924 11955521
+733392

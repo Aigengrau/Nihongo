@@ -1,0 +1,115 @@
+## Verbs
+abwägen | to weigh up | v
+ahnen | to suspect; to have a feeling | v
+andeuten | to hint; to indicate | v
+sich aneignen | to acquire; to appropriate | v
+anfechten | to contest; to challenge | v
+anprangern | to denounce | v
+anregen | to stimulate; to suggest | v
+anstoßen | to clink glasses; to trigger | v
+aufbegehren | to rebel | v
+auffassen | to interpret; to understand | v
+aufwerfen | to raise (a question) | v
+ausarten | to degenerate; to get out of hand | v
+ausbeuten | to exploit | v
+ausgrenzen | to exclude; to marginalise | v
+auslegen | to interpret; to lay out | v
+ausschöpfen | to exhaust; to make full use of | v
+bagatellisieren | to play down | v
+beanspruchen | to claim; to take up | v
+beanstanden | to object to; to complain about | v
+beeinträchtigen | to impair; to affect | v
+befürworten | to support; to be in favour of | v
+begünstigen | to favour; to encourage | v
+beharren | to insist; to persist | v
+beheben | to fix; to remedy | v
+bekräftigen | to confirm; to reinforce | v
+bemängeln | to criticise; to find fault with | v
+beschönigen | to gloss over | v
+bestreiten | to deny; to dispute | v
+bewirken | to bring about; to cause | v
+bezwingen | to conquer; to overcome | v
+billigen | to approve of | v
+darlegen | to set out; to explain | v
+dulden | to tolerate | v
+eindämmen | to contain; to curb | v
+einräumen | to concede; to put away | v
+einwenden | to object | v
+entbehren | to do without; to lack | v
+entgegnen | to reply; to retort | v
+sich entpuppen | to turn out to be | v
+entziehen | to withdraw; to take away | v
+erachten | to consider; to deem | v
+erläutern | to explain; to elaborate | v
+ermahnen | to admonish; to urge | v
+ermitteln | to determine; to investigate | v
+erörtern | to discuss; to debate | v
+erwägen | to consider | v
+erwidern | to reply; to return | v
+fahnden | to search (for a suspect) | v
+gebühren | to be due to | v
+gedeihen | to thrive; to flourish | v
+gefährden | to endanger | v
+geloben | to vow | v
+gewähren | to grant | v
+gewährleisten | to guarantee; to ensure | v
+hadern | to quarrel with (one’s fate) | v
+heucheln | to feign; to be a hypocrite | v
+hinterfragen | to question; to scrutinise | v
+innehalten | to pause | v
+klaffen | to gape; to yawn | v
+lindern | to relieve; to ease | v
+missachten | to disregard | v
+munkeln | to rumour; to whisper | v
+nachvollziehen | to understand; to follow | v
+plädieren | to plead; to argue for | v
+preisgeben | to reveal; to give up | v
+revidieren | to revise | v
+sich scheuen | to shy away from | v
+schlichten | to settle; to mediate | v
+schüren | to stir up; to fuel | v
+schwinden | to dwindle; to fade | v
+sich sträuben | to resist; to balk at | v
+tadeln | to rebuke | v
+taumeln | to stagger; to reel | v
+tilgen | to pay off; to erase | v
+trotzen | to defy | v
+überbrücken | to bridge | v
+überfordern | to ask too much of; to overwhelm | v
+umsetzen | to implement; to put into practice | v
+unterlassen | to refrain from | v
+unterliegen | to be subject to; to lose to | v
+unterstellen | to insinuate; to impute | v
+unterwerfen | to subject; to subjugate | v
+veranlassen | to cause; to arrange for | v
+veranschaulichen | to illustrate | v
+verblassen | to fade | v
+verdeutlichen | to make clear | v
+verflechten | to intertwine | v
+verharmlosen | to play down; to trivialise | v
+verharren | to remain; to pause | v
+verhöhnen | to mock | v
+verkennen | to misjudge | v
+verklingen | to fade away (a sound) | v
+verkörpern | to embody | v
+verkünden | to announce; to proclaim | v
+verleiten | to tempt; to mislead | v
+vermögen | to be able to | v
+verschleiern | to veil; to conceal | v
+verschonen | to spare | v
+versiegen | to dry up | v
+verstoßen | to violate; to cast out | v
+verwehren | to deny; to refuse | v
+vorenthalten | to withhold | v
+vorherrschen | to prevail; to predominate | v
+voranbringen | to advance; to move forward | v
+wahren | to preserve; to protect | v
+wanken | to sway; to totter | v
+weichen | to give way; to yield | v
+widerlegen | to refute; to disprove | v
+sich widmen | to devote oneself to | v
+würdigen | to appreciate; to honour | v
+zaudern | to hesitate | v
+zögern | to hesitate | v
+zuschreiben | to attribute | v
+zumuten | to expect of; to ask (too much) of | v
